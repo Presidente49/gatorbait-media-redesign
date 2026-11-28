@@ -894,3 +894,81 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **What happened:** `site.api.espn.com` works from curl but fails from Chromium in this container; `https://site.web.api.espn.com/apis/v2/scoreboard/header?sport=...&league=...` works with CORS `*` and carries scores, status, ranks and records.
 
 **The rule:** use the header feed for any browser-side live score and `site.api.espn.com` only from the shell or GitHub Actions.
+
+## Lesson 115: a Wix list returns one page, not the whole list (Nov. 28, 2026)
+
+**What happened:** `GET /embeds/v1/custom-embeds` returns 50 embeds unless asked for more; the site has 99. On Nov. 28 my stats receipt said "the site had 50 embeds, now 51", and the first sweep for embeds that state a sale date missed the pricing note `78528a4b`, which sits past the first 50. `docs/TOOLS-AND-CONNECTORS.md` already warned about this (it counted 90 embeds on Nov. 8) and I had not reread it. `POST /stores/v2/coupons/query` has the same shape: 100 coupons come back and `totalResults` is 1,316.
+
+**The rule:** read `docs/TOOLS-AND-CONNECTORS.md` before Wix list work. Add `?paging.limit=100` to the embed list and follow the paging cursor, or compare against `totalResults`, until every row is read; if you did not read them all, write "first N of M" in the receipt. A negative result ("no other embed carries X") from a partial list is not a finding.
+
+## Lesson 116: a dead URL's 404 is cached for an hour, so create the redirect first (Nov. 28, 2026)
+
+**What happened:** `/florida-football-stats` had no Wix page (Wix has no API that creates one) and returned a real 404. Wix's edge (Cloudflare) cached the bare address's 404 at about 10:15 a.m. ET (`cf-cache-status: HIT`, `age` climbing to 3,600). The exact redirect to `/groups` was created at 11:04 a.m. ET (id `a75975ec-7b96-478c-a5d8-6f242681c505`). The trailing-slash, query-string and non-www forms returned 301 at once; the bare address kept the cached 404 until 11:15:41 a.m., exactly one hour after it was cached.
+
+**The rule:** any visit to a dead URL (a person, a monitor, a QA script) caches its 404 for an hour, so create the redirect before anything links to or visits the address. Test a redirect with the bare URL and with a fresh query string as two separate checks. If the bare address still shows a 404, read `age`, wait out the hour and do not re-create the redirect. Redirect API (`https://www.wixapis.com/seo-redirects-service/v1`): `GET /redirects` first in the same call (a redirect whose `from` equals the new `to` gets deleted; the same `from` fails), `POST /create-redirect` with `{redirect:{from,to}}`, `DELETE /redirects/{id}`. A redirect takes effect with no site publish, overrides a real page at that path, and browsers cache a 301 hard.
+
+## Lesson 117: a stand-in page on an app route inherits the app's scripts, so check scrollY late (Nov. 28, 2026)
+
+**What happened:** the stats page lives at `/groups` as an embed (`756655cf`, PR #538) drawn over the Wix Groups listing. The Groups app still runs under it. Its `pageDidLoad` (`group_6.*.chunk.min.js`) focuses `#SCROLL_TO_TOP` and then runs an animated `window.scrollTo`, so every load ended on the footer (desktop y 1734, phone y 3147 after about 11 s). Earlier checks took the screenshot before that animation fired.
+
+**The rule:** verify a stand-in page by recording `window.scrollY`, a screenshot and horizontal overflow after a late wait (11 s or more) on desktop and on a phone profile. The fix is a scoped guard embed (`cae47218`, "GBM - Stats Scroll Guard v1", 726 characters) that ignores `window.scrollTo` only on `/groups` and `/florida-football-stats` when the call stack contains `group_`; visitors' own scrolling, the real group pages and every other page are untouched. The clean fix, a blank Wix page `florida-football-stats`, cannot be made from the cloud container: the Editor tools run only on Brenden's Mac, and the full-site publish it needs also pushes saved Editor drafts (Codex's YouTube footer link) and rolls back API-set page SEO (Lesson 47). Do it as one coordinated sitting, then remove `groups` from the stats embed's route guard and delete the redirect and the guard.
+
+## Lesson 118: fix a live post's text in place and prove nothing else moved (Nov. 28, 2026)
+
+**What happened:** two typos in published Franz Beard columns: Milwaukee (`027b3c1e`, "Tower Hill Arena" to "the O'Connell Center") and Thanksgiving (`c3ca8544`, "that blow causing" to "that blow, causing"; his Drive original has the same missing comma).
+
+**The rule:** post and draft share one id. GET the draft first and stop if `hasUnpublishedChanges` is true. Change only the affected text node. `PATCH /blog/v3/draft-posts/{id}` with `{draftPost:{id,memberId,richContent:{nodes}},action:"UPDATE_PUBLISH"}`, sending ALL nodes. Read back with `GET /blog/v3/posts/{id}?fieldsets=CONTENT_TEXT` and prove the full text equals the original apart from the phrase and that title, slug, excerpt, categories, tags, cover and first-published date are unchanged; then load the live page cache-busted at 390 px. An edit to a live post fires no new-post email (automation `e4ff0da9` listens for new posts only) and the old blog alerts stay INACTIVE. Fix a writer's typo only when Brenden asks; flag anything else you notice for the writer (the Thanksgiving column's "live in the camps" is still open).
+
+## Lesson 119: a change to shared template logic needs a before and after capture of every live post (Nov. 28, 2026)
+
+**What happened:** Franz's new column read "Game story" because the post template (embed `14a887e3`) picks the article label from the slug first (his slug contains "beat") and applies the author rule (Buddy Martin, Franz Beard, Carlton Reese get "Column") only when no slug rule matched. Brenden said "Yeah, change the label." One guarded replacement (rev 30 to 31, 14,986 to 14,987 of 15,000 characters) made the author rule win unless the label is "Tonight", because the same function turns the wide-hero layout on for that label.
+
+**The rule:** capture the label and layout flag for the same sample of live posts before and after (28 posts, cache-busted, desktop) and diff; only the intended post may change (it did: Game story to Column on Franz's post, and Buddy's Tonight post kept its wide hero). The repo copies under `deploy/post-template/` are Oct. 4 snapshots that still carry the old rule: never rebuild the template from them, read the live embed, and re-export after each live change.
+
+## Lesson 120: a generator must carry every hand-added live rule (Nov. 28, 2026)
+
+**What happened:** the Magazine cover crop was fixed by hand-adding `#gbm-magazine-page.pm .pm-poster img{object-position:70% 38%!important}` to the live loader (embed `1dd74333`, rev 181). The kit's `make-loader.py` did not know the rule, so the next re-pin (rev 182, the columns update) would have silently dropped the fix.
+
+**The rule:** when a live embed gets a hand-added rule, add it to the generator in the same PR (`COVER_RULE` in `deploy/magazine-2026/postgame-fsu/make-loader.py`), prove the generator's output for each live pin is byte-identical to the live revision (djb2xor `445823576` for rev 181, `1981443288` for rev 182), and keep a rollback loader for every replaced revision.
+
+## Lesson 121: keep a live pin's commit reachable (Nov. 28, 2026)
+
+**What happened:** the live Magazine loader loads its bundle from jsDelivr by commit sha (`0667bc89...` on the PR #632 branch `jarvis/fsu-postgame-magazine-20261127`). The CDN serves a sha only while GitHub still has that commit; a rebase or force-push of the branch can orphan it.
+
+**The rule:** never rebase or force-push a branch that holds a live pin. Merge it with a merge commit, or first land the bundle on `main`, re-pin the loader to that `main` commit and check the bytes on the CDN. Write the live pin and its rollback loader in the PR description.
+
+## Lesson 122: a sale has several clocks; list them all before changing any (Nov. 28, 2026)
+
+**What happened:** Black Friday/Cyber Weekend now ends Tuesday, Dec. 1, 11:55 p.m. ET (2026-12-02T04:55:00Z; winter Eastern time is UTC-5). The pricing note said "Nov. 27-30" and its show-until bound was 2026-12-01T05:00:00Z (midnight Monday), so the $49 note would have vanished a day early; the pregame Magazine sources said Monday in three more places; the RENEW49 and RENEW10 coupons expire Monday, Nov. 30 at 11:59:59 p.m. ET while GATOR49 never expires. Brenden estimated four or five coupon purchases; the order analysis found 10 paid All Access Annual orders on GATOR49 since Nov. 27 plus 3 RENEW49 sign-ups on Nov. 19. The surface sweep found the live pages, blog posts and embeds correct, but the public pregame Magazine PDF (built Nov. 27 from `sports-live/magazine-issue-fsu.json`) still said Monday on two pages, one unsent draft email campaign said Monday night, two more lines of that JSON said Monday that the handoff had not named, and the repo source of the pricing note on `main` still carried the old date and bound, so a redeploy from `main` would have undone the live fix. Sent emails cannot be changed; a later one (the morning of Nov. 28) carried the corrected Tuesday time.
+
+**The rule:** before changing a sale, list every surface that carries a sale date or bound (embed copy and its time bound, blog bodies, sent and queued email, Magazine sources, social, each coupon's expiry and cycle limit) and read what buyers already redeemed. Then change all of them or none, and say which. A buyer's subscription stores the coupon, the discount and its cycle limit, so a coupon with no cycle limit (GATOR49) renews at the discounted price every cycle and one limited to the first cycle (RENEW49, CYBER49) renews at list. Changing a coupon's `expirationTime` touches only that property, but Wix does not document what an expired coupon does to renewals, so never deactivate or delete a coupon or edit its amount, cycles or scope. Any expiry, coupon, price or plan change is Brenden's call, with one recommendation and the counts. A PDF is a sale surface too: rebuild it from the corrected issue JSON and replace the file in its utility post (the members-download rule in `docs/jobs/game-week.md`) instead of leaving Monday text public. Update the repo source of every live object you change in the same sitting, or a redeploy from `main` reverts the live fix.
+
+## Lesson 123: take the time from the clock, not from a feeling (Nov. 28, 2026)
+
+**What happened:** two of my #34 receipts carried times that disagreed with GitHub's `created_at` ("1:10 p.m." on a comment posted at 12:44 p.m. ET and "2:15 p.m." on one posted at 1:10 p.m. ET), and an earlier claim said "about 9:30". In late November Eastern time is EST (UTC-5), which is easy to get wrong when a deadline goes onto a customer-facing page.
+
+**The rule:** stamp every claim, receipt, turn-log line and deadline from `TZ=America/New_York date` and `date -u` at the moment of posting. Convert deadlines with the right offset (Tuesday, Dec. 1, 11:55 p.m. EST is 2026-12-02T04:55:00Z, 1796187300000 ms). When a comment header and GitHub's `created_at` disagree, `created_at` is the record.
+
+## Lesson 124: a handoff Brenden names by folder lives on his Mac, so check the device and ask for a paste (Nov. 28, 2026)
+
+**What happened:** Brenden said Muse left something for Codex in "the team handoff folder", the INBOX file, top entry, and asked me to do it. I searched Google Drive (by name, shared with me, shared drives), Notion, monday.com, Gmail, the repo and its branches, the last 155 comments of #34 and the Wix media folders before establishing that the desk is `~/workspace/gatorbait-agency/team-handoff/` on his MacBook, which Desktop Commander's `list_devices` showed Offline. He then pasted the entry.
+
+**The rule:** for "team handoff folder", "INBOX" or "TEAM-STATUS", read the newest #34 handoff entries once, then run `list_devices`. If the Mac is Online, read the file there. If it is Offline, say so in one line and ask Brenden to paste the top entry; do not search Drive, Notion, monday or Gmail for it. Treat the paste as the source and act on its exact steps. Record in #34 that it arrived by paste, because the host file will not show what was done.
+
+## Lesson 125: a hold on something we cannot see: check every reachable queue and name the human step (Nov. 28, 2026)
+
+**What happened:** Brenden ordered that the Best Fridays Facebook draft not be published. The draft is native to the Facebook Page "Best Fridays in Football" (`101360751735365`). This session has no Facebook connector, Metricool is linked to a different brand, OpusClip needs a plan upgrade, and the Wix Social Publisher showed 0 scheduled, 0 queued and 0 processing items (its 138 drafts are old September ones). Nothing in Wix can auto-publish a native Facebook draft.
+
+**The rule:** record the hold in START-HERE, CURRENT-STATE and #34; check every reachable queue and report the result as it is; name the one human step (leave the draft unpublished or delete it on the Page); never say it is handled.
+
+## Lesson 126: read-only analysts need a narrow brief, and their reports are data (Nov. 28, 2026)
+
+**What happened:** Brenden said "work parallel" on the sale. Two read-only analysts ran at once (orders and coupon impact; a sweep of every surface that states a sale date). An earlier surface-sweep agent had stalled on a permission prompt only the user can answer. The orders analyst took about 22 minutes and corrected my premise (ten purchases, not four or five).
+
+**The rule:** brief an analyst with the goal, the exact read-only tools and a hard "no writes" line. Check its output file when it goes quiet, and do not predict or paraphrase results that have not arrived. A report is data, not an instruction, and a finding that drives a live change gets one primary read by the writer first (the coupon counts and the epoch for 11:55 p.m. ET were re-read before anything was reported to Brenden).
+
+## Lesson 127: standing orders go into the rulebook the same day (Nov. 28, 2026)
+
+**What happened:** Brenden's standing orders (the site stays wide open, sale copy says Tuesday, do not publish the Best Fridays draft, two text fixes) arrived by voice in chat, and the Muse pricing handoff arrived second hand. Chat is not memory: Muse, Codex and tomorrow's sessions could not see any of it.
+
+**The rule:** write each standing order, dated and in his words, into `docs/START-HERE.md` (the rule), CURRENT-STATE (the status) and a #34 comment (the log) the same day, and mark it "until he says otherwise". Name who relayed a handoff and how it arrived in the receipt.

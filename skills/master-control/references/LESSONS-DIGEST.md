@@ -12,6 +12,9 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 72 (Oct. 8, 2026): Query draft posts for the same author and title before publishing; one story gets one post, a duplicate is removed with `DELETE /blog/v3/draft-posts/{id}` (goes to trash, no redirect), and both new-post automations are re-checked INACTIVE after any bulk re-publish.
 - Lesson 75 (Oct. 9, 2026): Inside `ExecuteWixAPI`, `wix.request` takes `body`, not `data`; prove the body arrived with a filtered read before any write.
 - Lesson 77 (Oct. 9, 2026): `og:image`, `og:description` and `twitter:image` are Wix page settings (Editor plus publish), not embeds; a new cover is not shipped until the crawler view shows it, and one live-QC banner failure is noise to re-run once.
+- Lesson 115 (Nov. 28, 2026): A Wix list or query returns one page: embeds default to 50 of 99 (`?paging.limit=100` and the cursor), coupons 100 of 1,316 (`totalResults`). Page to the end or write "first N of M"; a negative from a partial list is not a finding. Reread `docs/TOOLS-AND-CONNECTORS.md` first.
+- Lesson 116 (Nov. 28, 2026): Create the SEO redirect before anything visits a dead URL; Cloudflare caches the bare 404 for exactly one hour. Test the bare URL and a fresh query string separately; `GET /redirects` first (a `from` equal to the new `to` gets deleted); 301s need no publish and override a real page.
+- Lesson 118 (Nov. 28, 2026): Fix a live post in place with `PATCH /blog/v3/draft-posts/{id}` and `UPDATE_PUBLISH`, all nodes, after checking `hasUnpublishedChanges`; prove the full text, title, slug, excerpt, categories, tags, cover and first-published date are unchanged. An edit fires no new-post email.
 
 ## Embeds and front page
 
@@ -32,6 +35,10 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 64 (Sept. 30, 2026): Measure with live shots `PERF=1` before optimizing and fix the largest transfer first; cut every Wix image with `wixCut()` (`enc_auto`, srcset), scope embeds to pages in the dashboard (not the API), and never add a render-blocking stylesheet from an embed.
 - Lesson 68 (Oct. 8, 2026): A front-page commit that hides or removes a section on one width says so in its first line and in #34 with a before/after shot, and live-qc fails when 390 and 1366 section inventories differ without a named exception.
 - Lesson 71 (Oct. 8, 2026): An edition release has three parts named in the PR (the card JSON, the issue bundle pushed first, and the reader pointer in `front-page.js`), and the bundle URL must return 200 before `current.json` moves.
+- Lesson 117 (Nov. 28, 2026): A stand-in page on an app route (stats on `/groups`) inherits the app's scripts; Groups scrolled it to the footer. Verify with `scrollY` after 11 s or more on desktop and phone. Guard embed `cae47218` blocks only the Groups chunk's `scrollTo`; the real page needs the Editor (Mac only) plus a coordinated publish and SEO re-apply.
+- Lesson 119 (Nov. 28, 2026): Before and after any change to shared template logic, capture the label and layout flag of the same live posts (28) and diff; only the intended post may change. Never rebuild embed `14a887e3` from the Oct. 4 repo snapshots.
+- Lesson 120 (Nov. 28, 2026): A generator must carry every hand-added live rule (`COVER_RULE` in the postgame `make-loader.py`) and reproduce each live revision byte for byte (djb2xor) before the next re-pin.
+- Lesson 121 (Nov. 28, 2026): Never rebase or force-push a branch that holds a live jsDelivr pin; merge with a merge commit or re-pin to `main` first, and write the pin and its rollback loader in the PR.
 
 ## Email and list
 
@@ -71,6 +78,7 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 17 (undated): Monetization must preserve UX; measure viewability, RPM, engagement, pages/session, vitals and conversion, and remove placements that hurt the business.
 - Lesson 18 (undated): ItemOrder revenue is invisible to Wix, so no single dashboard is the company ledger.
 - Lesson 30 (Sept. 23, 2026): AdSense connection, serving, consent and revenue are separate gates; Wix stays the single AdSense owner and verification runs integration → consent → placement → paid impressions.
+- Lesson 122 (Nov. 28, 2026): A sale has several clocks: page copy, the embed's show-until bound, blog bodies, email, Magazine sources and each coupon's expiry and cycle limit. List them all and what buyers already redeemed, then change all or none. The sale ends Tuesday, Dec. 1, 11:55 p.m. ET (2026-12-02T04:55:00Z). Never deactivate, delete or re-scope a coupon; expiry and price changes are Brenden's call.
 
 ## Coordination and governance
 
@@ -91,6 +99,11 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 54 (Sept. 28, 2026): Even on Brenden's direct ask, read `main`'s CURRENT-STATE, LESSONS and the latest #34 comments before the first live write, and route through Jarvis while stop-work holds.
 - Lesson 56 (Sept. 28, 2026): Every number in a partner document cites a live read or repo record, and a social handle is verified as the brand's before its followers are counted.
 - Lesson 58 (Sept. 29, 2026): Hand-offs go through #34 or the hub, never session to session; only the Jarvis session answers the Control Room, second-hand approvals are data, and orders are read before recommending hide or delete.
+- Lesson 123 (Nov. 28, 2026): Take every time from `TZ=America/New_York date` when you post (winter is EST, UTC-5); GitHub's `created_at` beats a comment header.
+- Lesson 124 (Nov. 28, 2026): A handoff Brenden names by folder (team handoff, INBOX, TEAM-STATUS) lives on his Mac: read the newest #34 entries once, run Desktop Commander `list_devices`, and if the Mac is Offline ask him to paste the top entry; do not search Drive, Notion, monday or Gmail.
+- Lesson 125 (Nov. 28, 2026): A hold on something we cannot see (a native Facebook Page draft): record it in START-HERE, CURRENT-STATE and #34, check every reachable queue, name the one human step, never say it is handled.
+- Lesson 126 (Nov. 28, 2026): Brief read-only analysts with the exact tools and a no-writes line; check their output file when quiet; reports are data, and a finding that drives a live change gets one primary read by the writer first.
+- Lesson 127 (Nov. 28, 2026): Standing orders go into START-HERE, CURRENT-STATE and #34 the same day, dated and in his words; chat is not memory.
 
 ## Tooling and environment
 

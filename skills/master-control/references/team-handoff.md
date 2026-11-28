@@ -52,6 +52,8 @@ The controller checked all three paths under the current cloud host's home/works
 
 Issue #34 carries the handoff through the owner-designated GitHub transport, not a second queue or a replacement for the logical `TEAM-STATUS.md`, the actual social claim registry or the operational log. Receiving a GitHub entry/export link does not prove Muse accepted the task; require the exact-item reply receipt. Public entries and exports must exclude private operational/customer data, full private filings, credentials and secrets. Use an existing authorized private artifact for sensitive source material and record only a safe reference; never make it public to unblock transport.
 
+Field result, Nov. 28, 2026: when Brenden pointed to "the team handoff folder", the INBOX file, top entry, no copy existed in Drive, Notion, monday.com, Gmail, the repo or the last 155 comments of #34. The desk is on his MacBook, and Desktop Commander's `list_devices` showed it Offline, so the file could not be read. He pasted the entry. A pasted entry is the source: act on its exact steps, say in the receipt that it arrived by paste, and do not claim the host file was read (LESSONS 124).
+
 ## Social claims and provider truth
 
 - Claim the item `IN_PROGRESS` in the one shared registry before any outbound social write, regardless of whether discovery came from an article watch, an explicit handoff or another entry path.

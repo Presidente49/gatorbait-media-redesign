@@ -29,6 +29,14 @@ On3 charges $13.99 every 4 weeks or $119.99 a year, with a $47.99 first year. 24
 4. **ACT** only on routine, reversible surfaces (layout, links, labels, redirects). Anything priced or sent goes to Brenden with one recommendation.
 5. **VERIFY** the next week. Keep the change, or roll it back.
 
+## Lessons
+
+- A sale has several clocks: page copy, the embed's show-until bound, blog bodies, sent and queued email, Magazine sources and the public PDF, and each coupon's expiry and cycle limit. List them all and read what buyers already redeemed before changing one; change all or none (LESSONS 122).
+- The renewal price lives on the buyer's subscription, not on the page. A coupon with no cycle limit (GATOR49) renews at the discounted price every cycle; one limited to the first cycle (RENEW49, CYBER49) renews at list. Never deactivate, delete or re-scope a coupon that buyers hold. Expiry, price and plan changes are Brenden's call, with one recommendation and the counts.
+- Tuesday, Dec. 1, 11:55 p.m. ET is 2026-12-02T04:55:00Z (1796187300000 ms). Take every time from the clock (LESSONS 123).
+
 ## Turn log
 
+- 2026-11-28 18:15Z · Jarvis · scoreboard, counts only: 10 paid All Access Annual orders on GATOR49 since Nov. 27, plus 3 RENEW49 sign-ups on Nov. 19; no other plan sold; RENEW49 and RENEW10 lapse Monday night, GATOR49 never expires · read-only (orders and coupons) · open with Brenden: extend RENEW49 and RENEW10 to Tuesday 11:55 p.m. ET
+- 2026-11-28 18:10Z · Jarvis · pricing note embed `78528a4b` rev 9 to 10: "Nov. 27–Dec. 1." and show-until bound 2026-12-02T04:55:00Z (sale ends Tuesday, Dec. 1, 11:55 p.m. ET) · verified signed out at 390 and 1366 px, no "Nov. 30" left on the page · rollback: re-PATCH the two old strings at the then-current revision (#34 comment 7243592495)
 - 2026-10-15 15:28Z · Jarvis · created redirect `/plans-pricing` → `/pricing-plans` (ID `183d2253-b391-4155-b2c0-8659ee5e50dd`) · verified public 200 on `/pricing-plans` · rollback: delete that redirect ID

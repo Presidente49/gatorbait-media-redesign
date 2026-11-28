@@ -68,3 +68,9 @@ The existing formatter14a887e3 revision28 now renders the four explicitly verifi
 A native save can precede public cache propagation. Read the known native object and independently sample the public source before retrying; this recovery used one patch, then observed the new source and ordinary public result without a second write. Presentation repair never republishes stories or replays email/push. Keep physical Spaces/card proof and actual provider delivery unverified when not observed.
 
 Buddy's genuine noon email was accepted and reconciled to an existing Jarvis-reported canonical publication; this is not proof that the Codex wake itself performed an autonomous publication. The following scheduled passes found one canonical ID and made no controller duplicate publication or send. Preserve the one Codex wake and pending genuine-filing acceptance test. Agent-authored scout drafts with an explicit publish-call hold are separate from routine writer-email filings; do not auto-publish them through intake.
+
+## Column label and in-place text fixes — Nov. 28, 2026
+
+Brenden approved "Yeah, change the label": a columnist's article reads **Column** whatever the slug says, except **Tonight**. One guarded replacement in the post template (embed `14a887e3`, rev 30 to 31) and a 28-post before and after capture proved that only Franz Beard's new column changed (LESSONS 119). Never rebuild that template from the Oct. 4 repo snapshots.
+
+Two typos in published columns were fixed in place with `UPDATE_PUBLISH` (Milwaukee `027b3c1e`; Thanksgiving `c3ca8544`). Full text, title, slug, excerpt, categories, tags, cover and first-published date were unchanged, and no new-post email fired (LESSONS 118). A writer's own typo is fixed only when Brenden asks; anything else noticed goes to the writer ("live in the camps" in the Thanksgiving column is still open).

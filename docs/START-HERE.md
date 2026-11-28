@@ -6,6 +6,16 @@ This is the project rulebook. Every Claude, Codex or ChatGPT session reads it fi
 
 Brenden removed daily/weekly list-send caps and the extra approval boundary for exceeding them. Apply the [dated policy and exact owner quote](EMAIL-VOLUME-POLICY-2026-11-27.md); older one-per-day/seven-per-week assertions are historical. Keep current send authorization, consent, suppression, account, sender, list-health and deduplication gates. No automation or account settings change follows from this override.
 
+## Standing orders — owner direction, Nov. 28, 2026
+
+Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):
+
+1. **The site stays wide open.** No gating on anything. The robot check (reCAPTCHA on sign-up and login) is gone and stays gone. Nobody turns it, a sign-up wall or any member-only access back on.
+2. **Sale copy says Tuesday, Dec. 1.** Never Monday, never Nov. 30. Nothing sale-related is retired before **Tuesday, Dec. 1, 11:55 p.m. ET** (2026-12-02T04:55:00Z): page copy, the pricing note's show-until bound, coupons, emails and social. Before changing a sale, analyze what is already sold (LESSONS 122: on Nov. 28 that was 10 GATOR49 purchases plus 3 RENEW49 sign-ups, not the four or five Brenden estimated). Coupon, price and plan changes stay his call (section 3).
+3. **Do not publish the Best Fridays Facebook draft** on the Page "Best Fridays in Football." The game is over and the content is expired. Jarvis cannot see or touch that Page (LESSONS 125); whoever owns the Page leaves the draft unpublished or deletes it.
+
+Receipts are in #34: comment 7243433468 (the directives and the Muse pricing handoff, which reached Jarvis through Brenden by paste) and 7243592495 (the first changes made under them). The dated status is in CURRENT-STATE. How the day was run is the worked example in [loops/README.md](loops/README.md#worked-example-saturday-nov-28-2026).
+
 ## Current routing — owner directive, Oct. 29, 2026
 
 **Symphony is retired for GatorBait work.** Do not call, wake, restart or route a handoff through it. Retain its dated receipts as historical evidence; an unfinished task or credit-limit pause is not completed work.
@@ -139,6 +149,10 @@ Nothing is written for a writer who has not filed; a missing promised piece is f
 - This page is the rulebook. **Issue #34** is the live log. **`skills/master-control/references/CURRENT-STATE.md`** is the status page. **`LESSONS-DIGEST.md`** is the one-line-per-lesson index; `LESSONS.md` is the evidence.
 - Every new failure mode becomes one line in LESSONS (branch + PR) and a prompt change on the routine that repeats the job.
 - Learning loop: every run ends with at most one "learned:" line in #34; the controller sweep turns repeats into a LESSONS-DIGEST line or a job-file edit (`docs/jobs/controller-sweep.md`, Learning loop). Workers read START-HERE, their job file and LESSONS-DIGEST before acting.
+- **Same-day memory (Nov. 28, LESSONS 127).** A standing order or a relayed handoff goes into START-HERE (the rule), CURRENT-STATE (the status) and #34 (the log) the same day, dated and in Brenden's words. Chat is not memory.
+- **Jarvis is the front door** (STACK-V2 Layer 1). Brenden dictates from his iPhone or desktop: read garbled dictation for intent, answer first in short plain English, and run separable work in parallel behind the scenes with read-only analysts and one production writer (LESSONS 126). The standing sessions each own a surface: game day, stats, and Brenden's Mac for Editor-only and Mac-only tools (`docs/loops/README.md`). Read a session's state before overlapping its work.
+- **Times come from the clock (LESSONS 123).** Stamp every claim, receipt and deadline from `TZ=America/New_York date` and `date -u` when you post. Winter Eastern time is EST (UTC-5).
+- **A handoff Brenden names by folder** (team handoff, INBOX, TEAM-STATUS) lives on his Mac. After one read of the newest #34 entries, run Desktop Commander `list_devices`; if the Mac is Offline, ask him once to paste the top entry and do not search Drive, Notion, monday or Gmail (LESSONS 124).
 - Collective operation (Brenden, Oct. 14): every controller and worker follows the shared evidence, coordination and learning contract in `automation/ops-hub/playbooks/controller-communications-qc.md`, "Agent collaboration and token budget". Use one priority queue in #34, one accountable controller and one production writer. Define the reader/business outcome, divide separable work, combine findings, verify the result and change the next check when evidence supports a lesson.
 - Use existing context before asking a question. Resolve routine choices within the authorized scope. Coordination uses compact structured receipts and shared artifacts; send a message only when a new finding, dependency or blocker changes another worker's next action. Report outcomes to Brenden, not internal chatter.
 - Compress, don't accumulate: dated entries older than a week move to `references/history/`; unused files are deleted after a `git grep` shows zero references and they are not a rollback copy. Old-named folders can still hold live adapters; check before deleting.

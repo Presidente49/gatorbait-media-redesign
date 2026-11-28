@@ -52,7 +52,7 @@ return el;
 }
 function annualOffer(root){
 var prior=document.getElementById('gbm-gator49-offer');
-var now=Date.now(),active=now>=Date.parse('2026-11-27T05:00:00Z')&&now<Date.parse('2026-12-01T05:00:00Z');
+var now=Date.now(),active=now>=Date.parse('2026-11-27T05:00:00Z')&&now<Date.parse('2026-12-02T04:55:00Z');
 if(!active||!/^\/pricing-plans\/?$/.test(location.pathname||'')){if(prior)prior.remove();return;}
 root.querySelectorAll('[data-hook="plan-title"]').forEach(function(title){
 if(!/^all access annual$/i.test(norm(title.textContent)))return;
@@ -61,7 +61,7 @@ var price=card.querySelector('[data-hook="plan-price"]'),recurrence=card.querySe
 if(!price||!recurrence||price.parentElement!==recurrence.parentElement||norm(price.getAttribute('title'))!=='$99')return;
 if(prior){if(prior.closest('li')===card)return;prior.remove();}
 var note=document.createElement('p');note.id='gbm-gator49-offer';
-note.innerHTML='<strong>$49 with code GATOR49</strong><br>Black Friday/Cyber Weekend, Nov. 27–30.<br>$49 now and at every annual renewal.';
+note.innerHTML='<strong>$49 with code GATOR49</strong><br>Black Friday/Cyber Weekend, Nov. 27–Dec. 1.<br>$49 now and at every annual renewal.';
 recurrence.parentElement.insertBefore(note,recurrence.nextSibling);
 });
 }

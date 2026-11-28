@@ -47,6 +47,10 @@ After any publish or cover change: run refresh-newsroom-feed, rebuild the front 
 
 Magazine and watches (Oct. 11): read the live embed before any deploy plan (Lesson 92); one reminder chain per job (Lesson 93); use Firecrawl when TinyFish is empty (Lesson 94); postgame magazine recipe and poll-ranking hold (Lesson 95).
 
+## Lessons added Nov. 28 (LESSONS 115-127)
+
+Fix a live post's text in place with `UPDATE_PUBLISH` and prove nothing else moved (Lesson 118). A columnist's article reads Column except Tonight, and a change to shared template logic needs a before and after capture of the live posts (Lesson 119). Take times from the clock (Lesson 123). A writer's typo is fixed only when Brenden asks; flag anything else to the writer.
+
 ## Historical manual story-alert path (Oct. 11; superseded for this block)
 
 Do not execute this manual path while the owner-authorized native primary automation is ACTIVE. It is retained as historical context only; the Oct. 19 native route above owns story email and no additional campaign is created.

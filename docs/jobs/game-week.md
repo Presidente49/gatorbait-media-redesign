@@ -111,3 +111,5 @@ The Nov. 27 current artifacts and remaining native UI work are in [the issue sta
 ## Postgame magazine (added Oct. 11)
 
 Build and release the postgame magazine with the recipe in LESSONS 95 (web issue, then a separate email draft behind the send governor). Read the live Magazine embed first (Lesson 92). Rankings are set after the Sunday polls.
+
+Nov. 28 update: the generator kit for the postgame edition is `deploy/magazine-2026/postgame-fsu/` (copy file, `build_issue.py`, `make-loader.py`, `qa.mjs`; its README has the steps; PR #632 until merged). Rules learned on the Florida at Florida State issue: house style bans en dashes and curly quotes in kit copy; the bundle cap is 217,088 bytes; every hand-added live rule goes into `make-loader.py` (`COVER_RULE`, LESSONS 120); the live loader pins a commit, so never rebase or force-push that branch (LESSONS 121); the columns section lists Buddy Martin first and Franz Beard second, from posts already live (one canonical URL, one primary editorial home); a sale line in an issue's JSON is a sale surface, and the members PDF built from it must be rebuilt when the sale date changes (LESSONS 122).

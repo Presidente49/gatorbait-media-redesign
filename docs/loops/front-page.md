@@ -39,7 +39,10 @@
 
 - A headline set on top of a photo fails whenever the photo is dark or missing. Put headlines below photos.
 - Two widgets showing the same game will drift apart. One source, one strip.
+- A page that stands in for an app route inherits that app's scripts (the Wix Groups app scrolled the stats stand-in on `/groups` to the footer). Record `scrollY` after a late wait on desktop and phone, not the first paint (LESSONS 117).
+- A live embed's repo copy is a snapshot. Read the live embed before changing it, and re-export the repo copy in the same sitting (LESSONS 119, 120, 122).
 
 ## Turn log
 
+- 2026-11-28 16:15Z · Jarvis · new embed `cae47218` "GBM - Stats Scroll Guard v1" (HEAD, 726 characters), after the redirect `/florida-football-stats` to `/groups` (`a75975ec-7b96-478c-a5d8-6f242681c505`, 16:04Z) · verified at 390 and 1366 px: stats open at y=0, real group pages unaffected · rollback: disable or delete the embed; `DELETE` the redirect (#34 comment 7243189844)
 - 2026-10-15 15:30Z · Jarvis · research and preview delivered; brief posted to #34 for PR #285 · no production write · n/a

@@ -5,7 +5,7 @@ Read-only assessment by Jarvis. Update this file when a connection changes. Do n
 ## Use first
 | Need | Use | Notes |
 | --- | --- | --- |
-| Site content, embeds, redirects, media | Wix connector (ExecuteWixAPI, docs tools) | Embeds list pages at 50: page with `paging.limit=100` and the cursor (the site has 90 embeds). Drafts have no revision field. |
+| Site content, embeds, redirects, media | Wix connector (ExecuteWixAPI, docs tools) | Embeds list pages at 50: page with `paging.limit=100` and the cursor (90 embeds on Nov. 8, 99 on Nov. 28; Lesson 115). Coupons query pages at 100 (1,316 on Nov. 28; read `totalResults`). `ExecuteWixAPI` takes the function in `code`, as an async function expression. Drafts have no revision field. |
 | Code, PRs, CI, #34 log | GitHub connector | No `gh` CLI in the cloud session. |
 | Mail, files, calendar | Gmail, Google Drive, Calendar | Gmail is read and draft only for routines; no subscriber sends without Brenden's yes. |
 | Stats | ESPN JSON via `curl`, FloridaGators.com via Exa fetch, College Football Data (free key) | Reconcile team totals to the box score before publishing. |
@@ -23,7 +23,9 @@ Read-only assessment by Jarvis. Update this file when a connection changes. Do n
 | Supermetrics | Every data source unauthenticated. |
 | OpusClip | Needs a Pro plan for the connector. |
 | Canva, Figma, Adobe | Final artwork comes from regular ChatGPT Pro per the art rule; use for mockups only. |
-| Editor tools (`wix-editor-local`) | Mac-only; unavailable in the cloud session. Pages can only be created in the Wix Editor. |
+| Editor tools (`wix-editor-local`) | Mac-only; unavailable in the cloud session (a Nov. 28 call failed for lack of a display and a Wix login). Pages can only be created in the Wix Editor, and the publish that follows pushes saved Editor drafts and rolls back API-set SEO (Lessons 47 and 117). |
+| Desktop Commander (`Remote_Desktop_Commander`) | Reaches Brenden's MacBook only while it is Online. Run `list_devices` first; if Offline, ask him to paste the file's top entry (Lesson 124). |
+| Facebook Pages | No connector. A native Page draft or post cannot be seen or changed from here, and the Wix Social Publisher only lists items made in Wix (Lesson 125). |
 
 ## Routines (enabled, all fire into the Jarvis session)
 - Newsroom desk (Stack v2), about every two hours 6 a.m. to 10 p.m. ET.

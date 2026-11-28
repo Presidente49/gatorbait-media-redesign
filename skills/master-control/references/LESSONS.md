@@ -972,3 +972,21 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **What happened:** Brenden's standing orders (the site stays wide open, sale copy says Tuesday, do not publish the Best Fridays draft, two text fixes) arrived by voice in chat, and the Muse pricing handoff arrived second hand. Chat is not memory: Muse, Codex and tomorrow's sessions could not see any of it.
 
 **The rule:** write each standing order, dated and in his words, into `docs/START-HERE.md` (the rule), CURRENT-STATE (the status) and a #34 comment (the log) the same day, and mark it "until he says otherwise". Name who relayed a handoff and how it arrived in the receipt.
+
+## Lesson 128: a coach's or player's on-the-record statement is a source, so attribute it and move on (Nov. 28, 2026)
+
+**What happened:** Sumrall said Florida had been behind at halftime for seven straight weeks before FSU, and 3-2 in the last five of them. I spent a pass checking it against ESPN's box scores (it matched: Missouri, South Carolina, Texas, Georgia, Oklahoma, Kentucky and Vanderbilt were all halftime deficits; Florida led FSU 10-3) and kept hedging it. Brenden: "Stop worrying about the halftime claim. If it came out of his mouth, it's a source of truth."
+
+**The rule:** what a coach or player says on the record in UF-provided video or a UF transcript is a primary source for what he said. Attribute it ("Sumrall said"), never hold a story or a clip for a re-check, and do not run a verification pass on a quote. Our own scores, stats and records still come from ESPN or FloridaGators.com. If his figure differs from one we publish, attribute it by name rather than state it as our fact.
+
+## Lesson 129: an API-created post sets `media` only, and its byline and credit belong to the template (Nov. 28, 2026)
+
+**What happened:** Codex published Buddy Martin's "Sumrall Won't Pop the Cork" through the API at 2:17 p.m. ET with the old `heroImage` field set as well as `media`, and with four stray lines at the top of the body (his dek, "By Buddy Martin", "GatorBaitMedia.com", "Photo by Chris Spears"). On the site the cover rendered as a 350 px strip above the headline instead of the 16:9 cover under the byline, and in the Wix app the picture showed twice. Brenden: "He duplicated the post picture. It's all fucked up in the app. You gotta fix it."
+
+**The rule:** read a draft with `GET /blog/v3/draft-posts/{id}?fieldsets=URL&fieldsets=RICH_CONTENT` (the list and query calls leave the content out) and compare it with a healthy sibling column field by field. Healthy posts have `media` and no `heroImage`; `heroImage: null` in a draft PATCH clears it. The template prints the byline and the cover credit, so they never go in the body (a credit rides in the image caption). Fix in two steps: `PATCH` with `action: "UPDATE"` (draft only), read back and compare every other field and node, then `UPDATE_PUBLISH`. Verify on the live page at 390 and 1366 px and say plainly that the Wix app itself was not checked.
+
+## Lesson 130: this cloud session cannot open Brenden's browser, and the automation run log is not in the API (Nov. 28, 2026)
+
+**What happened:** Brenden asked "Can you confirm that the email automation is on too" and then invoked the Claude in Chrome skill. No `mcp__claude-in-chrome__*` tools ever appeared, `list_computer_folders` listed his Mac folder as `not_available`, `ListAgents` showed no Mac session, and the Automations API shows status, revision, origin, trigger and actions but no run history.
+
+**The rule:** answer what the API can prove (`e4ff0da9`, "Notify when a blog post is published", PREINSTALLED, revision 14, ACTIVE, email then Spaces push, last changed Nov. 19, 9:56 p.m. ET) and say in one line what it cannot (whether a given post's email went out). Ask Brenden for the run-log line (Wix, Automations, the workflow, View run log), or for a Claude session on his Mac with Chrome connected, and give that session a paste-ready brief. Never write "delivered" without the run log or a received message, and never route around the missing browser by driving his logged-in Chrome from Desktop Commander.

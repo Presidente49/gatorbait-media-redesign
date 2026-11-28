@@ -15,6 +15,7 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 115 (Nov. 28, 2026): A Wix list or query returns one page: embeds default to 50 of 99 (`?paging.limit=100` and the cursor), coupons 100 of 1,316 (`totalResults`). Page to the end or write "first N of M"; a negative from a partial list is not a finding. Reread `docs/TOOLS-AND-CONNECTORS.md` first.
 - Lesson 116 (Nov. 28, 2026): Create the SEO redirect before anything visits a dead URL; Cloudflare caches the bare 404 for exactly one hour. Test the bare URL and a fresh query string separately; `GET /redirects` first (a `from` equal to the new `to` gets deleted); 301s need no publish and override a real page.
 - Lesson 118 (Nov. 28, 2026): Fix a live post in place with `PATCH /blog/v3/draft-posts/{id}` and `UPDATE_PUBLISH`, all nodes, after checking `hasUnpublishedChanges`; prove the full text, title, slug, excerpt, categories, tags, cover and first-published date are unchanged. An edit fires no new-post email.
+- Lesson 129 (Nov. 28, 2026): An API-created post sets `media` only (a stray `heroImage` renders the cover as a strip above the headline and doubles the picture in the Wix app) and never puts the byline or cover credit in the body; read drafts with `fieldsets=RICH_CONTENT`, `heroImage: null` clears it, then `UPDATE`, read back, `UPDATE_PUBLISH`.
 
 ## Embeds and front page
 
@@ -104,6 +105,8 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 - Lesson 125 (Nov. 28, 2026): A hold on something we cannot see (a native Facebook Page draft): record it in START-HERE, CURRENT-STATE and #34, check every reachable queue, name the one human step, never say it is handled.
 - Lesson 126 (Nov. 28, 2026): Brief read-only analysts with the exact tools and a no-writes line; check their output file when quiet; reports are data, and a finding that drives a live change gets one primary read by the writer first.
 - Lesson 127 (Nov. 28, 2026): Standing orders go into START-HERE, CURRENT-STATE and #34 the same day, dated and in his words; chat is not memory.
+- Lesson 128 (Nov. 28, 2026): A coach's or player's on-the-record statement is a source: attribute it ("Sumrall said"), never hold a story or clip to re-check it; our own numbers still come from ESPN or FloridaGators.com.
+- Lesson 130 (Nov. 28, 2026): This cloud session cannot open Brenden's browser and the Automations API has no run log: state what the API proves (status, revision, origin, trigger, actions), ask him for the run-log line, never write "delivered" without it.
 
 ## Tooling and environment
 

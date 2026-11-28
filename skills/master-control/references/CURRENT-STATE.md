@@ -8,6 +8,16 @@
 - Cost of the stand-in: the Wix Groups listing at `/groups`, and the older `/message-board` redirect to it, show the stats. The eight groups still work at their own addresses.
 - Clean fix, Brenden's call: add a blank page `florida-football-stats` (hidden from the menu) in the Wix Editor and publish. Then remove `groups` from the stats embed's route guard, delete the redirect and the scroll guard, and re-apply every page's API-set SEO (Lesson 47: `docs/PAGE-SEO-2026-09-28.json` plus `/magazine`), since a full publish rolls it back.
 
+## Post template label: columnists always read Column — Nov. 28, 2026
+
+- Brenden approved it ("Yeah, change the label"). Franz Beard's new column read Game story because the template (embed `14a887e3`, "GBM - Post template v1") picks the article-page label from the slug first and only falls back to the author rule when no slug rule matched; his slug contains "beat". Live change, embed rev 30 to 31, one guarded replacement (14,986 to 14,987 characters, cap 15,000; guard: rev 30, djb2xor `2824106910`, old string present once):
+  - old: `o===l.length&&s&&/buddy m|franz b|carlton r/i.test(s.textContent)&&(t="Column")`
+  - new: `s&&/buddy m|franz b|carlton r/i.test(s.textContent)&&t!=="Tonight"&&(t="Column")`
+  - `Tonight` is excluded on purpose: the same function turns the wide-hero layout on for that label.
+- Verified live: the same 28 posts captured before and after; only Franz's column changed (Game story to Column). All 13 Buddy, Franz and Carlton posts in the sample read Column, except Buddy's Tonight post, which keeps Tonight and its wide hero. Rev 31 djb2xor `69929696`.
+- Rollback: swap the two strings back at the then-current revision.
+- Do not rebuild the template from `deploy/post-template/` (Oct. 4 snapshots of 14,923 and 14,718 characters that still carry the `i===KICK.length&&` rule): the live embed has moved on, and a rebuild would undo this fix.
+
 ## Email volume caps removed — owner direction, Nov. 27, 2026
 
 Apply [the current policy and exact owner quote](../../../docs/EMAIL-VOLUME-POLICY-2026-11-27.md), recorded in [issue #34](https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7220181198). The former one-list-send-per-24-hours/seven-per-seven-days caps and extra approval solely to exceed them are superseded. Retain dated incidents and earlier cap holds below as historical facts. Current authorization scope, consent/suppression, account/provider status, verified sender, list health and duplicate prevention remain controlling; no provider or automation change is made by recording this policy.

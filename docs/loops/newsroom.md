@@ -74,3 +74,7 @@ Buddy's genuine noon email was accepted and reconciled to an existing Jarvis-rep
 Brenden approved "Yeah, change the label": a columnist's article reads **Column** whatever the slug says, except **Tonight**. One guarded replacement in the post template (embed `14a887e3`, rev 30 to 31) and a 28-post before and after capture proved that only Franz Beard's new column changed (LESSONS 119). Never rebuild that template from the Oct. 4 repo snapshots.
 
 Two typos in published columns were fixed in place with `UPDATE_PUBLISH` (Milwaukee `027b3c1e`; Thanksgiving `c3ca8544`). Full text, title, slug, excerpt, categories, tags, cover and first-published date were unchanged, and no new-post email fired (LESSONS 118). A writer's own typo is fixed only when Brenden asks; anything else noticed goes to the writer ("live in the camps" in the Thanksgiving column is still open).
+
+## API-published column repaired — Nov. 28, 2026
+
+Codex published Buddy Martin's "Sumrall Won't Pop the Cork" at 2:17 p.m. ET with both `heroImage` and `media` set and four duplicate lines at the top of the body. Brenden: "You have to fix it." Jarvis cleared `heroImage`, deleted the two duplicate byline paragraphs and added one Chris Spears photo, each as `UPDATE`, read-back, `UPDATE_PUBLISH` (LESSONS 129). Codex's receipt and the claim handoff in #34 were the ownership record. The email automation `e4ff0da9` was read (ACTIVE, revision 14); delivery proof needs the run log (LESSONS 130). Coach and player quotes are sources, attributed and not re-verified (LESSONS 128).

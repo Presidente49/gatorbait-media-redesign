@@ -1,0 +1,4 @@
+<!-- GBM_STATS_SCROLL_GUARD_V1 routes=/groups,/florida-football-stats. The Wix Groups app still runs under the stats page on /groups and scrolls its hidden page to a wrong anchor, so the stats opened at the footer. This blocks only that app's window.scrollTo on those two routes. Visitor scrolling, other pages and the real group pages (/group/...) are untouched. --><script id="gbm-stats-scroll-guard">(function(){if(window.__GBM_SSG__)return;window.__GBM_SSG__=1;var o=window.scrollTo;
+window.scrollTo=function(){var q=location.pathname.split('/').filter(Boolean).join('/');
+if((q==='groups'||q==='florida-football-stats')&&String(new Error().stack).indexOf('group_')>-1)return;
+return o.apply(this,arguments)}})();</script>

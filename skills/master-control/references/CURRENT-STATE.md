@@ -1,5 +1,13 @@
 # Master Control Current State
 
+## Stats page: dead address redirected, scroll guard added — Nov. 28, 2026
+
+- `/florida-football-stats` has no Wix page (Wix has no API that creates one) and returned a real 404. The stats page itself has been live since Nov. 8 at `/groups` (PR #538, approved by Brenden: embed `756655cf` draws over the Wix Groups listing there). Jarvis added an exact SEO redirect `/florida-football-stats` to `/groups` (redirect id `a75975ec-7b96-478c-a5d8-6f242681c505`; no site publish). Wix's edge had cached the old bare-address 404 for exactly one hour, so the bare address began redirecting at about 11:15 a.m. ET; the other forms redirected at once.
+- The stand-in had a defect: the Wix Groups app still runs under the hidden page and scrolls it to a wrong anchor, so the stats opened at the footer on every load. New embed `cae47218-1573-4594-8444-576cba9e9121`, "GBM - Stats Scroll Guard v1" (HEAD, ESSENTIAL, `loadOnce` false, 726 characters; source `deploy/wix-served/florida-stats-scroll-guard.html`), blocks only that app's `window.scrollTo` on `/groups` and `/florida-football-stats`. Verified live at 390 and 1366 px; the real group pages (`/group/<name>/discussion`) are unaffected. The stats embed `756655cf` was not touched (14,885 of 15,000 characters).
+- Rollback: disable or delete the guard embed; `DELETE /seo-redirects-service/v1/redirects/a75975ec-7b96-478c-a5d8-6f242681c505` for the redirect (browsers cache a 301 hard, so re-test with a fresh query string).
+- Cost of the stand-in: the Wix Groups listing at `/groups`, and the older `/message-board` redirect to it, show the stats. The eight groups still work at their own addresses.
+- Clean fix, Brenden's call: add a blank page `florida-football-stats` (hidden from the menu) in the Wix Editor and publish. Then remove `groups` from the stats embed's route guard, delete the redirect and the scroll guard, and re-apply every page's API-set SEO (Lesson 47: `docs/PAGE-SEO-2026-09-28.json` plus `/magazine`), since a full publish rolls it back.
+
 ## Email volume caps removed — owner direction, Nov. 27, 2026
 
 Apply [the current policy and exact owner quote](../../../docs/EMAIL-VOLUME-POLICY-2026-11-27.md), recorded in [issue #34](https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7220181198). The former one-list-send-per-24-hours/seven-per-seven-days caps and extra approval solely to exceed them are superseded. Retain dated incidents and earlier cap holds below as historical facts. Current authorization scope, consent/suppression, account/provider status, verified sender, list health and duplicate prevention remain controlling; no provider or automation change is made by recording this policy.

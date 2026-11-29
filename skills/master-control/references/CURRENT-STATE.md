@@ -1,5 +1,43 @@
 # Master Control Current State
 
+## Late Nov. 29 status: Magazine live, email capture audit, open items (Jarvis)
+
+**Live, all verified at 390 and 1366:**
+- **Magazine loader `1dd74333` rev 186:** pinned to `c439a810` (PR #644). Rollback pins: `57f6b99e` (rev 185), then `f77f6f23` (rev 184).
+  - The "Flowers in Flight" cover shows whole, with phone and desktop wallpaper downloads under it.
+  - At 1200px and wider, the Cyber Weekend promo sits beside the cover through `#gbm-mag-promo-slot`, and the "In this issue" panel (9 stories plus 5 game-widget links) sits on the other side.
+  - Every article has its own photo in a magazine layout, and the widgets are interleaved between the stories. Road Warriors is in.
+  - Bundle: 177,508 bytes.
+- **Sale embed `6e7b2d79` rev 2:** the Cyber Weekend band shows on the home page, at the top of the Magazine (or in its slot) and at the end of every article. It self-hides after Tuesday, Dec. 1, 11:59 p.m. ET.
+- **/magazine share tags (STATIC_PAGE `nh0hy`):** the title is "Flowers in Flight", and `og:image` and `twitter:image` use the 1600x900 cover card `d3cfa5_ec319961…`.
+- **Announcement post** `4be515d7`, "Flowers in Flight: The Florida State postgame Magazine is out":
+  - its cover image is the 16:9 card;
+  - all 9 articles are linked;
+  - it carries the GATOR49 block in the approved sale-band wording;
+  - it has wallpaper downloads;
+  - the 13-photo gallery was removed after it made the Spaces app preview cluttered.
+- **Road story `be4855ac`:** published.
+- **Recruiting tracker:** compact version `82098fb6` on embed `334a3a8d` rev 2. PR #640 is merged.
+- **Paid-plan checkout opt-in:** form `7f10a519` (namespace `wix.pricing_plans.v1.custom_form`) rev 7. The box is now checked by default, labelled "Yes, send me GatorBait news, the Magazine and game alerts by email." Rollback: `checked:false` and the label "Yes, subscribe me to your newsletter."
+
+**Email capture numbers (Count Contacts v5, Nov. 29):**
+- 2,733 contacts, of which 2,636 are members.
+- Members by email status: 1,770 SUBSCRIBED, 751 UNSUBSCRIBED, 107 NOT_SET, 5 PENDING.
+- New members Oct. 30 to Nov. 29: 24, of whom 5 are SUBSCRIBED and 17 NOT_SET. The NOT_SET ones are free signups, not plan buyers.
+- 54 bounced addresses.
+- The GatorBait Email List form `6babfee8` is healthy: the opt-in is required, it uses double confirmation and ADVANCED spam protection, and 12 contacts are pending site-wide.
+
+**Open items:**
+- **Member signup form (Brenden in the Editor):** add the email-list checkbox under Pages & Menu › Member Authentication › Signup form › Settings › Edit Form Fields. The API has no namespace for it.
+- **Ask Buddy form `8ab68d60`:** add an opt-in checkbox.
+- **Magazine signup:** move the box from the bottom (92% down) to under the cover. The bundle is Jarvis's.
+- **Signed-out direct loads of `/account/my-account` return 403.** The sale band's "Already a member? Manage membership" link points there. In-site clicks open the login popup; check this.
+- **Page-to-page jump:** an investigator is measuring the cause and testing a fade fix.
+- **Magazine PDF download** at the bottom of the page. Brenden wants it last.
+- **"In this issue" underline:** shows blue instead of orange.
+- **PRs:** #643 (cover standard plus these notes) and #644 (Magazine build) are open.
+- **Who owns what:** Brenden is directing Jarvis on the Magazine, the page jumps and email capture. These items are no longer with Codex.
+
 ## Standing order: every Magazine issue gets cover art — Brenden, Nov. 29, 2026
 
 Brenden: "Every time we put out the magazine, I want a piece of art on the front page. I want to stand out. I wanna be the best." Each cover should be something people share, save as a screensaver and look forward to, in the spirit of the old AP Mode thumbnails.

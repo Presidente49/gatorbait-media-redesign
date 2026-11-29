@@ -990,3 +990,63 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **What happened:** Brenden asked "Can you confirm that the email automation is on too" and then invoked the Claude in Chrome skill. No `mcp__claude-in-chrome__*` tools ever appeared, `list_computer_folders` listed his Mac folder as `not_available`, `ListAgents` showed no Mac session, and the Automations API shows status, revision, origin, trigger and actions but no run history.
 
 **The rule:** answer what the API can prove (`e4ff0da9`, "Notify when a blog post is published", PREINSTALLED, revision 14, ACTIVE, email then Spaces push, last changed Nov. 19, 9:56 p.m. ET) and say in one line what it cannot (whether a given post's email went out). Ask Brenden for the run-log line (Wix, Automations, the workflow, View run log), or for a Claude session on his Mac with Chrome connected, and give that session a paste-ready brief. Never write "delivered" without the run log or a received message, and never route around the missing browser by driving his logged-in Chrome from Desktop Commander.
+
+## Lesson 131: a "small" admin edit can email people, so know which surfaces notify (Nov. 29, 2026)
+
+**What happened:** an agent reviving the message board edited the descriptions of six Wix Groups rooms. Wix sent Brenden an email for every edit ("The description of the group ... was updated"), and it may have notified the rooms' members too. Brenden ordered "Stop your emailing." Every agent was told to stop, the board agent was shut down, and the two scheduled jobs that publish posts were paused. Publishing a post fires the email and push automation `e4ff0da9`. Brenden lifted the freeze the same night: "If we have a new story, we send a new story."
+
+**The rule:** before any Groups, Members, Forms or Automations write, ask whether it notifies anyone. Batch Groups edits into one sitting, and prefer the dashboard for room descriptions. "Stop emailing" means: stop the agents, pause the scheduled tasks that publish, hold drafts, and say exactly which emails already went out (Gmail `in:sent newer_than:1d`).
+
+## Lesson 132: a Magazine cover is art, built in layers, and approved by Brenden (Nov. 29, 2026)
+
+**What happened:** my first covers had these problems:
+- a weak headline ("The Win");
+- a crop that lost the helmets;
+- gradient overlays on the photo;
+- a headline that covered the air under a leaping player;
+- a green-scale masthead and the script logo.
+
+Brenden rejected each one. What he approved ("Flowers in Flight", made in ChatGPT from Chris Spears' photo p53) has:
+- one navy grade over the whole image;
+- the players cut out over the stadium;
+- a cream, paper-textured GATORBAIT masthead with MAGAZINE under it;
+- a huge two-line headline across the bottom, clear of the action;
+- a credit bar at the bottom that says "Photo illustration".
+
+A free, open-source cutout (rembg `isnet-general-use`) separated the player cleanly in this container, so layered depth is possible here too.
+
+**The rule:**
+- Build every cover to the house model in CURRENT-STATE.
+- Take the date, score and names from the issue data (`magazine-issue-*.json`), never from memory. My first art said Nov. 28; the game was Friday, Nov. 27.
+- Ship three sizes: the cover, a phone wallpaper and a desktop wallpaper.
+- Set the /magazine share image to a 16:9 card of the cover.
+- Show the first draft quickly and expect to iterate.
+
+## Lesson 133: syntax-check every hand-edited embed before PATCH (Nov. 29, 2026)
+
+**What happened:** a string splice into the sale embed dropped one closing quote (`old[:-2]` instead of `old[:-1]`). `node --check` on the extracted `<script>` caught it before the live PATCH. Without that check, the band would have died on every page during peak traffic.
+
+**The rule:** after any string-spliced embed edit, extract the script and run `node --check` on it, re-run the lab injection test, and only then PATCH with the revision and fingerprint guard.
+
+## Lesson 134: never put a subscriber's details in GitHub (Nov. 29, 2026)
+
+**What happened:** a duplicate signup with a typo email needed cleaning up. The #34 receipt named only the contact ID and the reason, not the person's name, email or phone. The repository is served publicly through jsDelivr.
+
+**The rule:** issue #34 and the repo get contact IDs and counts, never names, emails or phone numbers. Clean up a duplicate contact only by ID, after showing it to Brenden. Contacts go to the trash and can be restored for 90 days.
+
+## Lesson 135: email capture leaks where people join, not where they read (Nov. 29, 2026)
+
+**What happened:**
+- Of 24 members who joined between Oct. 30 and Nov. 29, only 5 were on the email list. The other 17 were free member signups, none of them plan buyers; their email status was NOT_SET because nobody asked them.
+- The paid-plan checkout form (`7f10a519`, namespace `wix.pricing_plans.v1.custom_form`) had its opt-in unchecked by default.
+- The "Ask Buddy" form has no opt-in at all.
+- The Magazine's signup box sits at the very bottom of the page.
+- The GatorBait Email List form (`6babfee8`) works: its opt-in is required, it uses double opt-in, and only 12 contacts are pending site-wide.
+
+**The rule:** count by status first (Count Contacts v5 with `memberInfo.memberId` and `email.subscriptionStatus.status` filters), then fix the doors people actually use:
+- the member signup form, an Editor-only setting under Member Authentication › Edit Form Fields;
+- the plan checkout;
+- the Ask Buddy form;
+- the top of the Magazine.
+
+Never mark anyone SUBSCRIBED without their consent.

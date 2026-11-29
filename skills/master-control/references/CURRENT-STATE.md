@@ -26,6 +26,13 @@ Brenden: "We don't have any spots for me taking advantage of the signing in" and
   - Live at 390: home → article held 0.12–0.90 s and reached full opacity at 1.14 s. Article → home held 0.08–0.65 s and reached full opacity at 0.85 s. Both ended at opacity 1 with no leftover classes and one of each module.
   - Source: `deploy/site-transition/GBM-page-transition-v5-e795bd67.html`. Rollback: disable the embed.
 
+**Later, Nov. 29 afternoon:**
+- **Member approvals:** all 31 real PENDING members were approved (Lesson 140). Brenden still needs to flip Signup & Login Security › "Who can be a site member?" › Everyone, which is dashboard-only. A check-in at 2:44 p.m. ET approves any new verified sign-ups.
+- **Sign-up checkbox proven:** a test member went straight to SUBSCRIBED.
+- **New automatic story email:** live since 10:42 a.m. ET (content only; automation `e4ff0da9` unchanged). Record and rollback: PR #645. Remove the promo after Tuesday with `remove-promo.js`.
+- **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
+- **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
+
 **Every way in now asks for email:**
 - the header SIGN UP button goes to email-list form `6babfee8`;
 - the member Sign Up dialog has the new box;

@@ -1098,3 +1098,22 @@ Never mark anyone SUBSCRIBED without their consent.
 - It reveals instantly under reduced motion and never holds direct visits from search, social or email.
 - Don't add another hider; tune v5's readiness checks.
 - If a page ever stays blank, disable `e795bd67` first.
+
+## Lesson 140: manual member approval silently blocked 31 sign-ups (Nov. 29, 2026)
+
+**What happened:**
+- The site was set to approve every new member by hand, and nobody was approving.
+- 32 members sat PENDING; the oldest dated from Oct. 17. Of 26 people who joined after Oct. 30, 19 were stuck.
+- 31 of those 32 had verified their email, but none could ever log in.
+- A fake member that Brenden approved found it, walking the real flow: register returned `REQUIRE_EMAIL_VERIFICATION`; the emailed code, entered through Verify During Authentication, returned `REQUIRE_OWNER_APPROVAL`.
+
+**The rule:**
+- When sign-ups or logins look low, walk the real member flow end to end with a test account on the owner's own inbox, with his OK. Capture `/_api/iam/authentication/v2/register`, finish with the code, then delete the test member and its contact.
+- Count PENDING members (Query Members with `status: PENDING` and the FULL fieldset) in every audit. Approve with `POST /members/v1/members/{id}/approve` and an empty `{}` body.
+- The "Who can be a site member?" switch exists only in the dashboard (Signup & Login Security), with no API. On an iPhone, use Safari › aA › Request Desktop Website.
+
+## Lesson 141: a recruiting post can't be backdated by API (Nov. 29, 2026)
+
+**What happened:** the desk rule puts a recruiting post's publish time just behind the newest non-recruiting post, so it never leads the homepage. The Blog API documents no way to set a past publish date, so "Ink Pending" (`975e699e`) published as the homepage lead. There was also no "Recruiting Notebook" series card; one now exists (`d3cfa5_58efa2e8…`, 1600x900, source in `assets/series/recruiting-notebook/`).
+
+**The rule:** tell Brenden before publishing that a recruiting post will lead until the next story. Reuse the series card, crediting "Graphic: GatorBait Media". A staff or agent story still waits for Buddy's "Approved" unless Brenden waives it for that piece; record which applied in #34.

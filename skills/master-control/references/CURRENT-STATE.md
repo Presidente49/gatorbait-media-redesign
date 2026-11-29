@@ -14,7 +14,8 @@ Florida's regular season is over: Florida 26, Florida State 10 on Nov. 27 (8-4).
 - **Postgame Magazine (embed `1dd74333`):** Brenden does not like the live layout. Rebuild in progress on branch `jarvis/fsu-postgame-magazine-20261127` with Buddy Martin as the lead, the Cork column added and no duplicate stories. Nothing live changed yet.
 - **Unpublished drafts waiting on Brenden's "post it":** `0463e21e` ("Two Halves, Finally") and `1718dfda` ("The Field Did the Work"), both GatorBait Staff. Publishing either fires the new-post email.
 - **Newsroom line (Brenden confirmed Nov. 29):** intake, copy desk, publication QC and Muse handoff (`agents/`), plus `skills/gatorbait-writer`; design work uses `skills/gatorbait-graphic-design` and `skills/gatorbait-broadcast-graphics`. One controller publishes.
-- **Merchandise is parked.** Brenden is not selling anything right now. "Shop Gear" still forwards to the itemorder store; no merch promotion, and the Shopify trial store stays untouched, until he says otherwise. `docs/merch/LAUNCH-PLAN-2026-10-25.md` is on hold.
+- **Revenue is a priority; merchandise is not active yet.** Brenden: "Of course, I wanna make money." The live money play is the $49 All Access sale. He is not selling merchandise right now, so no merch promotion until he says go: "Shop Gear" still forwards to the itemorder store, the Shopify trial store is untouched, and `docs/merch/LAUNCH-PLAN-2026-10-25.md` stays the plan to pick up.
+- **Marketing and analytics:** `skills/gatorbait-agency` (campaigns and distribution) and the department pitches in `deploy/dept-ideas/` (seo, social, outreach, research, design, web, ops). Show the numbers behind any recommendation (Master Control business decision rule).
 
 ## Sumrall column fixed, email automation checked, Chris Spears photos cleared — Nov. 28, 2026
 

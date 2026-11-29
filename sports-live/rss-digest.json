@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T19:11:31.972Z",
+ "generatedAt": "2026-11-29T23:13:18.475Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-11-29T19:11:31.972Z",
+  "checkedAt": "2026-11-29T23:13:18.475Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,19 +27,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 4
   },
   {
    "id": "floridagators",
@@ -51,5 +49,97 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Miami star WR Toney to return for ACC title game vs. Wake Forest",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50638173/miami-star-wr-malachi-toney-return-acc-title-game",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "As Wake eyes ACC title, Dickert maps out sustained success for Deacons",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50638569/dickert-proud-wake-forest-right-culture-eyes-sustaining-it",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Cignetti, Chesney glad for 'second chance' at CFP after Ducks' loss",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50637454/cignetti-chesney-glad-second-chance-ducks-loss",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Cincinnati fires Satterfield amid late-season swoon",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50634334/cincinnati-fires-scott-satterfield-4-years-sources-say",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Georgia Tech fires OC Godsey after 63-0 loss to Georgia",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "West Virginia fires entire defensive staff after unit bottoms out in '26",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50636921/west-virginia-fires-zac-alley-entire-defensive-staff",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Schumann balancing new duties as FSU coach while preparing Georgia's defense for CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50635558/schumann-leaning-others-make-fsu-georgia-juggling-act-work",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "🐔 Michigan's Chick-fil-A meals catch on fire after Ohio State blowout",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50626144/michigan-chick-fil-fire-ohio-state-blowout",
+   "publishedAt": "2026-11-29T22:57:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Who rose to the occasion on Rivalry Week, and who failed to deliver?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
+   "publishedAt": "2026-11-29T22:50:10.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Week 13 AP poll reaction: What's next for each Top 25 team",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50633693/week-13-ap-college-football-poll-reaction-next-top-25",
+   "publishedAt": "2026-11-29T22:50:10.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "CFP top 12 projection: Who's in playoff position with one week to go?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
+   "publishedAt": "2026-11-29T22:48:49.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'Roll tears roll': Auburn's jab at Alabama after upset tops best CFB rivalry week trolls",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
+   "publishedAt": "2026-11-29T05:27:20.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

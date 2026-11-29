@@ -1,0 +1,15 @@
+{
+  "_what": "Member signup form (Wix Forms v4, namespace wix.identity.sm.v1.form) as it was at rev 1, before the Nov. 29, 2026 email-list checkbox. Rollback: GET the form, then PATCH /form-schema-service/v4/forms/78384e16-7b4d-4fab-7227-f687b3545659?namespace=wix.identity.sm.v1.form with { form: { id, namespace, revision: <current>, formFields, steps, postSubmissionTriggers } } using the values below.",
+  "id": "78384e16-7b4d-4fab-7227-f687b3545659",
+  "namespace": "wix.identity.sm.v1.form",
+  "revision": "1",
+  "formFields": [
+    {"id":"78b77f21-057c-4229-3e27-523c0667e058","hidden":false,"identifier":"CONTACTS_EMAIL","fieldType":"INPUT","inputOptions":{"target":"email","pii":true,"required":true,"inputType":"STRING","contactMapping":{"contactField":"EMAIL","emailInfo":{"tag":"UNTAGGED"}},"readOnly":false,"stringOptions":{"validation":{"format":"EMAIL","enum":[]},"componentType":"TEXT_INPUT","textInputOptions":{"label":"Email","showLabel":true,"mediaSettings":{"imagePosition":"ABOVE","imageAlignment":"CENTER","imageFit":"COVER"}}}}},
+    {"id":"2be8d7fa-0a9e-49e5-d0a6-32d7dc02473a","hidden":false,"identifier":"PASSWORD","fieldType":"INPUT","inputOptions":{"target":"password","pii":true,"required":true,"inputType":"STRING","readOnly":false,"stringOptions":{"validation":{"minLength":4,"maxLength":100,"format":"UNKNOWN_FORMAT","enum":[]},"componentType":"PASSWORD","passwordOptions":{"label":"Password","showLabel":true,"mediaSettings":{"imagePosition":"ABOVE","imageAlignment":"CENTER","imageFit":"COVER"}}}}}
+  ],
+  "steps": [
+    {"id":"d29ab305-4e50-45ac-878f-6ef90849ff55","name":"Page 1","hidden":false,"layout":{"large":{"items":[{"fieldId":"78b77f21-057c-4229-3e27-523c0667e058","row":0,"column":0,"width":12,"height":1},{"fieldId":"2be8d7fa-0a9e-49e5-d0a6-32d7dc02473a","row":1,"column":0,"width":12,"height":1}],"sections":[]}}}
+  ],
+  "postSubmissionTriggers": {"upsertContact":{"fieldsMapping":{"email":{"contactField":"EMAIL","emailInfo":{"tag":"UNTAGGED"}}},"labels":[]}},
+  "added_at_rev2": {"fieldId":"4f2b8c1e-6d3a-4b7f-9e2c-8a1d5f0b3c67","identifier":"CONTACTS_SUBSCRIBE","target":"subscribe_gatorbait_signup","contactMapping":"SUBSCRIPTION (single opt-in)","checked":true,"label":"Yes, send me GatorBait news, the Magazine and game alerts by email."}
+}

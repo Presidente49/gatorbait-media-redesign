@@ -1,5 +1,46 @@
 # Master Control Current State
 
+## Nov. 29 afternoon: sign-up email capture, Magazine top signup, smooth page changes (Jarvis)
+
+Brenden: "We don't have any spots for me taking advantage of the signing in" and "do we have no smooth transition". Scope and receipts: #34.
+
+**Live, checked on the live site:**
+- **Member sign-up form `78384e16`** (Wix Forms v4, namespace `wix.identity.sm.v1.form`), rev 1 → 2.
+  - The Wix Sign Up dialog now shows "Yes, send me GatorBait news, the Magazine and game alerts by email." under Email and Password.
+  - The box is checked by default and is single opt-in: `CONTACTS_SUBSCRIBE` → contact `SUBSCRIPTION`.
+  - Seen in the live dialog at 390.
+  - Not yet proven: no real test sign-up was run, because the auto-mode safety check blocks creating a member. Confirm from the first real sign-ups after about 15:20 UTC, Nov. 29 by reading new members' email status.
+  - Also unverified: Google and Facebook sign-ups.
+  - Rollback: `deploy/forms/signup-form-78384e16-rev1-rollback.json`.
+- **Magazine loader `1dd74333` rev 187**, pinned `0b6c6641` (PR #644).
+  - A second email signup band sits right under the cover row: form `6babfee8`, source tag `magazine-top`, unique ids. The bottom band stays.
+  - The "In this issue" underline is #FA4616.
+  - If cdn.jsdelivr.net errors, the loader retries once on gcore.jsdelivr.net (Lesson 137).
+  - At 390 and 1366: the bundle loads, both signups and the promo are present, there's no overflow and no errors besides Wix's `wixTagManager`.
+  - Rollback: `deploy/magazine-2026/postgame-fsu/flowers-in-flight/rollback-loader-1dd74333-rev186.html` (pin `c439a810`).
+- **New HEAD embed `e795bd67`, "GBM - Page Transition v5 (fade + hold, keep modules)":** 5,817 characters, ESSENTIAL, `loadOnce` false. Lessons 138 and 139.
+  - It fades the page out when a reader taps an in-site link.
+  - It holds the next page, only when reached from inside the site, until its shell is ready. Caps: 1.5 s in JS and 1.6 s in CSS.
+  - It keeps our seven article modules through Wix's `#main_MF` re-render.
+  - It skips the dead 44px homepage ticker reservation.
+  - Live at 390: home → article held 0.12–0.90 s and reached full opacity at 1.14 s. Article → home held 0.08–0.65 s and reached full opacity at 0.85 s. Both ended at opacity 1 with no leftover classes and one of each module.
+  - Source: `deploy/site-transition/GBM-page-transition-v5-e795bd67.html`. Rollback: disable the embed.
+
+**Every way in now asks for email:**
+- the header SIGN UP button goes to email-list form `6babfee8`;
+- the member Sign Up dialog has the new box;
+- plan checkout `7f10a519` has a box, checked by default;
+- the Magazine has signup bands at the top and bottom.
+
+**Follow-ups:**
+- Read new members' email status once the first sign-ups land after the change.
+- On phones the custom header covers the top of the Wix Sign Up dialog title. Cosmetic: the fields, box and button are all visible.
+- `/account/my-account`, signed out, on desktop: Wix returned 403 once at 1366 in headless Chromium and 200 on recheck. It's linked from the menu ("Sign in / Account") and the sale band.
+- Ask Buddy form `8ab68d60` still has no opt-in.
+- From the page-jump lab:
+  - F2: add a DOMContentLoaded kick to `a689dfef`. Check who owns it first.
+  - F4: insert our article modules after hydration, so Wix stops re-rendering `#main_MF`.
+
 ## Late Nov. 29 status: Magazine live, email capture audit, open items (Jarvis)
 
 **Live, all verified at 390 and 1366:**
@@ -28,9 +69,9 @@
 - The GatorBait Email List form `6babfee8` is healthy: the opt-in is required, it uses double confirmation and ADVANCED spam protection, and 12 contacts are pending site-wide.
 
 **Open items:**
-- **Member signup form (Brenden in the Editor):** add the email-list checkbox under Pages & Menu › Member Authentication › Signup form › Settings › Edit Form Fields. The API has no namespace for it.
+- ~~**Member signup form (Brenden in the Editor)**~~ DONE by API on Nov. 29 (see the afternoon block above): the form lives in namespace `wix.identity.sm.v1.form`.
 - **Ask Buddy form `8ab68d60`:** add an opt-in checkbox.
-- **Magazine signup:** move the box from the bottom (92% down) to under the cover. The bundle is Jarvis's.
+- ~~**Magazine signup:** move the box from the bottom to under the cover~~ DONE in loader rev 187: a second band sits under the cover row and the bottom one stays.
 - **Signed-out direct loads of `/account/my-account` return 403.** The sale band's "Already a member? Manage membership" link points there. In-site clicks open the login popup; check this.
 - **Page-to-page jump:** an investigator is measuring the cause and testing a fade fix.
 - **Magazine PDF download** at the bottom of the page. Brenden wants it last.

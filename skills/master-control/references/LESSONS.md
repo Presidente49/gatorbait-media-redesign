@@ -1050,3 +1050,51 @@ A free, open-source cutout (rembg `isnet-general-use`) separated the player clea
 - the top of the Magazine.
 
 Never mark anyone SUBSCRIBED without their consent.
+
+## Lesson 136: the member sign-up form is editable by API (Nov. 29, 2026)
+
+**What happened:** Lesson 135 said the member sign-up opt-in was an Editor-only setting. It isn't.
+- The sign-up dialog's fields are Wix Forms v4 form `78384e16`, in namespace `wix.identity.sm.v1.form`. Read it with `GET /form-schema-service/v4/forms?namespace=wix.identity.sm.v1.form`.
+- The providers-config list names that namespace. `wix.branded_unidash.signup_form`, which has 0 forms, was a red herring.
+- One guarded PATCH added the email box: `formFields`, the `steps` layout item and `postSubmissionTriggers`, sent with the current revision.
+- The live dialog showed the box at once, with no site publish.
+
+**The rule:** before handing Brenden an Editor chore, list the Forms providers config and query every plausible namespace. Check the change in the live dialog. Then prove it from real sign-ups with read-only checks, because the cloud session may not create test members.
+
+## Lesson 137: jsDelivr can refuse a new commit of this repo (Nov. 29, 2026)
+
+**What happened:**
+- For commit `0b6c6641`, cdn.jsdelivr.net and fastly.jsdelivr.net answered 403 "Package size exceeded the configured limit of 50 MB". The repo tree is about 290 MB.
+- At the same time, gcore.jsdelivr.net and rawcdn.githack.com served the same bytes.
+- Within the hour, cdn.jsdelivr.net served the commit too.
+
+**The rule:**
+- Before a repin, fetch the bundle from the exact URL you'll pin. Compare its sha256 with `git show <sha>:<path>`, saving to a file: shell capture drops the trailing newline.
+- Give every loader a one-shot retry on a second host with the same path. Magazine loader `1dd74333` rev 187 retries gcore.jsdelivr.net.
+- Keep large binaries out of the repo; the risk grows with it.
+
+## Lesson 138: our early DOM inserts make Wix re-render article pages (Nov. 29, 2026)
+
+**What happened:**
+- About 2–4 s after an article loads, Wix discards and rebuilds `#main_MF`. React hydration fails on nodes our embeds inserted before hydration.
+- Each of these alone triggers it: `6e7b2d79`, `a689dfef`, `59e31550`, `f285a38c`, `4d3ab24a`, plus `a13b04e3` when `fdc2127a` starts it. With all custom code removed, there's no rebuild.
+- The rebuild deletes the hero, scores strip, Share, story kit, sale card and Keep Reading until each embed's timer re-adds them. That's the "lands, then jumps again."
+
+**The rule:**
+- New article modules insert after hydration or outside `#SITE_CONTAINER`, and keep a throttled observer (Lesson 60).
+- Until the source embeds are fixed, Page Transition v5 (`e795bd67`) carries our seven modules into the new root. Add any new article module to its selector list.
+
+## Lesson 139: a tested exception to "no first-paint hiding" (Nov. 29, 2026)
+
+**What happened:**
+- Brenden said page changes "jump so hard."
+- Every in-site page change is a full reload that paints in stages: the navy shell, then the header flip, then the strip and hero popping in, then the rebuild blink.
+- In the lab on the live site, a page change had 2–5 visible cuts and took up to 6.4 s to stop moving.
+- Page Transition v5 cut that to 0–1 cuts and took homepage CLS to 0.
+
+**The rule:** v5 is the only sanctioned page hider.
+- It holds only pages reached from inside the site (a sessionStorage flag, valid 4 s).
+- It has hard caps: 1.5 s in JS and 1.6 s in CSS.
+- It reveals instantly under reduced motion and never holds direct visits from search, social or email.
+- Don't add another hider; tune v5's readiness checks.
+- If a page ever stays blank, disable `e795bd67` first.

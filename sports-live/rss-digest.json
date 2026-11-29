@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T15:12:49.181Z",
+ "generatedAt": "2026-11-29T18:16:13.595Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-11-29T15:12:49.181Z",
+  "checkedAt": "2026-11-29T18:16:13.595Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,19 +27,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 4
   },
   {
    "id": "floridagators",
@@ -51,5 +49,97 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Cincinnati fires Scott Satterfield: Top candidates and roster priorities",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50513232/cincinnati-satterfield-candidates-roster",
+   "publishedAt": "2026-11-29T18:07:13.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "No underdawgs: Georgia fave to win CFP ahead of conference title weekend",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50634059/georgia-notre-dame-texas-favorites-win-cfp-championship",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Cincinnati fires Satterfield after 4 seasons amid late-season swoon",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50634334/cincinnati-fires-scott-satterfield-4-years-sources-say",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Alabama adamant it belongs after Iron Bowl loss puts playoff hopes in peril",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "North Dakota State wins computer tiebreaker to get spot in MWC title game",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50633119/north-dakota-state-wins-3-way-tiebreaker-mwc-title-spot",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Indiana routs Purdue, clinches Big Ten title game berth after tense wait",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50629650/indiana-routs-purdue-later-clinches-big-ten-title-game-berth",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Oregon sees Big Ten title, CFP hopes dashed with 2OT loss to Washington",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50629589/washington-stuns-oregon-stomps-ducks-big-ten-title-hopes",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "UCLA flops in blowout loss to rival USC, backs into Big Ten title game",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50628127/ucla-flops-blowout-loss-rival-usc-dealing-crushing-blow-cfp-hopes",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "New Mexico State fires Sanchez after 3 losing seasons",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50632749/sources-new-mexico-state-fires-tony-sanchez-coach",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "🐔 Michigan's Chick-fil-A meals catch on fire after Ohio State blowout",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50626144/michigan-chick-fil-fire-ohio-state-blowout",
+   "publishedAt": "2026-11-29T17:52:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Updated SP+ rankings for all 138 FBS teams",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/49868647/2026-college-football-sp+-rankings-all-138-fbs-teams",
+   "publishedAt": "2026-11-29T14:05:50.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Rivalry Week: Auburn, Washington pull major upset to scramble CFP picture",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50596213/rivalry-week-live-cfp-takeaways",
+   "publishedAt": "2026-11-29T13:34:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'Roll tears roll': Auburn's jab at Alabama after upset tops best CFB rivalry week trolls",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
+   "publishedAt": "2026-11-29T05:27:20.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

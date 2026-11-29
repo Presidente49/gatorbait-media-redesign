@@ -77,6 +77,13 @@ in `build_issue.py`. This edition no longer bundles the pregame renderer or its 
 177,508 bytes, under the unchanged 212 KB cap. `qa.mjs` also checks the panel, the anchor landings, the block order, photos, credits, lazy
 loading and fonts; `QA_SALE_EMBED=<embed html>` injects the sale embed and checks the promo lands in the slot (its own markup is reported).
 
+Email signups (Nov. 29, "grow our email list"): a second, compact instance of the site's capture component sits right after the cover row
+(phones: after the download row and the panel, before the score strip; desktop: a full-width slim white band). Same form (6babfee8, double
+opt-in), same submission path and the same consent line as the Up next signup, which stays; it is tagged `magazine-top` and its ids carry
+`-top`, so both forms work on one page. Its copy: "Free · Every game week", "Get the GatorBait Magazine and game alerts by email", "Sign me up".
+A reader who already signed up sees no top band. `qa.mjs` checks both forms and, at 390 px, dry-runs the top one with every Wix call answered
+locally (no contact is created). The "In this issue" rules use `--pm-cta` (#fa4616), the page's one sanctioned orange.
+
 ## The copy file (`copy.example.json` has every field with a placeholder and notes)
 
 A `[REQUIRED ...]` or `[HEADLINE]`-style placeholder stops the build. A value that is exactly `[OPTIONAL ...]` is ignored, so leave

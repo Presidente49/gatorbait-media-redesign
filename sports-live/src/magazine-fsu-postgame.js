@@ -47,10 +47,22 @@
       '" sizes="(max-width: 599px) 100vw, 560px" alt="' + esc(text(A.alt, 400)) + '" width="' + W + '" height="' + H + '" loading="eager" decoding="async" fetchpriority="high"></div>' +
       (dl.length ? '<p class="pm-cvwp">Download wallpaper: ' + dl.join(' <span aria-hidden="true">·</span> ') + '</p>' : '') + '</div>' + fpIn(D) + '</div></section>';
   }
+  /* A second, compact instance of the site's email signup (src/capture.js: form "GatorBait Email List", double opt-in, unchanged consent
+   * line) right after the cover row. Same component, form id and submission path as the one in Up next, which stays; tagged
+   * "magazine-top" so its signups can be told apart, with its own ids (-top) so both forms work on one page. Nothing for a reader who
+   * has already signed up (the Up next one thanks them). */
+  function fpCapTop() {
+    var G = window.GBM_CAPTURE, h = ''; if (!G || typeof G.html !== 'function') return '';
+    try { h = String(G.html('home', { extra: 'pm-capt' }) || ''); } catch (_) { return ''; }
+    if (h.indexOf('<form class="gbc-f"') < 0) return '';
+    return '<div class="pm-capb">' + h.replace('data-gbm-capture="home"', 'data-gbm-capture="magazine-top"').replace(' fp-mod-capture', '').replace(/ (id|for)="(gbc-[\w-]+)"/g, ' $1="$2-top"')
+      .replace(/(<p class="gbc-k">)[^<]*/, '$1Free · Every game week').replace(/(<h2 class="gbc-h">)[^<]*/, '$1Get the GatorBait Magazine and game alerts by email')
+      .replace(/<p class="gbc-v">[^<]*<\/p>/, '').replace(/(<button class="gbc-b" type="submit">)[^<]*/, '$1Sign me up') + '</div>';
+  }
   function pmEntrance(D) {
     var C = obj(D.cover) || {}, I = obj(D.issue) || {}, S = obj(C.score) || {}, F = obj(D.final) || {}, m = list(F.meta, 4).map(function (x) { return text(x, 60); }).filter(Boolean);
     var art = fpArt(obj(C.art), D), sb = art ? 'div' : 'h1';
-    return art + '<section class="pm-strip"' + (art ? '' : ' id="pm-cover"') + ' aria-label="' + (art ? 'Final score' : 'Magazine cover') + '"><div class="pm-in"><div class="pm-sk-r"><p class="pm-sk">Gator<span>Bait</span> <em>Magazine</em></p><a class="pm-sx" href="/">← GatorBait Media</a></div>' +
+    return art + (art ? fpCapTop() : '') + '<section class="pm-strip"' + (art ? '' : ' id="pm-cover"') + ' aria-label="' + (art ? 'Final score' : 'Magazine cover') + '"><div class="pm-in"><div class="pm-sk-r"><p class="pm-sk">Gator<span>Bait</span> <em>Magazine</em></p><a class="pm-sx" href="/">← GatorBait Media</a></div>' +
       '<' + sb + ' class="pm-sb2"' + (art ? ' role="group"' : '') + ' aria-label="' + esc(text(S.away, 20) + ' ' + text(S.awayScore, 4) + ', ' + text(S.home, 20) + ' ' + text(S.homeScore, 4) + ', ' + text(S.label, 20)) + '"><span>' + esc(text(S.away, 20)) + ' <b>' + esc(text(S.awayScore, 4)) + '</b></span><span>' + esc(text(S.home, 20)) + ' <b>' + esc(text(S.homeScore, 4)) + '</b></span><em>' + esc(text(S.label, 20)) + '</em></' + sb + '>' +
       '<p class="pm-stm">' + esc([text(I.number, 60)].concat(m).filter(Boolean).join(' · ')) + '</p></div></section>';
   }

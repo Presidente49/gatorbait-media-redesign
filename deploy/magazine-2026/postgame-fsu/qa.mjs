@@ -14,6 +14,11 @@
 // section heading visible below the sticky bar; the blocks run story, numbers, columns, score by score, feature, game flow, duo, box score,
 // package rows, up next; every story has a photo (Wix srcset, width/height, lazy) and none of them shifts; Chris Spears is credited only on
 // 16b519_ photos; phones stack with full-width photos; fonts are Barlow and Barlow Condensed only.
+// Email signups: the compact "magazine-top" band right after the cover row (between the cover row and the score strip) and the Up next
+// one ("magazine"), both the site's capture component with its consent line, unique ids and working labels, no duplicate ids on the
+// page, and the band keeps its height from mount to load. At 390 px a dry run fills the top form and submits it with every Wix call
+// answered locally by this script (nothing reaches Wix, no contact is created): it must post form 6babfee8 with the email, consent and
+// source "magazine-top", then show its confirmation and step the other signup back.
 // QA_ART_DIR=<dir> serves <dir>/<wix id>.jpg (real bytes) for that id instead of the stand-in, so the screenshots show the real photos.
 // QA_SALE_EMBED=<file> injects the sale embed HTML into the frame: the promo must land in #gbm-mag-promo-slot (left of the art from 1200 px,
 // full width above it below that); the embed's own tap-target and contrast findings are reported, not failed. Without it the slot must be empty and hidden.
@@ -43,7 +48,7 @@ const results = [];
 for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430', 430, 932], ['1366', 1366, 900], ['1920', 1920, 1080]]) {
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: width < 700 ? 2 : 1, reducedMotion: 'reduce' });
   const page = await ctx.newPage();
-  const requests = [], errors = [];
+  const requests = [], errors = [], wix = [], CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': '*', 'Access-Control-Allow-Methods': 'POST, OPTIONS' };
   page.on('request', (r) => requests.push(r.url()));
   page.on('pageerror', (e) => errors.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errors.push(m.text()); });
@@ -57,12 +62,18 @@ for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430
     if (m) return route.fulfill({ contentType: 'image/svg+xml', body: stand(+m[2], +m[3], 'Photo stand-in') });
     if (/^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(u)) return route.continue().catch(() => route.abort());
     if (/^data:|^about:/.test(u)) return route.continue();
+    if (/^https:\/\/www\.wixapis\.com\//.test(u)) { // the signup dry run: answered here, never sent to Wix
+      const rq = route.request(); if (rq.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
+      wix.push({ url: u, body: rq.postData() || '' });
+      return route.fulfill({ status: 200, headers: CORS, contentType: 'application/json', body: /oauth2/.test(u) ? '{"access_token":"qa-dry-run","expires_in":3600}' : '{"submission":{"id":"qa-dry-run"}}' });
+    }
     return route.abort();
   });
   await page.goto('https://qa.local/magazine', { waitUntil: 'load' });
   await page.waitForSelector('#gbm-magazine-page.pm', { timeout: 8000 });
   if (SALE) await page.waitForSelector('#gbm-mag-promo-slot #gbm-sale-mag', { timeout: 4000 }).catch(() => {});
   const artH0 = await page.evaluate(() => { const a = document.querySelector('#gbm-magazine-page .pm-ab'); return a ? a.getBoundingClientRect().height : null; });
+  const capH0 = await page.evaluate(() => { const a = document.querySelector('#gbm-magazine-page .pm-capb'); return a ? Math.round(a.getBoundingClientRect().height) : null; });
   // as rendered, before this script forces every image to load: story photos lazy with width/height and a srcset, the art eager
   const lazyBad = await page.evaluate(() => [...document.querySelectorAll('#gbm-magazine-page .fp-ph img,#gbm-magazine-page .pm-ab img')].filter((i) => (i.closest('.pm-ab') ? i.getAttribute('loading') !== 'eager' : i.getAttribute('loading') !== 'lazy') || !i.getAttribute('width') || !i.getAttribute('height') || !(i.getAttribute('srcset') || '').trim()).map((i) => i.alt.slice(0, 40)));
   await page.evaluate(async () => { const imgs = [...document.querySelectorAll('#gbm-magazine-page img')]; imgs.forEach((i) => { i.loading = 'eager'; }); await Promise.all(imgs.map((i) => (i.decode ? i.decode().catch(() => {}) : 0))); await document.fonts.ready; });
@@ -133,6 +144,11 @@ for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430
           fetchpriority: img.getAttribute('fetchpriority'), attrs: img.getAttribute('width') + 'x' + img.getAttribute('height'), srcset: (img.getAttribute('srcset') || '').split(',').length, over, links, h1Hidden: !!h1 && h1.classList.contains('pm-vh') && h1.getBoundingClientRect().width <= 1,
           shifts: shifts.reduce((n, e) => n + e.v, 0), artShifts: shifts.flatMap((e) => e.art).filter((x) => / COVER$/.test(x)), rowShifts: shifts.flatMap((e) => e.art).filter((x) => !/ COVER$/.test(x)) };
       })(),
+      forms: [...root.querySelectorAll('[data-gbm-capture]')].map((b) => { const f = b.querySelector('form.gbc-f'), e = f && f.querySelector('input[type=email]'), btn = f && f.querySelector('.gbc-b'), c = f && f.querySelector('.gbc-c');
+        return { src: b.getAttribute('data-gbm-capture'), id: e ? e.id : null, label: !!(e && e.id && f.querySelector('label[for="' + e.id + '"]')), k: ((b.querySelector('.gbc-k') || {}).textContent || '').trim(), h: ((b.querySelector('.gbc-h') || {}).textContent || '').trim(), btn: btn ? btn.textContent.trim() : null, btnH: btn ? Math.round(R(btn).height) : 0, emailH: e ? Math.round(R(e).height) : 0, consent: c ? c.textContent.trim() : null, box: !!(c && c.querySelector('input[type=checkbox][name=consent]')), privacy: !!b.querySelector('.gbc-p a[href]') }; }),
+      dupIds: (() => { const ids = [...document.querySelectorAll('[id]')].map((e) => e.id); return [...new Set(ids.filter((x, i) => ids.indexOf(x) !== i))]; })(),
+      capBand: (() => { const b = root.querySelector('.pm-capb'), cv = root.querySelector('.pm-cvart'), st = root.querySelector('.pm-strip'); if (!b) return null; const r = R(b);
+        return { h: Math.round(r.height), w: Math.round(r.width), placed: cv.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING && b.compareDocumentPosition(st) & Node.DOCUMENT_POSITION_FOLLOWING && r.top >= R(cv).bottom - 1 && r.bottom <= R(st).top + 1 && Math.abs(r.width - cw) <= 1 }; })(),
       nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none', order: [...root.querySelectorAll('.fp-st h2,.fp-st h3,.fp-rows a>span:not(.fp-fig)')].map((h) => h.textContent.slice(0, 30))
     };
   }, [SECTIONS, NMARKS, artH0, STORY_URLS]);
@@ -159,9 +175,20 @@ for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430
     await page.screenshot({ path: `${out}/pm-${name}-cover.png`, fullPage: false });
     await page.addStyleTag({ content: '#gbm-magazine-page .pm-readerbar{position:static!important}' }); // the sticky bar would cover the top of every section capture
     for (const sel of SHOT) await page.locator(sel).first().screenshot({ path: `${out}/pm-${name}-${sel.replace(/^[#.]pm-?/, '').replace(/^[#.]/, '')}.png` });
+    if (await page.locator('.pm-capb').count()) await page.locator('.pm-capb').screenshot({ path: `${out}/pm-${name}-signup-top.png` });
+  }
+  // the signup dry run (390 px only, after the screenshots): validation, then a submission whose Wix calls are answered above
+  let dry = null;
+  if (width === 390 && !SALE) {
+    const top = page.locator('[data-gbm-capture="magazine-top"]'), msg = () => top.locator('.gbc-m').textContent();
+    await top.locator('.gbc-b').click(); await page.waitForTimeout(100); const empty = await msg();
+    await top.locator('input[type=email]').fill('reader@example.com'); await top.locator('.gbc-b').click(); await page.waitForTimeout(100); const noConsent = await msg();
+    await top.locator('.gbc-c').click(); await top.locator('.gbc-b').click(); await page.waitForTimeout(1500);
+    const sub = wix.find((w) => /form-submission-service/.test(w.url)), body = sub ? JSON.parse(sub.body).submission : null;
+    dry = { empty, noConsent, calls: wix.map((w) => w.url.replace('https://www.wixapis.com', '')), formId: body && body.formId, values: body && body.submissions, state: await top.getAttribute('data-state'), done: await msg(), bottomHidden: await page.locator('[data-gbm-capture="magazine"]').evaluate((e) => e.hidden) };
   }
   const feed = requests.filter((u) => /blog-feed\.xml|scoreboard|espn/.test(u));
-  results.push({ name, ...info, lazyBad, jumps, life, feed, errors });
+  results.push({ name, ...info, capH0, lazyBad, jumps, life, dry, feed, errors });
   await ctx.close();
 }
 await browser.close();
@@ -181,13 +208,30 @@ function panelBad(r) {
   if (r.jumps.some((j) => !j.ok)) return 'widget anchor hidden: ' + r.jumps.filter((j) => !j.ok).map((j) => j.id + ' ' + j.top + '<' + j.bar).join(', ');
   return '';
 }
-const fail = results.filter((r) => r.scrollW > r.clientW + 1 || r.over.length || r.missing.length || r.bad.length || r.h1 !== 1 || !r.anchorsOk || r.capture !== 'magazine' || r.lowCount || r.smallTaps.length || r.feed.length || r.errors.length || !r.life.gone || r.life.back !== 1 || !r.nativeHidden || r.alsoInside || r.dupHrefs.length || (!ART && r.storyTop > r.foldH) || (ART && (artBad(r) || panelBad(r))) || r.imgsBroken || (ISSUE.scoring && r.lineRows.length !== 2) || (ISSUE.scoring && r.plays !== ISSUE.scoring.plays.length) || (ISSUE.flow && (!r.chart || !r.chart.line || r.chart.dots !== r.chart.marks || r.chart.keys !== r.chart.marks)) ||
+const TOP = { k: 'Free · Every game week', h: 'Get the GatorBait Magazine and game alerts by email', btn: 'Sign me up' };
+function formBad(r) {
+  const f = r.forms; if (!ART) return r.capture === 'magazine' ? '' : 'signup source ' + r.capture;
+  if (f.map((x) => x.src).join() !== 'magazine-top,magazine') return 'signups ' + f.map((x) => x.src).join();
+  if (f.some((x) => !x.id || !x.label || !x.box || !x.privacy || x.btnH < 44 || x.emailH < 44)) return 'form incomplete ' + JSON.stringify(f);
+  if (f[0].consent !== f[1].consent || !/^Yes, email me GatorBait Magazine/.test(f[0].consent)) return 'consent line differs';
+  if (f[0].k !== TOP.k || f[0].h !== TOP.h || f[0].btn !== TOP.btn) return 'top copy ' + [f[0].k, f[0].h, f[0].btn].join(' | ');
+  if (r.dupIds.length) return 'duplicate ids ' + r.dupIds.join(' ');
+  if (!r.capBand || !r.capBand.placed || r.capBand.h !== r.capH0) return 'band ' + JSON.stringify(r.capBand) + ' at mount ' + r.capH0;
+  const d = r.dry; if (!d) return '';
+  if (d.empty !== 'Enter a valid email address.' || !/^Check the box/.test(d.noConsent || '')) return 'validation ' + d.empty + ' / ' + d.noConsent;
+  if (d.formId !== '6babfee8-147f-428a-9e14-6b72f6225835' || !d.values || d.values.email_gatorbait !== 'reader@example.com' || d.values.subscribe_gatorbait !== true || (d.values.signup_source && d.values.signup_source !== 'magazine-top')) return 'dry-run submission ' + JSON.stringify(d);
+  if (d.state !== 'done' || !d.bottomHidden) return 'dry-run end state ' + d.state + ' bottom hidden ' + d.bottomHidden;
+  return '';
+}
+const fail = results.filter((r) => r.scrollW > r.clientW + 1 || r.over.length || r.missing.length || r.bad.length || r.h1 !== 1 || !r.anchorsOk || formBad(r) || r.lowCount || r.smallTaps.length || r.feed.length || r.errors.length || !r.life.gone || r.life.back !== 1 || !r.nativeHidden || r.alsoInside || r.dupHrefs.length || (!ART && r.storyTop > r.foldH) || (ART && (artBad(r) || panelBad(r))) || r.imgsBroken || (ISSUE.scoring && r.lineRows.length !== 2) || (ISSUE.scoring && r.plays !== ISSUE.scoring.plays.length) || (ISSUE.flow && (!r.chart || !r.chart.line || r.chart.dots !== r.chart.marks || r.chart.keys !== r.chart.marks)) ||
   r.flowOrder !== 'ok' || r.noPhoto || r.stories !== STORY_URLS.length - 1 + 1 || r.phShifts || r.lazyBad.length || r.creditBad.length || r.layout.length || r.fontsBad.length || (SALE && !r.life.promoBack));
 console.log('Story order:', results[1].order.join(' | '), '| blocks:', results[1].flowOrder);
 if (ART) for (const r of results) console.log(`Art ${r.name}: ${r.art ? `${r.art.w}x${r.art.h} (at mount ${r.art.h0}) ratio ${r.art.ratio} margins ${r.art.left}/${r.art.right} over [${r.art.over}] cover shifts ${r.art.artShifts.length} story-photo shifts ${r.phShifts} page CLS ${r.art.shifts.toFixed(4)} links ${r.art.links.map((l) => l.text + ' ' + l.h + 'px').join(', ')}` : 'MISSING'}${artBad(r) ? ' FAIL' : ''}`);
 if (ART) for (const r of results) console.log(`Panel ${r.name}: ${r.panel ? `${r.panel.links.length} stories [${r.panel.labels.join(', ')}] widgets ${r.panel.widgets.join(' ')} placed ${r.panel.placed} row gutters ${r.panel.gutters} slot ${r.panel.filled ? 'filled' : 'empty'} ${r.panel.slot} landing ${r.jumps.map((j) => j.id.slice(4) + ':' + j.top + '>' + j.bar).join(' ')}` : 'MISSING'}${panelBad(r) ? ' FAIL ' + panelBad(r) : ''}`);
 if (SALE) for (const r of results) console.log(`Promo ${r.name} (the sale embed's own markup; reported, not failed): small taps [${r.promoTaps.join('; ')}] low contrast [${r.lowPromo.join('; ')}] overflow [${r.panel ? r.panel.promoOverflow.join('; ') : ''}] back after remount ${r.life.promoBack}`);
 console.log('Layout:', results.map((r) => r.name + ' ' + (r.layout.join('; ') || 'ok')).join(' | '), '| credits:', results[0].creditBad.join('; ') || 'ok', '| lazy:', results[0].lazyBad.join('; ') || 'ok');
+for (const r of results) console.log(`Signups ${r.name}: ${r.forms.map((f) => f.src + ' #' + f.id + ' button "' + f.btn + '" ' + f.btnH + 'px').join(' + ')}; top band ${r.capBand ? r.capBand.w + 'x' + r.capBand.h + ' (at mount ' + r.capH0 + ') placed ' + r.capBand.placed : 'MISSING'}${formBad(r) ? ' FAIL ' + formBad(r) : ''}`);
+const dr = results.find((r) => r.dry); if (dr) console.log('Signup dry run at 390 (Wix answered locally, nothing sent):', JSON.stringify(dr.dry));
 console.log('Cover h1:', results[1].h1Text, '| score chip:', results[1].chip, '| document title:', results[1].title);
 console.log('Fonts in use (first family):', [...new Set(results.flatMap((r) => r.fonts))].join(', '));
 if (fail.length) { console.error('FAIL at', fail.map((f) => f.name).join(', ')); process.exit(1); }

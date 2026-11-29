@@ -1,12 +1,15 @@
-/* GatorBait Florida football recruiting tracker. Data: recruiting/recruits.json. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md.
-   Every ranking names its service and the date it was read. A verbal commitment is not a signing. No stars, no photos, no empty values.
-   Compact by design: it sits above the Recruiting section's story list, so the summary shows and every list is a closed <details>. */
+/* GatorBait Florida football recruiting tracker. Data: recruiting/recruits.json and, for the Transfer Portal section, recruiting/portal.json.
+   Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Every ranking names its service and the date it was read. A verbal
+   commitment is not a signing. A portal move is verified only by the player, the school or two named outlets. No stars, no photos, no empty values.
+   Compact by design: it sits above the Recruiting section's story list, so the summaries show and every list is a closed <details>. */
 (function () {
   'use strict';
   var BUILD = '__BUILD__', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json';
+  var PFEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/portal.json';
   var SNAP = /*RECRUITS*/null/*RECRUITS-END*/;
-  /* Keys that never travel to the page. The build reads this same pattern to make the snapshot. */
-  var DROP = /^(note|stars|inGatorBaitPost|reportedUnverified)$/;
+  var PSNAP = /*PORTAL*/null/*PORTAL-END*/;
+  /* Keys that never travel to the page. The build reads this same pattern to make both snapshots. */
+  var DROP = /^(note|stars|inGatorBaitPost|reportedUnverified|result)$/;
   var CFG = window.__GBM_RECRUIT_CFG__ || {};
   var ROUTE = CFG.route ? new RegExp(CFG.route) : /^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
   var BANNED = /gator\s*country|gatorcountry/i;
@@ -15,9 +18,11 @@
   var ST = { AL: 'Ala.', AK: 'Alaska', AZ: 'Ariz.', AR: 'Ark.', CA: 'Calif.', CO: 'Colo.', CT: 'Conn.', DE: 'Del.', DC: 'D.C.', FL: 'Fla.', GA: 'Ga.', HI: 'Hawaii', ID: 'Idaho', IL: 'Ill.', IN: 'Ind.', IA: 'Iowa', KS: 'Kan.', KY: 'Ky.', LA: 'La.', ME: 'Maine', MD: 'Md.', MA: 'Mass.', MI: 'Mich.', MN: 'Minn.', MS: 'Miss.', MO: 'Mo.', MT: 'Mont.', NE: 'Neb.', NV: 'Nev.', NH: 'N.H.', NJ: 'N.J.', NM: 'N.M.', NY: 'N.Y.', NC: 'N.C.', ND: 'N.D.', OH: 'Ohio', OK: 'Okla.', OR: 'Ore.', PA: 'Pa.', RI: 'R.I.', SC: 'S.C.', SD: 'S.D.', TN: 'Tenn.', TX: 'Texas', UT: 'Utah', VT: 'Vt.', VA: 'Va.', WA: 'Wash.', WV: 'W.Va.', WI: 'Wis.', WY: 'Wyo.' };
   /* Position group, the positions it holds, and its column on wide screens: 0 offense, 1 defense and specialists. */
   var GROUPS = [['Quarterback', ['QB'], 0], ['Running back', ['RB'], 0], ['Wide receiver', ['WR'], 0], ['Tight end', ['TE'], 0], ['Offensive line', ['OT', 'IOL', 'OL', 'OG', 'C'], 0], ['Defensive line', ['DL', 'DT', 'DE'], 1], ['Edge', ['Edge', 'EDGE'], 1], ['Linebacker', ['LB', 'ILB', 'OLB'], 1], ['Cornerback', ['CB'], 1], ['Safety', ['S', 'DB'], 1], ['Athlete', ['ATH'], 1], ['Specialists', ['K', 'P', 'LS'], 1]];
-  var HOSTS = [[/(^|\.)247sports\.com$/, '247Sports'], [/(^|\.)espn\.com$/, 'ESPN'], [/(^|\.)wruf\.com$/, 'WRUF'], [/(^|\.)si\.com$/, 'SI'], [/(^|\.)gatorbaitmedia\.com$/, 'GatorBait'], [/(^|\.)floridagators\.com$/, 'FloridaGators.com'], [/(^|\.)saturdaydownsouth\.com$/, 'Saturday Down South'], [/(^|\.)on3\.com$/, 'On3'], [/(^|\.)rivals\.com$/, 'Rivals'], [/ncaa/, 'NCAA']];
+  var HOSTS = [[/(^|\.)247sports\.com$/, '247Sports'], [/(^|\.)espn\.com$/, 'ESPN'], [/(^|\.)wruf\.com$/, 'WRUF'], [/(^|\.)si\.com$/, 'SI'], [/(^|\.)gatorbaitmedia\.com$/, 'GatorBait'], [/(^|\.)floridagators\.com$/, 'FloridaGators.com'], [/(^|\.)saturdaydownsouth\.com$/, 'Saturday Down South'], [/(^|\.)on3\.com$/, 'On3'], [/(^|\.)rivals\.com$/, 'Rivals'], [/(^|\.)(x|twitter)\.com$/, 'X'], [/(^|\.)instagram\.com$/, 'Instagram'], [/(^|\.)gainesville\.com$/, 'Gainesville Sun'], [/(^|\.)yahoo\.com$/, 'Yahoo Sports'], [/ncaa/, 'NCAA']];
   var PLAYER = ['player', 'players'];
+  var SPORT = { football: 'Football', 'mens-basketball': 'Men\'s basketball', 'womens-basketball': 'Women\'s basketball' };
   var T0 = null, D0 = null, live = null, feedP = null, first = true, pending = false, shown = null;
+  var livePortal = null, portalP = null, shownP = null, jumped = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function has(v) { return v !== null && v !== undefined && v !== ''; }
@@ -81,7 +86,98 @@
   }
   function pick(D, year, status) { return D.recruits.filter(function (r) { return r && has(r.name) && !BANNED.test(JSON.stringify(r)) && (!year || r.classYear === year) && status.indexOf(r.status) > -1; }); }
 
-  function html(D) {
+  /* Transfer Portal (recruiting/portal.json). Leaving, Coming in and Targets are closed groups; the summary line and the window show.
+     A note that says a list is empty shows only while that sport's list is empty. Window dates show only with a primary source. */
+  var PGROUPS = [['leaving', 'Leaving'], ['coming', 'Coming in'], ['targets', 'Targets']];
+  var PEMPTY = { leaving: 'No Florida player is listed as leaving yet.', coming: 'No transfer is listed as coming to Florida yet.', targets: 'No Florida portal target is listed yet.' };
+  /* AP date ranges: Jan. 4-13, 2027; April 30-May 3, 2027; Dec. 30, 2026-Jan. 3, 2027. noYear drops a year the line already gave. */
+  function span(a, b, noYear) {
+    var x = /^(\d{4})-(\d{2})-(\d{2})$/.exec(a || ''), y = /^(\d{4})-(\d{2})-(\d{2})$/.exec(b || '');
+    if (!x || !y || b < a) return '';
+    if (a === b) return date(a, noYear);
+    if (x[1] !== y[1]) return date(a) + '-' + date(b);
+    return date(a, 1) + '-' + (x[2] === y[2] ? String(+y[3]) : date(b, 1)) + (noYear ? '' : ', ' + y[1]);
+  }
+  function prows(P, g) {
+    return (Array.isArray(P[g]) ? P[g] : []).filter(function (r) { return r && has(r.name) && !BANNED.test(JSON.stringify(r)) && (r.sources || []).some(url); })
+      .sort(function (a, b) { return a.statusDate === b.statusDate ? (a.name < b.name ? -1 : 1) : (a.statusDate || '') < (b.statusDate || '') ? 1 : -1; });
+  }
+  function pwindow(P) {
+    var ws = ((P.meta || {}).windows || []).filter(function (x) { return x && has(x.label) && !BANNED.test(JSON.stringify(x)); });
+    var ok = ws.filter(function (x) { return span(x.start, x.end) && url(x.sourceUrl); }), year = '';
+    if (!ok.length) return '<p class="rt-pw">Window dates not yet confirmed.</p>';
+    var one = ok.every(function (x) { return x.sourceUrl === ok[0].sourceUrl; });
+    function by(x) { return /^NCAA$/.test(x.source || '') ? 'the NCAA' : (x.source || host(x.sourceUrl)); }
+    /* Confirmed windows first, credited to their source; any sport still unconfirmed is said so after the credit, not under it. */
+    var parts = ok.map(function (x) {
+      var y = (x.end || '').slice(0, 4), s = span(x.start, x.end, year === y && y === (x.start || '').slice(0, 4));
+      year = y; return esc(x.label) + ' <span class="rt-nw">' + esc(s) + '</span>' + (one ? '' : ' (per ' + link(x.sourceUrl, by(x)) + ')');
+    });
+    var later = ws.filter(function (x) { return ok.indexOf(x) < 0; }).map(function (x) { return esc(x.label); });
+    return '<p class="rt-pw"><b>Windows.</b> ' + parts.join(' · ') + (one ? ', per ' + link(ok[0].sourceUrl, by(ok[0])) : '') + '.' +
+      (later.length ? ' ' + later.join(' and ') + ': dates not yet confirmed.' : '') + '</p>';
+  }
+  function pratings(r) { return (Array.isArray(r.ratings) ? r.ratings : []).filter(function (x) { return x && has(x.service) && /^\d{4}-\d{2}-\d{2}/.test(x.readDate || '') && !BANNED.test(x.service) && (has(x.rating) || has(x.transferRank) || has(x.positionRank)); }); }
+  function pratingHtml(x) {
+    var p = [];
+    if (has(x.rating)) p.push('Rating ' + esc(x.rating));
+    if (has(x.transferRank)) p.push('No. ' + esc(x.transferRank) + ' among transfers');
+    if (has(x.positionRank)) p.push('No. ' + esc(x.positionRank) + ' at position');
+    return '<li><b>' + link(x.url, x.service) + '</b> ' + p.join(' · ') + ' <small>Read ' + esc(date(x.readDate)) + '</small></li>';
+  }
+  function pmove(r) {
+    var to = has(r.destination) ? r.destination : '', d = date(r.statusDate);
+    var t = { Announced: 'Announced plans to enter', Entered: 'Entered the portal', Committed: 'Committed to ' + to, Signed: 'Signed with ' + to, Enrolled: 'Enrolled at ' + to, Withdrew: 'Withdrew from the portal' }[r.status] || '';
+    return t ? esc(t + (d ? ', ' + d : '')) + (r.status !== 'Entered' && date(r.enteredDate) ? '<small>Entered ' + esc(date(r.enteredDate)) + '</small>' : '') : '';
+  }
+  /* One portal player. Fields with nothing read are left out. g: 'leaving', 'coming' or 'targets'. */
+  function pcard(r, g) {
+    var rs = pratings(r), meta = [r.position, r.eligibility, r.sport !== 'football' ? SPORT[r.sport] : ''].filter(has).join(' · '), rows = '';
+    function dd(label, h) { if (h) rows += '<div><dt>' + label + '</dt><dd>' + h + '</dd></div>'; }
+    if (g === 'leaving') dd('Status', pmove(r));
+    if (g === 'coming') { dd('From', esc(r.previousSchool || '')); dd('Committed', esc(date(r.commitDate))); if (r.status !== 'Committed') dd(esc(r.status), esc(date(r.statusDate))); }
+    if (g === 'targets') { dd('School', esc(r.currentSchool || '')); dd('Portal', esc((r.status === 'Entered' ? 'Entered' : 'Announced plans to enter') + (date(r.statusDate) ? ', ' + date(r.statusDate) : ''))); dd('Florida', esc(r.floridaInterest || '')); }
+    dd('Ratings', rs.length ? '<ul class="rt-r">' + rs.map(pratingHtml).join('') + '</ul>' : '');
+    dd('Sources', sources(r) + (date(r.readDate) ? '<small>Read ' + esc(date(r.readDate)) + '</small>' : ''));
+    var b = (g === 'coming' && (r.status === 'Signed' || r.status === 'Enrolled') ? '<span class="rt-b ok">' + esc(r.status) + '</span>' : '') +
+      (r.verified === true ? '<span class="rt-b ok" title="Confirmed by the player\'s own post, the school or two named outlets">Verified</span>' : '<span class="rt-b un">Reported, unconfirmed</span>');
+    return '<li class="rt-card"><div class="rt-ct"><h4 class="rt-nm">' + esc(r.name) + '</h4>' + b + '</div>' + (meta ? '<p class="rt-mm">' + esc(meta) + '</p>' : '') +
+      (has(r.publicNote) && !BANNED.test(r.publicNote) ? '<p class="rt-nt">' + esc(r.publicNote) + '</p>' : '') + (rows ? '<dl>' + rows + '</dl>' : '') + '</li>';
+  }
+  function pgroup(P, g, title) {
+    var rows = prows(P, g), said = false;
+    var notes = ((P.meta || {}).status || []).filter(function (s) {
+      return s && s.group === g && has(s.text) && url(s.sourceUrl) && !BANNED.test(s.text + ' ' + (s.source || '')) && !(s.empty === true && rows.some(function (r) { return r.sport === s.sport; }));
+    }).map(function (s) {
+      if (s.empty === true) said = true;
+      return '<p class="rt-pq">' + esc(s.text) + '<small>Source: ' + link(s.sourceUrl, s.source || host(s.sourceUrl)) + (date(s.readDate) ? ', read ' + esc(date(s.readDate)) : '') + '</small></p>';
+    }).join('');
+    var body = (rows.length ? '<ul class="rt-cards">' + rows.map(function (r) { return pcard(r, g); }).join('') + '</ul>' : said ? '' : '<p class="rt-pi">' + PEMPTY[g] + '</p>') + (notes ? '<div class="rt-pqs">' + notes + '</div>' : '');
+    return fold('rt-p-' + g, 3, title, rows.length, PLAYER, body);
+  }
+  function portal(P) {
+    if (!P || !P.meta) return '';
+    var n = {};
+    PGROUPS.forEach(function (x) { n[x[0]] = prows(P, x[0]).length; });
+    return '<section id="portal" class="rt-port" aria-labelledby="rt-ph"><h2 id="rt-ph">Transfer Portal</h2>' +
+      '<p class="rt-ps">' + (date(P.meta.asOf) ? 'As of ' + esc(date(P.meta.asOf, 1)) + ': ' : '') + '<b>' + n.leaving + '</b> leaving · <b>' + n.coming + '</b> coming in · <b>' + n.targets + '</b> ' + (n.targets === 1 ? 'target' : 'targets') + '</p>' +
+      pwindow(P) + '<div class="rt-pg">' + PGROUPS.map(function (x) { return pgroup(P, x[0], x[1]); }).join('') + '</div></section>';
+  }
+  /* What the Sources and method group says about the portal: the verification rule, what was read and what could not be. */
+  function pmethod(P) {
+    if (!P || !P.meta) return '';
+    var M = P.meta, read = [], miss = [];
+    (M.sourcesRead || []).forEach(function (s) { if (!s || !has(s.label) || BANNED.test(s.label + ' ' + (s.url || ''))) return; if (s.ok === false) miss.push(esc(s.label)); else read.push(url(s.url) ? link(s.url, s.label) : esc(s.label)); });
+    return '<p><b>Transfer portal.</b> A move is marked verified when the player announced it, the school confirmed it or two named outlets reported it; one outlet\'s report is marked "Reported, unconfirmed." Window dates are shown only from a primary source, the NCAA or the school quoting it.' +
+      (read.length ? ' Read ' + esc(date(M.asOf)) + ': ' + read.join(' · ') + '.' : '') + (miss.length ? ' Could not be read: ' + miss.join('; ') + '.' : '') + '</p>';
+  }
+  function scope(P) {
+    var b = ((P && P.meta && P.meta.sports) || []).filter(function (s) { return s !== 'football' && SPORT[s]; });
+    if (!b.length) return 'This page reports football only.';
+    return 'The recruiting lists report football only; the transfer portal section also covers Florida ' + (b.length === 2 && b.indexOf('mens-basketball') > -1 && b.indexOf('womens-basketball') > -1 ? 'men\'s and women\'s basketball' : b.map(function (s) { return SPORT[s].toLowerCase(); }).join(' and ')) + '.';
+  }
+
+  function html(D, P) {
     var M = D.meta || {}, IN = ['Committed', 'Signed'], OUT = ['Decommitted', 'Flipped'];
     var c27 = pick(D, 2027, IN), c28 = pick(D, 2028, IN), tg = pick(D, 0, ['Target']), gone = pick(D, 0, OUT);
     var ranks = (M.classRanks || []).filter(function (x) { return x && has(x.rank) && has(x.service) && date(x.readDate) && !BANNED.test(x.service); });
@@ -145,10 +241,11 @@
       (missing.length ? '<p>' + esc(missing.join(' and ')) + ' could not be read on ' + esc(date(M.asOf)) + ', so no ' + esc(missing.join(' or ')) + ' ranking appears here.</p>' : '') +
       (confirmed ? '' : '<p>The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.</p>') +
       ex.map(function (x) { return '<p>Not listed: ' + esc(x.name) + '. ' + esc(x.reason) + '</p>'; }).join('') +
-      (src.length ? '<p><b>Read for this update:</b> ' + src.join(' · ') + '.</p>' : '') +
-      '<p>This page reports football only. Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
+      (src.length ? '<p><b>Read for this update:</b> ' + src.join(' · ') + '.</p>' : '') + pmethod(P) +
+      '<p>' + esc(scope(P)) + ' Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
 
-    return '<div class="rt-w"><div class="rt-in">' + top + '<div class="rt-list">' + list +
+    /* The summary and the portal share one stack (the left column on wide screens), so a portal group that opens moves only what is under it. */
+    return '<div class="rt-w"><div class="rt-in"><div class="rt-side">' + top + portal(P) + '</div><div class="rt-list">' + list +
       '<section class="rt-more" aria-labelledby="rt-mh"><h2 id="rt-mh" class="rt-sr">Other classes, targets, departures and sources</h2>' + more + '</section></div></div></div>';
   }
 
@@ -159,18 +256,19 @@
   /* The page title and description are set only when the tracker is the whole page. Above the section's stories, the section keeps its own. */
   function meta(on) {
     var d = document.querySelector('meta[name=description]');
-    if (on) { if (T0 == null) T0 = document.title; document.title = 'Florida Gators Recruiting Tracker: Commits, Targets and Class Rank | GatorBait Media'; if (d) { if (D0 == null) D0 = d.content; d.content = 'Florida Gators football recruiting tracker: every 2027 and 2028 commitment, targets, departures and class rankings, each with its source and the date it was read.'; } }
+    if (on) { if (T0 == null) T0 = document.title; document.title = 'Florida Gators Recruiting Tracker: Commits, Targets and Class Rank | GatorBait Media'; if (d) { if (D0 == null) D0 = d.content; d.content = 'Florida Gators football recruiting tracker: every 2027 and 2028 commitment, targets, departures, class rankings and the transfer portal, each with its source and the date it was read.'; } }
     else if (T0 != null) { document.title = T0; if (d && D0 != null) d.content = D0; T0 = D0 = null; }
   }
   function ok(d) { return d && d.meta && d.meta.schema === 1 && /^\d{4}-\d{2}-\d{2}$/.test(d.meta.asOf || '') && Array.isArray(d.recruits) && d.recruits.length > 0 && d.recruits.every(function (r) { return r && has(r.name) && Array.isArray(r.sources) && r.sources.some(url); }); }
+  function okP(d) { return d && d.meta && d.meta.schema === 1 && !d.meta.fixture && /^\d{4}-\d{2}-\d{2}$/.test(d.meta.asOf || '') && PGROUPS.every(function (x) { return Array.isArray(d[x[0]]) && d[x[0]].every(function (r) { return r && has(r.name) && Array.isArray(r.sources) && r.sources.some(url); }); }); }
   function allLabel(m) {
     var b = m.querySelector('[data-all]'); if (!b) return;
     var all = m.querySelectorAll('.rt-cols details').length, on = all > 0 && m.querySelectorAll('.rt-cols details[open]').length === all;
     b.setAttribute('data-all', on ? '1' : '0'); b.innerHTML = (on ? 'Close all' : 'Open all') + '<span class="rt-sr"> 2027 position groups</span>';
   }
-  function paint(D) {
+  function paint(D, P) {
     var m = document.getElementById('gbm-recruit'), cls = keep() ? 'rt-keep' : 'rt-solo', open = [], i, d;
-    if (m && shown === D && m.className === cls) return; /* already drawn from this data: leave focus and open groups alone */
+    if (m && shown === D && shownP === P && m.className === cls) return; /* already drawn from this data: leave focus and open groups alone */
     if (!m) {
       m = document.createElement('main'); m.id = 'gbm-recruit'; m.setAttribute('aria-labelledby', 'rt-h');
       m.addEventListener('click', function (e) {
@@ -184,23 +282,55 @@
       if (a && a.parentNode === document.body) document.body.insertBefore(m, a.nextSibling); else document.body.insertBefore(m, document.body.firstChild);
     } else { d = m.querySelectorAll('details[open]'); for (i = 0; i < d.length; i++) open.push(d[i].id); }
     m.className = cls;
-    m.innerHTML = html(D); shown = D;
+    m.innerHTML = html(D, P); shown = D; shownP = P;
     for (i = 0; i < open.length; i++) { d = document.getElementById(open[i]); if (d && m.contains(d)) d.open = true; }
     allLabel(m);
   }
   /* The loader hides the section's stories (html.gbm-rtpre) until the tracker is drawn above them. */
   function done() { document.documentElement.classList.remove('gbm-rtpre'); }
+  /* /recruiting#portal (or ?portal) lands on the Transfer Portal section, once per visit: after the tracker is drawn and the fonts are in,
+     so the section is already where it will stay. A reader who has started scrolling is left alone, and no group opens. */
+  function wants() { return /^#portal$/i.test(location.hash || '') || /[?&]portal(=|&|$)/.test(location.search || ''); }
+  /* Calls back once the Barlow stylesheet is in and its faces have loaded, or after 1.5 s, whichever is first. */
+  function fontsIn(cb) {
+    var l = document.getElementById('gbm-recruit-fonts'), fired = false, t = setTimeout(fin, 1500);
+    function fin() { if (fired) return; fired = true; clearTimeout(t); cb(); }
+    function ready() { if (document.fonts && document.fonts.ready) document.fonts.ready.then(fin, fin); else fin(); }
+    if (l && !l.sheet) { l.addEventListener('load', ready); l.addEventListener('error', fin); } else ready();
+  }
+  /* Room above the section when it is scrolled to: 8 px, plus a site header that stays fixed at the top. Set as its scroll margin too,
+     so the browser's own #portal scroll, when it gets there first, lands in the same place. */
+  function room(el) {
+    var h = document.getElementById('gbm-mobile-shell-host') || document.getElementById('gbm-site-header'), off = 8, cs;
+    if (h) { cs = getComputedStyle(h); if (cs.position === 'fixed' || cs.position === 'sticky') off += Math.max(0, Math.round(h.getBoundingClientRect().bottom)); }
+    el.style.scrollMarginTop = off + 'px';
+    return off;
+  }
+  function jump() {
+    var key = location.pathname + location.search + location.hash, y0 = window.scrollY || 0, el = document.getElementById('portal');
+    if (!wants() || jumped === key || !el) return;
+    jumped = key; room(el);
+    fontsIn(function () {
+      var el = document.getElementById('portal'), y = window.scrollY || 0, to;
+      if (!el) return;
+      to = Math.max(0, Math.round(el.getBoundingClientRect().top + y - room(el)));
+      if (Math.abs(y - y0) > 4 && Math.abs(y - to) > 4) return; /* the reader has scrolled somewhere else: leave them there */
+      if (Math.abs(y - to) > 1) window.scrollTo(0, to);
+    });
+  }
   function render() {
     try {
       fonts(); styles();
-      try { paint(live || SNAP); } catch (err) { if (!live) throw err; live = null; paint(SNAP); }
+      try { paint(live || SNAP, livePortal || PSNAP); } catch (err) { if (!live && !livePortal) throw err; live = null; livePortal = null; paint(SNAP, PSNAP); }
       if (!keep()) meta(1);
       window.__GBM_RECRUIT__.ready = true;
     } catch (err) { var m = document.getElementById('gbm-recruit'); if (m) m.remove(); window.__GBM_RECRUIT__.ready = false; if (window.console) console.warn('[GatorBait] recruiting tracker', err); }
     done();
+    if (window.__GBM_RECRUIT__.ready) jump();
   }
-  /* Fresher data from GitHub Pages replaces the built-in snapshot only if it is valid, not older, and passes the same key filter. */
+  /* Fresher data from GitHub Pages replaces a built-in snapshot only if it is valid, not older, and passes the same key filter. */
   function accept(d) { try { if (ok(d) && d.meta.asOf >= SNAP.meta.asOf) { var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(SNAP)) live = n; } } catch (err) { /* keep the snapshot */ } }
+  function acceptP(d) { try { if (okP(d) && (!PSNAP || d.meta.asOf >= PSNAP.meta.asOf)) { var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(PSNAP)) livePortal = n; } } catch (err) { /* keep the snapshot */ } }
   function feed() {
     if (feedP || CFG.feed === '') return feedP;
     var p = window.__GBM_RECRUIT_FEED__;
@@ -208,17 +338,25 @@
     if (p) feedP = Promise.resolve(p).then(accept, function () {});
     return feedP;
   }
+  function pfeed() {
+    if (portalP || CFG.portalFeed === '') return portalP;
+    var p = window.__GBM_PORTAL_FEED__;
+    if (!p && window.fetch) p = fetch((CFG.portalFeed || PFEED) + '?b=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : null; });
+    if (p) portalP = Promise.resolve(p).then(acceptP, function () {});
+    return portalP;
+  }
+  /* The first paint waits up to WAIT for both feeds, then draws once. Data that arrives later is used on the next visit, never redrawn under the reader. */
   function load() {
     if (!SNAP) { done(); return; }
     if (pending) return;
     if (!first) { render(); return; }
     first = false; pending = true;
-    var p = feed(), fired = false, t;
+    var ps = [feed(), pfeed()].filter(Boolean), fired = false, t;
     function go() { if (fired) return; fired = true; pending = false; clearTimeout(t); if (onRoute()) render(); else done(); }
-    if (!p) { go(); return; }
-    t = setTimeout(go, WAIT); p.then(go, go);
+    if (!ps.length) { go(); return; }
+    t = setTimeout(go, WAIT); Promise.all(ps).then(go, go);
   }
-  function sync() { if (onRoute()) { load(); return; } var m = document.getElementById('gbm-recruit'); if (m) m.remove(); shown = null; meta(0); window.__GBM_RECRUIT__.ready = false; done(); }
+  function sync() { if (onRoute()) { load(); return; } var m = document.getElementById('gbm-recruit'); if (m) m.remove(); shown = null; shownP = null; jumped = null; meta(0); window.__GBM_RECRUIT__.ready = false; done(); }
   window.__GBM_RECRUIT__ = { sync: sync, ready: false, build: BUILD };
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   if (document.body) sync(); else document.addEventListener('DOMContentLoaded', sync, { once: true });

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "schema": 1,
+    "asOf": "2026-11-29",
+    "cycle": "2026-27",
+    "sports": ["football", "mens-basketball", "womens-basketball"],
+    "note": "Read Nov. 29, 2026, between about noon and 12:15 p.m. ET. No Florida football or basketball portal move has been reported for this cycle: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball was checked: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (page updated Nov. 18; it does not say men's or women's), and ESPN's Florida men's and women's basketball news feeds carry no portal item since the April 2026 cycle. SI's Nov. 24 piece on portal running backs who 'could make sense' for Florida says none is a confirmed Florida target, so none is listed.",
+    "windows": [
+      {
+        "sport": "football",
+        "label": "Football",
+        "start": "2027-01-04",
+        "end": "2027-01-13",
+        "source": "NCAA",
+        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
+        "alsoUrls": ["https://www.ncaa.org/news/division-i-cabinet-approves-new-transfer-windows-in-several-sports/"],
+        "readDate": "2026-11-29",
+        "note": "NCAA Division I Figure 13-1, Notification of Transfer Windows: Football (FBS) and Football (FCS), first day January 4, 2027, final day January 13, 2027. PDF created Oct. 8, 2026; server Last-Modified Oct. 9, 2026. The NCAA's Oct. 7, 2026 release says football's window is 'a 10-day window beginning the first business day following Jan. 1.' Exceptions (a team still playing in the postseason, a head-coach change) were not read from a primary source: the NCAA legislative database returned 403, and the 2024 NCAA notification-of-transfer FAQ predates this cycle. Neither is shown on the page."
+      },
+      {
+        "sport": "mens-basketball",
+        "label": "Men's basketball",
+        "start": "2027-04-06",
+        "end": "2027-04-20",
+        "source": "NCAA",
+        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
+        "readDate": "2026-11-29",
+        "note": "Figure 13-1, Winter, Men's Basketball: April 6, 2027 to April 20, 2027."
+      },
+      {
+        "sport": "womens-basketball",
+        "label": "Women's basketball",
+        "start": "2027-04-05",
+        "end": "2027-04-19",
+        "source": "NCAA",
+        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
+        "readDate": "2026-11-29",
+        "note": "Figure 13-1, Winter, Women's Basketball: April 5, 2027 to April 19, 2027."
+      }
+    ],
+    "status": [
+      {
+        "group": "leaving",
+        "sport": "football",
+        "empty": true,
+        "text": "247Sports lists no Florida football player leaving through the portal for this cycle.",
+        "source": "247Sports",
+        "sourceUrl": "https://247sports.com/college/florida/season/2027-football/transferportal/",
+        "readDate": "2026-11-29",
+        "note": "Page showed 'Outgoing Transfers (0)' and 'Latest update 11/29/2026 10:04:31 AM CST'. Read with WebFetch."
+      },
+      {
+        "group": "coming",
+        "sport": "football",
+        "empty": true,
+        "text": "247Sports lists no transfer committed to Florida football for this cycle.",
+        "source": "247Sports",
+        "sourceUrl": "https://247sports.com/college/florida/season/2027-football/transferportal/",
+        "readDate": "2026-11-29",
+        "note": "Page showed 'Incoming Transfers (0)'. Players cannot enter the portal until the window opens Jan. 4, so no transfer can commit before then."
+      },
+      {
+        "group": "targets",
+        "sport": "football",
+        "empty": false,
+        "text": "In a Gainesville Sun story Nov. 17, coach Jon Sumrall said he wants to add 10 to 12 \"difference makers\" from the portal.",
+        "source": "Gainesville Sun",
+        "sourceUrl": "https://sports.yahoo.com/articles/florida-football-coach-jon-sumrall-090220547.html",
+        "readDate": "2026-11-29",
+        "note": "Gainesville Sun, Kevin Brockway, Tuesday, Nov. 17, 2026, read on Yahoo Sports' syndicated copy. Sumrall: 'I want to go add like 10 to 12, like, dudes - like difference makers, like guys. That's my desire.' The story names no portal target. SI (Nov. 17) reported that conversations about players' futures would wait until after the Nov. 27 Florida State game."
+      }
+    ],
+    "counts": { "leaving": 0, "coming": 0, "targets": 0 },
+    "sourcesRead": [
+      { "label": "NCAA Division I transfer windows (Figure 13-1)", "url": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf", "readDate": "2026-11-29", "ok": true, "result": "Football Jan. 4-13, 2027; men's basketball April 6-20; women's basketball April 5-19." },
+      { "label": "NCAA release, Oct. 7, 2026", "url": "https://www.ncaa.org/news/division-i-cabinet-approves-new-transfer-windows-in-several-sports/", "readDate": "2026-11-29", "ok": true, "result": "Football: a 10-day window beginning the first business day after Jan. 1." },
+      { "label": "247Sports Florida football portal page", "url": "https://247sports.com/college/florida/season/2027-football/transferportal/", "readDate": "2026-11-29", "ok": true, "result": "0 incoming, 0 outgoing; updated Nov. 29." },
+      { "label": "247Sports Florida basketball portal page", "url": "https://247sports.com/college/florida/season/2027-basketball/transferportal/", "readDate": "2026-11-29", "ok": true, "result": "0 incoming, 0 outgoing; updated Nov. 18." },
+      { "label": "ESPN Florida football, men's and women's basketball news feeds", "url": null, "readDate": "2026-11-29", "ok": true, "result": "No portal item for this cycle (site.api.espn.com news, team 57)." },
+      { "label": "SI All Gators", "url": "https://www.si.com/college/florida/football", "readDate": "2026-11-29", "ok": true, "result": "No Florida portal entry or commitment for this cycle; the Nov. 24 running-back piece names no confirmed target." },
+      { "label": "Gainesville Sun, Nov. 17", "url": "https://sports.yahoo.com/articles/florida-football-coach-jon-sumrall-090220547.html", "readDate": "2026-11-29", "ok": true, "result": "Sumrall's portal plans; no player named." },
+      { "label": "On3 Florida transfer portal pages", "url": "https://www.on3.com/college/florida-gators/transfer-portal/wire/football/2027/", "readDate": "2026-11-29", "ok": false, "result": "HTTP 403" },
+      { "label": "FloridaGators.com football and basketball rosters", "url": "https://floridagators.com/sports/football/roster", "readDate": "2026-11-29", "ok": false, "result": "HTTP 403 to a direct request; the fetched copy carried only the page title." },
+      { "label": "NCAA legislative database (transfer-window exceptions)", "url": "https://web3.ncaa.org/lsdbi/search/proposalView?id=108963", "readDate": "2026-11-29", "ok": false, "result": "HTTP 403" }
+    ]
+  },
+  "leaving": [],
+  "coming": [],
+  "targets": []
+}

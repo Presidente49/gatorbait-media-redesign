@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
+ "generatedAt": "2026-11-29T17:54:09.734Z",
+ "season": 2027,
+ "services": {
+  "247Sports": {
+   "ok": false,
+   "stale": false,
+   "baseline": false,
+   "readAt": null,
+   "url": "https://247sports.com/college/florida/season/2027-football/transferportal/",
+   "outgoing": [],
+   "incoming": []
+  }
+ },
+ "leads": [],
+ "headlines": [
+  {
+   "title": "Ex-Florida QB DJ Lagway Has Transfer Decision at Baylor",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSzhlbDRtaFJ5Z250Wk5PTkJfVk5lbXNHYUIwYlpKNmNoR0N4bUhhNnZhYldLelN4ZHNPb2xXMXVPeU5yZEIxN0xldXpEeVJZRGFDQWF5OXNaOHB4OC1TNmZ1OTVYNXE3eXdNSmZ1ZURGZmppNHZ1akZkSUlUMnBUYV9UdzV1MEluTXhKdjIwcmtqQ1U?oc=5",
+   "publishedAt": "2026-11-27T21:00:34.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "DJ Lagway",
+   "confirmation": "tip"
+  }
+ ],
+ "counts": {
+  "portal_entry_out": 0,
+  "portal_commit_in": 0,
+  "portal_target": 0
+ }
+}

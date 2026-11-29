@@ -1,0 +1,57 @@
+# Recruiting Watch: new in the last 24 hours
+
+Checked Nov. 29 at 12:54 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+
+> **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
+
+## Recruiting: football, 2027 and 2028 classes
+
+_No commitment, flip, decommitment, signing or class-rank change in the last 24 hours._
+
+## Transfer portal: football, men's and women's basketball
+
+_No portal lead in the last 24 hours._
+
+## X leads (unverified posts; confirm the account and a second source)
+
+_No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
+
+## Headlines (read the story; Google News items are tips)
+
+- **12:54 p.m.** · NEW HEADLINE · **Easton Royal** (2027) · tip: 247Sports (via Google News): "'He just seems to amaze me every time': Easton Royal's mother reflects on his path to Florida" (1:11 p.m. Nov. 28). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0NSaVpodWVGTFp3eEVpajcteHZaRm9DWEhra1FDemtvNWJRWHZjTWRLanROY1NqNlA5dDBnVy1Na2ZTS0llRnV4WkQtc3p6MkEwUXhjXzJJNnJVaTBUYnVkeVRGazhlWFMwbVhMQVgxUWNlREhLU1I5bkh0b1BiUTk3ZkxBd25lRHU0QjFLM1VKZm5DSkdudzUwNzdCZHIzMzBmNWtfVnNNTWE1R01DWjFJcGZNZ2I0dmhUY0xLZXVuelR1SDB3?oc=5)
+
+## Desk check: the services against recruits.json
+
+| Class | recruits.json | ESPN | 247Sports |
+|---|---|---|---|
+| 2027 | 27 committed | 27 commits (read 12:54 p.m.) | 27 commits (read 12:54 p.m.) |
+| 2028 | 3 committed | 3 commits (read 12:54 p.m.) | not read yet |
+
+- 247Sports Composite class rank (2027): No. 5.
+- 247Sports class rank (2027): No. 10.
+
+## Sources this run
+
+| Source | Status | Rows | Last good read |
+|---|---|---|---|
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Nov. 29 12:54 p.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Nov. 29 12:54 p.m. |
+| ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | never |
+| ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | never |
+| 247Sports Florida 2027 commits | loaded | 27 | Nov. 29 12:54 p.m. |
+| 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | never |
+| 247Sports Composite 2027 team rankings | loaded | 50 | Nov. 29 12:54 p.m. |
+| 247Sports 2027 team rankings | loaded | 50 | Nov. 29 12:54 p.m. |
+| 247Sports Florida 2027 targets | not loaded: HTTP 406 |  | never |
+| 247Sports Florida 2027 football transfer portal | not loaded: HTTP 406 |  | never |
+| ESPN Florida football news (JSON) | loaded | 30 | Nov. 29 12:54 p.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Nov. 29 12:54 p.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Nov. 29 12:54 p.m. |
+| FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
+| FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
+| FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 14 | Nov. 29 12:54 p.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 17 | Nov. 29 12:54 p.m. |
+| X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
+
+X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

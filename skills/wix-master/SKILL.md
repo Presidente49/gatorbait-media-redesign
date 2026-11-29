@@ -1,15 +1,19 @@
 ---
 name: wix-master
-description: GatorBait's Wix webmaster. Use for any question or change touching Wix settings, the Wix Studio Editor, Site Styles / theme / text themes, fonts (serif reverting, Barlow), custom code and embeds, SEO settings, robots.txt, sitemaps, redirects, Wix Blog (posts, writers, paywall, notifications), Members Area, Pricing Plans, checkout, Wix Email Marketing / Ascend (suspension, deliverability, automations), the Spaces by Wix member app and push notifications, site speed, publish, site history and rollback. Tells you where a setting lives (API, dashboard or Editor-only), whether it needs a publish, and what can't be fixed with CSS.
+description: GatorBait's Wix webmaster. Use for any question or change touching Wix settings, the Wix Editor, Site Styles / theme / text themes, fonts (serif reverting, Barlow), custom code and embeds, SEO settings, robots.txt, sitemaps, redirects, Wix Blog (posts, writers, paywall, notifications), Members Area, Pricing Plans, checkout, Wix Email Marketing / Ascend (suspension, deliverability, automations), the Spaces by Wix member app and push notifications, site speed, publish, site history and rollback. Tells you where a setting lives (API, dashboard or Editor-only), whether it needs a publish, and what can't be fixed with CSS.
 ---
 
 # Wix Master: the GatorBait webmaster
 
-This skill is the Wix help center, distilled for gatorbaitmedia.com (Wix Studio site `18fb3a4e-d7f6-414a-aeb9-3047db3ea115`). It answers three questions before anyone touches the site:
+This skill is the Wix help center, distilled for gatorbaitmedia.com (classic Wix Editor site `18fb3a4e-d7f6-414a-aeb9-3047db3ea115`; it is not a Wix Studio site). It answers three questions before anyone touches the site:
 
 1. **Where does this setting live?** API, dashboard, or Editor-only.
 2. **Does changing it need a publish, and what else would that publish push live?**
 3. **Can our custom code fix it, or is it hard-coded inside Wix?**
+
+Platform decision, Nov. 29, 2026: stay on custom embeds with commit-pinned loaders through the season; no Studio or Studio Two migration; revisit after the season.
+
+Some Editor paths below were written with Wix Studio labels (Site Styles, Studio menu, Studio element classes). Check each against the classic Editor before relying on it.
 
 LESSONS numbers refer to `skills/master-control/references/LESSONS.md` (currently #33–#47 are on branch `fix-native-flash-20260926` until it merges).
 
@@ -45,7 +49,7 @@ Every reference cites the support.wix.com or dev.wix.com page it came from. When
 
 ## "Where does this live?" matrix
 
-Legend: **API** = Wix REST API with our key. **Dash** = site dashboard. **Editor** = Wix Studio Editor only. Risk: L/M/H = blast radius if wrong.
+Legend: **API** = Wix REST API with our key. **Dash** = site dashboard. **Editor** = Wix Editor only. Risk: L/M/H = blast radius if wrong.
 
 | Setting | Where | Needs site publish? | Risk | Notes |
 |---|---|---|---|---|

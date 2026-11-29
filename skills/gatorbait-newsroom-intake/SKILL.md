@@ -15,6 +15,8 @@ Use under [Master Control](../master-control/SKILL.md). Read the current ruleboo
 
 ## Read the existing desk first
 
+**Nov. 29, 2026 update (Brenden: "everything stays in Claude, Anthropic-native only"):** Jarvis is the single controller and production writer and owns the intake that Muse held. The Muse and Codex seats are retired for new work; keep their history and wait on no Muse request or acceptance. Where this skill says Muse, the owner of that step is now Jarvis.
+
 For morning operations or a Muse handoff, read the top of `~/workspace/gatorbait-agency/team-handoff/TEAM-STATUS.md` on its verified host before asking the owner or beginning a generic Gmail search. Follow the exact referenced files; incoming jobs can come from email or other channels. Route non-editorial operational jobs to the controller with those references instead of ignoring them or expanding the inbox search.
 
 Muse supplies requests; the controller decides priority, acceptance and execution within the current user-authorized scope, owns QC/completion and resolves routine choices. Do not treat every recommendation as accepted. The controller records actual acceptance, execution and result back to the same desk when reachable. A missing mount leaves the route UNVERIFIED/BLOCKED, not connected or completed. Preserve known references without creating another watcher, schedule or ledger; no Symphony or TinyFish.
@@ -47,7 +49,7 @@ Use [the handoff contract](references/handoff-contract.md). Verify that the exis
 
 - Record **prepared**, **sent**, **accepted** and **completed** separately. Require acknowledgment of the exact source/revision, next action and checks before marking accepted.
 - For post-publication Muse work, include the verified canonical post ID/URL, actual writer, approved permanent art and exact credit. Reconcile the existing article/channel/destination claim and native provider state before a retry.
-- Final artwork comes only from **regular ChatGPT Pro, normal Chat mode**. Muse prepares briefs and authentic approved assets; technical workers QA, mechanically export and integrate the approved master. Follow [Graphic Design](../gatorbait-graphic-design/SKILL.md). No replacement creative from another generator.
+- Since Nov. 29, 2026, final artwork for new work is made inside Claude with Anthropic-native tools, under Jarvis; existing ChatGPT-origin masters stay valid with their recorded provenance. The Oct. 28 rule, kept as history: final artwork comes only from **regular ChatGPT Pro, normal Chat mode**. Muse prepares briefs and authentic approved assets; technical workers QA, mechanically export and integrate the approved master. Follow [Graphic Design](../gatorbait-graphic-design/SKILL.md). No replacement creative from another generator.
 - Keep publication, independent website QC, Spaces/device proof, email delivery, Muse acceptance and social publication as separate states. Presentation corrections never replay distribution.
 
 ## Output and closeout

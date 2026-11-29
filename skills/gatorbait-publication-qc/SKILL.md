@@ -52,6 +52,8 @@ Record one per-photo art-direction decision: `KEEP`, `REFRAME` or `REPLACE`, wit
 
 ## Artwork source and supplied masters
 
+**Nov. 29, 2026 update (Brenden: "everything stays in Claude, Anthropic-native only"):** final artwork for new work is made inside Claude with Anthropic-native tools, under Jarvis, the single controller and production writer. ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance. Check a new master against its recorded Claude session, tool, inputs and original. The rest of this section is the Oct. 28-29 rule, kept as the provenance standard for existing masters.
+
 All final GatorBait artwork originates in **regular ChatGPT Pro, normal Chat mode**, using AP Mode. Verify the actual available connection and Chat mode before claiming a creative request was submitted or a master was received; a remembered session or agent assertion is not connection proof. Follow [Graphic Design](../gatorbait-graphic-design/SKILL.md) and [Broadcast Graphics](../gatorbait-broadcast-graphics/SKILL.md). Technical workers may research, brief, prepare authentic approved assets, QA and mechanically export/optimize/integrate the approved master; they do not supply replacement creative.
 
 Keep the conversation link, prompt/reference inputs, downloaded original master and derivative provenance. When the owner says to upload an original unchanged, verify the uploaded original's bytes or hash against the attachment. Do not silently substitute an adaptation. A creative variation returns to regular ChatGPT Pro.

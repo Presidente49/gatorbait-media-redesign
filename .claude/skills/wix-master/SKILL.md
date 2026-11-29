@@ -1,6 +1,6 @@
 ---
 name: wix-master
-description: Use for any GatorBait Wix question or change - Wix settings, Studio Editor, Site Styles/theme/text themes, fonts (serif reverting, Barlow), custom code/embeds, SEO/robots/sitemaps/redirects, Wix Blog (writers, paywall, notifications), Members Area, Pricing Plans, checkout, Email Marketing/Ascend suspension, Spaces by Wix app push, site speed, publish and rollback. Claude Code discovery entrypoint for the canonical wix-master skill.
+description: Use for any GatorBait Wix question or change - Wix settings, the Wix Editor, Site Styles/theme/text themes, fonts (serif reverting, Barlow), custom code/embeds, SEO/robots/sitemaps/redirects, Wix Blog (writers, paywall, notifications), Members Area, Pricing Plans, checkout, Email Marketing/Ascend suspension, Spaces by Wix app push, site speed, publish and rollback. Claude Code discovery entrypoint for the canonical wix-master skill.
 ---
 
 # Wix Master — Claude entrypoint

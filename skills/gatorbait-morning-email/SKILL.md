@@ -5,7 +5,7 @@ description: Run GatorBait morning writer intake, copy-desk formatting, standard
 
 # GatorBait morning email
 
-One controller owns live writes. Muse handles intake and creative preparation. Load START-HERE, the newest relevant issue #34 receipt, `docs/jobs/newsroom-desk.md` and the relevant portions of `docs/GATORBAIT-PUBLISHING-EMAIL-PLAYBOOK.md`. Current owner instructions supersede older conflicting notes; do not restart unrelated paused routines.
+One controller, Jarvis, owns live writes. Since Nov. 29, 2026 (Brenden: "everything stays in Claude, Anthropic-native only"), Jarvis also handles the intake and creative preparation that Muse held; the Muse seat is retired for new work, and new artwork is made inside Claude. Load START-HERE, the newest relevant issue #34 receipt, `docs/jobs/newsroom-desk.md` and the relevant portions of `docs/GATORBAIT-PUBLISHING-EMAIL-PLAYBOOK.md`. Current owner instructions supersede older conflicting notes; do not restart unrelated paused routines.
 
 ## Intake: distinguish a manuscript from an autosave
 

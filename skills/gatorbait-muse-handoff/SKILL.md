@@ -7,6 +7,10 @@ description: Prepare and verify a source-specific GatorBait handoff to existing 
 
 Use under [Master Control](../master-control/SKILL.md) and the [team handoff](../master-control/references/team-handoff.md). Symphony is retired by owner direction. Use an actually reachable existing authorized route; never create another dispatcher, heartbeat, claim ledger or paid fallback.
 
+## Muse seat retired for new work — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer and now owns the intake, art preparation and social outbound that Muse held. The Muse and Codex seats are retired for new work; this skill and its history stay, and no file is deleted. Do not dispatch to Muse or wait for its acceptance. Use the packet, provenance, event-date and dedupe standards below as Jarvis's own checklist: the receiver is Jarvis, and the PREPARED to VERIFIED states still track real evidence. Final artwork for new work is made inside Claude with Anthropic-native tools; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. No new third-party plugins. The sections below are the Oct. 29 rules, kept as history where they conflict.
+
 ## Start at the morning operations desk
 
 Read the top of `~/workspace/gatorbait-agency/team-handoff/TEAM-STATUS.md` through its actual verified host route before asking the owner or searching a generic inbox. Follow exact referenced files, including requests arriving from email or other channels. Muse hands in requests; Codex decides priority, acceptance and execution within Brenden's scope and owns QC/completion. Do not automatically accept every recommendation. The controller logs actual acceptance, execution and result back to this same desk when reachable. A saved but unmounted path remains UNVERIFIED/BLOCKED; do not invent a connection or replace it with another watcher, schedule, ledger, Symphony or TinyFish.

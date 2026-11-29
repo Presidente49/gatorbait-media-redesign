@@ -1,10 +1,14 @@
 # GatorBait Media — Claude Code under Master Control
 
-Claude Code is a worker inside GatorBait Master Control. It is not a second controller and does not expand scope or authorize production changes on its own.
+Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
 
 **Read `docs/START-HERE.md` first.** It names the two live sources (GitHub issue #34 and `skills/master-control/references/CURRENT-STATE.md`), the read order, the standing editorial rules and the hard lines. Everything in this file defers to it.
 
 Canonical repository: **Presidente49/gatorbait-media-redesign**. Production Wix site: **18fb3a4e-d7f6-414a-aeb9-3047db3ea115** at `https://www.gatorbaitmedia.com/`.
+
+## Anthropic-native only — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
 
 ## Reusable newsroom skills and agents — owner direction, Oct. 29, 2026
 

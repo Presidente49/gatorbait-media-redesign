@@ -1117,3 +1117,18 @@ Never mark anyone SUBSCRIBED without their consent.
 **What happened:** the desk rule puts a recruiting post's publish time just behind the newest non-recruiting post, so it never leads the homepage. The Blog API documents no way to set a past publish date, so "Ink Pending" (`975e699e`) published as the homepage lead. There was also no "Recruiting Notebook" series card; one now exists (`d3cfa5_58efa2e8…`, 1600x900, source in `assets/series/recruiting-notebook/`).
 
 **The rule:** tell Brenden before publishing that a recruiting post will lead until the next story. Reuse the series card, crediting "Graphic: GatorBait Media". A staff or agent story still waits for Buddy's "Approved" unless Brenden waives it for that piece; record which applied in #34.
+
+## Lesson 142: a routine with no connectors fails silently (Nov. 29, 2026)
+
+**What happened:** the "GatorBait morning recruiting check" (since Nov. 16) and the tracker refresh routine were created with no connectors, so their sessions had no Wix or GitHub tools. Every run "SUCCEEDED" in 14–51 seconds and did nothing. No recruiting story had gone out in weeks.
+
+**The rule:**
+- A run status of SUCCEEDED proves nothing. Check `last_run` duration against the work: a publish run takes minutes, not seconds. Check the output too: a post, a PR or a #34 line.
+- Routines that must write to Wix or GitHub either fire into the controller session, which holds every tool, or are created with explicit `connectors`.
+- Recruiting is now owned by "Recruiting Desk" `trig_01GQxry3…` (7:51 a.m., 1:51 and 7:51 p.m. ET), plus the Signing Day triggers for Dec. 2–4.
+
+## Lesson 143: Wix filters an IP after repeated test sign-ups (Nov. 29, 2026)
+
+**What happened:** after two test registrations from the cloud container, the third and fourth got Wix's generic "technical issue" in the dialog. The register call had returned 403 `IP_ADDRESS_FILTERED`.
+
+**The rule:** one test sign-up per change, with the owner's OK. If the dialog says "technical issue", capture the register response before blaming the site. Prove member-flow settings from real sign-ups afterward (Query Members, FULL fieldset, status counts).

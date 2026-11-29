@@ -33,6 +33,15 @@ Brenden: "We don't have any spots for me taking advantage of the signing in" and
 - **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
 - **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
 
+**Standing order, Nov. 29 (Brenden): recruiting is the profit lane.** "It's important that we're doing and scouring and scraping the most recent recruiting information, because that is really where the margin line lies for profit."
+- **Daily story:** live by 12 p.m. ET. "Recruiting Desk" `trig_01GQxry3…` runs at 7:51 a.m. ET.
+- **Breaking-news sweeps:** 1:51 and 7:51 p.m. ET; they publish only on real news. Approved by Brenden, "Yes to both."
+- **Signing Day, Dec. 2:** hourly, one live post updated in place plus a nightly wrap (`trig_018qrqCB…`). Dec. 3–4: sweeps every 3 hours (`trig_01NAdhjR…`).
+- **Buddy's approval:** waived for the recruiting lane.
+- **Scraper:** Recruiting Watch, a GitHub Actions job every 20 minutes writing to the `data/recruiting-watch` branch, is being built.
+- **Calls to action:** every story email carries a Recruiting Desk band, and recruiting posts carry the orange TRACK EVERY GATORS COMMIT button.
+- **Members:** Brenden switched sign-ups to Everyone, about 16:50 UTC. The 2:44 p.m. ET check-in confirms it from real sign-ups.
+
 **Every way in now asks for email:**
 - the header SIGN UP button goes to email-list form `6babfee8`;
 - the member Sign Up dialog has the new box;

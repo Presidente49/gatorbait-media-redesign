@@ -58,6 +58,13 @@ lead), the game story (`cover`, one medium card, display `headline` plus the rea
 `coverage` (one-line rows), then a 6-tile By the Numbers strip, score by score, box score, game flow, up next. Optional item fields: `tip` (real post title, shown as the link title), `cta`, `video`.
 No `teasers` or `lines` (the "Also inside" list is gone). The 6-tile strip is fixed in the generator (no yards bars).
 
+Designed cover (Nov. 29, "Flowers in Flight"): optional `cover.art` `{id, width, height, title, alt, credit, wallpapers: [{label, id, width, height, file}]}`
+(ids as `d3cfa5_<32 hex>~mv2.jpg`; it lives in `copy.json` too, so a regenerated issue keeps it). When present, the page opens with the finished art
+whole (3:4 box, full width on phones, 560 px centered from 600 px, eager with `fetchpriority=high` and width/height set), nothing over it, a visually
+hidden h1 (`title`), and one row "Download wallpaper: Phone · Desktop" (full-size static.wixstatic.com file with `?dn=<file>`, new tab). The scoreboard
+strip follows unchanged except that it is no longer the h1. `qa.mjs` then checks the art box, the links and that no layout shift touches the cover,
+and skips the story-above-the-fold check. `QA_ART_DIR=<dir>` serves `<dir>/<wix id>.jpg` in place of the stand-in so the screenshots show the real art.
+
 ## The copy file (`copy.example.json` has every field with a placeholder and notes)
 
 A `[REQUIRED ...]` or `[HEADLINE]`-style placeholder stops the build. A value that is exactly `[OPTIONAL ...]` is ignored, so leave

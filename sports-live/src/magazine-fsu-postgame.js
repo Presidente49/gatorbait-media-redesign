@@ -18,10 +18,25 @@
       return '<li><a href="' + esc(safeUrl(s.url)) + '"' + fpTip(s) + '><b>' + esc(text(s.rubric, 40)) + '</b><span>' + esc(text(s.title, 200)) + '</span><i aria-hidden="true">→</i></a></li>';
     }).join('') + '</ul>' : '<ul class="pm-cg">' + items.map(function (s, k) { return fpCard(s, k, key === 'columns' && k === 0); }).join('') + '</ul>') + '</div></section>';
   }
+  /* The designed cover (cover.art, optional): the finished art shown whole (3:4, no text, gradient or crop over it, since it carries the masthead,
+   * headline and credit), one visually hidden h1, then a small wallpaper download row. The scoreboard strip follows it without an h1. */
+  function fpFile(id) { var m = /^([0-9a-f]+_[0-9a-f]{32})(?:~mv2\.(jpe?g|png|webp))?$/.exec(text(id, 80)); return m ? m[1] + '~mv2.' + (m[2] || 'jpg') : ''; }
+  function fpArt(A) {
+    var file = A && fpFile(A.id), W = A && num(A.width), H = A && num(A.height), h1 = A && text(A.title, 120); if (!file || !W || !H || !h1) return '';
+    var r = H / W, set = [480, 800, 1120, 1536].filter(function (x) { return x <= W; }).map(function (x) { return cut(file, x, Math.round(x * r)) + ' ' + x + 'w'; }).join(', ');
+    var dl = list(A.wallpapers, 4).map(obj).filter(function (w) { return w && fpFile(w.id) && text(w.label, 20); }).map(function (w) {
+      var f = /^[a-z0-9-]+\.jpg$/.test(String(w.file || '')) ? w.file : 'gatorbait-wallpaper-' + text(w.label, 20).toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.jpg', sz = num(w.width) && num(w.height) ? ', ' + w.width + ' by ' + w.height : '';
+      return '<a href="' + esc(MEDIA + fpFile(w.id) + '?dn=' + f) + '" target="_blank" rel="noopener">' + esc(text(w.label, 20)) + '<span class="pm-vh"> wallpaper' + esc(sz) + ' (opens in a new tab)</span></a>';
+    });
+    return '<section class="pm-cvart" id="pm-cover" aria-labelledby="pm-cvart-t"><h1 class="pm-vh" id="pm-cvart-t">' + esc(h1) + '</h1><div class="pm-ab" style="aspect-ratio:' + W + '/' + H + '"><img src="' + esc(cut(file, 1120, Math.round(1120 * r))) + '" srcset="' + esc(set) +
+      '" sizes="(max-width: 599px) 100vw, 560px" alt="' + esc(text(A.alt, 400)) + '" width="' + W + '" height="' + H + '" loading="eager" decoding="async" fetchpriority="high"></div>' +
+      (dl.length ? '<p class="pm-cvwp">Download wallpaper: ' + dl.join(' <span aria-hidden="true">·</span> ') + '</p>' : '') + '</section>';
+  }
   function pmEntrance(D) {
     var C = obj(D.cover) || {}, I = obj(D.issue) || {}, S = obj(C.score) || {}, F = obj(D.final) || {}, m = list(F.meta, 4).map(function (x) { return text(x, 60); }).filter(Boolean);
-    return '<section class="pm-strip" id="pm-cover" aria-label="Magazine cover"><div class="pm-in"><div class="pm-sk-r"><p class="pm-sk">Gator<span>Bait</span> <em>Magazine</em></p><a class="pm-sx" href="/">← GatorBait Media</a></div>' +
-      '<h1 class="pm-sb2" aria-label="' + esc(text(S.away, 20) + ' ' + text(S.awayScore, 4) + ', ' + text(S.home, 20) + ' ' + text(S.homeScore, 4) + ', ' + text(S.label, 20)) + '"><span>' + esc(text(S.away, 20)) + ' <b>' + esc(text(S.awayScore, 4)) + '</b></span><span>' + esc(text(S.home, 20)) + ' <b>' + esc(text(S.homeScore, 4)) + '</b></span><em>' + esc(text(S.label, 20)) + '</em></h1>' +
+    var art = fpArt(obj(C.art)), sb = art ? 'div' : 'h1';
+    return art + '<section class="pm-strip"' + (art ? '' : ' id="pm-cover"') + ' aria-label="' + (art ? 'Final score' : 'Magazine cover') + '"><div class="pm-in"><div class="pm-sk-r"><p class="pm-sk">Gator<span>Bait</span> <em>Magazine</em></p><a class="pm-sx" href="/">← GatorBait Media</a></div>' +
+      '<' + sb + ' class="pm-sb2"' + (art ? ' role="group"' : '') + ' aria-label="' + esc(text(S.away, 20) + ' ' + text(S.awayScore, 4) + ', ' + text(S.home, 20) + ' ' + text(S.homeScore, 4) + ', ' + text(S.label, 20)) + '"><span>' + esc(text(S.away, 20)) + ' <b>' + esc(text(S.awayScore, 4)) + '</b></span><span>' + esc(text(S.home, 20)) + ' <b>' + esc(text(S.homeScore, 4)) + '</b></span><em>' + esc(text(S.label, 20)) + '</em></' + sb + '>' +
       '<p class="pm-stm">' + esc([text(I.number, 60)].concat(m).filter(Boolean).join(' · ')) + '</p></div></section>';
   }
   function pmCover(D) {
@@ -33,7 +48,7 @@
       '<span class="pm-go pm-gob">' + esc(text(C.cta, 60) || hl) + ' <span aria-hidden="true">→</span></span>' + (cr ? '<small class="pm-it-cr">' + esc(cr) + '</small>' : '') + '</span></a></div></section>';
   }
   function pmStart(m) {
-    var entry = m.querySelector('.pm-strip');
+    var entry = m.querySelector('.pm-cvart') || m.querySelector('.pm-strip');
     m.addEventListener('click', function (e) {
       if (e.target.closest('[data-pm-cover]') && entry) { entry.tabIndex = -1; entry.scrollIntoView({ block: 'start', behavior: 'instant' }); entry.focus({ preventScroll: true }); }
       var a = e.target.closest('a[href^="#pm-"]');

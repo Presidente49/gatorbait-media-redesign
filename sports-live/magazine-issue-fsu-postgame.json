@@ -6,9 +6,9 @@
  "issue": {
   "number": "Postgame edition",
   "date": "Friday, Nov. 27, 2026",
-  "week": "Florida at Florida State · Tallahassee",
+  "week": "Florida at Florida State \u00b7 Tallahassee",
   "home": "GatorBait Media",
-  "pageTitle": "GatorBait Magazine | Postgame: Florida 26, Florida State 10"
+  "pageTitle": "GatorBait Magazine | Flowers in Flight: Florida 26, Florida State 10"
  },
  "cover": {
   "score": {
@@ -18,11 +18,11 @@
    "homeScore": "10",
    "label": "Final"
   },
-  "kicker": "Postgame · Doak Campbell Stadium · Nov. 27",
-  "coverTitle": "Flower Power",
+  "kicker": "Postgame \u00b7 Doak Campbell Stadium \u00b7 Nov. 27",
+  "coverTitle": "Flowers in Flight",
   "headline": "Flower Power: Florida beats FSU 26-10",
   "dek": "No. 20 Florida beat Florida State with six sacks, two J'Vari Flowers interceptions and four Patrick Durkin field goals. Jadan Baugh topped 1,000 rushing yards.",
-  "byline": "By Brenden Martin · GatorBait Media",
+  "byline": "By Brenden Martin \u00b7 GatorBait Media",
   "cta": "Read the game story",
   "url": "/post/flower-power-no-20-florida-beats-florida-state-26-10",
   "image": {
@@ -34,7 +34,31 @@
    "credit": "Photo by Chris Spears, GatorBait Media.",
    "uaa": false
   },
-  "tip": "Flower Power: No. 20 Florida beats Florida State 26-10"
+  "tip": "Flower Power: No. 20 Florida beats Florida State 26-10",
+  "art": {
+   "id": "d3cfa5_949970b32bdc464eaae6921057c8f89d~mv2.jpg",
+   "width": 1536,
+   "height": 2048,
+   "title": "Flowers in Flight: Florida beats Florida State 26-10",
+   "alt": "GatorBait Magazine postgame cover, Nov. 27, 2026: J'Vari Flowers (No. 6) leaps for an interception over a Florida State defender under the headline Flowers in Flight. Photo illustration; photo by Chris Spears, GatorBait Media.",
+   "credit": "Photo illustration; photo by Chris Spears, GatorBait Media.",
+   "wallpapers": [
+    {
+     "label": "Phone",
+     "id": "d3cfa5_1119ace1da0e43c3add46fd08f5a1615~mv2.jpg",
+     "width": 1170,
+     "height": 2532,
+     "file": "gatorbait-flowers-in-flight-phone-wallpaper.jpg"
+    },
+    {
+     "label": "Desktop",
+     "id": "d3cfa5_4dbdca40fd3f4c4fb03e9e77e9c0436c~mv2.jpg",
+     "width": 2560,
+     "height": 1440,
+     "file": "gatorbait-flowers-in-flight-desktop-wallpaper.jpg"
+    }
+   ]
+  }
  },
  "final": {
   "label": "Final",

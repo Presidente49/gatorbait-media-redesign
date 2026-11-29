@@ -1,11 +1,19 @@
 /* FSU postgame, editorial edition: slim strip, Buddy Martin lead, one medium card, 2-up, one-line rows, 6-tile numbers strip. Barlow only (the shared variables). */
+/* Designed cover (cover.art): the art whole at 3:4, full width on phones, 560px centered from 600px; nothing over it. The box ratio and the img width/height reserve the space, so nothing shifts. */
+#gbm-magazine-page.pm .pm-ed .pm-cvart{background:var(--pm-navy);padding:0 0 4px}
+#gbm-magazine-page.pm .pm-ed .pm-ab{display:block;width:100%;max-width:560px;margin:0 auto;background:var(--pm-navy);overflow:hidden}
+#gbm-magazine-page.pm .pm-ed .pm-ab img{display:block;width:100%;height:100%;object-fit:contain}
+#gbm-magazine-page.pm .pm-ed .pm-cvwp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 10px;max-width:560px;margin:0 auto;padding:2px var(--mz-pad) 0;font:600 14px/1.2 var(--mz-sans);color:var(--pm-on-blue-2)}
+#gbm-magazine-page.pm .pm-ed .pm-cvwp a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:700;color:#fff!important;-webkit-text-fill-color:#fff;text-decoration:underline;text-underline-offset:3px}
+#gbm-magazine-page.pm .pm-ed .pm-cvwp a:hover{color:var(--pm-orange-lt)!important;-webkit-text-fill-color:var(--pm-orange-lt)}
+@media (min-width:600px){#gbm-magazine-page.pm .pm-ed .pm-cvart{padding:20px 0 6px}}
 #gbm-magazine-page.pm .pm-ed .pm-strip{background:var(--pm-navy);color:#fff;padding:6px 0 14px;border-top:5px solid var(--pm-cta)}
 #gbm-magazine-page.pm .pm-ed .pm-sk-r{display:flex;justify-content:space-between;align-items:center;gap:12px}
 #gbm-magazine-page.pm .pm-ed .pm-sk{margin:0;font:800 22px/1 var(--mz-cond);letter-spacing:.01em;text-transform:uppercase;color:#fff}
 #gbm-magazine-page.pm .pm-ed .pm-sk span{color:var(--pm-cta)}
 #gbm-magazine-page.pm .pm-ed .pm-sk em{margin-left:8px;font:700 13px/1 var(--mz-cond);font-style:normal;letter-spacing:.3em;color:var(--pm-on-blue-2)}
 #gbm-magazine-page.pm .pm-ed .pm-sx{display:inline-flex;align-items:center;min-height:44px;font:600 14px/1 var(--mz-sans);color:var(--pm-on-blue)!important;-webkit-text-fill-color:var(--pm-on-blue)}
-#gbm-magazine-page.pm .pm-ed h1.pm-sb2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;font:700 19px/1 var(--mz-cond);letter-spacing:.02em;text-transform:uppercase;color:var(--pm-on-blue-2)}
+#gbm-magazine-page.pm .pm-ed .pm-sb2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;font:700 19px/1 var(--mz-cond);letter-spacing:.02em;text-transform:uppercase;color:var(--pm-on-blue-2)}
 #gbm-magazine-page.pm .pm-ed .pm-sb2 b{margin-left:6px;font:800 36px/1 var(--mz-cond);color:#fff}
 #gbm-magazine-page.pm .pm-ed .pm-sb2 em{padding:6px 9px;background:#fff;font:800 14px/1 var(--mz-cond);font-style:normal;letter-spacing:.14em;color:var(--pm-navy)}
 #gbm-magazine-page.pm .pm-ed .pm-stm{margin:8px 0 0;font:500 13px/1.4 var(--mz-sans);color:var(--pm-on-blue-2)}
@@ -49,7 +57,7 @@
 @media (min-width:900px){
 #gbm-magazine-page.pm .pm-ed .pm-strip .pm-in{display:flex;align-items:center;gap:28px}
 #gbm-magazine-page.pm .pm-ed .pm-sk-r{flex:none;gap:24px}
-#gbm-magazine-page.pm .pm-ed h1.pm-sb2{flex:none;margin:0 0 0 12px}
+#gbm-magazine-page.pm .pm-ed .pm-sb2{flex:none;margin:0 0 0 12px}
 #gbm-magazine-page.pm .pm-ed .pm-stm{margin:0 0 0 auto;max-width:360px;text-align:right}
 #gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg{grid-template-columns:1.45fr 1fr}
 #gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-c:not(.pm-c0) .pm-ci .mz-frame{aspect-ratio:1/1!important}

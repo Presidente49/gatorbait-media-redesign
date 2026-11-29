@@ -53,6 +53,9 @@
 #gbm-magazine-page.pm .pm-ed .pm-stm{margin:0 0 0 auto;max-width:360px;text-align:right}
 #gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg{grid-template-columns:1.45fr 1fr}
 #gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-c:not(.pm-c0) .pm-ci .mz-frame{aspect-ratio:1/1!important}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg:has(>.pm-c:nth-child(3)){grid-template-columns:1.45fr 1fr 1fr}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg:has(>.pm-c:nth-child(3)) .pm-c:not(.pm-c0) .pm-ci .mz-frame{aspect-ratio:4/3!important}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg:has(>.pm-c:nth-child(3)) .pm-c0 h3{font-size:44px}
 #gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-sh h2{font-size:28px}
 #gbm-magazine-page.pm .pm-ed .pm-duo .pm-cg{grid-template-columns:1fr 1fr}
 #gbm-magazine-page.pm .pm-ed .pm-sc{display:grid;grid-template-columns:5fr 6fr}

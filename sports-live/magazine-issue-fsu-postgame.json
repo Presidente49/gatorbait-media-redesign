@@ -1,5 +1,5 @@
 {
- "$comment": "Florida State postgame web edition (built 2026-11-28 20:45 ET from ESPN, ESPN event 401856759): Florida 26, Florida State 10. Written by deploy/magazine-2026/postgame-fsu/build_issue.py; every number is from ESPN at build time; hand-written copy from the copy file (sha256 3cb690be0b21).",
+ "$comment": "Florida State postgame web edition (built 2026-11-28 20:57 ET from ESPN, ESPN event 401856759): Florida 26, Florida State 10. Written by deploy/magazine-2026/postgame-fsu/build_issue.py; every number is from ESPN at build time; hand-written copy from the copy file (sha256 c71e0c2b37da).",
  "id": "2026-11-27-postgame-florida-state",
  "layout": "postgame",
  "edition": "editorial",
@@ -129,6 +129,24 @@
      "width": 960,
      "height": 544,
      "alt": "Florida players in white jerseys pose on the field with the Albert mascot and fans after the win at Doak Campbell Stadium. Photo by Chris Spears, GatorBait Media.",
+     "credit": "Photo by Chris Spears, GatorBait Media.",
+     "uaa": false
+    }
+   },
+   {
+    "rubric": "Feature",
+    "author": "GatorBait Staff",
+    "title": "Two Halves, Finally: Florida won both at Florida State, a first since Sept. 26",
+    "dek": "Florida had not won both halves of a game since Sept. 26. At Doak Campbell Stadium on Nov. 27, it won both: 10-3 before the break and 16-7 after it.",
+    "url": "/post/florida-won-both-halves-at-florida-state",
+    "tip": "Two Halves, Finally: Florida won both at Florida State, a first since Sept. 26",
+    "cta": "Read the story",
+    "image": {
+     "id": "16b519_137d59b9ec03483f801ab9d51d8c8378",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 2240,
+     "alt": "A Florida coach in an orange Gators hoodie and a headset stands on the field at Doak Campbell Stadium, with the Florida State sideline behind him. Photo by Chris Spears, GatorBait Media.",
      "credit": "Photo by Chris Spears, GatorBait Media.",
      "uaa": false
     }

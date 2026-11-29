@@ -65,6 +65,18 @@ hidden h1 (`title`), and one row "Download wallpaper: Phone · Desktop" (full-si
 strip follows unchanged except that it is no longer the h1. `qa.mjs` then checks the art box, the links and that no layout shift touches the cover,
 and skips the story-above-the-fold check. `QA_ART_DIR=<dir>` serves `<dir>/<wix id>.jpg` in place of the stand-in so the screenshots show the real art.
 
+Newsletter-magazine layout (Nov. 29, Brenden): the cover row holds an empty `#gbm-mag-promo-slot` (the sale embed appends its promo there; no promo copy
+in the bundle; `:empty` hides it), the art, and "In this issue" (every story in page order, labelled by writer or, for staff pieces, rubric, then
+"Game widgets" anchors in page order). From 1000 px the panel sits beside the art, top-aligned and centered with it; from 1200 px a filled slot
+adds a left column (300 px, 320 px from 1600 px); below that the slot is full width above the art and the panel sits under the download row.
+After the score strip: the game story (wide photo, drop cap), By the numbers, Buddy Martin's two columns as a mirrored spread, Score by score,
+further column stories photo right, Game flow, the first two `duo` stories as a 2-up (Franz Beard, Road Warriors) and the rest photo left
+(McCloud), Box score, the `coverage` rows with thumbnails, Up next. Every story carries its own photo (Wix srcset up to the native width,
+width/height set, lazy, fixed CSS ratio boxes). Chris Spears is credited only on his `16b519_` uploads, so a photo's `credit` is now optional
+in `build_issue.py`. This edition no longer bundles the pregame renderer or its live feed (a no-op `pgStop` stays for the shared unmount):
+177,508 bytes, under the unchanged 212 KB cap. `qa.mjs` also checks the panel, the anchor landings, the block order, photos, credits, lazy
+loading and fonts; `QA_SALE_EMBED=<embed html>` injects the sale embed and checks the promo lands in the slot (its own markup is reported).
+
 ## The copy file (`copy.example.json` has every field with a placeholder and notes)
 
 A `[REQUIRED ...]` or `[HEADLINE]`-style placeholder stops the build. A value that is exactly `[OPTIONAL ...]` is ignored, so leave

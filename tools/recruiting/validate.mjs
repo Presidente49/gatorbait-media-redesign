@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 // Checks recruiting/recruits.json against the recruiting desk rules before it can be built or published.
-// Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Run: node tools/recruiting/validate.mjs [file]
+// The rules live on main at skills/gatorbait-writer/references/RECRUITING-DESK.md (RULES below).
+// Run from the repo root: node tools/recruiting/validate.mjs [file]
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
+export const RULES = 'skills/gatorbait-writer/references/RECRUITING-DESK.md';
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const HTTPS = /^https:\/\/[^\s"'<>]+$/;
 const BANNED = /gator\s*country|gatorcountry/i;
@@ -28,6 +30,7 @@ export function validate(data) {
     if (c && c.rank != null) {
       if (!Number.isInteger(c.rank) || c.rank < 1) bad(w, 'rank must be a positive whole number or null');
       if (!HTTPS.test(c.url || '')) bad(w, 'a shown rank needs a source URL');
+      if (!Number.isInteger(c.classYear)) bad(w, 'a shown rank needs the class year it ranks');
       if (c.secondhand && (!c.secondhand.by || !ISO.test(c.secondhand.date || ''))) bad(w, 'a secondhand rank needs who reported it and the date');
     }
   });
@@ -52,11 +55,13 @@ export function validate(data) {
     if (typeof r.verified !== 'boolean') bad(w, 'verified must be true or false');
     if (r.status === 'Signed' && !(r.sources || []).some((u) => /^https:\/\/(www\.)?floridagators\.com\//.test(u))) bad(w, 'Signed needs a FloridaGators.com source; a verbal commitment is not a signing');
     if ((r.status === 'Decommitted' || r.status === 'Flipped') && !ISO.test(r.statusDate || '')) bad(w, 'a departure needs statusDate');
-    for (const k of ['commitDate', 'statusDate']) if (r[k] != null && !ISO.test(r[k])) bad(w, `${k} must be an ISO date or null`);
+    for (const k of ['commitDate', 'statusDate', 'signedDate']) if (r[k] != null && !ISO.test(r[k])) bad(w, `${k} must be an ISO date or null`);
     if (r.height != null && !/^\d-\d{1,2}(\.5)?$/.test(r.height)) bad(w, 'height must look like 6-5 or 5-11.5');
     if (r.weight != null && !num(r.weight)) bad(w, 'weight must be a number or null');
     Object.keys(r).forEach((k) => { if (PRIVATE_KEYS.test(k)) bad(w, `field "${k}" is private detail or a photo and may not be stored`); });
     if (r.publicNote != null && /\bNo\.\s*\d|\b(four|five|three)-star\b/i.test(r.publicNote)) bad(w, 'publicNote carries a ranking; rankings go in ratings with a service and read date');
+    // Copy desk, Nov. 29, 2026: credit the outlet that was read ("per SI"), not the reporter and affiliation it cited.
+    if (r.publicNote != null && /\bciting\b/i.test(r.publicNote)) bad(w, 'publicNote credits a reporter through another outlet ("citing ..."); name only the outlet read, as in "per SI"');
     if (!Array.isArray(r.ratings)) bad(w, 'ratings must be a list (it may be empty)');
     else r.ratings.forEach((x, j) => {
       const rw = `${w} ratings[${j}]`;
@@ -73,6 +78,6 @@ export function validate(data) {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const file = process.argv[2] || 'recruiting/recruits.json';
   const errors = validate(JSON.parse(fs.readFileSync(file, 'utf8')));
-  if (errors.length) { console.error(`${file}: ${errors.length} problem(s)\n- ` + errors.join('\n- ')); process.exit(1); }
+  if (errors.length) { console.error(`${file}: ${errors.length} problem(s)\n- ` + errors.join('\n- ') + `\nRules: ${RULES}`); process.exit(1); }
   console.log(`${file}: ok`);
 }

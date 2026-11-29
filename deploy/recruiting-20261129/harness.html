@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recruiting tracker harness</title><meta name="description" content="harness">
-<style>body{margin:0;background:#fff}#gbm-site-header{background:#0021A5;color:#fff;font:700 18px Barlow,Arial,sans-serif;padding:16px}</style>
+<style>body{margin:0;background:#fff}#gbm-site-header{background:#0021A5;color:#fff;font:700 18px Barlow,Arial,sans-serif;padding:16px}#SITE_PAGES{padding:24px 16px;font:16px Barlow,Arial,sans-serif;color:#4a5570;border-top:1px dashed #c5ccdb}</style>
 </head><body>
+<!-- Local preview. Default is the live mode: the tracker sits above the section's story list (keep). Add ?solo=1 to see it as the whole page. -->
 <div id="gbm-site-header">GatorBait Media (harness header)</div>
-<div id="SITE_CONTAINER"><div id="SITE_PAGES" style="padding:24px;font:16px Arial">Native Wix page content (hidden unless ?keep=1)</div></div>
-<script>window.__GBM_RECRUIT_CFG__={force:1,feed:'',keep:/[?&]keep=1/.test(location.search)};</script>
+<div id="SITE_CONTAINER"><div id="SITE_PAGES">The Recruiting section's story list starts here on the live page.</div></div>
+<script>window.__GBM_RECRUIT_CFG__={force:1,feed:'',keep:!/[?&]solo=1/.test(location.search)};</script>
 <script src="../../sports-live/recruiting-tracker.js"></script>
 </body></html>

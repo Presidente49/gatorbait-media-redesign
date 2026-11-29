@@ -15,8 +15,12 @@ export function build() {
   if (errors.length) throw new Error('recruits.json failed validation:\n- ' + errors.join('\n- '));
   const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
   const css = fs.readFileSync('sports-live/src/recruiting-tracker.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/\s*([{};,>])\s*/g, '$1').trim();
-  // The snapshot carries only what the page shows: no nulls, no stars, no internal working notes.
-  const snap = JSON.stringify(data, (k, v) => (v === null || k === 'note' || k === 'stars' || k === 'inGatorBaitPost' || k === 'reportedUnverified' ? undefined : v));
+  // The snapshot carries only what the page shows: no nulls, no stars, no working notes, no unconfirmed signing dates.
+  // The page applies the same DROP pattern to live data, so the pattern is read from the page source: one list, not two.
+  const drop = /var DROP = \/(.+?)\/;/.exec(src);
+  if (!drop) throw new Error('DROP pattern not found in sports-live/src/recruiting-tracker.js');
+  const DROP = new RegExp(drop[1]);
+  const snap = JSON.stringify(data, (k, v) => (v === null || DROP.test(k) ? undefined : v));
   const build = crypto.createHash('sha256').update(src + css + snap).digest('hex').slice(0, 8);
   const out = src.replace('/*RECRUITS*/null/*RECRUITS-END*/', () => '/*RECRUITS*/' + snap + '/*RECRUITS-END*/').replace("'__CSS__'", () => JSON.stringify(css)).replace('__BUILD__', build);
   // ASCII-only output so the bundle renders the same whatever charset the host page declares.

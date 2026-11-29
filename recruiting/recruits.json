@@ -20,14 +20,16 @@
     "rank": 5,
     "readDate": "2026-11-29",
     "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
-    "note": "27 commits: 2 five-star, 18 four-star, 7 three-star; 287.70 points."
+    "note": "27 commits: 2 five-star, 18 four-star, 7 three-star; 287.70 points.",
+    "classYear": 2027
    },
    {
     "service": "247Sports",
     "rank": 10,
     "readDate": "2026-11-29",
     "url": "https://247sports.com/season/2027-football/teamrankings/",
-    "note": "247Sports own (non-composite) team ranking; 27 commits, 261.24 points."
+    "note": "247Sports own (non-composite) team ranking; 27 commits, 261.24 points.",
+    "classYear": 2027
    },
    {
     "service": "ESPN",
@@ -38,21 +40,24 @@
     "secondhand": {
      "by": "SI",
      "date": "2026-10-16"
-    }
+    },
+    "classYear": 2027
    },
    {
     "service": "Rivals",
     "rank": null,
     "readDate": "2026-11-29",
     "url": null,
-    "note": "Rivals/On3 pages returned 403. GatorBait Nov. 18 post said No. 5 in the Rivals Industry Ranking; not re-read."
+    "note": "Rivals/On3 pages returned 403. GatorBait Nov. 18 post said No. 5 in the Rivals Industry Ranking; not re-read.",
+    "classYear": 2027
    },
    {
     "service": "On3",
     "rank": null,
     "readDate": "2026-11-29",
     "url": null,
-    "note": "On3 pages returned 403. GatorBait Nov. 16 post said No. 6 nationally, No. 2 SEC (On3, updated Nov. 12); not re-read."
+    "note": "On3 pages returned 403. GatorBait Nov. 16 post said No. 6 nationally, No. 2 SEC (On3, updated Nov. 12); not re-read.",
+    "classYear": 2027
    }
   ],
   "counts": {
@@ -185,7 +190,7 @@
    "verified": true,
    "inGatorBaitPost": true,
    "note": "Verbal commitment, not signed. Listed as a Florida commit by both 247Sports and ESPN on Nov. 29. Flipped from Texas to Florida Oct. 11; reported by Rivals' Hayes Fawcett per SI (not seen as his own post). 247Sports list read today shows No. 10 nationally; GatorBait posts said No. 5 (On3 / Composite / Rivals Industry). ESPN: No. 12, 6-0, 205.",
-   "publicNote": "Flipped from Texas on Oct. 11, per SI, citing Rivals' Hayes Fawcett. ESPN lists him at 6-0, 205."
+   "publicNote": "Flipped from Texas on Oct. 11, per SI. ESPN lists him at 6-0, 205."
   },
   {
    "name": "Raheem Floyd",
@@ -1291,7 +1296,7 @@
    "verified": true,
    "inGatorBaitPost": true,
    "note": "Committed May 15 (WRUF); decommitted Nov. 17, reported by On3's Hayes Fawcett per SI (Nov. 18). No longer on 247Sports' commit list; ESPN shows him undecided. commitDate is the original pledge. WRUF's Nov. 17 tracker still lists him as a commit and gives his school as Bishop McNamara; SI and GatorBait's post say 6-8, 285.",
-   "publicNote": "Committed May 15, per WRUF. Decommitted Nov. 17, per SI, citing On3's Hayes Fawcett. ESPN lists him as undecided. SI lists him at 6-8, 285.",
+   "publicNote": "Committed May 15, per WRUF. Decommitted Nov. 17, per SI. ESPN lists him as undecided. SI lists him at 6-8, 285.",
    "statusDate": "2026-11-17"
   },
   {
@@ -1323,7 +1328,7 @@
    "verified": true,
    "inGatorBaitPost": false,
    "note": "Committed to Florida June 2, flipped to Georgia June 13, reported by Rivals' Hayes Fawcett per SI. ESPN lists him as a Georgia verbal. Height/weight from ESPN (SI's embedded post: 6-6, 301).",
-   "publicNote": "Committed to Florida on June 2 and flipped to Georgia on June 13, per SI, citing Rivals' Hayes Fawcett. ESPN lists him as a Georgia commitment.",
+   "publicNote": "Committed to Florida on June 2 and flipped to Georgia on June 13, per SI. ESPN lists him as a Georgia commitment.",
    "statusDate": "2026-06-13",
    "flippedTo": "Georgia"
   },
@@ -1856,7 +1861,7 @@
    "verified": true,
    "inGatorBaitPost": false,
    "note": "Uncommitted; named Florida in a final eight, told to On3's Hayes Fawcett per SI (Nov. 20). SI: four-star, No. 137 nationally in the 247Sports Composite. ESPN: No. 91 overall. Decision possibly next spring.",
-   "publicNote": "Named Florida in a final eight, per SI on Nov. 20, citing On3's Hayes Fawcett."
+   "publicNote": "Named Florida in a final eight, per SI on Nov. 20."
   },
   {
    "name": "Brysen Wright",

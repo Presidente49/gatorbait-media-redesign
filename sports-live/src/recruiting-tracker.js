@@ -1,17 +1,23 @@
 /* GatorBait Florida football recruiting tracker. Data: recruiting/recruits.json. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md.
-   Every ranking names its service and the date it was read. A verbal commitment is not a signing. No stars, no photos, no empty values. */
+   Every ranking names its service and the date it was read. A verbal commitment is not a signing. No stars, no photos, no empty values.
+   Compact by design: it sits above the Recruiting section's story list, so the summary shows and every list is a closed <details>. */
 (function () {
   'use strict';
   var BUILD = '__BUILD__', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json';
   var SNAP = /*RECRUITS*/null/*RECRUITS-END*/;
+  /* Keys that never travel to the page. The build reads this same pattern to make the snapshot. */
+  var DROP = /^(note|stars|inGatorBaitPost|reportedUnverified)$/;
   var CFG = window.__GBM_RECRUIT_CFG__ || {};
   var ROUTE = CFG.route ? new RegExp(CFG.route) : /^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
   var BANNED = /gator\s*country|gatorcountry/i;
+  var WAIT = 400; /* ms the first paint waits for fresher data, so the page is drawn once and the stories under it never move */
   var MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
   var ST = { AL: 'Ala.', AK: 'Alaska', AZ: 'Ariz.', AR: 'Ark.', CA: 'Calif.', CO: 'Colo.', CT: 'Conn.', DE: 'Del.', DC: 'D.C.', FL: 'Fla.', GA: 'Ga.', HI: 'Hawaii', ID: 'Idaho', IL: 'Ill.', IN: 'Ind.', IA: 'Iowa', KS: 'Kan.', KY: 'Ky.', LA: 'La.', ME: 'Maine', MD: 'Md.', MA: 'Mass.', MI: 'Mich.', MN: 'Minn.', MS: 'Miss.', MO: 'Mo.', MT: 'Mont.', NE: 'Neb.', NV: 'Nev.', NH: 'N.H.', NJ: 'N.J.', NM: 'N.M.', NY: 'N.Y.', NC: 'N.C.', ND: 'N.D.', OH: 'Ohio', OK: 'Okla.', OR: 'Ore.', PA: 'Pa.', RI: 'R.I.', SC: 'S.C.', SD: 'S.D.', TN: 'Tenn.', TX: 'Texas', UT: 'Utah', VT: 'Vt.', VA: 'Va.', WA: 'Wash.', WV: 'W.Va.', WI: 'Wis.', WY: 'Wyo.' };
-  var GROUPS = [['Quarterback', ['QB']], ['Running back', ['RB']], ['Wide receiver', ['WR']], ['Tight end', ['TE']], ['Offensive line', ['OT', 'IOL', 'OL', 'OG', 'C']], ['Defensive line', ['DL', 'DT', 'DE']], ['Edge', ['Edge', 'EDGE']], ['Linebacker', ['LB', 'ILB', 'OLB']], ['Cornerback', ['CB']], ['Safety', ['S', 'DB']], ['Athlete', ['ATH']], ['Specialists', ['K', 'P', 'LS']]];
+  /* Position group, the positions it holds, and its column on wide screens: 0 offense, 1 defense and specialists. */
+  var GROUPS = [['Quarterback', ['QB'], 0], ['Running back', ['RB'], 0], ['Wide receiver', ['WR'], 0], ['Tight end', ['TE'], 0], ['Offensive line', ['OT', 'IOL', 'OL', 'OG', 'C'], 0], ['Defensive line', ['DL', 'DT', 'DE'], 1], ['Edge', ['Edge', 'EDGE'], 1], ['Linebacker', ['LB', 'ILB', 'OLB'], 1], ['Cornerback', ['CB'], 1], ['Safety', ['S', 'DB'], 1], ['Athlete', ['ATH'], 1], ['Specialists', ['K', 'P', 'LS'], 1]];
   var HOSTS = [[/(^|\.)247sports\.com$/, '247Sports'], [/(^|\.)espn\.com$/, 'ESPN'], [/(^|\.)wruf\.com$/, 'WRUF'], [/(^|\.)si\.com$/, 'SI'], [/(^|\.)gatorbaitmedia\.com$/, 'GatorBait'], [/(^|\.)floridagators\.com$/, 'FloridaGators.com'], [/(^|\.)saturdaydownsouth\.com$/, 'Saturday Down South'], [/(^|\.)on3\.com$/, 'On3'], [/(^|\.)rivals\.com$/, 'Rivals'], [/ncaa/, 'NCAA']];
-  var T0 = null, D0 = null, live = null;
+  var PLAYER = ['player', 'players'];
+  var T0 = null, D0 = null, live = null, feedP = null, first = true, pending = false, shown = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function has(v) { return v !== null && v !== undefined && v !== ''; }
@@ -21,7 +27,9 @@
   function size(r) { var h = height(r.height), w = has(r.weight) ? String(r.weight) : ''; return h && w ? h + ', ' + w : h || (w ? w + ' pounds' : ''); }
   function town(r) { var s = has(r.state) ? (ST[r.state] || r.state) : ''; return has(r.city) ? r.city + (s ? ', ' + s : '') : s; }
   function host(u) { try { var h = new URL(u).hostname.replace(/^www\./, ''); for (var i = 0; i < HOSTS.length; i++) if (HOSTS[i][0].test(h)) return HOSTS[i][1]; return h; } catch (e) { return ''; } }
-  function link(u, label, cls) { u = url(u); return u ? '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + esc(u) + '"' + (/gatorbaitmedia\.com/.test(u) ? '' : ' target="_blank" rel="noopener"') + '>' + esc(label) + '</a>' : esc(label); }
+  function link(u, label) { u = url(u); return u ? '<a href="' + esc(u) + '"' + (/gatorbaitmedia\.com/.test(u) ? '' : ' target="_blank" rel="noopener"') + '>' + esc(label) + '</a>' : esc(label); }
+  function count(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+  function slim(k, v) { return v === null || DROP.test(k) ? undefined : v; }
   function onRoute() { return !!CFG.force || ROUTE.test(location.pathname || ''); }
   function keep() { return CFG.keep != null ? !!CFG.keep : /\/categories\//.test(location.pathname || ''); }
 
@@ -42,127 +50,175 @@
     (r.sources || []).forEach(function (u) { if (!url(u)) return; var h = host(u); seen[h] = (seen[h] || 0) + 1; out.push([u, h, seen[h]]); });
     return out.map(function (s) { return link(s[0], s[1] + (seen[s[1]] > 1 ? ' ' + s[2] : '')); }).join(' · ');
   }
-  function badge(r) { return r.verified === true ? '<span class="rt-b ok" title="Listed by two outlets read on the date shown">Verified</span>' : '<span class="rt-b un">Reported, unconfirmed</span>'; }
-  function when(r, mode) {
-    if (mode === 'left') {
-      var a = r.status === 'Flipped' ? 'Flipped' + (has(r.flippedTo) ? ' to ' + r.flippedTo : '') : 'Decommitted';
-      return esc(a + (date(r.statusDate) ? ' ' + date(r.statusDate) : '')) + (date(r.commitDate) ? '<small>Had committed ' + esc(date(r.commitDate)) + '</small>' : '');
-    }
-    return esc(date(r.commitDate));
+  function badge(r) {
+    return (r.status === 'Signed' ? '<span class="rt-b ok">Signed</span>' : '') +
+      (r.verified === true ? '<span class="rt-b ok" title="Listed by two outlets read on the date shown">Verified</span>' : '<span class="rt-b un">Reported, unconfirmed</span>');
   }
-  function cell(label, html, cls) { return html ? '<td data-l="' + esc(label) + '"' + (cls ? ' class="' + cls + '"' : '') + '><div>' + html + '</div></td>' : '<td class="rt-e"></td>'; }
-  function row(r, cols) {
-    var rs = ratings(r), meta = [r.position, size(r)].filter(has).join(' · ');
-    var h = '<tr><th scope="row"><span class="rt-nm">' + esc(r.name) + '</span> ' + badge(r) + (meta ? '<span class="rt-mm">' + esc(meta) + '</span>' : '') + (has(r.publicNote) && !BANNED.test(r.publicNote) ? '<p class="rt-nt">' + esc(r.publicNote) + '</p>' : '') + '</th>';
-    h += cell('Position', esc(r.position || ''), 'rt-d');
-    h += cell('High school', has(r.highSchool) ? esc(r.highSchool) + (town(r) ? '<small>' + esc(town(r)) + '</small>' : '') : esc(town(r)));
-    h += cell('Size', esc(size(r)), 'rt-d');
-    if (cols.when) h += cell(cols.when === 'left' ? 'Status' : 'Committed', when(r, cols.when));
-    h += cell('Ratings', rs.length ? '<ul class="rt-r">' + rs.map(ratingHtml).join('') + '</ul>' : '');
-    h += cell('Sources', sources(r), 'rt-s');
-    return h + '</tr>';
+  function left(r) {
+    var a = r.status === 'Flipped' ? 'Flipped' + (has(r.flippedTo) ? ' to ' + r.flippedTo : '') : 'Decommitted';
+    return esc(a + (date(r.statusDate) ? ' ' + date(r.statusDate) : '')) + (date(r.commitDate) ? '<small>Had committed ' + esc(date(r.commitDate)) + '</small>' : '');
   }
-  function table(rows, caption, cols) {
-    if (cols.when === 'commit' && !rows.some(function (r) { return date(r.commitDate); })) cols = { when: '' };
-    var head = ['Player', 'Pos.', 'High school', 'Ht., Wt.'].concat(cols.when ? [cols.when === 'left' ? 'Status' : 'Committed'] : [], ['Ratings', 'Sources']);
-    return '<div class="rt-x"><table><caption class="rt-sr">' + esc(caption) + '</caption><thead><tr>' + head.map(function (x) { return '<th scope="col">' + x + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function (r) { return row(r, cols); }).join('') + '</tbody></table></div>';
+  /* One player. A field with nothing read is left out, never shown empty. mode: 'commit', 'left' or ''. */
+  function card(r, lvl, mode) {
+    var rs = ratings(r), meta = [r.position, size(r)].filter(has).join(' · '), rows = '';
+    function dd(label, html) { if (html) rows += '<div><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
+    dd('High school', has(r.highSchool) ? esc(r.highSchool) + (town(r) ? '<small>' + esc(town(r)) + '</small>' : '') : esc(town(r)));
+    if (mode === 'left') dd('Status', left(r));
+    if (mode === 'commit') { dd('Committed', esc(date(r.commitDate))); if (r.status === 'Signed') dd('Signed', esc(date(r.signedDate))); }
+    dd('Ratings', rs.length ? '<ul class="rt-r">' + rs.map(ratingHtml).join('') + '</ul>' : '');
+    dd('Sources', sources(r));
+    return '<li class="rt-card"><div class="rt-ct"><h' + lvl + ' class="rt-nm">' + esc(r.name) + '</h' + lvl + '>' + badge(r) + '</div>' +
+      (meta ? '<p class="rt-mm">' + esc(meta) + '</p>' : '') +
+      (has(r.publicNote) && !BANNED.test(r.publicNote) ? '<p class="rt-nt">' + esc(r.publicNote) + '</p>' : '') +
+      (rows ? '<dl>' + rows + '</dl>' : '') + '</li>';
   }
-  function grouped(rows, label, cols) {
-    var used = [], out = '';
-    GROUPS.forEach(function (g) {
-      var m = rows.filter(function (r) { return g[1].indexOf(r.position) > -1; });
-      if (!m.length) return; used = used.concat(m);
-      out += '<h3>' + g[0] + ' <span>' + m.length + '</span></h3>' + table(m, label + ': ' + g[0], cols);
-    });
-    var rest = rows.filter(function (r) { return used.indexOf(r) < 0; });
-    if (rest.length) out += '<h3>Other <span>' + rest.length + '</span></h3>' + table(rest, label + ': other', cols);
-    return out;
+  function cards(rows, lvl, mode) { return '<ul class="rt-cards">' + rows.map(function (r) { return card(r, lvl, mode); }).join('') + '</ul>'; }
+  /* A closed disclosure: heading and count in the summary, the list inside. Native <details>, so keyboard and screen readers work unaided. */
+  function fold(id, lvl, title, n, unit, body) {
+    return '<details id="' + id + '"><summary><h' + lvl + '>' + esc(title) + '</h' + lvl + '>' +
+      (n == null ? '' : '<span class="rt-gc">' + n + '<span class="rt-sr"> ' + unit[n === 1 ? 0 : 1] + '</span></span>') +
+      '<span class="rt-ch" aria-hidden="true"></span></summary><div class="rt-pn">' + body + '</div></details>';
   }
   function pick(D, year, status) { return D.recruits.filter(function (r) { return r && has(r.name) && !BANNED.test(JSON.stringify(r)) && (!year || r.classYear === year) && status.indexOf(r.status) > -1; }); }
 
   function html(D) {
-    var M = D.meta || {}, c27 = pick(D, 2027, ['Committed']), c28 = pick(D, 2028, ['Committed']), tg = pick(D, 0, ['Target']), gone = pick(D, 0, ['Decommitted', 'Flipped']);
+    var M = D.meta || {}, IN = ['Committed', 'Signed'], OUT = ['Decommitted', 'Flipped'];
+    var c27 = pick(D, 2027, IN), c28 = pick(D, 2028, IN), tg = pick(D, 0, ['Target']), gone = pick(D, 0, OUT);
     var ranks = (M.classRanks || []).filter(function (x) { return x && has(x.rank) && has(x.service) && date(x.readDate) && !BANNED.test(x.service); });
     var direct = ranks.filter(function (x) { return !x.secondhand; }), second = ranks.filter(function (x) { return x.secondhand && has(x.secondhand.by) && date(x.secondhand.date); });
-    var o = [], nav = [];
-    o.push('<header class="rt-hero"><p class="rt-k">Florida football recruiting</p><h1 id="rt-h">Florida Gators Recruiting Tracker</h1><p class="rt-asof">As of <b>' + esc(date(M.asOf)) + '</b>. Every ranking below names the service and the date it was read. Commitments are verbal until a player signs.</p></header>');
 
-    var tiles = '<div class="rt-tile"><b>' + c27.length + '</b><span>2027 commitments</span><small>Verbal. None has signed.</small></div>';
-    direct.forEach(function (x) { tiles += '<div class="rt-tile"><b>No. ' + esc(x.rank) + '</b><span>' + link(x.url, x.service) + ' class rank</span><small>Read ' + esc(date(x.readDate)) + '</small></div>'; });
-    if (c28.length) tiles += '<div class="rt-tile"><b>' + c28.length + '</b><span>2028 commitments</span><small>Verbal.</small></div>';
-    var by = GROUPS.map(function (g) { var n = c27.filter(function (r) { return g[1].indexOf(r.position) > -1; }).length; return n ? g[0] + ' ' + n : ''; }).filter(has).join(' · ');
-    o.push('<section aria-labelledby="rt-sum"><h2 id="rt-sum">2027 class at a glance</h2><div class="rt-tiles">' + tiles + '</div>' +
-      (direct.length > 1 ? '<p class="rt-p">The services rank classes differently, so both figures are shown.</p>' : '') +
-      second.map(function (x) { return '<p class="rt-p">' + esc(x.service) + ': No. ' + esc(x.rank) + ', ' + link(x.url, 'reported by ' + x.secondhand.by + ', ' + date(x.secondhand.date, 1)) + '. ' + esc(x.service) + '’s own ranking was not read for this page.</p>'; }).join('') +
-      (by ? '<p class="rt-p"><b>By position:</b> ' + esc(by) + '</p>' : '') + '</section>');
-
+    /* Summary: class ranks with service and read date, then counts by status. */
+    var tiles = direct.map(function (x) { return '<div class="rt-tile"><p class="rt-big"><b>No. ' + esc(x.rank) + '</b> <span>' + (has(x.classYear) ? esc(x.classYear) + ' class' : 'class rank') + '</span></p><p class="rt-svc">' + link(x.url, x.service) + '</p><small>Read ' + esc(date(x.readDate)) + '</small></div>'; }).join('');
+    var years = [];
+    D.recruits.forEach(function (r) { if (r && has(r.classYear) && years.indexOf(r.classYear) < 0) years.push(r.classYear); });
+    var cnt = years.sort().map(function (y) {
+      var s = pick(D, y, ['Signed']).length, c = pick(D, y, ['Committed']).length, t = pick(D, y, ['Target']).length, g = pick(D, y, OUT).length, p = [];
+      if (s) p.push(s + ' signed'); if (c) p.push(c + ' committed'); if (t) p.push(count(t, 'target', 'targets')); if (g) p.push(count(g, 'departure', 'departures'));
+      return p.length ? '<li><b>' + esc(y) + '</b> ' + p.join(' · ') + '</li>' : '';
+    }).join('');
     var sp = M.signingPeriod || {}, confirmed = date(sp.start) && url(sp.sourceUrl);
-    o.push('<p class="rt-sign"><b>Signing period.</b> ' + (confirmed ? 'The early signing period ' + (date(sp.end) && sp.end !== sp.start ? 'runs ' + esc(date(sp.start)) + ' to ' + esc(date(sp.end)) : 'opens ' + esc(date(sp.start))) + ', per ' + link(sp.sourceUrl, host(sp.sourceUrl) || 'the published calendar') + '.' : 'The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.') + ' Until a player signs, his commitment is verbal and not binding.</p>');
+    var top = '<div class="rt-top"><header class="rt-hero"><p class="rt-k">Florida football recruiting</p><h1 id="rt-h">Florida Gators Recruiting Tracker</h1><p class="rt-asof">As of <b>' + esc(date(M.asOf)) + '</b></p></header>' +
+      '<section aria-labelledby="rt-sum"><h2 id="rt-sum" class="rt-sr">Class summary</h2>' +
+      (tiles ? '<div class="rt-tiles">' + tiles + '</div>' : '') +
+      (cnt ? '<ul class="rt-cnt">' + cnt + '</ul>' : '') +
+      second.map(function (x) { return '<p class="rt-p">' + esc(x.service) + ': No. ' + esc(x.rank) + ', ' + link(x.url, 'reported by ' + x.secondhand.by + ', ' + date(x.secondhand.date, 1)) + '.</p>'; }).join('') +
+      '<p class="rt-sign"><b>Signing period.</b> ' + (confirmed ? 'The early period ' + (date(sp.end) && sp.end !== sp.start ? 'runs ' + esc(date(sp.start)) + ' to ' + esc(date(sp.end)) : 'opens ' + esc(date(sp.start))) + ', per ' + link(sp.sourceUrl, host(sp.sourceUrl) || 'the published calendar') + '.' : 'Dates are not yet confirmed.') + ' Commitments are verbal until a player signs.</p>' +
+      '</section></div>';
 
-    function sec(id, title, intro, body, short) { nav.push([id, short || title]); o.push('<section aria-labelledby="' + id + '"><h2 id="' + id + '">' + title + '</h2>' + (intro ? '<p class="rt-p">' + intro + '</p>' : '') + body + '</section>'); }
-    var V = '“Verified” means two outlets listed the player that way on the read date. “Reported, unconfirmed” means one outlet did.';
-    if (c27.length) sec('rt-27', '2027 commitments', c27.length + ' players, grouped by position. ' + V, grouped(c27, '2027 commitments', { when: 'commit' }));
-    if (c28.length) sec('rt-28', '2028 commitments', 'Early verbal commitments for the class after next.', table(c28, '2028 commitments', { when: 'commit' }));
+    /* 2027 commitments: one closed group per position. Offense and defense are separate stacks, so an open group moves only what is under it. */
+    var cols = ['', ''], used = [];
+    GROUPS.forEach(function (g) {
+      var m = c27.filter(function (r) { return g[1].indexOf(r.position) > -1; });
+      if (!m.length) return; used = used.concat(m);
+      cols[g[2]] += fold('rt-g-' + g[0].toLowerCase().replace(/[^a-z]+/g, '-'), 3, g[0], m.length, PLAYER, cards(m, 4, 'commit'));
+    });
+    var rest = c27.filter(function (r) { return used.indexOf(r) < 0; });
+    if (rest.length) cols[1] += fold('rt-g-other', 3, 'Other', rest.length, PLAYER, cards(rest, 4, 'commit'));
+    var stacks = cols.filter(has);
+    var list = c27.length ? '<section aria-labelledby="rt-27"><div class="rt-lh"><h2 id="rt-27">2027 commitments <span class="rt-gc">' + c27.length + '<span class="rt-sr"> ' + PLAYER[c27.length === 1 ? 0 : 1] + '</span></span></h2><button type="button" class="rt-all" data-all="0"></button></div>' +
+      '<div class="rt-cols' + (stacks.length < 2 ? ' rt-one' : '') + '">' + stacks.map(function (c) { return '<div class="rt-col">' + c + '</div>'; }).join('') + '</div></section>' : '';
+
+    var more = '';
+    if (c28.length) more += fold('rt-g-2028', 2, '2028 commitments', c28.length, PLAYER, '<p class="rt-pi">Early verbal commitments for the class after next.</p>' + cards(c28, 3, 'commit'));
     if (tg.length) {
-      var b = '';
-      [2027, 2028].forEach(function (y) { var m = tg.filter(function (r) { return r.classYear === y; }); if (m.length) b += '<h3>Class of ' + y + ' <span>' + m.length + '</span></h3>' + table(m, y + ' targets', { when: '' }); });
-      var o2 = tg.filter(function (r) { return r.classYear !== 2027 && r.classYear !== 2028; }); if (o2.length) b += table(o2, 'Other targets', { when: '' });
-      sec('rt-tg', 'Targets', 'Uncommitted players whom the outlets read for this page connect to Florida. For a target, “Verified” means two outlets list him as uncommitted with Florida involved. This is not a ranking of Florida’s interest, and it is not a prediction.', b);
+      var b = '<p class="rt-pi">Uncommitted players whom the outlets read for this page connect to Florida. For a target, “Verified” means two outlets list him as uncommitted with Florida involved. This is not a ranking of Florida’s interest, and it is not a prediction.</p>', seen = [];
+      [2027, 2028].forEach(function (y) { var m = tg.filter(function (r) { return r.classYear === y; }); seen = seen.concat(m); if (m.length) b += '<h3 class="rt-sub">Class of ' + y + ' <span class="rt-gc">' + m.length + '<span class="rt-sr"> ' + PLAYER[m.length === 1 ? 0 : 1] + '</span></span></h3>' + cards(m, 4, ''); });
+      var o2 = tg.filter(function (r) { return seen.indexOf(r) < 0; });
+      if (o2.length) b += '<h3 class="rt-sub">Other classes</h3>' + cards(o2, 4, '');
+      more += fold('rt-g-targets', 2, 'Targets', tg.length, PLAYER, b);
     }
-    if (gone.length) sec('rt-out', 'Departures', 'Players who were committed to Florida in this cycle and are not now.', table(gone, 'Decommitments and flips away from Florida', { when: 'left' }));
+    if (gone.length) more += fold('rt-g-departures', 2, 'Departures', gone.length, PLAYER, '<p class="rt-pi">Players who were committed to Florida in this cycle and are not now.</p>' + cards(gone, 3, 'left'));
 
     var st = (M.stories || []).filter(function (s) { return s && has(s.title) && /gatorbaitmedia\.com\//.test(url(s.url)); });
-    if (st.length || url(M.storiesIndex)) sec('rt-st', 'GatorBait recruiting stories', '', '<ul class="rt-st">' + st.map(function (s) { return '<li>' + link(s.url, s.title) + (date(s.date) ? '<small>Published ' + esc(date(s.date)) + '. Rankings in a story are as of its date.</small>' : '') + '</li>'; }).join('') + '</ul>' + (keep() ? '<p class="rt-p">The latest GatorBait recruiting stories follow below.</p>' : url(M.storiesIndex) ? '<p class="rt-p">' + link(M.storiesIndex, 'All GatorBait recruiting coverage', 'rt-more') + '</p>' : ''), 'Stories');
+    if (st.length || url(M.storiesIndex)) more += fold('rt-g-stories', 2, 'GatorBait recruiting stories', st.length || null, ['story', 'stories'],
+      '<ul class="rt-st">' + st.map(function (s) { return '<li>' + link(s.url, s.title) + (date(s.date) ? '<small>Published ' + esc(date(s.date)) + '. Rankings in a story are as of its date.</small>' : '') + '</li>'; }).join('') + '</ul>' +
+      (keep() ? '<p class="rt-pi">The latest GatorBait recruiting stories follow this tracker.</p>' : url(M.storiesIndex) ? '<p class="rt-pi">' + link(M.storiesIndex, 'All GatorBait recruiting coverage') + '</p>' : ''));
 
     var missing = (M.classRanks || []).filter(function (x) { return x && !has(x.rank) && has(x.service) && !BANNED.test(x.service); }).map(function (x) { return x.service; });
     var src = (M.sourcesRead || []).filter(function (s) { return !/gatorbaitmedia\.com/.test(s); }).map(function (s) { return url(s) ? link(s, host(s) + (/commits/.test(s) ? ' commit list' : /targets/.test(s) ? ' target list' : /roster/.test(s) ? ' roster' : '')) : (BANNED.test(s) ? '' : esc(String(s).replace(/\s*\(.*\)\s*$/, ''))); }).filter(has);
     (M.classRanks || []).forEach(function (x) { if (x && has(x.rank) && !x.secondhand && url(x.url)) src.push(link(x.url, x.service + ' team rankings')); });
     var ex = (M.excluded || []).filter(function (x) { return x && has(x.name) && has(x.reason) && !BANNED.test(x.reason); });
-    nav.push(['rt-src', 'Sources']);
-    o.push('<section class="rt-src" aria-labelledby="rt-src"><h2 id="rt-src">Sources and method</h2>' +
-      '<p>Everything on this page was read on ' + esc(date(M.asOf)) + ' unless a line gives another date. A commitment is marked verified when two outlets listed the player as a Florida commitment that day. No player’s own announcement was read for this update, and Florida does not comment on a recruit before he signs.</p>' +
+    more += fold('rt-g-sources', 2, 'Sources and method', null, PLAYER, '<div class="rt-src">' +
+      '<p>Everything on this page was read on ' + esc(date(M.asOf)) + ' unless a line gives another date. A commitment is marked verified when two outlets listed the player as a Florida commitment that day; “Reported, unconfirmed” means one outlet did. No player’s own announcement was read for this update, and Florida does not comment on a recruit before he signs.</p>' +
       '<p>Ratings and rankings are shown exactly as each service listed them, with the service named and the date read. Services disagree, so where two were read, both appear. No star ratings are shown because none could be read. Heights and weights are 247Sports’ figures where 247Sports listed the player and ESPN’s otherwise.</p>' +
+      second.map(function (x) { return '<p>' + esc(x.service) + '’s own class ranking was not read for this page. The ' + esc(x.service) + ' figure shown is what ' + esc(x.secondhand.by) + ' reported on ' + esc(date(x.secondhand.date)) + '.</p>'; }).join('') +
       (missing.length ? '<p>' + esc(missing.join(' and ')) + ' could not be read on ' + esc(date(M.asOf)) + ', so no ' + esc(missing.join(' or ')) + ' ranking appears here.</p>' : '') +
+      (confirmed ? '' : '<p>The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.</p>') +
       ex.map(function (x) { return '<p>Not listed: ' + esc(x.name) + '. ' + esc(x.reason) + '</p>'; }).join('') +
       (src.length ? '<p><b>Read for this update:</b> ' + src.join(' · ') + '.</p>' : '') +
-      '<p>This page reports football only. Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></section>');
+      '<p>This page reports football only. Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
 
-    var jump = '<nav class="rt-nav" aria-label="On this page">' + nav.map(function (n) { return '<button type="button" data-go="' + n[0] + '">' + n[1] + '</button>'; }).join('') + '</nav>';
-    return '<div class="rt-w">' + o[0] + jump + o.slice(1).join('') + '</div>';
+    return '<div class="rt-w"><div class="rt-in">' + top + '<div class="rt-list">' + list +
+      '<section class="rt-more" aria-labelledby="rt-mh"><h2 id="rt-mh" class="rt-sr">Other classes, targets, departures and sources</h2>' + more + '</section></div></div></div>';
   }
 
   var CSS = '__CSS__';
 
   function fonts() { if (document.getElementById('gbm-recruit-fonts')) return; var l = document.createElement('link'); l.id = 'gbm-recruit-fonts'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap'; document.head.appendChild(l); }
   function styles() { if (document.getElementById('gbm-recruit-css')) return; var s = document.createElement('style'); s.id = 'gbm-recruit-css'; s.textContent = CSS; document.head.appendChild(s); }
+  /* The page title and description are set only when the tracker is the whole page. Above the section's stories, the section keeps its own. */
   function meta(on) {
     var d = document.querySelector('meta[name=description]');
     if (on) { if (T0 == null) T0 = document.title; document.title = 'Florida Gators Recruiting Tracker: Commits, Targets and Class Rank | GatorBait Media'; if (d) { if (D0 == null) D0 = d.content; d.content = 'Florida Gators football recruiting tracker: every 2027 and 2028 commitment, targets, departures and class rankings, each with its source and the date it was read.'; } }
     else if (T0 != null) { document.title = T0; if (d && D0 != null) d.content = D0; T0 = D0 = null; }
   }
   function ok(d) { return d && d.meta && d.meta.schema === 1 && /^\d{4}-\d{2}-\d{2}$/.test(d.meta.asOf || '') && Array.isArray(d.recruits) && d.recruits.length > 0 && d.recruits.every(function (r) { return r && has(r.name) && Array.isArray(r.sources) && r.sources.some(url); }); }
+  function allLabel(m) {
+    var b = m.querySelector('[data-all]'); if (!b) return;
+    var all = m.querySelectorAll('.rt-cols details').length, on = all > 0 && m.querySelectorAll('.rt-cols details[open]').length === all;
+    b.setAttribute('data-all', on ? '1' : '0'); b.innerHTML = (on ? 'Close all' : 'Open all') + '<span class="rt-sr"> 2027 position groups</span>';
+  }
   function paint(D) {
-    var m = document.getElementById('gbm-recruit');
+    var m = document.getElementById('gbm-recruit'), cls = keep() ? 'rt-keep' : 'rt-solo', open = [], i, d;
+    if (m && shown === D && m.className === cls) return; /* already drawn from this data: leave focus and open groups alone */
     if (!m) {
       m = document.createElement('main'); m.id = 'gbm-recruit'; m.setAttribute('aria-labelledby', 'rt-h');
-      m.addEventListener('click', function (e) { var b = e.target.closest ? e.target.closest('[data-go]') : null, t = b && document.getElementById(b.getAttribute('data-go')); if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
+      m.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('[data-all]') : null; if (!b) return;
+        var all = m.querySelectorAll('.rt-cols details'), on = b.getAttribute('data-all') !== '1';
+        for (var j = 0; j < all.length; j++) all[j].open = on;
+        allLabel(m);
+      });
+      m.addEventListener('toggle', function () { allLabel(m); }, true);
       var a = document.getElementById('gbm-mobile-shell-host') || document.getElementById('gbm-site-header');
       if (a && a.parentNode === document.body) document.body.insertBefore(m, a.nextSibling); else document.body.insertBefore(m, document.body.firstChild);
-    }
-    m.className = keep() ? 'rt-keep' : 'rt-solo';
-    m.innerHTML = html(D);
+    } else { d = m.querySelectorAll('details[open]'); for (i = 0; i < d.length; i++) open.push(d[i].id); }
+    m.className = cls;
+    m.innerHTML = html(D); shown = D;
+    for (i = 0; i < open.length; i++) { d = document.getElementById(open[i]); if (d && m.contains(d)) d.open = true; }
+    allLabel(m);
+  }
+  /* The loader hides the section's stories (html.gbm-rtpre) until the tracker is drawn above them. */
+  function done() { document.documentElement.classList.remove('gbm-rtpre'); }
+  function render() {
+    try {
+      fonts(); styles();
+      try { paint(live || SNAP); } catch (err) { if (!live) throw err; live = null; paint(SNAP); }
+      if (!keep()) meta(1);
+      window.__GBM_RECRUIT__.ready = true;
+    } catch (err) { var m = document.getElementById('gbm-recruit'); if (m) m.remove(); window.__GBM_RECRUIT__.ready = false; if (window.console) console.warn('[GatorBait] recruiting tracker', err); }
+    done();
+  }
+  /* Fresher data from GitHub Pages replaces the built-in snapshot only if it is valid, not older, and passes the same key filter. */
+  function accept(d) { try { if (ok(d) && d.meta.asOf >= SNAP.meta.asOf) { var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(SNAP)) live = n; } } catch (err) { /* keep the snapshot */ } }
+  function feed() {
+    if (feedP || CFG.feed === '') return feedP;
+    var p = window.__GBM_RECRUIT_FEED__;
+    if (!p && window.fetch) p = fetch((CFG.feed || FEED) + '?b=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : null; });
+    if (p) feedP = Promise.resolve(p).then(accept, function () {});
+    return feedP;
   }
   function load() {
-    if (!SNAP) return;
-    try { fonts(); styles(); paint(live || SNAP); meta(1); window.__GBM_RECRUIT__.ready = true; }
-    catch (err) { var m = document.getElementById('gbm-recruit'); if (m) m.remove(); window.__GBM_RECRUIT__.ready = false; if (window.console) console.warn('[GatorBait] recruiting tracker', err); return; }
-    if (live || CFG.feed === '' || !window.fetch) return;
-    fetch((CFG.feed || FEED) + '?b=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (!ok(d) || d.meta.asOf < SNAP.meta.asOf) return; live = d;
-      if (onRoute() && document.getElementById('gbm-recruit')) { try { paint(d); } catch (err) { live = null; paint(SNAP); } }
-    }).catch(function () {});
+    if (!SNAP) { done(); return; }
+    if (pending) return;
+    if (!first) { render(); return; }
+    first = false; pending = true;
+    var p = feed(), fired = false, t;
+    function go() { if (fired) return; fired = true; pending = false; clearTimeout(t); if (onRoute()) render(); else done(); }
+    if (!p) { go(); return; }
+    t = setTimeout(go, WAIT); p.then(go, go);
   }
-  function sync() { if (onRoute()) { load(); return; } var m = document.getElementById('gbm-recruit'); if (m) m.remove(); meta(0); window.__GBM_RECRUIT__.ready = false; }
+  function sync() { if (onRoute()) { load(); return; } var m = document.getElementById('gbm-recruit'); if (m) m.remove(); shown = null; meta(0); window.__GBM_RECRUIT__.ready = false; done(); }
   window.__GBM_RECRUIT__ = { sync: sync, ready: false, build: BUILD };
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   if (document.body) sync(); else document.addEventListener('DOMContentLoaded', sync, { once: true });

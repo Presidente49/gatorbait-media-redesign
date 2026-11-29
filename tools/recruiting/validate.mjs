@@ -6,12 +6,13 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export const RULES = 'skills/gatorbait-writer/references/RECRUITING-DESK.md';
-const ISO = /^\d{4}-\d{2}-\d{2}$/;
-const HTTPS = /^https:\/\/[^\s"'<>]+$/;
-const BANNED = /gator\s*country|gatorcountry/i;
+// Exported so tools/recruiting/validate-portal.mjs applies the same lists: one copy of each rule, not two.
+export const ISO = /^\d{4}-\d{2}-\d{2}$/;
+export const HTTPS = /^https:\/\/[^\s"'<>]+$/;
+export const BANNED = /gator\s*country|gatorcountry/i;
 const STATUSES = ['Committed', 'Signed', 'Target', 'Decommitted', 'Flipped'];
 // Recruits are often minors: football only. No photos either (no permitted, credited source).
-const PRIVATE_KEYS = /^(address|street|zip|phone|email|gpa|grades?|transcript|parents?|guardian|family|income|nil(value|deal)?|dob|birth(date|day)?|age|health|injury|medical|photo|image|headshot|avatar|twitter|instagram|social)$/i;
+export const PRIVATE_KEYS = /^(address|street|zip|phone|email|gpa|grades?|transcript|parents?|guardian|family|income|nil(value|deal)?|dob|birth(date|day)?|age|health|injury|medical|photo|image|headshot|avatar|twitter|instagram|social)$/i;
 const num = (v) => typeof v === 'number' && Number.isFinite(v);
 
 export function validate(data) {

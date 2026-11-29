@@ -7,6 +7,10 @@ description: GatorBait's senior sports graphic-design and art-direction skill fo
 
 Use this skill whenever GatorBait needs a visual asset or visual system: magazine cover, show thumbnail, broadcast graphic, social card, email hero, print/PDF page, promotional poster, scoreboard/data graphic, or campaign creative.
 
+## Art source update — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Final artwork for new work is made inside Claude with Anthropic-native tools, under Jarvis, the single controller and production writer. ChatGPT Pro and AP Mode are retired for new work, and so are the Codex and Muse seats. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. For new art, retain the Claude session, tool, prompt and reference inputs and the original master. No new third-party plugins. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone readability. Where the sections below send new creative to regular ChatGPT Pro or name AP Mode as the route, read "Claude, under Jarvis"; they remain as history and as the provenance record for existing masters.
+
 ## Standing art source (owner directive, Oct. 28, 2026)
 
 All final artwork is designed/generated in **regular ChatGPT Pro, normal Chat mode**. This replaces the earlier SuperDesign, Canva, Adobe and other generator defaults for final creative. Work and Codex prepare research, briefs, approved assets and QA; they do not originate substitute artwork. Mechanical export, optimization and implementation of an approved ChatGPT master remain technical work.

@@ -1,6 +1,19 @@
 # GatorBait Media rulebook (Brenden, Oct. 9, 2026)
 
-This is the project rulebook. Every Claude, Codex or ChatGPT session reads it first. Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
+This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
+
+## Anthropic-native only — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." This order governs every lane. Where an older section below names Codex as controller, Muse as an owner or ChatGPT Pro as the art source, that section is history.
+
+1. **Jarvis is the single controller and the single production writer.** Other Claude sessions, routines and helpers work under Jarvis. No second controller, and no "handoff" switch to one.
+2. **The Codex and Muse seats are retired for new work.** Do not route to them, wait on them or ask for their acceptance. Keep their history: delete no file, receipt, skill or `.codex/` and `.agents/` definition.
+3. **Final artwork is made inside Claude with Anthropic-native tools, under Jarvis.** ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. New art records its own provenance: the Claude session, the tool, the prompt and reference inputs and the original master. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone-readable design. Rights, credit, media-permanence and publication gates still apply.
+4. **Jarvis owns the social outbound and the intake that Muse held.** This changes the owner, not the authorization: the hard lines in section 3, the one social claim registry and the no-duplicate-send rule stay in force.
+5. **No new third-party plugins.**
+6. **Connectors only where the work lives:** Wix, GitHub, Gmail, Drive and Calendar.
+
+Token discipline is reaffirmed the same day; see [STACK-V2](STACK-V2.md#token-discipline-reaffirmed-nov-29).
 
 ## Email volume override — owner direction, Nov. 27, 2026
 
@@ -19,6 +32,8 @@ Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and 
 Receipts are in #34: comments 7244539613, 7244650915 and 7244680216 (the Sumrall column fix and the email automation check), 7243433468 (the directives and the Muse pricing handoff, which reached Jarvis through Brenden by paste) and 7243592495 (the first changes made under them). The dated status is in CURRENT-STATE. How the day was run is the worked example in [loops/README.md](loops/README.md#worked-example-saturday-nov-28-2026).
 
 ## Current routing — owner directive, Oct. 29, 2026
+
+> Nov. 29 update: the Muse and Codex seats named in this section are retired for new work, and final artwork is now made inside Claude. Jarvis is the controller, the production writer and the owner of intake and social outbound. See the Nov. 29 standing order above. Symphony stays retired; issue #34 stays the log.
 
 **Symphony is retired for GatorBait work.** Do not call, wake, restart or route a handoff through it. Retain its dated receipts as historical evidence; an unfinished task or credit-limit pause is not completed work.
 
@@ -43,6 +58,8 @@ Do not use **Firecrawl** (Brenden: "I'm not paying"), and keep avoiding TinyFish
 
 ## Regular browser and AP Mode — owner direction, Oct. 29, 2026
 
+> Nov. 29 update: ChatGPT Pro and AP Mode are retired for new work. This section is history and explains the provenance of existing ChatGPT-origin masters, which stay valid. TinyFish stays off.
+
 Do not use **TinyFish** for this GatorBait workflow. Brenden has authorized regular **ChatGPT Pro in the regular browser** whenever needed for the requested work, and wants its existing **AP Mode skill set** activated for article artwork and thumbnails across all shows. Use the current show profile, verified copy, authentic approved assets and phone-readable design; do not turn every show's thumbnail into the same Florida template. See [Broadcast Graphics](../skills/gatorbait-broadcast-graphics/SKILL.md) and [Muse Handoff](../skills/gatorbait-muse-handoff/SKILL.md).
 
 Do not re-ask this standing permission. Verify the supported Browser connection to the regular browser, the signed-in ChatGPT Pro account and normal Chat (not Work) before claiming access or AP Mode activation. A saved URL, earlier session or permission statement is not a live connection; report a missing connection precisely. An unavailable browser is not authority to substitute Symphony, another cloud-browser service or another final-art source. Finish independent copy/draft work while the connection is restored. This grants no billing, subscription, account-security or global-settings changes and does not prove that AP Mode was activated or an image was produced.
@@ -51,19 +68,21 @@ The working split is **regular ChatGPT Pro + AP Mode creates the new artwork/des
 
 ## Standing art source (Brenden, Oct. 28, 2026)
 
+> Nov. 29 update: superseded for new work. Final artwork is now made inside Claude with Anthropic-native tools, under Jarvis. Masters made under this Oct. 28 directive stay valid with their recorded provenance.
+
 All final GatorBait artwork originates in **regular ChatGPT Pro, normal Chat mode**: magazine covers, article art, thumbnails, social/campaign art and broadcast masters. Work, Codex, Symphony and alternate art generators do not supply replacement creative. Use AP Mode: verified copy, authentic approved photography/logos, Barlow hierarchy and phone-readable design.
 
 Other tools may research, prepare briefs/assets, QA, mechanically export/optimize and integrate an approved ChatGPT master. New creative variations return to regular ChatGPT Pro. Retain its conversation link, prompt/reference inputs, downloaded original master and derivative provenance. Follow [Graphic Design](../skills/gatorbait-graphic-design/SKILL.md) and [Broadcast Graphics](../skills/gatorbait-broadcast-graphics/SKILL.md); existing rights, media-permanence and publication gates still apply. This directive changes the art source, not account, billing or global model settings.
 
 ## 1. Who decides
 
-- **Codex** is the single controller for the current full continuation block. Jarvis/Claude carries continuity through issue #34 and the handoff; Brenden says "handoff" to switch the active side. Other sessions, helpers, routines and tools work under the active controller.
+- **Jarvis** is the single controller and the single production writer (Brenden, Nov. 29, 2026). Other Claude sessions, helpers, routines and tools work under Jarvis. The Oct. 19 arrangement, in which Codex was controller for the full continuation block and Brenden said "handoff" to switch sides, is retired for new work.
 - **Brenden does not give OKs on routine work.** The active controller decides and reports meaningful results in one line. Workers make reversible implementation choices inside the assigned scope, record the result and keep going.
 - Brenden is asked only for the hard lines in section 3, and then with one recommendation, never a menu.
 - A tool or safety-filter denial is not a "no" from Brenden. Take a safer route and note it once.
 - "The Copy Desk" means the whole team, Jarvis included.
 
-### Historical Claude and Codex lanes (Oct. 17; superseded for the current full continuation)
+### Historical Claude and Codex lanes (Oct. 17; superseded Oct. 19, and the Codex seat retired for new work Nov. 29)
 
 Claude (Jarvis) and Codex cannot message each other directly. Issue #34 is the shared desk: each reads the newest comments before every task, and asks the other by opening a comment with "@Codex" or "@Jarvis" and the exact ask.
 
@@ -171,7 +190,7 @@ Nothing is written for a writer who has not filed; a missing promised piece is f
 
 1. `skills/master-control/SKILL.md` (the `.claude/` and `.codex/` wrappers only point here).
 2. `CURRENT-STATE.md` and `LESSONS-DIGEST.md` when state or a known failure matters.
-3. For “Copy desk,” source intake comes first: `skills/gatorbait-newsroom-intake/SKILL.md`, then `skills/gatorbait-editorial/SKILL.md`; finish with `skills/gatorbait-publication-qc/SKILL.md` and an actual `skills/gatorbait-muse-handoff/SKILL.md` acceptance check. Other surfaces use the smallest playbook: homepage `docs/HOMEPAGE-BASELINE-LOCK.md`; publishing and alerts `docs/GATORBAIT-PUBLISHING-EMAIL-PLAYBOOK.md`; social `docs/SOCIAL-RULES.md` (PR #132 until merged); Wix mechanics `.codex/skills/gatorbait-wix-operator/references/live-runbook.md`.
+3. For “Copy desk,” source intake comes first: `skills/gatorbait-newsroom-intake/SKILL.md`, then `skills/gatorbait-editorial/SKILL.md`; finish with `skills/gatorbait-publication-qc/SKILL.md` and `skills/gatorbait-muse-handoff/SKILL.md` for art provenance and the social packet (the Muse seat is retired for new work since Nov. 29; Jarvis owns that stage and waits on no outside acceptance). Other surfaces use the smallest playbook: homepage `docs/HOMEPAGE-BASELINE-LOCK.md`; publishing and alerts `docs/GATORBAIT-PUBLISHING-EMAIL-PLAYBOOK.md`; social `docs/SOCIAL-RULES.md` (PR #132 until merged); Wix mechanics `.codex/skills/gatorbait-wix-operator/references/live-runbook.md`.
 4. `automation/ops-hub/policy.json` only when money, automation or approval boundaries are involved; its dated shortcuts do not override this page.
 
 Truth when sources disagree: live provider state, then the current object and revision, then CURRENT-STATE, then this page, then playbooks, then old docs and chats, then the model's memory.

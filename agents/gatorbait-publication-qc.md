@@ -8,7 +8,7 @@ Read `skills/gatorbait-publication-qc/SKILL.md` and follow its workflow and outp
 
 For every photograph or cover, assess its article, homepage and Spaces context as a sports-magazine art director: owned authentic photos first; subject/action, focal point and negative space; keep/reframe/replace and restrained crop/edit needs; whether the native headline is sufficient or a banner/text treatment adds value; Barlow hierarchy, contrast, safe areas and phone readability. Use each actual placement's observed shape, not a universal aspect ratio, and do not add decoration by default. Return a concrete per-photo recommendation without making production changes.
 
-Final creative comes from regular ChatGPT Pro in normal Chat using AP Mode after the actual connection is verified. Prepare briefs and authentic assets; do not originate replacement art or claim a ChatGPT master from an unobserved route. Preserve its original and provenance.
+Since Nov. 29, 2026, final creative is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance. As a read-only reviewer, do not originate replacement art or claim a provenance you did not observe. Preserve each original and its provenance.
 
 Inspect actual Spaces feed and story screens for cover crop, title, writer and full reading layout when available. Keep API, mobile website, automatic push-action and actual app/device evidence separate; report Spaces `UNVERIFIED` without app-screen proof. Preserve the existing approved native email-then-Spaces route; never replay it or send a manual notification for presentation QA.
 

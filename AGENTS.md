@@ -1,10 +1,14 @@
-# GatorBait Media — Master Control Entry (Codex, ChatGPT and other tools)
+# GatorBait Media — Master Control Entry (Codex, ChatGPT and other tools; those seats retired for new work Nov. 29, 2026)
 
 This repository uses **Master Control**, a single-controller operating model. The filename stays `AGENTS.md` for compatibility. Models, sub-agents, plugins, review lanes, scripts and automations are workers: they inspect, research, draft, test and return bounded recommendations. They do not become peer controllers or race production writes.
 
 **Read `docs/START-HERE.md` first.** It names the two live sources (GitHub issue #34 and `skills/master-control/references/CURRENT-STATE.md`), the read order, the standing editorial rules and the hard lines. This file defers to it. `CLAUDE.md` is the same signpost for Claude Code.
 
 Canonical repository: **Presidente49/gatorbait-media-redesign**. Production Wix site: **18fb3a4e-d7f6-414a-aeb9-3047db3ea115** at `https://www.gatorbaitmedia.com/`.
+
+## Anthropic-native only — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
 
 ## Reusable newsroom skills and agents — owner direction, Oct. 29, 2026
 
@@ -15,7 +19,7 @@ For Copy Desk work, start with [Newsroom Intake](skills/gatorbait-newsroom-intak
 Agent and skill files define behavior; they do not prove a running service, shared context, Muse acceptance or completed publication. Preserve the single production writer and actual evidence gates.
 
 
-**Regular-browser and AP Mode direction (Brenden, Oct. 29):** do not use TinyFish for this GatorBait workflow. Use the regular Browser connection for regular ChatGPT Pro. Brenden's standing authorization covers opening the authorized Chat session and invoking his existing AP Mode skill set for the requested artwork and all show thumbnails; do not ask him to repeat that permission. Verify the actual connection and sign-in before claiming access. If unavailable, name the precise missing browser capability while completing independent work. Do not substitute Symphony, a cloud-browser service or another final-art source, and do not change accounts, billing or global settings.
+**Regular-browser and AP Mode direction (Brenden, Oct. 29; superseded for new work Nov. 29):** do not use TinyFish for this GatorBait workflow. Use the regular Browser connection for regular ChatGPT Pro. Brenden's standing authorization covers opening the authorized Chat session and invoking his existing AP Mode skill set for the requested artwork and all show thumbnails; do not ask him to repeat that permission. Verify the actual connection and sign-in before claiming access. If unavailable, name the precise missing browser capability while completing independent work. Do not substitute Symphony, a cloud-browser service or another final-art source, and do not change accounts, billing or global settings.
 
 ## On open: start read-only
 

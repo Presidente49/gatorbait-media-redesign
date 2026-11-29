@@ -9,6 +9,10 @@ Master Control is the canonical operating contract for GatorBait Media.
 
 It is intentionally platform-neutral. Claude, Codex, ChatGPT, local scripts, plugins, MCP tools, n8n, and future workers are tools under one controller; none becomes a competing controller.
 
+## Anthropic-native only — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis. ChatGPT Pro and AP Mode are retired for new work; existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text in [START-HERE](../../docs/START-HERE.md). The platform-neutral wording above and the Oct. 29 section below are history where they conflict.
+
 ## Current platform and newsroom routing — Oct. 29, 2026
 
 Symphony is retired by direct owner instruction. Do not call, wake, restart or dispatch work through it. Historical Symphony receipts and the retired adapter are evidence only. Use supported direct provider connectors and an already authorized native browser where needed; verify the actual connection identity and capability. Do not reconnect accounts, alter platform permissions, purchase capacity or create another scheduler to restore the retired route.
@@ -202,4 +206,4 @@ If a historical document conflicts with live state, fix the document or label it
 
 ## Project worker definitions
 
-Load only the bounded role needed from [agents/README.md](../../agents/README.md). Codex and Claude project definitions read the same portable role instructions and canonical skills. They inherit the actual host's model, reasoning effort, tools and permission limits. Do not claim those definitions recreated external service accounts, deployed a workflow, connected Muse or started a background agent. Symphony remains retired.
+Load only the bounded role needed from [agents/README.md](../../agents/README.md). Codex and Claude project definitions read the same portable role instructions and canonical skills (the Codex definitions are history since Nov. 29, 2026). They inherit the actual host's model, reasoning effort, tools and permission limits. Do not claim those definitions recreated external service accounts, deployed a workflow, connected Muse or started a background agent. Symphony remains retired.

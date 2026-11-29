@@ -2,12 +2,14 @@
 
 These are reusable bounded worker definitions under the existing controller. They replace reliance on a hosted Symphony workflow; they do not recreate its accounts, hidden prompts, connections, services or scheduled jobs.
 
+**Nov. 29, 2026 (Brenden: "everything stays in Claude, Anthropic-native only"):** Jarvis is the one controller and production writer. The Codex and Muse seats are retired for new work, so the `.codex/agents/*.toml` definitions are history and are not deleted. Final artwork is made inside Claude with Anthropic-native tools; existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis owns intake and social outbound. No new third-party plugins.
+
 | Agent | Job | Canonical instructions |
 | --- | --- | --- |
 | gatorbait-intake | Complete portal/Gmail sources, actual account identity and canonical dedupe | [Intake](gatorbait-intake.md) |
 | gatorbait-copy-desk | Supported edits, trusted-writer quick checks and house voice | [Copy desk](gatorbait-copy-desk.md) |
 | gatorbait-publication-qc | Independent public/native byline, image and full-copy verification | [Publication QC](gatorbait-publication-qc.md) |
-| gatorbait-muse-handoff | ChatGPT art briefs, exact-item handoff and honest acceptance states | [Muse handoff](gatorbait-muse-handoff.md) |
+| gatorbait-muse-handoff | Art briefs and provenance, exact-item social packets and honest delivery states under Jarvis (Muse seat retired for new work) | [Muse handoff](gatorbait-muse-handoff.md) |
 
 Project Codex definitions live in `.codex/agents/*.toml` and Claude definitions in `.claude/agents/*.md`. Both load these portable briefs and canonical skills. Models, reasoning effort, provider permissions and connections inherit from the parent; definitions grant no additional access. Hosts must load/discover the updated project before use. This commit does not prove any running agent or automated intake.
 

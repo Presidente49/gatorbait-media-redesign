@@ -7,6 +7,10 @@ description: Specialist broadcast-graphics and AP Mode skill for GatorBait Sport
 
 This is a specialist skill under **Master Control**. It does not replace Master Control or the broader GatorBait Graphic Design skill.
 
+## Art source update — owner standing order, Nov. 29, 2026
+
+Brenden: "everything stays in Claude, Anthropic-native only." Final artwork for new work is made inside Claude with Anthropic-native tools, under Jarvis, the single controller and production writer. ChatGPT Pro and AP Mode are retired for new work, and so are the Codex and Muse seats. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. For new art, retain the Claude session, tool, prompt and reference inputs and the original master. No new third-party plugins. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone readability. Where the sections below send new creative to regular ChatGPT Pro or name AP Mode as the route, read "Claude, under Jarvis"; they remain as history and as the provenance record for existing masters.
+
 ## Standing art source (owner directive, Oct. 28, 2026)
 
 All final broadcast artwork and thumbnails originate in **regular ChatGPT Pro, normal Chat mode**, under the [Graphic Design art-source directive](../gatorbait-graphic-design/SKILL.md#standing-art-source-owner-directive-oct-28-2026). Work, Codex and technical tools may research, brief, prepare approved assets, QA and perform technical exports/integration; they do not supply replacement creative.

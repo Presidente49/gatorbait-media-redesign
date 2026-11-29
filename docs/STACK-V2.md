@@ -55,6 +55,14 @@ Keep what is free, scriptable and reachable from the cloud: **GitHub** (state, P
 6. A gate that is noisy gets fixed or demoted; a red check that is known noise does not block a docs-only or data-only change.
 7. Cost matters: fresh short sessions, small prompts, no re-reading history.
 
+### Token discipline (reaffirmed Nov. 29)
+
+Brenden restated rules 3, 4 and 7 on Nov. 29, 2026, with the order that everything stays in Claude:
+
+- A deterministic script beats an AI call for any lookup.
+- Fresh short sessions with small prompts.
+- Stay silent when nothing is found.
+
 ## Status (Oct. 9, ~11:20 p.m. ET): migrated tonight, no freeze
 
 Brenden asked not to freeze tonight, so the routine consolidation was done immediately:

@@ -39,7 +39,8 @@ if (!issue.id || !issue.cover || !issue.cover.url) { console.error('magazine-iss
 const STANDARDS = !POSTGAME && issue.layout === 'pregame' && Boolean(issue.teamSchedules || issue.teamRosters);
 const FSU_STORIES = !POSTGAME && VARIANT === 'fsu' && issue.id === '2026-11-27-florida-at-florida-state' && issue.storiesFirst === true;
 const VIDEOS = !FSU_STORIES && !POSTGAME && issue.layout === 'pregame' && Boolean(issue.videos && Array.isArray(issue.videos.items) && issue.videos.items.length);
-const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
+const FSU_ED = POSTGAME && VARIANT === 'fsu-postgame' && issue.edition === 'editorial'; // FSU postgame editorial edition (Nov. 29): src/magazine-fsu-postgame.{js,css} replace the cover, lead and package blocks for this one issue; other postgame editions are untouched
+const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
 // capture.js goes first: magazine.js mounts synchronously at its end, and the postgame signup needs window.GBM_CAPTURE by then.
 const runtimeBase = (POSTGAME ? read('sports-live/src/capture.js') + '\n;' : '') + read('sports-live/src/magazine.js') + read('sports-live/src/magazine-feed.js') + read('sports-live/src/magazine-pregame.js') +
   (POSTGAME ? '\n' + read('sports-live/src/magazine-postgame.js') : '');
@@ -50,7 +51,7 @@ const baseRuntime = VARIANT === 'wednesday' ? runtimeBase.replace('Six complete 
   // its kickoff countdown (the only timer: one tick a minute, cleared on remount, blank after kickoff) and the membership block.
   NEWS ? newsRuntime(runtimeBase + '\n' + read('sports-live/src/magazine-news.js')) :
   STANDARDS ? standardsRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : runtimeBase;
-const runtime = FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : baseRuntime;
+const runtime = FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : FSU_ED ? fsuEditorialRuntime(baseRuntime) : baseRuntime;
 // The FSU web issue links to Wix for the articles. Keep the complete source manuscripts for print and editorial use.
 const readerIssue = FSU_STORIES ? fsuArticleIndex(issue) : issue;
 function fsuArticleIndex(data) {
@@ -71,6 +72,15 @@ function fsuStoriesRuntime(code) {
   const from = 'return renderPregame(D);';
   if (code.split(from).length !== 2) throw new Error('FSU story-first dispatch not found exactly once');
   return code.replace(from, 'return renderFsuStories(D);');
+}
+// FSU postgame editorial: append the replacement blocks and drop the postgame functions they replace (the later declaration already wins; removing the dead copy keeps the bundle under the cap).
+function fsuEditorialRuntime(code) {
+  for (const [from, to] of [['  function pmScoreChip(S) {', '  function pmPdfLink(D, cls) {'], ['  function pmStart(m) {', '  function pmHead(id, D) {'], ['  function pmCover(D) {', '  function pmContents(D) {'], ['  function pmPackage(D, key) {', '  function pmSignup() {']]) {
+    const a = code.indexOf(from), b = code.indexOf(to);
+    if (a < 0 || b < a || code.split(from).length !== 2 || code.split(to).length !== 2) throw new Error('FSU editorial: block not found exactly once: ' + from);
+    code = code.slice(0, a) + code.slice(b);
+  }
+  return code + '\n' + read('sports-live/src/magazine-fsu-postgame.js');
 }
 function videosRuntime(code) {
   const swaps = [['pgNumbers(D) + pgWatch(D)', 'pgNumbers(D) + pgVideos(D) + pgWatch(D)'], ['pgPrintInit(root); pgStop();', 'pgPrintInit(root); pgVideosStart(root); pgStop();']];

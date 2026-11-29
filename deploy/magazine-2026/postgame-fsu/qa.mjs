@@ -17,10 +17,10 @@ const bundle = readFileSync('sports-live/magazine-fsu-postgame.js', 'utf8');
 const frame = readFileSync('sports-live/magazine-fsu-postgame-frame.html', 'utf8');
 const ISSUE = JSON.parse(readFileSync('sports-live/magazine-issue-fsu-postgame.json', 'utf8'));
 const stand = (w, h, label) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16328f"/><stop offset=".65" stop-color="#3a4f8f"/><stop offset="1" stop-color="#fa4616"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/><text x="50%" y="52%" fill="#fff" fill-opacity=".85" font-family="sans-serif" font-size="${Math.round(w / 16)}" text-anchor="middle">${label}</text></svg>`;
-const OPTIONAL = { columns: '#pm-columns', coverage: '#pm-coverage', damage: '#pm-damage', scoring: '#pm-scoring', box: '#pm-box', flow: '#pm-flow', quotes: '#pm-quotes' };
+const OPTIONAL = { columns: '#pm-columns', duo: '#pm-duo', coverage: '#pm-coverage', damage: '#pm-damage', scoring: '#pm-scoring', box: '#pm-box', flow: '#pm-flow', quotes: '#pm-quotes' };
 const present = Object.entries(OPTIONAL).filter(([k]) => ISSUE[k]);
-const SECTIONS = ['.pm-entrance', '#pm-cover', '.pm-final', '.pm-toc', '#pm-next', '.pm-foot'].concat(present.map(([, s]) => s));
-const SHOT = ['.pm-final', '#pm-next', '.pm-foot'].concat(present.map(([, s]) => s));
+const SECTIONS = ['.pm-strip', '#pm-story', '.pm-toc', '#pm-next', '.pm-foot'].concat(present.map(([, s]) => s));
+const SHOT = ['.pm-strip', '#pm-story', '#pm-next', '.pm-foot'].concat(present.map(([, s]) => s));
 const NMARKS = ISSUE.flow ? ISSUE.flow.marks.length : 0;
 const browser = await chromium.launch();
 const results = [];
@@ -69,9 +69,11 @@ for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430
       bad: [...root.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')).filter((h) => !/^(\/|#pm-|https:\/\/www\.gatorbaitmedia\.com\/|https:\/\/floridagators\.com\/?(galleries)?$|https:\/\/www\.instagram\.com\/hannahmorganphoto\/$)/.test(h)),
       anchorsOk: [...root.querySelectorAll('a[href^="#"]')].every((a) => !!root.querySelector(a.getAttribute('href'))),
       chart: flow ? { line: !!flow.querySelector('path.pm-ln'), dots: flow.querySelectorAll('.pm-mk').length, keys: flow.querySelectorAll('.pm-key li').length, marks: NMARKS, h: Math.round(flow.querySelector('.pm-area').getBoundingClientRect().height), quarterLabels: flow.querySelectorAll('.pm-qx span').length } : null,
-      lineRows, plays: root.querySelectorAll('.pm-plays li').length, tstats: root.querySelectorAll('.pm-tstats tbody tr').length, tiles: root.querySelectorAll('.pm-stats li').length, chip: (root.querySelector('.pm-scorechip') || {}).textContent, capture: cap ? cap.getAttribute('data-gbm-capture') : null,
+      lineRows, plays: root.querySelectorAll('.pm-plays li').length, tstats: root.querySelectorAll('.pm-tstats tbody tr').length, tiles: root.querySelectorAll('.pm-stats li').length, chip: (root.querySelector('.pm-sb2') || {}).textContent, alsoInside: /Also inside/i.test(root.textContent) || !!root.querySelector('.pm-lines,.pm-teasers'), twoHalves: !!root.querySelector('a[href*="two-halves"]'),
+      dupHrefs: (() => { const h = [...root.querySelectorAll('#pm-columns a,#pm-story a,#pm-duo a,#pm-coverage a')].map((a) => a.getAttribute('href').split('#')[0]); return h.filter((x, i) => h.indexOf(x) !== i); })(),
+      storyTop: Math.round((root.querySelector('#pm-columns h3') || root.querySelector('h2')).getBoundingClientRect().top + 0), foldH: window.innerHeight, ctaColor: (() => { const e = root.querySelector('.pm-gob'); if (!e) return null; const c = getComputedStyle(e); return c.color + ' on ' + c.backgroundColor; })(), capture: cap ? cap.getAttribute('data-gbm-capture') : null,
       fonts, low: low.slice(0, 12), lowCount: low.length, lowSignup: lowSignup.slice(0, 3), smallTaps: smallTaps.slice(0, 8), height: root.scrollHeight, title: document.title,
-      nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none', order: [...root.querySelectorAll('#pm-cover h2,.pm-it h3')].map((h) => h.textContent.slice(0, 30))
+      nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none', order: [...root.querySelectorAll('#pm-columns h3,#pm-story h2,#pm-duo h3,#pm-coverage span')].map((h) => h.textContent.slice(0, 30))
     };
   }, [SECTIONS, NMARKS]);
   const life = await page.evaluate(async () => {
@@ -93,8 +95,9 @@ for (const [name, width, height] of [['320', 320, 720], ['390', 390, 844], ['430
 }
 await browser.close();
 console.log(JSON.stringify(results.map((r) => ({ ...r, order: undefined })), null, 1));
-const fail = results.filter((r) => r.scrollW > r.clientW + 1 || r.over.length || r.missing.length || r.bad.length || r.h1 !== 1 || !r.anchorsOk || r.capture !== 'magazine' || r.lowCount || r.smallTaps.length || r.feed.length || r.errors.length || !r.life.gone || r.life.back !== 1 || !r.nativeHidden || r.imgsBroken || (ISSUE.scoring && r.lineRows.length !== 2) || (ISSUE.scoring && r.plays !== ISSUE.scoring.plays.length) || (ISSUE.flow && (!r.chart || !r.chart.line || r.chart.dots !== r.chart.marks || r.chart.keys !== r.chart.marks)));
-console.log('Cover headline:', results[1].h1Text, '| score chip:', results[1].chip, '| document title:', results[1].title);
+const fail = results.filter((r) => r.scrollW > r.clientW + 1 || r.over.length || r.missing.length || r.bad.length || r.h1 !== 1 || !r.anchorsOk || r.capture !== 'magazine' || r.lowCount || r.smallTaps.length || r.feed.length || r.errors.length || !r.life.gone || r.life.back !== 1 || !r.nativeHidden || r.alsoInside || r.twoHalves || r.dupHrefs.length || r.storyTop > r.foldH || r.imgsBroken || (ISSUE.scoring && r.lineRows.length !== 2) || (ISSUE.scoring && r.plays !== ISSUE.scoring.plays.length) || (ISSUE.flow && (!r.chart || !r.chart.line || r.chart.dots !== r.chart.marks || r.chart.keys !== r.chart.marks)));
+console.log('Lead order:', results[1].order.join(' | '), '| story heading top at 390:', results[1].storyTop, 'of', results[1].foldH, '| CTA:', results[1].ctaColor);
+console.log('Cover h1:', results[1].h1Text, '| score chip:', results[1].chip, '| document title:', results[1].title);
 console.log('Fonts in use (first family):', [...new Set(results.flatMap((r) => r.fonts))].join(', '));
 if (fail.length) { console.error('FAIL at', fail.map((f) => f.name).join(', ')); process.exit(1); }
 console.log('FSU postgame QA passed at 320/390/430/1366/1920. Screenshots in ' + out);

@@ -1,0 +1,63 @@
+/* FSU postgame, editorial edition: slim strip, Buddy Martin lead, one medium card, 2-up, one-line rows, 6-tile numbers strip. Barlow only (the shared variables). */
+#gbm-magazine-page.pm .pm-ed .pm-strip{background:var(--pm-navy);color:#fff;padding:6px 0 14px;border-top:5px solid var(--pm-cta)}
+#gbm-magazine-page.pm .pm-ed .pm-sk-r{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#gbm-magazine-page.pm .pm-ed .pm-sk{margin:0;font:800 22px/1 var(--mz-cond);letter-spacing:.01em;text-transform:uppercase;color:#fff}
+#gbm-magazine-page.pm .pm-ed .pm-sk span{color:var(--pm-cta)}
+#gbm-magazine-page.pm .pm-ed .pm-sk em{margin-left:8px;font:700 13px/1 var(--mz-cond);font-style:normal;letter-spacing:.3em;color:var(--pm-on-blue-2)}
+#gbm-magazine-page.pm .pm-ed .pm-sx{display:inline-flex;align-items:center;min-height:44px;font:600 14px/1 var(--mz-sans);color:var(--pm-on-blue)!important;-webkit-text-fill-color:var(--pm-on-blue)}
+#gbm-magazine-page.pm .pm-ed h1.pm-sb2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;font:700 19px/1 var(--mz-cond);letter-spacing:.02em;text-transform:uppercase;color:var(--pm-on-blue-2)}
+#gbm-magazine-page.pm .pm-ed .pm-sb2 b{margin-left:6px;font:800 36px/1 var(--mz-cond);color:#fff}
+#gbm-magazine-page.pm .pm-ed .pm-sb2 em{padding:6px 9px;background:#fff;font:800 14px/1 var(--mz-cond);font-style:normal;letter-spacing:.14em;color:var(--pm-navy)}
+#gbm-magazine-page.pm .pm-ed .pm-stm{margin:8px 0 0;font:500 13px/1.4 var(--mz-sans);color:var(--pm-on-blue-2)}
+#gbm-magazine-page.pm .pm-ed .pm-seg{padding:22px 0 0}
+#gbm-magazine-page.pm .pm-ed .pm-sh{margin:0 0 12px}
+#gbm-magazine-page.pm .pm-ed .pm-seg .pm-sh h2{font-size:clamp(28px,7vw,40px);line-height:1}
+#gbm-magazine-page.pm .pm-ed .pm-cg,#gbm-magazine-page.pm .pm-ed .pm-rows{list-style:none;margin:0;padding:0}
+#gbm-magazine-page.pm .pm-ed .pm-cg{display:grid;grid-template-columns:1fr;gap:16px}
+#gbm-magazine-page.pm .pm-ed .pm-c{display:flex;margin:0}
+#gbm-magazine-page.pm .pm-ed .pm-c>a,#gbm-magazine-page.pm .pm-ed .pm-sc{display:flex;flex-direction:column;width:100%;background:var(--pm-paper);border-top:4px solid var(--pm-cta);color:var(--pm-ink);text-decoration:none}
+#gbm-magazine-page.pm .pm-ed .pm-c0>a,#gbm-magazine-page.pm .pm-ed .pm-sc{border-top-color:var(--pm-orange)}
+#gbm-magazine-page.pm .pm-ed .pm-ci{position:relative;display:block}
+#gbm-magazine-page.pm .pm-ed .pm-ci .mz-frame img{object-fit:cover}
+#gbm-magazine-page.pm .pm-ed .pm-duo .pm-ci .mz-frame{aspect-ratio:16/10!important}
+#gbm-magazine-page.pm .pm-ed .pm-pl{position:absolute;left:12px;bottom:12px;width:52px;height:52px;border-radius:50%;background:var(--pm-cta);border:3px solid #fff}
+#gbm-magazine-page.pm .pm-ed .pm-pl::after{content:"";position:absolute;left:19px;top:12px;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
+#gbm-magazine-page.pm .pm-ed .pm-cb{display:flex;flex-direction:column;gap:6px;flex:1;padding:14px 16px 16px}
+#gbm-magazine-page.pm .pm-ed .pm-cb .pm-kick{margin:0}
+#gbm-magazine-page.pm .pm-ed .pm-c h3,#gbm-magazine-page.pm .pm-ed .pm-story h2{margin:0;font:800 clamp(25px,6.6vw,32px)/1.04 var(--mz-cond);color:var(--pm-ink);text-wrap:balance}
+#gbm-magazine-page.pm .pm-ed .pm-c0 h3{font-size:clamp(32px,9vw,54px);line-height:.98}
+#gbm-magazine-page.pm .pm-ed .pm-cd{font:400 16px/1.45 var(--mz-sans);color:var(--pm-mute)}
+#gbm-magazine-page.pm .pm-ed .pm-by{font:700 14px/1.3 var(--mz-sans);color:var(--pm-mute)}
+#gbm-magazine-page.pm .pm-ed .pm-go{margin-top:auto;padding-top:6px;font:800 18px/1.1 var(--mz-cond);color:var(--pm-orange)}
+#gbm-magazine-page.pm .pm-ed .pm-gob{align-self:flex-start;margin-top:8px;padding:14px 20px;background:var(--pm-orange);color:#fff!important;-webkit-text-fill-color:#fff;border-radius:4px;font-size:19px}
+#gbm-magazine-page.pm .pm-ed .pm-sc:hover .pm-gob{background:var(--pm-blue)}
+#gbm-magazine-page.pm .pm-ed .pm-it-cr{font:500 12px/1.3 var(--mz-sans);color:var(--pm-mute)}
+#gbm-magazine-page.pm .pm-ed .pm-rows{border-top:2px solid var(--pm-ink)}
+#gbm-magazine-page.pm .pm-ed .pm-rows a{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 2px;border-bottom:1px solid var(--pm-line);font:700 19px/1.2 var(--mz-cond);color:var(--pm-ink)}
+#gbm-magazine-page.pm .pm-ed .pm-rows b{flex:none;width:54px;font:800 12px/1 var(--mz-cond);letter-spacing:.14em;text-transform:uppercase;color:var(--pm-orange-ink)}
+#gbm-magazine-page.pm .pm-ed .pm-rows span{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#gbm-magazine-page.pm .pm-ed .pm-rows i{font-style:normal;color:var(--pm-orange)}
+#gbm-magazine-page.pm .pm-ed .pm-rows a:hover span{color:var(--pm-orange)}
+#gbm-magazine-page.pm .pm-ed .pm-damage{margin-top:26px;padding:24px 0 22px}
+#gbm-magazine-page.pm .pm-ed .pm-damage .pm-sh h2{font-size:clamp(26px,6.6vw,38px);line-height:1}
+#gbm-magazine-page.pm .pm-ed .pm-damage .pm-sh{margin-bottom:16px}
+#gbm-magazine-page.pm .pm-ed .pm-stats{grid-template-columns:repeat(2,1fr);gap:16px 14px}
+#gbm-magazine-page.pm .pm-ed .pm-stats b{font-size:clamp(34px,10vw,52px)}
+#gbm-magazine-page.pm .pm-ed .pm-stats span{margin-top:6px;font-size:14px}
+#gbm-magazine-page.pm .pm-ed .pm-stats small{font-size:13px}
+@media (min-width:640px){#gbm-magazine-page.pm .pm-ed .pm-stats{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:900px){
+#gbm-magazine-page.pm .pm-ed .pm-strip .pm-in{display:flex;align-items:center;gap:28px}
+#gbm-magazine-page.pm .pm-ed .pm-sk-r{flex:none;gap:24px}
+#gbm-magazine-page.pm .pm-ed h1.pm-sb2{flex:none;margin:0 0 0 12px}
+#gbm-magazine-page.pm .pm-ed .pm-stm{margin:0 0 0 auto;max-width:360px;text-align:right}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-cg{grid-template-columns:1.45fr 1fr}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-c:not(.pm-c0) .pm-ci .mz-frame{aspect-ratio:1/1!important}
+#gbm-magazine-page.pm .pm-ed .pm-lead2 .pm-sh h2{font-size:28px}
+#gbm-magazine-page.pm .pm-ed .pm-duo .pm-cg{grid-template-columns:1fr 1fr}
+#gbm-magazine-page.pm .pm-ed .pm-sc{display:grid;grid-template-columns:5fr 6fr}
+#gbm-magazine-page.pm .pm-ed .pm-sc .pm-cb{padding:22px 24px}
+#gbm-magazine-page.pm .pm-ed .pm-seg{padding-top:30px}
+}
+@media (min-width:1000px){#gbm-magazine-page.pm .pm-ed .pm-stats{grid-template-columns:repeat(6,1fr)}}
+#gbm-magazine-page.pm .pm-ed .pm-damage .pm-in{display:block}

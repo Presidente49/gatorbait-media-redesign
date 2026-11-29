@@ -50,6 +50,14 @@ MAG_VARIANT=fsu-postgame node sports-live/build-magazine.mjs
    (the Flower Power cover's focal point, 70% 38%), so a re-pin from the kit keeps the runner centered. Its output for `06eb341b` and `0667bc89`
    is byte-identical to rev 181 and rev 182 (djb2xor 445823576 and 1981443288).
 
+## Editorial edition (Nov. 29): Buddy Martin lead
+
+The issue sets `edition: "editorial"` (the generator writes it), so `build-magazine.mjs` bundles `sports-live/src/magazine-fsu-postgame.{js,css}` and drops the
+postgame functions they replace (other postgame editions build as before). Page order: slim cover and scoreboard strip, `columns` (Buddy Martin's two columns, the
+lead), the game story (`cover`, one medium card, display `headline` plus the real post title in `cover.tip`), `duo` (two cards side by side, `video: true` adds the play badge),
+`coverage` (one-line rows), then a 6-tile By the Numbers strip, score by score, box score, game flow, up next. Optional item fields: `tip` (real post title, shown as the link title), `cta`, `video`.
+No `teasers` or `lines` (the "Also inside" list is gone). The 6-tile strip is fixed in the generator (no yards bars).
+
 ## The copy file (`copy.example.json` has every field with a placeholder and notes)
 
 A `[REQUIRED ...]` or `[HEADLINE]`-style placeholder stops the build. A value that is exactly `[OPTIONAL ...]` is ignored, so leave

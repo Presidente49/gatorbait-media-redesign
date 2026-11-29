@@ -2,8 +2,8 @@
   "cover": {
     "kicker": "Postgame · Doak Campbell Stadium · Nov. 27",
     "coverTitle": "Flower Power",
-    "headline": "No. 20 Florida beats Florida State 26-10 behind six sacks, two interceptions and four field goals",
-    "dek": "Florida's defense sacked Florida State six times, intercepted two passes and stopped the Seminoles on downs twice in the final five minutes. Patrick Durkin made all four of his field goals, and Jadan Baugh went over 1,000 rushing yards for the season.",
+    "headline": "Flower Power: Florida beats FSU 26-10",
+    "dek": "No. 20 Florida beat Florida State with six sacks, two J'Vari Flowers interceptions and four Patrick Durkin field goals. Jadan Baugh topped 1,000 rushing yards.",
     "byline": "By Brenden Martin · GatorBait Media",
     "cta": "Read the game story",
     "url": "/post/flower-power-no-20-florida-beats-florida-state-26-10",
@@ -16,23 +16,11 @@
       "credit": "Photo by Chris Spears, GatorBait Media.",
       "uaa": false
     },
-    "teasers": [
-      "Six sacks, two J'Vari Flowers interceptions",
-      "Patrick Durkin: 4 of 4 on field goals",
-      "Jadan Baugh passes 1,000 rushing yards",
-      "FSU's last four drives ended in turnovers"
-    ],
-    "linesLabel": "Also inside",
-    "lines": [
-      "The damage report: how Florida won the second half",
-      "Every scoring play, with the score after each",
-      "The full box score and team stats",
-      "How the win probability moved, play by play"
-    ]
+    "tip": "Flower Power: No. 20 Florida beats Florida State 26-10"
   },
   "columns": {
-    "kicker": "The columns",
-    "title": "What our writers made of the game",
+    "kicker": "Editorial lead",
+    "title": "Buddy Martin on the win",
     "items": [
       {
         "rubric": "Column",
@@ -46,19 +34,22 @@
           "height": 642,
           "alt": "Florida blockers drive a ball carrier through a Florida State tackler in the first half at Doak Campbell Stadium.",
           "credit": "Photo by Chris Spears, GatorBait Media."
-        }
+        },
+        "cta": "Read Buddy's column",
+        "tip": "FSU-Florida: Finding the Beauty on a White-Knuckle Night"
       },
       {
         "rubric": "Column",
-        "author": "Franz Beard",
-        "title": "For Sumrall, the reward of beating FSU is one day off",
-        "dek": "Franz Beard: Jon Sumrall will take one football-free Saturday after beating FSU, then dive into recruiting, exit interviews and bowl prep. His plan, in his own words.",
-        "url": "/post/for-sumrall-the-reward-of-beating-fsu-is-one-day-off",
+        "author": "Buddy Martin",
+        "title": "Sumrall Won't Pop the Cork. Fine. At Least We Can Crack A Beer, Right?",
+        "dek": "Buddy Martin on Florida's 26-10 win over Florida State, Jon Sumrall's first 8-4 regular season, and why Gators fans have earned a moment to celebrate.",
+        "url": "/post/sumrall-wont-pop-the-cork",
+        "cta": "Read the column",
         "image": {
-          "id": "d3cfa5_2a61983b075444e09cef9d31fa6080d0",
-          "width": 800,
-          "height": 618,
-          "alt": "Florida players pose on the field with the Albert and Alberta mascots and fans after the Gators’ 26-10 win at Florida State.",
+          "id": "d3cfa5_c01d2947fc9f46dc85593b39190ff49e",
+          "width": 960,
+          "height": 544,
+          "alt": "Florida players in white jerseys pose on the field with the Albert mascot and fans after the win at Doak Campbell Stadium.",
           "credit": "Photo by Chris Spears, GatorBait Media."
         }
       }
@@ -66,28 +57,19 @@
   },
   "coverage": {
     "kicker": "The game package",
-    "title": "Everything GatorBait published on the game",
+    "title": "Box score and live updates",
     "items": [
       {
         "rubric": "Stats",
-        "author": "GatorBait Staff",
-        "title": "Florida vs. Florida State: Box Score, Stats and Key Takeaways",
-        "dek": "Box score, scoring summary, top performers and team stats from No. 20 Florida's 26-10 win at Florida State on Nov. 27, 2026, all from ESPN.",
-        "url": "/post/florida-vs-florida-state-box-score-stats-and-key-takeaways"
+        "title": "Box score, stats and key takeaways",
+        "url": "/post/florida-vs-florida-state-box-score-stats-and-key-takeaways",
+        "tip": "Florida vs. Florida State: Box Score, Stats and Key Takeaways"
       },
       {
         "rubric": "Live",
-        "author": "GatorBait Staff",
-        "title": "Live updates: No. 20 Florida at Florida State (final: Florida 26, Florida State 10)",
-        "dek": "The quarter-by-quarter record of the game, with team numbers from ESPN.",
-        "url": "/post/live-updates-no-20-florida-at-florida-state"
-      },
-      {
-        "rubric": "Video",
-        "author": "GatorBait Staff",
-        "title": "Jeramiah McCloud Wore the Seminole Headdress at Doak",
-        "dek": "The clip from the field after the win, with a gallery of Chris Spears’s photos.",
-        "url": "/post/jeramiah-mccloud-wore-the-seminole-headdress-at-doak"
+        "title": "Live updates from the game",
+        "url": "/post/live-updates-no-20-florida-at-florida-state",
+        "tip": "Live updates: No. 20 Florida at Florida State (final: Florida 26, Florida State 10)"
       }
     ]
   },
@@ -102,11 +84,49 @@
   },
   "reference": "[OPTIONAL]",
   "credits": "[OPTIONAL]",
-  "asOf": "Checked Nov. 28, 2026, 9:13 a.m. ET.",
+  "asOf": "Checked Nov. 29, 2026.",
   "issue": "[OPTIONAL]",
   "final": "[OPTIONAL]",
   "sections": "[OPTIONAL]",
   "teamNames": "[OPTIONAL]",
   "scoreAbbr": "[OPTIONAL]",
-  "set": "[OPTIONAL]"
+  "set": "[OPTIONAL]",
+  "duo": {
+    "kicker": "Also from the game",
+    "title": "More from the game",
+    "items": [
+      {
+        "rubric": "Column",
+        "author": "Franz Beard",
+        "title": "For Sumrall, the reward of beating FSU is one day off",
+        "dek": "Franz Beard: Jon Sumrall will take one football-free Saturday after beating FSU, then dive into recruiting, exit interviews and bowl prep. His plan, in his own words.",
+        "url": "/post/for-sumrall-the-reward-of-beating-fsu-is-one-day-off",
+        "image": {
+          "id": "d3cfa5_2a61983b075444e09cef9d31fa6080d0",
+          "width": 800,
+          "height": 618,
+          "alt": "Florida players pose on the field with the Albert and Alberta mascots and fans after the Gators’ 26-10 win at Florida State.",
+          "credit": "Photo by Chris Spears, GatorBait Media."
+        },
+        "cta": "Read the column",
+        "tip": "For Sumrall, the reward of beating FSU is one day off"
+      },
+      {
+        "rubric": "Video",
+        "author": "GatorBait Staff",
+        "title": "Jeramiah McCloud Wore the Seminole Headdress at Doak",
+        "video": true,
+        "cta": "Watch the clip",
+        "dek": "The clip from the field after the win, with a gallery of Chris Spears's photos.",
+        "url": "/post/jeramiah-mccloud-wore-the-seminole-headdress-at-doak",
+        "image": {
+          "id": "16b519_d428681ca96846bc9ef0a7dd158d664e",
+          "width": 3000,
+          "height": 1963,
+          "alt": "Florida defensive tackle Jeramiah McCloud wears a Seminole headdress after the win at Doak Campbell Stadium while a fan films him on a phone.",
+          "credit": "Photo by Chris Spears, GatorBait Media."
+        }
+      }
+    ]
+  }
 }

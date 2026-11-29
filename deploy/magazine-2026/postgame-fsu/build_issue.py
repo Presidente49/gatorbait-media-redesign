@@ -28,8 +28,8 @@ HOSTS = ('https://site.web.api.espn.com', 'https://site.api.espn.com')  # the se
 SITE_HOSTS = {'gatorbaitmedia.com', 'www.gatorbaitmedia.com'}
 ORD = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth'}
 MONTH = {1: 'Jan.', 2: 'Feb.', 3: 'March', 4: 'April', 5: 'May', 6: 'June', 7: 'July', 8: 'Aug.', 9: 'Sept.', 10: 'Oct.', 11: 'Nov.', 12: 'Dec.'}
-ALLOWED_COPY = {'cover', 'columns', 'coverage', 'quotes', 'next', 'reference', 'credits', 'asOf', 'issue', 'final', 'sections', 'teamNames', 'scoreAbbr', 'set'}
-CONTENTS = [('columns', 'The columns'), ('coverage', 'The game package'), ('damage', 'By the numbers'), ('scoring', 'Score by score'), ('box', 'Box score'), ('flow', 'Game flow'), ('quotes', 'In their words'), ('next', 'Up next')]
+ALLOWED_COPY = {'cover', 'columns', 'duo', 'coverage', 'quotes', 'next', 'reference', 'credits', 'asOf', 'issue', 'final', 'sections', 'teamNames', 'scoreAbbr', 'set'}
+CONTENTS = [('columns', 'Buddy Martin'), ('duo', 'More from the game'), ('coverage', 'The game package'), ('damage', 'By the numbers'), ('scoring', 'Score by score'), ('box', 'Box score'), ('flow', 'Game flow'), ('quotes', 'In their words'), ('next', 'Up next')]
 DEFAULT_LINKS = [  # evergreen footer links, the same ones the Vanderbilt edition used; replaced by copy.reference.links when given
     {'label': 'Schedule and results', 'url': '/post/florida-gators-2026-roster-and-schedule-update-auburn-opens-sec-play#schedule'},
     {'label': 'Roster', 'url': '/post/florida-gators-2026-roster-and-schedule-update-auburn-opens-sec-play#roster'},
@@ -205,7 +205,8 @@ def norm_items(P, key):
     for n, s in enumerate(items):
         where = '%s.items[%d]' % (key, n)
         if not isinstance(s, dict): err(where + ' must be an object'); continue
-        r = {k: s[k] for k in ('rubric', 'author', 'title', 'dek', 'url', 'read') if s.get(k)}
+        r = {k: s[k] for k in ('rubric', 'author', 'title', 'dek', 'url', 'read', 'tip', 'cta') if s.get(k)}
+        if s.get('video'): r['video'] = True
         if 'lead' in s: r['lead'] = bool(s['lead'])
         elif n == 0: r['lead'] = True
         if s.get('image'): r['image'] = norm_image(s['image'], where + '.image')
@@ -484,6 +485,7 @@ def build(d, copy, a, src):
                      % (OP_N, datetime.datetime.now(ET).strftime('%Y-%m-%d %H:%M'), src, a.event, nm(winner_c), max(FS, OS), nm(loser_c), min(FS, OS), '' if final else ' (NOT FINAL: test build, do not publish)', a.copy_hash)),
         'id': '%s-postgame-%s' % (kick.strftime('%Y-%m-%d'), re.sub(r'[^a-z0-9]+', '-', OP_N.lower()).strip('-')),
         'layout': 'postgame',
+        'edition': 'editorial',
         'issue': {'number': 'Postgame edition', 'date': date_long, 'week': '%s%s%s%s' % (nm(away_c), ' vs. ' if neutral else ' at ', nm(home_c), ' \u00b7 ' + v_city if v_city else ''), 'home': 'GatorBait Media',
                   'pageTitle': 'GatorBait Magazine | Postgame: %s %d, %s %d' % (nm(winner_c), max(FS, OS), nm(loser_c), min(FS, OS))},
         'cover': {'score': {'away': nm(away_c), 'awayScore': str(S[str(away_c['team']['id'])]), 'home': nm(home_c), 'homeScore': str(S[str(home_c['team']['id'])]), 'label': label}},
@@ -504,12 +506,13 @@ def build(d, copy, a, src):
         out['items'] = rows
         return out
     issue['columns'] = package('columns', 'The columns', 'What our writers made of the game', None)
+    issue['duo'] = package('duo', 'Also from the game', 'More from the game', None)
     issue['coverage'] = package('coverage', 'The game package', 'Everything GatorBait published on the game', None)
     issue['damage'] = {'kicker': 'By the numbers', 'title': dtitle,
                        'dek': ('%s The %s finished with %s yards to %s and converted %s third downs.' % (half_sent, us_nick, sv(tu, 'totalYards'), poss(OP_N) + ' ' + str(sv(to, 'totalYards')), of(sv(tu, 'thirdDownEff')))).strip() if sv(tu, 'totalYards') and sv(to, 'totalYards') and sv(tu, 'thirdDownEff') else half_sent,
                        'yards': {'label': 'Total yards', 'rows': [{'name': US_N, 'value': toint(sv(tu, 'totalYards')), 'us': True}, {'name': OP_N, 'value': toint(sv(to, 'totalYards'))}]},
-                       'stats': tiles[:8], 'source': 'Source: ESPN box score (event %s).' % a.event}
-    if not (sv(tu, 'totalYards') and sv(to, 'totalYards')): issue['damage'].pop('yards'); warn('no total yards from ESPN; the yards bars are left out')
+                       'stats': tiles[:6], 'source': 'Source: ESPN box score (event %s).' % a.event}
+    issue['damage'].pop('yards')  # editorial edition: the numbers section is a 6-tile strip, no yards bars (total yards stay in the dek and the box score)
     issue['scoring'] = {'kicker': 'Score by score', 'title': 'How the points came',
                         'dek': ('Every scoring play, with the game clock. ' + ('The lead never changed hands' if not changes else 'The lead changed hands %s' % plural(changes, 'time')) + (' and the score was tied %s.' % plural(ties, 'time') if ties else '.')),
                         'cols': q_cols, 'rows': [srow(away_c, lso if away_c is op_c else lsu, S[str(away_c['team']['id'])]), srow(home_c, lso if home_c is op_c else lsu, S[str(home_c['team']['id'])])],
@@ -534,7 +537,7 @@ def build(d, copy, a, src):
             if f not in ('kicker', 'title', 'dek', 'source'): err('copy.sections.%s.%s: only kicker, title, dek and source can be set' % (k, f))
             else: issue[k][f] = val
     # credits: from the photos unless the copy says otherwise
-    imgs = [x for x in [issue['cover'].get('image')] + [it.get('image') for key in ('columns', 'coverage') for it in (issue.get(key) or {}).get('items', [])] if x]
+    imgs = [x for x in [issue['cover'].get('image')] + [it.get('image') for key in ('columns', 'duo', 'coverage') for it in (issue.get(key) or {}).get('items', [])] if x]
     other = []
     for x in imgs:
         if not x.get('uaa') and x['credit'] and x['credit'] not in other: other.append(x['credit'])
@@ -545,7 +548,7 @@ def build(d, copy, a, src):
     # contents: only sections that exist
     issue['contents'] = {'label': 'In this issue', 'items': [{'id': k, 'label': l} for k, l in CONTENTS if issue.get(k)]}
     # the final order of keys
-    order_keys = ['$comment', 'id', 'layout', 'issue', 'cover', 'final', 'contents', 'columns', 'coverage', 'damage', 'scoring', 'box', 'flow', 'quotes', 'next', 'reference', 'credits', 'asOf']
+    order_keys = ['$comment', 'id', 'layout', 'edition', 'issue', 'cover', 'final', 'contents', 'columns', 'duo', 'coverage', 'damage', 'scoring', 'box', 'flow', 'quotes', 'next', 'reference', 'credits', 'asOf']
     issue = {k: issue[k] for k in order_keys if issue.get(k)}
     for p in (copy.get('set') or {}).items():
         try: set_path(issue, p[0], p[1]); print('  copy.set applied:', p[0])
@@ -568,7 +571,7 @@ def validate(issue, copy):
     for req in ('kicker', 'coverTitle', 'headline', 'dek', 'byline', 'cta', 'url', 'image'):
         if not C.get(req): err('cover.%s is required (copy.cover.%s)' % (req, req))
     chk(C.get('kicker'), 80, 'cover.kicker', False); chk(C.get('coverTitle'), 40, 'cover.coverTitle', False); chk(C.get('headline'), 200, 'cover.headline', False); chk(C.get('dek'), 600, 'cover.dek', False)
-    chk(C.get('byline'), 80, 'cover.byline', False); chk(C.get('cta'), 60, 'cover.cta', False); chk(C.get('linesLabel'), 40, 'cover.linesLabel', False)
+    chk(C.get('tip'), 200, 'cover.tip', False); chk(C.get('byline'), 80, 'cover.byline', False); chk(C.get('cta'), 60, 'cover.cta', False); chk(C.get('linesLabel'), 40, 'cover.linesLabel', False)
     if C.get('url'): url(C['url'], 'cover.url', True)
     for t in C.get('teasers', []): chk(t, 60, 'cover.teasers')
     if len(C.get('teasers', [])) > 4: err('cover.teasers: %d items, the cover shows 4' % len(C['teasers']))
@@ -585,14 +588,14 @@ def validate(issue, copy):
     for m in F['meta']: chk(m, 60, 'final.meta')
     for t in F['teams']: chk(t['name'], 30, 'final.teams.name'); chk(t.get('rank'), 12, 'final.teams.rank', False)
     # heads of every section (kicker 60, title 120, dek 400)
-    for key in ('columns', 'coverage', 'damage', 'scoring', 'box', 'flow', 'quotes'):
+    for key in ('columns', 'duo', 'coverage', 'damage', 'scoring', 'box', 'flow', 'quotes'):
         if key in issue: chk(issue[key].get('kicker'), 60, key + '.kicker', False); chk(issue[key].get('title'), 120, key + '.title'); chk(issue[key].get('dek'), 400, key + '.dek', False)
-    for key in ('columns', 'coverage'):
+    for key in ('columns', 'duo', 'coverage'):
         P = issue.get(key)
         if not P: continue
         if len(P['items']) > 12: err('%s: %d items, the renderer shows 12' % (key, len(P['items'])))
         for n, it in enumerate(P['items']):
-            w = '%s.items[%d]' % (key, n); chk(it.get('title'), 200, w + '.title'); chk(it.get('dek'), 400, w + '.dek', False); chk(it.get('rubric'), 40, w + '.rubric', False); chk(it.get('author'), 60, w + '.author', False); chk(it.get('read'), 30, w + '.read', False)
+            w = '%s.items[%d]' % (key, n); chk(it.get('title'), 200, w + '.title'); chk(it.get('dek'), 400, w + '.dek', False); chk(it.get('rubric'), 40, w + '.rubric', False); chk(it.get('author'), 60, w + '.author', False); chk(it.get('read'), 30, w + '.read', False); chk(it.get('tip'), 200, w + '.tip', False); chk(it.get('cta'), 40, w + '.cta', False)
             if it.get('url'): url(it['url'], w + '.url', True)
     D = issue['damage']; chk(D['source'], 240, 'damage.source')
     if 'yards' in D:
@@ -656,7 +659,7 @@ def validate(issue, copy):
         if not x: return
         ids.append((x['id'], w)); chk(x['alt'], 200, w + '.alt'); chk(x['credit'], 120, w + '.credit')
     img(C.get('image'), 'cover.image')
-    for key in ('columns', 'coverage'):
+    for key in ('columns', 'duo', 'coverage'):
         for n, it in enumerate((issue.get(key) or {}).get('items', [])): img(it.get('image'), '%s.items[%d].image' % (key, n))
     seen = {}
     for i, w in ids:
@@ -664,7 +667,7 @@ def validate(issue, copy):
         seen[i] = w
     # one canonical article URL, one primary home
     urls = {}
-    for w, u in [('cover.url', C.get('url'))] + [('%s.items[%d].url' % (k, n), it.get('url')) for k in ('columns', 'coverage') for n, it in enumerate((issue.get(k) or {}).get('items', []))]:
+    for w, u in [('cover.url', C.get('url'))] + [('%s.items[%d].url' % (k, n), it.get('url')) for k in ('columns', 'duo', 'coverage') for n, it in enumerate((issue.get(k) or {}).get('items', []))]:
         s = safe_url(u).split('#')[0].rstrip('/')
         if s in urls: err('%s repeats %s (one canonical article URL, one primary editorial home)' % (w, urls[s]))
         elif s: urls[s] = w

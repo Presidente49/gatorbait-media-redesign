@@ -1,0 +1,13 @@
+<!-- GBM_RECRUITING_V1 src=__SHA__ immutable=1 bundle=sports-live/recruiting-tracker.js route=/gatorbait-media-blogs/categories/gator-recruiting redirect=/recruiting mode=keep (tracker above the section's story list) -->
+<style id="gbm-recruit-shell">html.gbm-rtpre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-recruit-loader">(function(){
+if(window.__GBMRT_LOADER__)return;window.__GBMRT_LOADER__=1;
+var loaded=false,H=document.documentElement.classList,R=/^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
+function on(){return R.test(location.pathname||'')}
+function stop(){clearTimeout(window.__GBMRT_T__);H.remove('gbm-rtpre')}
+function sync(){if(window.__GBM_RECRUIT__){stop();return}
+if(!on()){stop();return}
+if(loaded)return;loaded=true;H.add('gbm-rtpre');window.__GBMRT_T__=setTimeout(stop,7000);
+window.__GBM_RECRUIT_CFG__={keep:true};
+var s=document.createElement('script');s.id='gbm-recruit-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/sports-live/recruiting-tracker.js';s.onerror=function(){loaded=false;stop()};s.onload=function(){setTimeout(stop,400)};document.head.appendChild(s)}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

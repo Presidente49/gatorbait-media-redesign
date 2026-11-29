@@ -33,6 +33,8 @@ Brenden: "We don't have any spots for me taking advantage of the signing in" and
 - **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
 - **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
 
+**Standing order, Nov. 29 (Brenden): writer-portal columns publish automatically.** "This should always be automated. You shouldn't have to ask me any questions. This should be just done." When Buddy Martin's team (or another staff columnist) emails that a column is "ready to post" in the writers portal, Jarvis converts it in the house format, checks the stats against a primary source, publishes it and lets the standard new-story email automation (e4ff0da9, the Nov. 29 template) send. Don't ask first. This covers columns the writers mark ready, not Jarvis's own staff drafts. A routine checks Gmail for "writers portal" emails every hour.
+
 **Standing order, Nov. 29 (Brenden): recruiting is the profit lane.** "It's important that we're doing and scouring and scraping the most recent recruiting information, because that is really where the margin line lies for profit."
 - **Daily story:** live by 12 p.m. ET. "Recruiting Desk" `trig_01GQxry3…` runs at 7:51 a.m. ET.
 - **Breaking-news sweeps:** 1:51 and 7:51 p.m. ET; they publish only on real news. Approved by Brenden, "Yes to both."

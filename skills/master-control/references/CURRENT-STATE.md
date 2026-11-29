@@ -1,5 +1,18 @@
 # Master Control Current State
 
+## Standing order: every Magazine issue gets cover art — Brenden, Nov. 29, 2026
+
+Brenden: "Every time we put out the magazine, I want a piece of art on the front page. I want to stand out. I wanna be the best." Each cover should be something people share, save as a screensaver and look forward to, in the spirit of the old AP Mode thumbnails.
+
+- **The cover is a designed piece of art.** It is never a plain photo plus a headline. It centers on one hero: one of our own photos (credited, e.g. Chris Spears) of a player, a coach or a moment, with layered depth, Barlow type and controlled orange/blue.
+- **Every issue ships three sizes:**
+  - the Magazine cover / share card, 1080x1350;
+  - a phone wallpaper, 1170x2532, with the masthead kept clear of the lock-screen clock;
+  - a desktop wallpaper, 2560x1440.
+  - Offer the wallpapers as downloads on the issue.
+- **Every fact on the art is verified.** That covers the score, date, venue and any name. Never put a player name on art without confirmation.
+- **First piece:** "THE WIN" (Florida 26, Florida State 10). It is built from Chris Spears photo p67, Media Manager 16b519_ef5f156e30fa4de5838a98762de95b8b. The HTML master and render script are kept with the art.
+
 ## Site status for every agent and desk — Nov. 29, 2026
 
 Florida's regular season is over: Florida 26, Florida State 10 on Nov. 27 (8-4). Brenden's standing direction today: Jarvis is the single controller ("you are the boss", "allow all" for routine work); the approval list in START-HERE still holds (subscriber sends, automations, money, pricing and coupon terms, account connections, deleting live content).

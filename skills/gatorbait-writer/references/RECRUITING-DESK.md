@@ -55,3 +55,17 @@ For game statistics the rule is still ESPN or FloridaGators.com only. For recrui
 - Art: the "Recruiting Notebook" series card, credited "Graphic: GatorBait Media". No recruit photos without a clear, permitted source and a credit.
 - Receipt on issue #34 after each publish: what ran and which sources it rests on.
 - No subscriber email, no automation change.
+
+## Recruiting Watch
+
+Standing order (Brenden Martin, Nov. 29, 2026): "It's important that we're doing and scouring and scraping the most recent recruiting information, because that is really where the margin line lies for profit." For the desk that means:
+
+> Recruiting is the profit lane. Scour the freshest information. One recruiting story is live by 12 p.m. ET every day. Breaking-news sweeps run at 1:51 p.m. and 7:51 p.m. ET. Signing week runs as one live post, updated in place, plus a nightly wrap.
+
+The watch (`.github/workflows/recruiting-watch.yml`) runs every 20 minutes. It reads ESPN, 247Sports, ESPN team news, FloridaGators.com and Google News for Florida's 2027 and 2028 classes and the transfer portal. It flags what changed since its last read and what disagrees with `recruiting/recruits.json`. Its feed lives on the bot-only branch `data/recruiting-watch`, never on main.
+
+- **Read [`recruiting/watch/NEW.md`](https://github.com/Presidente49/gatorbait-media-redesign/blob/data/recruiting-watch/recruiting/watch/NEW.md) first, at every sweep.** It holds the last 24 hours, newest first, with the service, link and confirmation level for each item (player or school, two outlets, one outlet, tip). Below that are a desk check against recruits.json and the sources that loaded.
+- `latest.json` is the snapshot, `events.ndjson` the full log, and `portal.json` the transfer-portal section.
+- Chase each lead to its source, then update recruits.json once the change is confirmed. The watch never writes to the site.
+
+**A watch event is a lead, not a publishable fact,** until the sourcing rule above is met. "Two outlets" means ESPN and 247Sports both list the change; the story still credits each by name with the date read. Google News items are tips. X posts are unverified leads: a post from a player's own account counts as his announcement only after the desk confirms the account is his (linked from his 247Sports or On3 profile, or matching an earlier verified post). A service showing a player as signed is not a signing until FloridaGators.com announces it.

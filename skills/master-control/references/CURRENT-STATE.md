@@ -11,7 +11,13 @@ Brenden: "Every time we put out the magazine, I want a piece of art on the front
   - a desktop wallpaper, 2560x1440.
   - Offer the wallpapers as downloads on the issue.
 - **Every fact on the art is verified.** That covers the score, date, venue and any name. Never put a player name on art without confirmation.
-- **First piece:** "THE WIN" (Florida 26, Florida State 10). It is built from Chris Spears photo p67, Media Manager 16b519_ef5f156e30fa4de5838a98762de95b8b. The HTML master and render script are kept with the art.
+- **House cover model (Brenden approved, Nov. 29):** "Flowers in Flight" (`assets/covers/flowers-in-flight-cover-1536x2048.jpg`). Build every cover to this standard:
+  - one navy color grade over the whole image;
+  - players cut out over the stadium, with real depth;
+  - a cream, paper-textured GATORBAIT masthead with MAGAZINE under it;
+  - a huge two-line headline across the bottom that never covers the action;
+  - a clean dateline at top and a credit bar at the bottom ("Photo illustration / Photo by Chris Spears" when the background is altered).
+- Brenden rejected these on Nov. 29: gradient overlays on the photo, a headline that hides the air under a leaping player, the script logo and a green-scale masthead.
 
 ## Site status for every agent and desk — Nov. 29, 2026
 

@@ -17,6 +17,14 @@ Brenden: "Every time we put out the magazine, I want a piece of art on the front
   - a cream, paper-textured GATORBAIT masthead with MAGAZINE under it;
   - a huge two-line headline across the bottom that never covers the action;
   - a clean dateline at top and a credit bar at the bottom ("Photo illustration / Photo by Chris Spears" when the background is altered).
+- **Every new Magazine issue shares with its cover (Brenden, Nov. 29).** Set the /magazine page's (STATIC_PAGE `nh0hy`) SEO tags to the cover:
+  - `og:image` and `twitter:image` point to a 16:9 share card (1600x900) with the whole cover centered;
+  - the title, description, `og:` and `twitter:` text use the issue headline;
+  - the JSON-LD caption matches the cover.
+  - The call: PATCH `https://www.wixapis.com/promote/seo/v1/item-seo-tags/STATIC_PAGE/nh0hy` with `{itemSeoTags:{tags},fieldMask:"tags",publish:true}`. Never run a full-site publish after it.
+  - "Flowers in Flight" share card: `d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg`.
+  - A blog post announcing an issue uses the same 16:9 card as its cover image. Keep its photos to one cover image; the Spaces app turned a 13-photo gallery into a cluttered preview.
+- **Cyber Weekend promo on the Magazine:** the sale embed `6e7b2d79` (rev 2) also mounts the band on /magazine, inside `#gbm-mag-promo-slot` when the Magazine provides it (beside the cover on desktop), otherwise directly above the page. It self-hides after Tuesday, Dec. 1, 11:59 p.m. ET. Rollback: `deploy/magazine-2026/postgame-fsu/flowers-in-flight/rollback-sale-embed-6e7b2d79-rev1.html`.
 - Brenden rejected these on Nov. 29: gradient overlays on the photo, a headline that hides the air under a leaping player, the script logo and a green-scale masthead.
 
 ## Site status for every agent and desk — Nov. 29, 2026

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-11-29T19:22:32.662Z",
+ "generatedAt": "2026-11-29T19:42:01.346Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -14,8 +14,34 @@
    "incoming": []
   }
  },
- "leads": [],
+ "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators NEED to Add a Transfer Portal Running Back After Jadan Baugh Declares for NFL?",
+   "outlet": "kagstv.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcVJ4WVk0ekZGaVVQeVo3SEZKV2RNMlpzNzlDMU9xMDZxamdGcTlrMm5XWEVHVkpqWThMd2NTTjNqUVVfMmhKMnQ0ZjJ2WEYyS01LTFNvZkg1UXpISU5sa0ZfWmY3VXZGZ2NXMVR0WnZkQmJnblc0anMwM2RFRTZzV3Y1RmVNZHdtX2gzTHdpS1hFNTlnU2pTMmVRb25CQnAwdVlWV3RCcXRHTUk3UWZoZWlnR2JBV0h5SFgxQ3ZweVNzUmxvczM5ZFpfWW5HaUpjaC0yNExEWlhFY1J2ZmVJajlBa1J0cFpMQktQUUhvdGotRkFWNFV6TjdwOVUzZ1daT0dVNUU4TnFIT1pCeGd0bWFXMktpUThJcjN5LU1oOUxtbDZKdml6RUhRN050cDBBSTN0Z1BSZ1k?oc=5",
+   "publishedAt": "2026-11-29T19:34:28.000Z",
+   "firstSeenAt": "2026-11-29T19:42:01.346Z",
+   "confirmation": "tip",
+   "summary": "kagstv.com (via Google News): \"Florida Gators NEED to Add a Transfer Portal Running Back After Jadan Baugh Declares for NFL?\" (2:34 p.m. Nov. 29). A tip: read the story and confirm with a named source."
+  }
+ ],
  "headlines": [
+  {
+   "title": "Florida Gators NEED to Add a Transfer Portal Running Back After Jadan Baugh Declares for NFL?",
+   "outlet": "kagstv.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcVJ4WVk0ekZGaVVQeVo3SEZKV2RNMlpzNzlDMU9xMDZxamdGcTlrMm5XWEVHVkpqWThMd2NTTjNqUVVfMmhKMnQ0ZjJ2WEYyS01LTFNvZkg1UXpISU5sa0ZfWmY3VXZGZ2NXMVR0WnZkQmJnblc0anMwM2RFRTZzV3Y1RmVNZHdtX2gzTHdpS1hFNTlnU2pTMmVRb25CQnAwdVlWV3RCcXRHTUk3UWZoZWlnR2JBV0h5SFgxQ3ZweVNzUmxvczM5ZFpfWW5HaUpjaC0yNExEWlhFY1J2ZmVJajlBa1J0cFpMQktQUUhvdGotRkFWNFV6TjdwOVUzZ1daT0dVNUU4TnFIT1pCeGd0bWFXMktpUThJcjN5LU1oOUxtbDZKdml6RUhRN050cDBBSTN0Z1BSZ1k?oc=5",
+   "publishedAt": "2026-11-29T19:34:28.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
   {
    "title": "Ex-Florida QB DJ Lagway Has Transfer Decision at Baylor",
    "outlet": "Yahoo Sports",
@@ -32,7 +58,7 @@
  ],
  "counts": {
   "portal_entry_out": 0,
-  "portal_commit_in": 0,
+  "portal_commit_in": 1,
   "portal_target": 0
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T04:00:42Z",
+ "updatedAt": "2026-11-29T06:00:38Z",
  "season": 2026,
  "team": {
   "name": "Florida",
@@ -34,7 +34,7 @@
    ]
   },
   "venue": "Doak Campbell Stadium",
-  "recapUrl": "https://www.gatorbaitmedia.com/post/flower-power-no-20-florida-beats-florida-state-26-10",
+  "recapUrl": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
   "galleryUrl": null,
   "tape": {
    "totalYards": 282,
@@ -240,7 +240,7 @@
     "opp": 10
    },
    "tv": "ABC",
-   "storyUrl": "https://www.gatorbaitmedia.com/post/flower-power-no-20-florida-beats-florida-state-26-10"
+   "storyUrl": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out"
   }
  ],
  "standings": [
@@ -261,12 +261,17 @@
   },
   {
    "team": "Alabama",
-   "confRecord": "6-2",
-   "overall": "9-2"
+   "confRecord": "6-3",
+   "overall": "9-3"
   },
   {
    "team": "Oklahoma",
    "confRecord": "6-3",
+   "overall": "8-4"
+  },
+  {
+   "team": "Auburn",
+   "confRecord": "5-4",
    "overall": "8-4"
   },
   {
@@ -283,11 +288,6 @@
    "team": "Ole Miss",
    "confRecord": "5-4",
    "overall": "8-4"
-  },
-  {
-   "team": "Auburn",
-   "confRecord": "4-4",
-   "overall": "7-4"
   },
   {
    "team": "LSU",

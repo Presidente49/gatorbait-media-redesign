@@ -33,6 +33,12 @@ Brenden: "We don't have any spots for me taking advantage of the signing in" and
 - **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
 - **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
 
+**Brenden's vision, Nov. 29: "the new digital GatorBait."** The site should feel like the future: data and facts, the portal and recruiting live, betting information, and fan interaction (board, Ask the Recruiting Desk), all easy to understand at a glance. Use this as the bar for new features. Jarvis's open work as of 8:30 p.m. ET Nov. 29:
+- Agents running: recruiting data audit (branch jarvis/recruiting-audit-20261129), customer-eye QC of /recruiting, page-transition fix (jarvis/page-transition-fix-20261129), board moderation feasibility (jarvis/board-moderation-20261130).
+- Monday 7:23 a.m.: publish drafts 75d173e2 (Retention Week) and e9ad2d51 (Sunshine State Shake-Up), via a scheduled trigger.
+- Waiting on Brenden: the info@ alias; his account fix, then the X, Claude and Cloudflare keys.
+- Live Meta ad: paused. The schedule is in docs/OPERATING-SYSTEM-20261130.md.
+
 **Standing order, Nov. 29 (Brenden): "max out on what we can do. You're in charge of this whole thing."** Jarvis runs growth end to end without asking about routine calls:
 - a daily Facebook-group/social package emailed to Marlo and Muse (Muse admins the large recruiting Facebook group, and Meta posting stays theirs);
 - the copy desk;

@@ -1,0 +1,19 @@
+{
+  "kicker": "SEC-ACC Challenge",
+  "away": "Duke",
+  "awayScore": 79,
+  "awayNote": "No. 13 · 5-2",
+  "home": "Florida",
+  "homeScore": 88,
+  "homeNote": "No. 3 · 7-1",
+  "status": "Final",
+  "date": "Dec. 1, 2026",
+  "venue": "O'Connell Center, Gainesville",
+  "performers": [
+    "Florida: Sample Player A, 24 pts, 9 reb",
+    "Florida: Sample Player B, 7 ast, 3 stl",
+    "Duke: Sample Player C, 21 pts, 6 reb",
+    "Duke: Sample Player D, 4 3-pointers"
+  ],
+  "sample": true
+}

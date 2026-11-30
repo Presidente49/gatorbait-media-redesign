@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GatorBait final score template</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Parameters: ?data=<URL-encoded JSON> or window.GAME_DATA, or loose params:
+ away, awayScore, awayNote, home, homeScore, homeNote, status, date, kicker, venue, performers (pipe-separated).
+ JSON keys are the same; performers is an array of strings (up to 4). Layout follows viewport: 1600x900 wide, 1080x1350 tall. -->
+<link rel="stylesheet" href="gameday.css"><style>
+html,body{width:100vw;height:100vh}
+.bar{position:absolute;left:0;top:0;bottom:0;width:22px;background:var(--orange);z-index:5}
+.pa,.ph,.slash,.band{position:absolute}
+.pa{background:radial-gradient(900px 600px at 15% 85%,#14297a 0,rgba(20,41,122,0) 70%),linear-gradient(200deg,#0b1a4d,#08143A 55%,#050d28)}
+.pa.fla,.ph.fla{background:radial-gradient(900px 700px at 15% 85%,#0a35d0 0,rgba(10,53,208,0) 70%),linear-gradient(160deg,#0a2ac0,#0021A5 50%,#001a85)}
+.ph{background:radial-gradient(900px 600px at 15% 85%,#14297a 0,rgba(20,41,122,0) 70%),linear-gradient(200deg,#0b1a4d,#08143A 55%,#050d28)}
+.slash{background:var(--orange)}
+.top{position:absolute;display:flex;justify-content:space-between;align-items:center;z-index:4}
+.mark{font-size:50px}
+.kick{font:700 26px/1 B,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--orange);background:var(--cream);padding:13px 18px 13px 24px;border-radius:2px;white-space:nowrap}
+.team{position:absolute;z-index:3}
+.nm{font:800 96px/.9 BC,sans-serif;text-transform:uppercase;white-space:nowrap;letter-spacing:-.005em}
+.nt{font:700 30px/1 B,sans-serif;color:#b4c2f5;letter-spacing:.06em;margin-top:12px;min-height:30px}
+.sc{display:inline-block;font:800 400px/.8 BC,sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.lose .sc,.lose .nm{opacity:.7}
+.win .sc{color:#fff}
+.win .sc::after{content:"";display:block;height:12px;width:100%;background:var(--orange);margin-top:22px}
+.chip{position:absolute;z-index:6;background:var(--orange);color:#fff;font:800 56px/1 BC,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:16px 24px 16px 34px;border-radius:2px;box-shadow:0 0 0 8px var(--navy);white-space:nowrap}
+.band{background:#050c28;border-top:6px solid var(--orange);z-index:2}
+.lab{position:absolute;font:700 24px/1 B,sans-serif;letter-spacing:.28em;color:var(--orange);text-transform:uppercase;z-index:3}
+.perf{position:absolute;z-index:3;display:grid;gap:14px 40px;font:500 31px/1.2 B,sans-serif;color:#eaeefc;list-style:none}
+.perf li{padding-left:20px;border-left:5px solid var(--orange)}
+.date{position:absolute;z-index:3;font:800 56px/1 BC,sans-serif;letter-spacing:.03em}
+.url{position:absolute;z-index:3;font:700 30px/1 B,sans-serif;border-bottom:5px solid var(--orange);padding-bottom:10px}
+.venue{position:absolute;z-index:3;font:500 26px/1 B,sans-serif;color:#cdd7ff}
+/* WIDE 1600x900 */
+body.wide .pa{inset:0;clip-path:polygon(0 0,872px 0,728px 560px,0 560px)}
+body.wide .ph{inset:0;clip-path:polygon(872px 0,1600px 0,1600px 560px,728px 560px)}
+body.wide .slash{inset:0;clip-path:polygon(866px 0,878px 0,734px 560px,722px 560px)}
+body.wide .band{left:22px;right:0;top:560px;bottom:0}
+body.wide .top{left:96px;right:96px;top:56px}
+body.wide .team{top:124px;width:640px}
+body.wide .ta{left:96px}
+body.wide .th{right:96px;text-align:right}
+body.wide .sc{margin-top:20px;font-size:270px}
+body.wide .chip{left:800px;top:290px;transform:translate(-50%,-50%)}
+body.wide .lab{left:96px;top:604px}
+body.wide .perf{left:96px;right:96px;top:644px;grid-template-columns:1fr 1fr}
+body.wide .date{left:96px;bottom:44px}
+body.wide .venue{left:560px;bottom:52px}
+body.wide .url{right:96px;bottom:44px}
+/* TALL 1080x1350 */
+body.tall .pa{inset:0;clip-path:polygon(0 0,1080px 0,1080px 480px,0 560px)}
+body.tall .ph{inset:0;clip-path:polygon(0 566px,1080px 486px,1080px 960px,0 960px)}
+body.tall .slash{inset:0;clip-path:polygon(0 558px,1080px 478px,1080px 490px,0 570px)}
+body.tall .band{left:18px;right:0;top:960px;bottom:0}
+body.tall .bar{width:18px}
+body.tall .top{left:72px;right:72px;top:56px}
+body.tall .mark{font-size:44px}body.tall .kick{font-size:22px}
+body.tall .team{left:72px;right:72px}
+body.tall .ta{top:150px}
+body.tall .th{top:600px}
+body.tall .team .nm{font-size:100px;position:absolute;left:0;top:30px}
+body.tall .team .nt{position:absolute;left:0;top:140px;margin:0}
+body.tall .team .sc{position:absolute;right:0;top:0;font-size:300px;text-align:right}
+body.tall .team{height:300px}
+body.tall .chip{left:540px;top:520px;transform:translate(-50%,-50%);font-size:46px}
+body.tall .lab{left:72px;top:992px}
+body.tall .perf{left:72px;right:72px;top:1032px;grid-template-columns:1fr;font-size:30px;gap:12px}
+body.tall .date{left:72px;bottom:44px;font-size:52px}
+body.tall .url{right:72px;bottom:46px;font-size:28px}
+body.tall .venue{display:none}
+</style></head><body>
+<div class="pa"></div><div class="ph"></div><div class="slash"></div><div class="band"></div><div class="grain"></div><div class="bar"></div>
+<div class="top"><div class="mark">GATOR<b>BAIT</b> MEDIA</div><div class="kick" id="kicker"></div></div>
+<div class="team ta" id="ta"><div class="nm" id="an"></div><div class="nt" id="ann"></div><div class="sc" id="as"></div></div>
+<div class="team th" id="th"><div class="nm" id="hn"></div><div class="nt" id="hnn"></div><div class="sc" id="hs"></div></div>
+<div class="chip" id="status"></div>
+<div class="lab" id="plab">Top performers</div><ul class="perf" id="perf"></ul>
+<div class="date" id="date"></div><div class="venue" id="venue"></div><div class="url">gatorbaitmedia.com</div>
+<script>
+(function(){
+ var q=new URLSearchParams(location.search),d={};
+ try{d=JSON.parse(q.get('data')||'null')||window.GAME_DATA||{};}catch(e){d=window.GAME_DATA||{};}
+ ['away','awayScore','awayNote','home','homeScore','homeNote','status','date','kicker','venue'].forEach(function(k){if(q.get(k)!=null)d[k]=q.get(k);});
+ if(q.get('performers'))d.performers=q.get('performers').split('|');
+ var wide=innerWidth>=innerHeight;document.body.classList.add(wide?'wide':'tall');
+ var $=function(i){return document.getElementById(i)};
+ function t(id,v,fb){$(id).textContent=(v==null||v==='')?(fb||''):v;}
+ t('an',d.away,'Away');t('hn',d.home,'Home');t('ann',d.awayNote);t('hnn',d.homeNote);
+ t('as',d.awayScore,'0');t('hs',d.homeScore,'0');t('status',d.status,'Final');t('date',d.date);t('venue',d.venue);
+ t('kicker',d.kicker,'Men’s basketball');
+ var a=parseInt(d.awayScore,10),h=parseInt(d.homeScore,10);
+ if(a>h){$('ta').classList.add('win');$('th').classList.add('lose');}else if(h>a){$('th').classList.add('win');$('ta').classList.add('lose');}
+ /* Florida block gets royal blue */
+ if(/florida|gators/i.test(d.away||''))document.querySelector('.pa').classList.add('fla');
+ if(/florida|gators/i.test(d.home||''))document.querySelector('.ph').classList.add('fla');
+ var P=(d.performers||[]).slice(0,4),ul=$('perf');
+ P.forEach(function(p){var li=document.createElement('li');li.textContent=p;ul.appendChild(li);});
+ if(!P.length){$('plab').style.display='none';ul.style.display='none';}
+ document.fonts.ready.then(function(){
+  function fit(el,max,min){var s=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>max&&s>min){s-=2;el.style.fontSize=s+'px';}}
+  var mw=wide?640:520;
+  fit($('an'),mw,44);fit($('hn'),mw,44);fit($('ann'),mw,18);fit($('hnn'),mw,18);
+  fit($('as'),wide?620:420,120);fit($('hs'),wide?620:420,120);
+  document.body.setAttribute('data-ready','1');
+ });
+})();
+</script></body></html>

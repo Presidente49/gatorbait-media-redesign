@@ -90,3 +90,31 @@ test('the Wix loader fits the 15,000-character embed limit and pins one commit',
   assert.ok(html.includes('/sports-live/recruiting-tracker.js'));
   assert.ok(html.includes('keep:true'), 'the section keeps its story list under the tracker');
 });
+
+// Basketball, added Nov. 30, 2026: its own block in recruits.json, so the football rows and a bundle pinned earlier are untouched.
+test('basketball sits in its own block under the same desk rules, and football is unchanged', () => {
+  const d = load(), bb = d.basketball;
+  assert.deepEqual(bb.teams.map((t) => t.sport), ['mens-basketball', 'womens-basketball']);
+  assert.equal(d.recruits.length, 43, 'no basketball row was added to the football list');
+  assert.ok(!d.recruits.some((r) => bb.teams.some((t) => t.recruits.some((x) => x.name === r.name))));
+  assert.equal(d.meta.asOf, '2026-11-29', 'the football "as of" date is not moved by a basketball read');
+  for (const t of bb.teams) for (const r of t.recruits) {
+    assert.ok(r.sourceLog.length >= 2 && new Set(r.sources.map((u) => new URL(u).hostname)).size >= 2, `${r.name}: two or more sources`);
+    assert.ok(r.status !== 'Signed' || (r.sources.some((u) => /floridagators\.com/.test(u)) && r.sources.filter((u) => !/floridagators\.com/.test(u)).length >= 2), `${r.name}: Signed stands on the school and two outlets`);
+    assert.ok(r.ratings.every((x) => x.service && x.readDate), `${r.name}: ratings credited by service`);
+  }
+  const noBlock = load(); delete noBlock.basketball; assert.deepEqual(validate(noBlock), [], 'a file without the block stays valid');
+  fails((x) => { x.basketball.teams[0].sport = 'baseball'; }, /sport must be one of/);
+  fails((x) => { const r = x.basketball.teams[0].recruits[0]; r.sources = r.sources.filter((u) => !/floridagators/.test(u)); r.sourceLog = []; }, /verbal commitment is not a signing/);
+  fails((x) => { x.basketball.teams[0].recruits[0].signedDate = null; }, /Signed needs signedDate/);
+  fails((x) => { delete x.basketball.teams[1].recruits[0].ratings[0].service; }, /ranking lacks a service/);
+  fails((x) => { x.basketball.teams[1].classRanks[0].readDate = null; }, /ranking lacks the date it was read/);
+  fails((x) => { x.basketball.teams[1].recruits[2].gpa = 3.8; }, /private detail/);
+  fails((x) => { x.basketball.teams[1].recruits[1].publicNote = 'Per Gator Country.'; }, /Gator Country/);
+  fails((x) => { x.basketball.teams[0].recruits[1].sourceLog[0].readDate = '2099-01-01'; }, /after its asOf/);
+  fails((x) => { x.basketball.asOf = '2026-11-01'; }, /before meta\.asOf/);
+  const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
+  assert.ok(src.includes("fold('rt-g-basketball'"), 'Basketball is a closed fold');
+  const at = src.indexOf('more += bball(D, P)');
+  assert.ok(at > src.indexOf("fold('rt-g-departures'") && at < src.indexOf("fold('rt-g-sources'"), 'after the football groups, before Sources and method');
+});

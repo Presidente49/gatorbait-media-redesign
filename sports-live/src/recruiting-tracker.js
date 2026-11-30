@@ -1,4 +1,4 @@
-/* GatorBait Florida football recruiting tracker. Data: recruiting/recruits.json and, for the Transfer Portal section, recruiting/portal.json.
+/* GatorBait Florida recruiting tracker: football, plus one closed Basketball group (recruits.json `basketball`). Data: recruiting/recruits.json and, for the Transfer Portal section, recruiting/portal.json.
    Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Every ranking names its service and the date it was read. A verbal
    commitment is not a signing. A portal move is verified only by the player, the school or two named outlets. No stars, no photos, no empty values.
    Compact by design: it sits above the Recruiting section's story list, so the summaries show and every list is a closed <details>. */
@@ -18,7 +18,7 @@
   var ST = { AL: 'Ala.', AK: 'Alaska', AZ: 'Ariz.', AR: 'Ark.', CA: 'Calif.', CO: 'Colo.', CT: 'Conn.', DE: 'Del.', DC: 'D.C.', FL: 'Fla.', GA: 'Ga.', HI: 'Hawaii', ID: 'Idaho', IL: 'Ill.', IN: 'Ind.', IA: 'Iowa', KS: 'Kan.', KY: 'Ky.', LA: 'La.', ME: 'Maine', MD: 'Md.', MA: 'Mass.', MI: 'Mich.', MN: 'Minn.', MS: 'Miss.', MO: 'Mo.', MT: 'Mont.', NE: 'Neb.', NV: 'Nev.', NH: 'N.H.', NJ: 'N.J.', NM: 'N.M.', NY: 'N.Y.', NC: 'N.C.', ND: 'N.D.', OH: 'Ohio', OK: 'Okla.', OR: 'Ore.', PA: 'Pa.', RI: 'R.I.', SC: 'S.C.', SD: 'S.D.', TN: 'Tenn.', TX: 'Texas', UT: 'Utah', VT: 'Vt.', VA: 'Va.', WA: 'Wash.', WV: 'W.Va.', WI: 'Wis.', WY: 'Wyo.' };
   /* Position group, the positions it holds, and its column on wide screens: 0 offense, 1 defense and specialists. */
   var GROUPS = [['Quarterback', ['QB'], 0], ['Running back', ['RB'], 0], ['Wide receiver', ['WR'], 0], ['Tight end', ['TE'], 0], ['Offensive line', ['OT', 'IOL', 'OL', 'OG', 'C'], 0], ['Defensive line', ['DL', 'DT', 'DE'], 1], ['Edge', ['Edge', 'EDGE'], 1], ['Linebacker', ['LB', 'ILB', 'OLB'], 1], ['Cornerback', ['CB'], 1], ['Safety', ['S', 'DB'], 1], ['Athlete', ['ATH'], 1], ['Specialists', ['K', 'P', 'LS'], 1]];
-  var HOSTS = [[/(^|\.)247sports\.com$/, '247Sports'], [/(^|\.)espn\.com$/, 'ESPN'], [/(^|\.)wruf\.com$/, 'WRUF'], [/(^|\.)si\.com$/, 'SI'], [/(^|\.)gatorbaitmedia\.com$/, 'GatorBait'], [/(^|\.)floridagators\.com$/, 'FloridaGators.com'], [/(^|\.)saturdaydownsouth\.com$/, 'Saturday Down South'], [/(^|\.)on3\.com$/, 'On3'], [/(^|\.)rivals\.com$/, 'Rivals'], [/(^|\.)(x|twitter)\.com$/, 'X'], [/(^|\.)instagram\.com$/, 'Instagram'], [/(^|\.)gainesville\.com$/, 'Gainesville Sun'], [/(^|\.)yahoo\.com$/, 'Yahoo Sports'], [/(^|\.)hailfloridahail\.com$/, 'Hail Florida Hail'], [/(^|\.)news4jax\.com$/, 'News4JAX'], [/ncaa/, 'NCAA']];
+  var HOSTS = [[/(^|\.)247sports\.com$/, '247Sports'], [/(^|\.)espn\.com$/, 'ESPN'], [/(^|\.)wruf\.com$/, 'WRUF'], [/(^|\.)si\.com$/, 'SI'], [/(^|\.)gatorbaitmedia\.com$/, 'GatorBait'], [/(^|\.)floridagators\.com$/, 'FloridaGators.com'], [/(^|\.)saturdaydownsouth\.com$/, 'Saturday Down South'], [/(^|\.)on3\.com$/, 'On3'], [/(^|\.)rivals\.com$/, 'Rivals'], [/(^|\.)(x|twitter)\.com$/, 'X'], [/(^|\.)instagram\.com$/, 'Instagram'], [/(^|\.)gainesville\.com$/, 'Gainesville Sun'], [/(^|\.)yahoo\.com$/, 'Yahoo Sports'], [/(^|\.)hailfloridahail\.com$/, 'Hail Florida Hail'], [/(^|\.)news4jax\.com$/, 'News4JAX'], [/(^|\.)wcjb\.com$/, 'WCJB'], [/ncaa/, 'NCAA']];
   var PLAYER = ['player', 'players'];
   /* Class-rank tiles name the service for what it is. */
   var TILE = { '247Sports Composite': '247Sports Composite (blend of all services)', '247Sports': '247Sports’ own ranking' };
@@ -159,6 +159,17 @@
     var notes = pnotes(P, g).filter(function (s) { return !(s.empty === true && rows.some(function (r) { return r.sport === s.sport; })); }).map(pnote).join('');
     return fold('rt-p-' + g, 3, title, rows.length, PLAYER, '<ul class="rt-cards">' + rows.map(function (r) { return pcard(r, g); }).join('') + '</ul>' + (notes ? '<div class="rt-pqs">' + notes + '</div>' : ''));
   }
+  /* portal.json narrowed to some sports: its lists, windows and notes. With a Basketball group on the page, the Transfer Portal
+     section beside the football lists is football's, and each basketball team's portal sits with that team's signees. */
+  function psport(P, list) {
+    if (!P || !P.meta) return P;
+    var M = {}, o = { meta: M }, k;
+    function f(x) { return x && list.indexOf(x.sport) > -1; }
+    for (k in P.meta) M[k] = P.meta[k];
+    M.windows = (P.meta.windows || []).filter(f); M.status = (P.meta.status || []).filter(f);
+    PGROUPS.forEach(function (x) { o[x[0]] = (Array.isArray(P[x[0]]) ? P[x[0]] : []).filter(f); });
+    return o;
+  }
   function portal(P) {
     if (!P || !P.meta) return '';
     var rows = {}, total = 0, keepA = ASOF, groups = '', plan = [], head;
@@ -175,9 +186,9 @@
       var ws = (P.meta.windows || []).filter(function (x) { return x && has(x.label) && url(x.sourceUrl) && span(x.start, x.end) && !BANNED.test(JSON.stringify(x)); });
       var fb = ws.filter(function (x) { return x.sport === 'football'; })[0], other = ws.filter(function (x) { return x.sport !== 'football'; });
       var by = ws.length && ws.every(function (x) { return x.sourceUrl === ws[0].sourceUrl; }) ? ws[0] : fb;
-      head = '<p class="rt-ps">Football portal window: ' + (fb ? '<span class="rt-nw">' + esc(span(fb.start, fb.end, 1)) + '</span>' : 'dates not yet confirmed') + '. No Florida moves yet; every entry and commitment will be listed here.</p>' +
-        '<p class="rt-pw">' + other.map(function (x) { return esc(x.label) + ' <span class="rt-nw">' + esc(span(x.start, x.end, 1)) + '</span>'; }).join(' · ') +
-        (by ? (other.length ? '. ' : '') + 'Dates per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) + '.' : '') + '</p>';
+      head = '<p class="rt-ps">Football portal window: ' + (fb ? '<span class="rt-nw">' + esc(span(fb.start, fb.end, 1)) + '</span>' : 'dates not yet confirmed') + (!other.length && fb && by ? ', per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) : '') + '. No Florida moves yet; every entry and commitment will be listed here.</p>' +
+        (!other.length ? '' : '<p class="rt-pw">' + other.map(function (x) { return esc(x.label) + ' <span class="rt-nw">' + esc(span(x.start, x.end, 1)) + '</span>'; }).join(' · ') +
+        (by ? (other.length ? '. ' : '') + 'Dates per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) + '.' : '') + '</p>');
     }
     ASOF = keepA;
     return '<section id="portal" class="rt-port" aria-labelledby="rt-ph"><h2 id="rt-ph">Transfer Portal</h2>' + head + (groups ? '<div class="rt-pg">' + groups + '</div>' : '') + '</section>';
@@ -190,7 +201,51 @@
     return '<p><b>Transfer portal.</b> A move is listed when the player announced it, the school confirmed it or two named outlets reported it; one outlet\'s report is marked "Single report, unconfirmed." Window dates are shown only from a primary source, the NCAA or the school quoting it.' +
       (read.length ? ' Read ' + esc(date(M.asOf)) + ': ' + read.join(' · ') + '.' : '') + (miss.length ? ' Could not be read: ' + miss.join('; ') + '.' : '') + '</p>';
   }
-  function scope(P) {
+  /* Basketball (recruits.json `basketball`): one closed group. Per team: class rank by service, the signees and commitments as the
+     same cards the football lists use, then that team's transfer portal (window from portal.json, moves once there are any). */
+  function bportal(P, sport) {
+    if (!P || !P.meta) return '';
+    var Q = psport(P, [sport]), keepA = ASOF, out = '', total = 0, w = Q.meta.windows[0], notes = '';
+    ASOF = P.meta.asOf || ASOF;
+    var win = w && !BANNED.test(JSON.stringify(w)) && span(w.start, w.end) && url(w.sourceUrl) ? w : null;
+    PGROUPS.forEach(function (x) {
+      var rows = prows(Q, x[0]);
+      notes += pnotes(Q, x[0]).filter(function (n) { return n.empty !== true; }).map(pnote).join('');
+      if (!rows.length) return; total += rows.length;
+      out += '<p class="rt-pi"><b>' + x[1] + '</b> <span class="rt-gc">' + rows.length + '<span class="rt-sr"> ' + PLAYER[rows.length === 1 ? 0 : 1] + '</span></span></p><ul class="rt-cards">' + rows.map(function (r) { return pcard(r, x[0]); }).join('') + '</ul>';
+    });
+    out = '<h4 class="rt-sub">Transfer portal</h4><p class="rt-pq">' + esc(SPORT[sport]) + ' portal window: ' + (win ? '<span class="rt-nw">' + esc(span(win.start, win.end, 1)) + '</span>' : 'dates not yet confirmed') + '.' + (total ? '' : ' No Florida moves yet.') +
+      (win ? '<small>Dates per ' + link(win.sourceUrl, /^NCAA$/.test(win.source || '') ? 'the NCAA' : (win.source || host(win.sourceUrl))) + '.</small>' : '') + '</p>' + out + (notes ? '<div class="rt-pqs">' + notes + '</div>' : '');
+    ASOF = keepA;
+    return out;
+  }
+  function bball(D, P) {
+    var B = D.basketball, keepA = ASOF, n = 0, body = '';
+    if (!B || !Array.isArray(B.teams)) return '';
+    ASOF = B.asOf || ASOF;
+    B.teams.forEach(function (t) {
+      if (!t || t.sport === 'football' || !SPORT[t.sport]) return;
+      var rows = (Array.isArray(t.recruits) ? t.recruits : []).filter(function (r) { return r && has(r.name) && !BANNED.test(JSON.stringify(r)) && (r.sources || []).some(url) && (r.status === 'Signed' || r.status === 'Committed'); });
+      var ranks = (t.classRanks || []).filter(function (x) { return x && has(x.rank) && has(x.service) && date(x.readDate) && !BANNED.test(x.service) && (!x.secondhand || (has(x.secondhand.by) && date(x.secondhand.date))); })
+        .map(function (x) { return x.secondhand ? esc(x.service) + ' No. ' + esc(x.rank) + ', ' + link(x.url, 'reported by ' + x.secondhand.by + ', ' + date(x.secondhand.date, 1)) : link(x.url, x.service) + ' No. ' + esc(x.rank) + readOn(x.readDate, 1).replace(/^Read/, ', read'); });
+      n += rows.length;
+      body += '<h3 class="rt-sub">' + esc(SPORT[t.sport]) + (has(t.classYear) ? ', ' + esc(t.classYear) + ' class' : '') + ' <span class="rt-gc">' + rows.length + '<span class="rt-sr"> ' + PLAYER[rows.length === 1 ? 0 : 1] + '</span></span></h3>' +
+        (ranks.length ? '<p class="rt-pi">Class rank: ' + ranks.join(' · ') + '.</p>' : '') +
+        (rows.length ? cards(rows, 4, 'commit') : '<p class="rt-pi">No signee or commitment has been confirmed yet.</p>') + bportal(P, t.sport);
+    });
+    var out = body ? fold('rt-g-basketball', 2, 'Basketball', n, PLAYER, '<p class="rt-pi">Florida men’s and women’s basketball: high school signees and commitments, then each team’s transfer portal.' + (date(B.asOf) ? ' As of ' + esc(date(B.asOf)) + '.' : '') + '</p>' + body) : '';
+    ASOF = keepA;
+    return out;
+  }
+  function bmethod(D) {
+    var B = D.basketball, read = [], miss = [];
+    if (!B || !Array.isArray(B.teams)) return '';
+    (B.sourcesRead || []).forEach(function (s) { if (!s || !has(s.label) || BANNED.test(s.label + ' ' + (s.url || ''))) return; if (s.ok === false) miss.push(esc(s.label)); else read.push(url(s.url) ? link(s.url, s.label) : esc(s.label)); });
+    return '<p><b>Basketball.</b> A player is shown as signed when Florida announced the signing and two named outlets reported it. Men’s heights and weights are 247Sports’ figures; women’s heights are the ones two outlets gave. Where ESPN or another outlet differs, the card says so.' +
+      (read.length ? ' Read ' + esc(date(B.asOf)) + ': ' + read.join(' · ') + '.' : '') + (miss.length ? ' Could not be read: ' + miss.join('; ') + '.' : '') + '</p>';
+  }
+  function scope(P, D) {
+    if (D && D.basketball && Array.isArray(D.basketball.teams)) return 'The position groups, targets and departures report football. Basketball signees and each basketball team’s transfer portal are in the Basketball group.';
     var b = ((P && P.meta && P.meta.sports) || []).filter(function (s) { return s !== 'football' && SPORT[s]; });
     if (!b.length) return 'This page reports football only.';
     return 'The recruiting lists report football only; the transfer portal section also covers Florida ' + (b.length === 2 && b.indexOf('mens-basketball') > -1 && b.indexOf('womens-basketball') > -1 ? 'men\'s and women\'s basketball' : b.map(function (s) { return SPORT[s].toLowerCase(); }).join(' and ')) + '.';
@@ -260,6 +315,9 @@
       '<ul class="rt-st">' + st.map(function (s) { return '<li>' + link(s.url, s.title) + (date(s.date) ? '<small>Published ' + esc(date(s.date)) + '. Rankings in a story are as of its date.</small>' : '') + '</li>'; }).join('') + '</ul>' +
       (keep() ? '<p class="rt-pi">The latest GatorBait recruiting stories follow this tracker.</p>' : url(M.storiesIndex) ? '<p class="rt-pi">' + link(M.storiesIndex, 'All GatorBait recruiting coverage') + '</p>' : ''));
 
+    /* Basketball: after the football groups and stories, before Sources and method. Its own "as of" date; closed like the rest. */
+    more += bball(D, P);
+
     var missing = (M.classRanks || []).filter(function (x) { return x && !has(x.rank) && has(x.service) && !BANNED.test(x.service); }).map(function (x) { return x.service; });
     var src = (M.sourcesRead || []).filter(function (s) { return !/gatorbaitmedia\.com/.test(s); }).map(function (s) { return url(s) ? link(s, host(s) + (/commits/.test(s) ? ' commit list' : /targets/.test(s) ? ' target list' : /roster/.test(s) ? ' roster' : '')) : (BANNED.test(s) ? '' : esc(String(s).replace(/\s*\(.*\)\s*$/, ''))); }).filter(has);
     (M.classRanks || []).forEach(function (x) { if (x && has(x.rank) && !x.secondhand && url(x.url)) src.push(link(x.url, x.service + ' team rankings')); });
@@ -271,11 +329,11 @@
       (missing.length ? '<p>' + esc(missing.join(' and ')) + ' could not be read on ' + esc(date(M.asOf)) + ', so no ' + esc(missing.join(' or ')) + ' ranking appears here.</p>' : '') +
       (confirmed ? '' : '<p>The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.</p>') +
       ex.map(function (x) { return '<p>Not listed: ' + esc(x.name) + '. ' + esc(x.reason) + '</p>'; }).join('') +
-      (src.length ? '<p><b>Read for this update:</b> ' + src.join(' · ') + '.</p>' : '') + pmethod(P) +
-      '<p>' + esc(scope(P)) + ' Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
+      (src.length ? '<p><b>Read for this update:</b> ' + src.join(' · ') + '.</p>' : '') + pmethod(P) + bmethod(D) +
+      '<p>' + esc(scope(P, D)) + ' Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
 
     /* The summary and the portal share one stack (the left column on wide screens), so a portal group that opens moves only what is under it. */
-    return '<div class="rt-w"><div class="rt-in"><div class="rt-side">' + top + portal(P) + '</div><div class="rt-list">' + list +
+    return '<div class="rt-w"><div class="rt-in"><div class="rt-side">' + top + portal(D.basketball && Array.isArray(D.basketball.teams) ? psport(P, ['football']) : P) + '</div><div class="rt-list">' + list +
       '<section class="rt-more" aria-labelledby="rt-mh"><h2 id="rt-mh" class="rt-sr">Other classes, targets, departures and sources</h2>' + more + '</section></div></div></div>';
   }
 
@@ -286,7 +344,7 @@
   /* The page title and description are set only when the tracker is the whole page. Above the section's stories, the section keeps its own. */
   function meta(on) {
     var d = document.querySelector('meta[name=description]');
-    if (on) { if (T0 == null) T0 = document.title; document.title = 'Florida Gators Recruiting Tracker: Commits, Targets and Class Rank | GatorBait Media'; if (d) { if (D0 == null) D0 = d.content; d.content = 'Florida Gators football recruiting tracker: every 2027 and 2028 commitment, targets, departures, class rankings and the transfer portal, each with its source and the date it was read.'; } }
+    if (on) { if (T0 == null) T0 = document.title; document.title = 'Florida Gators Recruiting Tracker: Commits, Targets and Class Rank | GatorBait Media'; if (d) { if (D0 == null) D0 = d.content; d.content = 'Florida Gators football recruiting tracker: every 2027 and 2028 commitment, targets, departures, class rankings and the transfer portal, plus basketball signees, each with its source and the date it was read.'; } }
     else if (T0 != null) { document.title = T0; if (d && D0 != null) d.content = D0; T0 = D0 = null; }
   }
   function ok(d) { return d && d.meta && d.meta.schema === 1 && /^\d{4}-\d{2}-\d{2}$/.test(d.meta.asOf || '') && Array.isArray(d.recruits) && d.recruits.length > 0 && d.recruits.every(function (r) { return r && has(r.name) && Array.isArray(r.sources) && r.sources.some(url); }); }

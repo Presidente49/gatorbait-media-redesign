@@ -8,6 +8,9 @@
 // groups. At 1366 it shares the left column with the class summary and makes that column the taller one: the tracker went from
 // 530 to 663 px. The budgets rise to the measured heights plus a little room, 1,400 and 670, so the first story now starts within
 // about 1,830 px (phone) and 1,144 px (desktop). Overflow, fonts, closed groups and the no-jump rule are checked at every width.
+// Basketball (Nov. 30): one more closed 45 px group before Sources and method. The basketball portal windows moved from the
+// Transfer Portal section into that group, and 20 px of padding and margins came off (page bottom 16 to 10, portal top 14 to 10,
+// list heading top 12 to 8, lower groups top 10 to 6, hero bottom 8 to 6, counts top 10 to 8); the budgets are unchanged.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -22,6 +25,7 @@ const harness = pathToFileURL(path.resolve('deploy/recruiting-20261129/harness.h
 const FIXTURE_URL = 'https://fixture.invalid/portal.json';
 const fixture = JSON.parse(fs.readFileSync('tools/recruiting/fixtures/portal-sample.json', 'utf8'));
 delete fixture.meta.fixture; // the page refuses flagged fixtures; QA serves an unflagged copy to draw its fictional rows
+const FIRST_FOOTBALL = fixture.leaving.filter((r) => r.sport === 'football').sort((a, b) => (a.statusDate === b.statusDate ? (a.name < b.name ? -1 : 1) : (a.statusDate || '') < (b.statusDate || '') ? 1 : -1))[0].name;
 const fails = [];
 const check = (w, ok, msg) => { if (!ok) fails.push(`${w}: ${msg}`); };
 const SEL = '#gbm-recruit summary, #gbm-recruit .rt-top, #gbm-recruit .rt-lh, #gbm-recruit .rt-ps, #gbm-recruit .rt-pw, #SITE_PAGES';
@@ -66,8 +70,13 @@ for (const w of WIDTHS) {
       small: Math.min(...[...r.querySelectorAll('summary, .rt-all')].map((e) => e.getBoundingClientRect().height)),
       verified: /\bVerified\b/.test(t), readSame: /Read Nov\. 29, 2026/.test(t), intro: (r.querySelector('.rt-intro') || {}).textContent || '', kicker: !!r.querySelector('.rt-k'),
       tiles: [...r.querySelectorAll('.rt-svc')].map((e) => e.textContent), lm: (r.querySelector('.rt-lm') || {}).textContent || '', gbLabels: [...r.querySelectorAll('dd a')].map((a) => a.textContent).filter((x) => /^GatorBait/.test(x)),
-      portal: P && { tag: P.tagName, x: Math.round(P.getBoundingClientRect().left), h2: P.querySelector('h2').textContent, sum: P.querySelector('.rt-ps').textContent, win: P.querySelector('.rt-pw').textContent.replace(/\s+/g, ' ').trim(), ncaa: !!P.querySelector('.rt-pw a[href*="ncaaorg.s3.amazonaws.com"]'),
-        groups: [...P.querySelectorAll('details')].map((d) => d.id), openG: P.querySelectorAll('details[open]').length, h: Math.round(P.getBoundingClientRect().height), y: Math.round(P.getBoundingClientRect().top + scrollY) } };
+      portal: P && { tag: P.tagName, x: Math.round(P.getBoundingClientRect().left), h2: P.querySelector('h2').textContent, sum: P.querySelector('.rt-ps').textContent, win: (P.querySelector('.rt-pw') || { textContent: '' }).textContent.replace(/\s+/g, ' ').trim(), ncaa: !!P.querySelector('.rt-ps a[href*="ncaaorg.s3.amazonaws.com"]'),
+        groups: [...P.querySelectorAll('details')].map((d) => d.id), openG: P.querySelectorAll('details[open]').length, h: Math.round(P.getBoundingClientRect().height), y: Math.round(P.getBoundingClientRect().top + scrollY) },
+      bb: ((B) => B && { open: B.open, sum: B.querySelector('summary').textContent.replace(/\s+/g, ' ').trim(), next: (B.nextElementSibling || {}).id, prev: (B.previousElementSibling || {}).id, inMore: !!B.closest('.rt-more'),
+        teams: [...B.querySelectorAll('h3.rt-sub')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()), names: [...B.querySelectorAll('.rt-nm')].map((e) => e.textContent), signed: B.querySelectorAll('.rt-b.ok').length,
+        portal: [...B.querySelectorAll('.rt-pq')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()), ncaa: B.querySelectorAll('.rt-pq a[href*="ncaaorg.s3.amazonaws.com"]').length, ranks: [...B.querySelectorAll('.rt-sub + .rt-pi')].map((e) => e.textContent),
+        cardFont: getComputedStyle(B.querySelector('.rt-card')).borderLeftWidth, footballCard: getComputedStyle(r.querySelector('.rt-cols .rt-card')).borderLeftWidth })(document.getElementById('rt-g-basketball')),
+      footballNames: [...r.querySelectorAll('.rt-cols .rt-nm, #rt-g-2028 .rt-nm, #rt-g-targets .rt-nm, #rt-g-departures .rt-nm')].map((e) => e.textContent) };
   });
   const fonts = await fontsOf(p);
   if (BUDGET[w]) check(w, m.height <= BUDGET[w], `tracker is ${m.height}px tall, budget ${BUDGET[w]}`);
@@ -94,8 +103,17 @@ for (const w of WIDTHS) {
   // No portal rows yet: one line with the football window, the basketball windows on a smaller line, empty groups hidden,
   // and Florida's stated plan in one closed group.
   check(w, P && P.groups.join() === 'rt-p-plan' && P.openG === 0, `portal shows only the closed plan group while no group has rows: ${P && P.groups}`);
-  check(w, P && P.sum === 'Football portal window: Jan. 4-13. No Florida moves yet; every entry and commitment will be listed here.', `portal summary line: ${P && P.sum}`);
-  check(w, P && /^Men's basketball April 6-20 · Women's basketball April 5-19\. Dates per the NCAA\.$/.test(P.win) && P.ncaa, `portal window line: ${P && P.win}`);
+  // With a Basketball group on the page the Transfer Portal section is football's: its window, credited to the NCAA, on one line.
+  check(w, P && P.sum === 'Football portal window: Jan. 4-13, per the NCAA. No Florida moves yet; every entry and commitment will be listed here.' && P.ncaa && P.win === '', `portal summary line: ${P && P.sum} | ${P && P.win}`);
+  // Basketball: one closed group after the football groups and stories and right before Sources and method, same cards, a count,
+  // and each team's signees followed by that team's transfer portal window.
+  const B = m.bb;
+  check(w, B && !B.open && B.inMore && B.next === 'rt-g-sources' && B.prev === 'rt-g-stories' && /^Basketball ?6 players$/.test(B.sum), `Basketball group: closed, before Sources and method, with its count: ${JSON.stringify(B && [B.open, B.prev, B.next, B.sum])}`);
+  check(w, B && B.teams.join('|') === "Men's basketball, 2027 class 2 players|Women's basketball, 2027 class 4 players", `basketball teams: ${B && B.teams.join('|')}`);
+  check(w, B && B.names.join('|') === 'Kamsi Awaka|Ian Condon|Bella Owumi|Madi Mignery|Aila Courtenay|Anna Moser' && B.signed === 6 && B.cardFont === B.footballCard, `basketball cards: ${B && B.names.join('|')}, ${B && B.signed} signed`);
+  check(w, B && B.ranks.length === 2 && /^Class rank: 247Sports Composite No\. 29 · 247Sports No\. 30 · Rivals No\. 21, reported by SI, Nov\. 13\.$/.test(B.ranks[0]) && /^Class rank: ESPN No\. 8\.$/.test(B.ranks[1]), `basketball class ranks name their service: ${B && B.ranks.join(' | ')}`);
+  check(w, B && B.portal.join('|') === "Men's basketball portal window: April 6-20. No Florida moves yet.Dates per the NCAA.|Women's basketball portal window: April 5-19. No Florida moves yet.Dates per the NCAA." && B.ncaa === 2, `basketball portal lines: ${B && B.portal.join('|')}`);
+  check(w, m.footballNames.length === 43 && !m.footballNames.some((n) => B && B.names.includes(n)), `football lists hold the 43 football rows and no basketball player (${m.footballNames.length})`);
   if (shots && SHOTS.includes(w)) {
     await p.screenshot({ path: path.join(shots, `tracker-${w}-top.png`) });
     await (await p.$('#gbm-recruit')).screenshot({ path: path.join(shots, `tracker-${w}-full.png`) });
@@ -103,6 +121,7 @@ for (const w of WIDTHS) {
   const ids = await p.evaluate(() => [...document.querySelectorAll('#gbm-recruit details')].map((d) => d.id));
   await toggleAll(p, w, m.clientW, ids, shots && SHOTS.includes(w) ? async (id) => {
     if (id === 'rt-p-plan') await (await p.$('#portal')).screenshot({ path: path.join(shots, `portal-${w}-open.png`) });
+    if (id === 'rt-g-basketball') await (await p.$('#rt-g-basketball')).screenshot({ path: path.join(shots, `basketball-${w}-open.png`) });
   } : null);
   await p.click('#gbm-recruit .rt-all'); await p.waitForTimeout(100);
   const all = await p.evaluate(() => ({ open: document.querySelectorAll('#gbm-recruit .rt-cols details[open]').length, n: document.querySelectorAll('#gbm-recruit .rt-cols details').length, label: document.querySelector('#gbm-recruit .rt-all').textContent, cards: document.querySelectorAll('#gbm-recruit .rt-cols .rt-card').length, sw: document.documentElement.scrollWidth, portalOpen: document.querySelectorAll('#portal details[open]').length }));
@@ -139,17 +158,20 @@ for (const w of [320, 390, 1366]) {
   await p.goto(harness + '?pfeed=' + encodeURIComponent(FIXTURE_URL)); await p.waitForSelector('#portal'); await p.waitForTimeout(1200);
   const f = await p.evaluate(() => {
     const P = document.getElementById('portal'), n = (g) => P.querySelectorAll(`#rt-p-${g} .rt-card`).length;
-    return { sum: P.querySelector('.rt-ps').textContent, win: P.querySelector('.rt-pw').textContent.replace(/\s+/g, ' ').trim(), cards: [n('leaving'), n('coming'), n('targets')],
+    const BB = document.getElementById('rt-g-basketball');
+    return { bbNames: [...BB.querySelectorAll('.rt-nm')].map((e) => e.textContent).filter((n) => /^Fixture/.test(n)), bbPortal: [...BB.querySelectorAll('.rt-pq')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()), sum: P.querySelector('.rt-ps').textContent, win: P.querySelector('.rt-pw').textContent.replace(/\s+/g, ' ').trim(), cards: [n('leaving'), n('coming'), n('targets')],
       un: P.querySelectorAll('.rt-b.un').length, ver: [...P.querySelectorAll('.rt-b.ok')].map((b) => b.textContent).join(','), empties: [...P.querySelectorAll('.rt-pi')].map((e) => e.textContent),
       notes: [...P.querySelectorAll('.rt-pq')].map((e) => e.closest('details').id), first: P.querySelector('#rt-p-leaving .rt-nm').textContent, sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth };
   });
-  check(`fixture ${w}`, f.sum === 'As of Jan. 12: 3 leaving · 2 coming in · 1 target', `summary line: ${f.sum}`);
-  check(`fixture ${w}`, /Women's basketball: dates not yet confirmed/.test(f.win) && /Football Jan\. 4-13, 2027/.test(f.win), `window line: ${f.win}`);
-  check(`fixture ${w}`, f.cards.join() === '3,2,1' && f.un === 2 && f.ver === 'Signed', `cards ${f.cards}, unconfirmed ${f.un}, badges ${f.ver}`);
-  check(`fixture ${w}`, f.empties.length === 0 && f.notes.join() === 'rt-p-coming,rt-p-targets', `empty-list lines ${f.empties.length}, notes in ${f.notes}`);
-  check(`fixture ${w}`, f.first === 'Fixture Player C', `newest move first: ${f.first}`);
+  check(`fixture ${w}`, f.sum === 'As of Jan. 12: 2 leaving · 2 coming in · 1 target', `summary line: ${f.sum}`);
+  check(`fixture ${w}`, /^Windows\. Football Jan\. 4-13, 2027, per the NCAA\.$/.test(f.win), `window line: ${f.win}`);
+  check(`fixture ${w}`, f.cards.join() === '2,2,1' && f.un === 2 && f.ver === 'Signed', `cards ${f.cards}, unconfirmed ${f.un}, badges ${f.ver}`);
+  check(`fixture ${w}`, f.empties.length === 0 && f.notes.join() === 'rt-p-targets', `empty-list lines ${f.empties.length}, notes in ${f.notes}`);
+  check(`fixture ${w}`, f.first === FIRST_FOOTBALL, `newest football move first: ${f.first}`);
+  // The men's basketball move is listed with men's basketball, under its window; the women's window is still unconfirmed in the fixture.
+  check(`fixture ${w}`, f.bbNames.join() === 'Fixture Player C' && /^Men's basketball portal window: April 6-20\.Dates per/.test(f.bbPortal[0]) && f.bbPortal[1] === "Women's basketball portal window: dates not yet confirmed. No Florida moves yet.", `basketball portal rows ${f.bbNames}; lines ${f.bbPortal.join(' | ')}`);
   check(`fixture ${w}`, f.sw === f.cw && errs.length === 0, `overflow ${f.sw} > ${f.cw} or errors ${errs.join(' | ')}`);
-  await toggleAll(p, `fixture ${w}`, f.cw, ['rt-p-leaving', 'rt-p-coming', 'rt-p-targets'], null);
+  await toggleAll(p, `fixture ${w}`, f.cw, ['rt-p-leaving', 'rt-p-coming', 'rt-p-targets', 'rt-g-basketball'], null);
   const fonts = await fontsOf(p);
   check(`fixture ${w}`, fonts.every((x) => x === 'Barlow' || x === 'Barlow Condensed'), `fonts ${fonts}`);
   console.log('fixture', w, JSON.stringify({ cards: f.cards, notes: f.notes }));

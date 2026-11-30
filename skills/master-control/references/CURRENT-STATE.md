@@ -33,6 +33,14 @@ Brenden: "We don't have any spots for me taking advantage of the signing in" and
 - **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
 - **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
 
+**Standing order, Nov. 29 (Brenden): "max out on what we can do. You're in charge of this whole thing."** Jarvis runs growth end to end without asking about routine calls:
+- a daily Facebook-group/social package emailed to Marlo and Muse (Muse admins the large recruiting Facebook group, and Meta posting stays theirs);
+- the copy desk;
+- the Recruiting Desk;
+- the message board.
+
+Board moderation: Jarvis removes clear spam, scams, slurs, threats and politics/religion posts on the GatorBait Board, logs every removal in #34, and sends borderline posts to Brenden. Money, subscriber email sends and DNS still need his explicit yes.
+
 **Standing order, Nov. 29 (Brenden): "Take it all the way through. Not stopping."** Any staff column that lands in the writers portal gets published all the way through without asking Brenden: Buddy Martin, Franz Beard, or any staff writer, whether or not a "ready to post" email arrives. That means draft in the house format, check stats against a primary source, publish, let the story email go out, check it live and record it in #34. Jarvis flags factual problems in the #34 receipt instead of holding the post. The first case was Franz's "Gator Bowl looms" column, a Google Doc dropped in the portal on Nov. 29.
 
 **Standing order, Nov. 29 (Brenden): Meta ads and social belong to Marlo and Muse.** They have direct access to the Meta back end. Jarvis doesn't run or switch on Meta campaigns and doesn't post to social. Jarvis builds the destinations (for example gatorbaitmedia.com/join) and hands them over. Before this order, Jarvis had built a PAUSED draft campaign: 120255553448000404, ad set ...120404 ($10/day), ad ...630404, in ad account 239203947033832. It's left paused for Marlo and Muse to use, change or delete.

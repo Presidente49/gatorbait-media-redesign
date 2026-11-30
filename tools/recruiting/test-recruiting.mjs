@@ -30,6 +30,23 @@ test('a ranking without a service or a read date fails', () => {
   fails((d) => { delete d.meta.classRanks[0].classYear; }, /needs the class year/);
 });
 
+test('a logged source names its service, its read date and a URL that is also in sources', () => {
+  fails((d) => { delete d.recruits[0].sourceLog[0].service; }, /needs the service named/);
+  fails((d) => { d.recruits[0].sourceLog[1].readDate = null; }, /needs the date it was read/);
+  fails((d) => { d.recruits[0].sourceLog[2].url = 'https://example.com/not-listed'; }, /must also be in sources/);
+  fails((d) => { d.recruits[0].sourceLog[0].readDate = '2099-01-01'; }, /after meta\.asOf/);
+  fails((d) => { d.recruits[0].sourceLog = 'x'; }, /sourceLog must be a list/);
+  const d = load(); d.recruits.forEach((r) => { delete r.sourceLog; }); assert.deepEqual(validate(d), [], 'rows without sourceLog stay valid (backward compatible)');
+});
+
+test('every 2027 commitment carries two or more non-ESPN outlets', () => {
+  const host = (u) => new URL(u).hostname.replace(/^www\./, '');
+  load().recruits.filter((r) => r.classYear === 2027 && r.status === 'Committed').forEach((r) => {
+    const n = new Set(r.sources.filter((u) => !/espn\.com|gatorbaitmedia\.com/.test(u)).map(host)).size;
+    assert.ok(n >= 2, `${r.name} has ${n} non-ESPN outlet(s)`);
+  });
+});
+
 test('desk rules: no Gator Country, no private detail, no ranking hidden in a note, verbal is not signed', () => {
   fails((d) => { d.recruits[2].sources.push('https://www.gatorcountry.com/x'); }, /Gator Country/);
   fails((d) => { d.recruits[2].publicNote = 'Per Gator Country.'; }, /Gator Country/);

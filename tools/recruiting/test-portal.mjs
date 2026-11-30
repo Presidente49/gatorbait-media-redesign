@@ -102,9 +102,12 @@ test('the bundle carries the current portal snapshot, slimmed like the recruits 
 test('the page draws the portal as a deep-linkable section of closed groups, Barlow only', () => {
   const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
   assert.match(src, /<section id="portal"/, 'anchor id portal');
-  assert.match(src, /\['leaving', 'Leaving'\], \['coming', 'Coming in'\], \['targets', 'Targets'\]/, 'the three groups');
+  assert.match(src, /\['leaving', 'Leaving'\], \['coming', 'Coming in'\], \['targets', 'Portal targets'\]/, 'the three groups');
   assert.match(src, /fold\('rt-p-' \+ g/, 'each portal group is a fold');
   assert.ok(src.includes('>Window dates not yet confirmed.</p>'), 'the unconfirmed-window line');
+  assert.ok(src.includes('No Florida moves yet; every entry and commitment will be listed here.'), 'the empty-state line');
+  assert.match(src, /if \(rows\[x\[0\]\]\.length\) groups \+= pgroup/, 'a portal group is drawn only once it has rows');
+  assert.match(src, /function scroller\(\)/, 'the deep link scrolls the element that actually scrolls');
   assert.ok(!/<details[^>]*\bopen\b/.test(src), 'no <details> may start open');
   assert.match(src, /#portal\$\/i\.test\(location\.hash/, '/recruiting#portal deep link');
   const css = fs.readFileSync('sports-live/src/recruiting-tracker.css', 'utf8');

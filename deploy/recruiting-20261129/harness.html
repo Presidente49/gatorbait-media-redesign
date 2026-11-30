@@ -8,6 +8,9 @@
      serves its test fixture that way). -->
 <div id="gbm-site-header">GatorBait Media (harness header)</div>
 <div id="SITE_CONTAINER"><div id="SITE_PAGES">The Recruiting section's story list starts here on the live page. (Held tall, like the live list, so a deep link can scroll.)</div></div>
+<!-- ?bodyscroll=1 reproduces the live Wix page, where the body is the scroller (html fixed height, body overflow-y: scroll), so
+     window.scrollTo and window.scrollY do nothing. -->
+<script>if(/[?&]bodyscroll=1/.test(location.search)){var s=document.createElement('style');s.textContent='html{height:100%;overflow:hidden}body{height:100%;overflow-y:scroll}';document.head.appendChild(s);}</script>
 <script>window.__GBM_RECRUIT_CFG__={force:1,feed:'',portalFeed:decodeURIComponent((/[?&]pfeed=([^&#]+)/.exec(location.search)||[0,''])[1]),keep:!/[?&]solo=1/.test(location.search)};</script>
 <script src="../../sports-live/recruiting-tracker.js"></script>
 </body></html>

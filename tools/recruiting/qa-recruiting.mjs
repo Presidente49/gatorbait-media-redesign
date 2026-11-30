@@ -13,7 +13,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright');
-const WIDTHS = [320, 390, 430, 1366, 1920];
+const WIDTHS = [320, 390, 430, 1024, 1366, 1920];
 const BUDGET = { 390: 1400, 1366: 670 };
 const SHOTS = [390, 1366];
 const shots = process.argv[2];
@@ -62,7 +62,11 @@ for (const w of WIDTHS) {
       scrollW: de.scrollWidth, clientW: de.clientWidth,
       media: r.querySelectorAll('img,svg,video,table').length, bad: /\b(null|undefined|NaN)\b|★|☆/.test(r.textContent), dec: /Dec\.\s*\d/.test(r.textContent),
       names: [...r.querySelectorAll('summary')].map((s) => s.textContent.replace(/\s+/g, ' ').trim()), title: document.title, mode: r.className, t: t.length,
-      portal: P && { tag: P.tagName, h2: P.querySelector('h2').textContent, sum: P.querySelector('.rt-ps').textContent, win: P.querySelector('.rt-pw').textContent.replace(/\s+/g, ' ').trim(), ncaa: !!P.querySelector('.rt-pw a[href*="ncaaorg.s3.amazonaws.com"]'),
+      c27y: Math.round(r.querySelector('.rt-c27').getBoundingClientRect().top + scrollY), listX: Math.round(r.querySelector('.rt-c27').getBoundingClientRect().left),
+      small: Math.min(...[...r.querySelectorAll('summary, .rt-all')].map((e) => e.getBoundingClientRect().height)),
+      verified: /\bVerified\b/.test(t), readSame: /Read Nov\. 29, 2026/.test(t), intro: (r.querySelector('.rt-intro') || {}).textContent || '', kicker: !!r.querySelector('.rt-k'),
+      tiles: [...r.querySelectorAll('.rt-svc')].map((e) => e.textContent), lm: (r.querySelector('.rt-lm') || {}).textContent || '', gbLabels: [...r.querySelectorAll('dd a')].map((a) => a.textContent).filter((x) => /^GatorBait/.test(x)),
+      portal: P && { tag: P.tagName, x: Math.round(P.getBoundingClientRect().left), h2: P.querySelector('h2').textContent, sum: P.querySelector('.rt-ps').textContent, win: P.querySelector('.rt-pw').textContent.replace(/\s+/g, ' ').trim(), ncaa: !!P.querySelector('.rt-pw a[href*="ncaaorg.s3.amazonaws.com"]'),
         groups: [...P.querySelectorAll('details')].map((d) => d.id), openG: P.querySelectorAll('details[open]').length, h: Math.round(P.getBoundingClientRect().height), y: Math.round(P.getBoundingClientRect().top + scrollY) } };
   });
   const fonts = await fontsOf(p);
@@ -71,22 +75,34 @@ for (const w of WIDTHS) {
   check(w, m.scrollW === m.clientW, `horizontal overflow ${m.scrollW} > ${m.clientW}`);
   check(w, fonts.every((f) => f === 'Barlow' || f === 'Barlow Condensed'), `fonts ${fonts}`);
   check(w, m.media === 0 && !m.bad && !m.dec, 'no images, tables, nulls, stars or unconfirmed December dates');
-  check(w, m.names.every((n) => /\d+ (players?|stor(y|ies))$/.test(n) || n === 'Sources and method'), `summary names carry their counts: ${m.names.join(' | ')}`);
+  check(w, m.names.every((n) => /\d+ (players?|stor(y|ies)|reports?)$/.test(n) || n === 'Sources and method'), `summary names carry their counts: ${m.names.join(' | ')}`);
+  check(w, m.names.some((n) => /^High school targets ?\d+ players$/.test(n)), 'the recruit target group is "High school targets"');
+  // Customer QC, Nov. 29: tap targets, no Verified badge, no repeated read date, plain intro, tile labels, sourced latest moves, dated GatorBait labels.
+  check(w, m.small >= 44, `every summary and Open all is at least 44 px tall (smallest ${m.small})`);
+  check(w, !m.verified && !m.readSame, 'no "Verified" badge and no per-card "Read" date equal to the page date');
+  check(w, !m.kicker && m.intro === 'Every Florida football commitment and target for 2027 and 2028, with the source for each.', `plain intro: ${m.intro}`);
+  check(w, m.tiles.join('|') === '247Sports Composite (blend of all services)|247Sports’ own ranking', `rank tile labels: ${m.tiles.join('|')}`);
+  check(w, /^Latest moves\. .+, Nov\. \d+ \((WRUF|SI)\)/.test(m.lm), `latest moves line: ${m.lm}`);
+  check(w, m.gbLabels.length > 0 && m.gbLabels.every((x) => /^GatorBait, Nov\. \d+$/.test(x)), `GatorBait source labels carry the story date: ${[...new Set(m.gbLabels)].join(', ')}`);
+  // Under 1180 px the Transfer Portal follows the 2027 commitments; on desktop it stays in the left column beside them.
+  check(w, w < 1180 ? m.portal && m.portal.y > m.c27y : m.portal && m.portal.x < m.listX, `portal placement at ${w}: portal y ${m.portal && m.portal.y}, 2027 y ${m.c27y}, portal x ${m.portal && m.portal.x}, list x ${m.listX}`);
   check(w, m.mode === 'rt-keep' && m.title === 'Recruiting tracker harness', 'keep mode leaves the page title alone');
   check(w, errs.length === 0, `console errors: ${errs.join(' | ')}`);
   // Transfer Portal: a section anchored #portal, its heading, the one-line summary with counts, the window line, three closed groups.
   const P = m.portal;
   check(w, P && P.tag === 'SECTION' && P.h2 === 'Transfer Portal', 'Transfer Portal section with id portal');
-  check(w, P && P.groups.join() === 'rt-p-leaving,rt-p-coming,rt-p-targets' && P.openG === 0, `portal groups Leaving, Coming in, Targets, all closed: ${P && P.groups}`);
-  check(w, P && /^As of [A-Z][a-z]+\.? \d{1,2}: \d+ leaving · \d+ coming in · \d+ targets?$/.test(P.sum), `portal summary line: ${P && P.sum}`);
-  check(w, P && ((/^Windows\. Football Jan\. 4-13, 2027 · Men's basketball April 6-20 · Women's basketball April 5-19, per the NCAA\.$/.test(P.win) && P.ncaa) || P.win === 'Window dates not yet confirmed.'), `portal window line: ${P && P.win}`);
+  // No portal rows yet: one line with the football window, the basketball windows on a smaller line, empty groups hidden,
+  // and Florida's stated plan in one closed group.
+  check(w, P && P.groups.join() === 'rt-p-plan' && P.openG === 0, `portal shows only the closed plan group while no group has rows: ${P && P.groups}`);
+  check(w, P && P.sum === 'Football portal window: Jan. 4-13. No Florida moves yet; every entry and commitment will be listed here.', `portal summary line: ${P && P.sum}`);
+  check(w, P && /^Men's basketball April 6-20 · Women's basketball April 5-19\. Dates per the NCAA\.$/.test(P.win) && P.ncaa, `portal window line: ${P && P.win}`);
   if (shots && SHOTS.includes(w)) {
     await p.screenshot({ path: path.join(shots, `tracker-${w}-top.png`) });
     await (await p.$('#gbm-recruit')).screenshot({ path: path.join(shots, `tracker-${w}-full.png`) });
   }
   const ids = await p.evaluate(() => [...document.querySelectorAll('#gbm-recruit details')].map((d) => d.id));
   await toggleAll(p, w, m.clientW, ids, shots && SHOTS.includes(w) ? async (id) => {
-    if (id === 'rt-p-targets') await (await p.$('#portal')).screenshot({ path: path.join(shots, `portal-${w}-open.png`) });
+    if (id === 'rt-p-plan') await (await p.$('#portal')).screenshot({ path: path.join(shots, `portal-${w}-open.png`) });
   } : null);
   await p.click('#gbm-recruit .rt-all'); await p.waitForTimeout(100);
   const all = await p.evaluate(() => ({ open: document.querySelectorAll('#gbm-recruit .rt-cols details[open]').length, n: document.querySelectorAll('#gbm-recruit .rt-cols details').length, label: document.querySelector('#gbm-recruit .rt-all').textContent, cards: document.querySelectorAll('#gbm-recruit .rt-cols .rt-card').length, sw: document.documentElement.scrollWidth, portalOpen: document.querySelectorAll('#portal details[open]').length }));
@@ -105,6 +121,14 @@ for (const w of WIDTHS) {
   if (shots && SHOTS.includes(w)) await q.screenshot({ path: path.join(shots, `portal-${w}.png`) });
   console.log(w, 'deep link', JSON.stringify(a));
   await q.close();
+
+  // The live page scrolls the body, not the window. The deep link must move the body's scrollTop the same way.
+  const bq = await browser.newPage({ viewport: { width: w, height: 900 } });
+  await bq.goto(harness + '?bodyscroll=1#portal'); await bq.waitForSelector('#portal'); await bq.waitForTimeout(1800);
+  const ba = await bq.evaluate(() => ({ top: Math.round(document.getElementById('portal').getBoundingClientRect().top), body: Math.round(document.body.scrollTop), win: Math.round(scrollY), bodyScrolls: getComputedStyle(document.body).overflowY, open: document.querySelectorAll('#gbm-recruit details[open]').length }));
+  check(w, ba.bodyScrolls === 'scroll' && ba.win === 0 && ba.body > 0 && ba.top >= 4 && ba.top <= 12 && ba.open === 0, `body-scroller deep link lands on the section (top ${ba.top}px, body.scrollTop ${ba.body}, scrollY ${ba.win}, ${ba.open} open)`);
+  console.log(w, 'body-scroller deep link', JSON.stringify(ba));
+  await bq.close();
 }
 
 // Portal rows, from the fictional fixture: cards draw in each group, nothing overflows, nothing jumps, and empty-list notes hide beside rows.
@@ -121,7 +145,7 @@ for (const w of [320, 390, 1366]) {
   });
   check(`fixture ${w}`, f.sum === 'As of Jan. 12: 3 leaving · 2 coming in · 1 target', `summary line: ${f.sum}`);
   check(`fixture ${w}`, /Women's basketball: dates not yet confirmed/.test(f.win) && /Football Jan\. 4-13, 2027/.test(f.win), `window line: ${f.win}`);
-  check(`fixture ${w}`, f.cards.join() === '3,2,1' && f.un === 2 && f.ver === 'Verified,Verified,Signed,Verified,Verified', `cards ${f.cards}, unconfirmed ${f.un}, badges ${f.ver}`);
+  check(`fixture ${w}`, f.cards.join() === '3,2,1' && f.un === 2 && f.ver === 'Signed', `cards ${f.cards}, unconfirmed ${f.un}, badges ${f.ver}`);
   check(`fixture ${w}`, f.empties.length === 0 && f.notes.join() === 'rt-p-coming,rt-p-targets', `empty-list lines ${f.empties.length}, notes in ${f.notes}`);
   check(`fixture ${w}`, f.first === 'Fixture Player C', `newest move first: ${f.first}`);
   check(`fixture ${w}`, f.sw === f.cw && errs.length === 0, `overflow ${f.sw} > ${f.cw} or errors ${errs.join(' | ')}`);

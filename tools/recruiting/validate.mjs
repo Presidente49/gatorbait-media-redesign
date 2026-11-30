@@ -36,6 +36,18 @@ export function validate(data) {
     }
   });
 
+  // Latest moves (class summary line): each a commitment change with its date, the outlet that reported it, a link and a read date.
+  if (meta.latestMoves != null && !Array.isArray(meta.latestMoves)) bad('meta.latestMoves', 'must be a list');
+  (Array.isArray(meta.latestMoves) ? meta.latestMoves : []).forEach((x, i) => {
+    const w = `meta.latestMoves[${i}]`;
+    if (!x || !x.text) bad(w, 'needs text');
+    if (x && x.text && /\bNo\.\s*\d|\b(four|five|three)-star\b/i.test(x.text)) bad(w, 'carries a ranking; rankings go in ratings');
+    if (!x || !ISO.test(x.date || '')) bad(w, 'needs the ISO date of the move (or of the report, with reported: true)');
+    if (!x || !x.source || !HTTPS.test(x.url || '')) bad(w, 'needs the outlet named and its https URL');
+    if (!x || !ISO.test(x.readDate || '')) bad(w, 'needs the date it was read');
+    [x && x.date, x && x.readDate].forEach((v) => { if (ISO.test(v || '') && ISO.test(meta.asOf || '') && v > meta.asOf) bad(w, `${v} is after meta.asOf`); });
+  });
+
   const sp = meta.signingPeriod || {};
   if ((sp.start != null || sp.end != null) && !(ISO.test(sp.start || '') && HTTPS.test(sp.sourceUrl || ''))) bad('meta.signingPeriod', 'dates may be set only with an ISO start and a primary source URL; leave them null until confirmed');
   (meta.stories || []).forEach((s, i) => { if (!s.title || !/^https:\/\/www\.gatorbaitmedia\.com\//.test(s.url || '')) bad(`meta.stories[${i}]`, 'needs a title and a gatorbaitmedia.com URL'); });
@@ -53,6 +65,20 @@ export function validate(data) {
     counts[`${r.classYear}:${r.status}`] = (counts[`${r.classYear}:${r.status}`] || 0) + 1;
     if (!Array.isArray(r.sources) || !r.sources.length) bad(w, 'row lacks a source URL');
     else r.sources.forEach((u) => { if (!HTTPS.test(u || '')) bad(w, `source is not an https URL: ${u}`); });
+    // Optional, added by the Nov. 29 audit: which service each source is and the date it was read. `sources` stays a plain
+    // URL list so pages already pinned keep working; every logged URL must also be in `sources`.
+    if (r.sourceLog != null) {
+      if (!Array.isArray(r.sourceLog)) bad(w, 'sourceLog must be a list');
+      else r.sourceLog.forEach((s, j) => {
+        const sw = `${w} sourceLog[${j}]`;
+        if (!s || !s.service) bad(sw, 'a logged source needs the service named');
+        if (!s || !HTTPS.test(s.url || '')) bad(sw, 'a logged source needs an https URL');
+        else if (!(r.sources || []).includes(s.url)) bad(sw, 'a logged source URL must also be in sources');
+        if (!s || !ISO.test(s.readDate || '')) bad(sw, 'a logged source needs the date it was read');
+        else if (ISO.test(meta.asOf || '') && s.readDate > meta.asOf) bad(sw, `readDate ${s.readDate} is after meta.asOf`);
+        if (s && s.published != null && !ISO.test(s.published)) bad(sw, 'published must be an ISO date or null');
+      });
+    }
     if (typeof r.verified !== 'boolean') bad(w, 'verified must be true or false');
     if (r.status === 'Signed' && !(r.sources || []).some((u) => /^https:\/\/(www\.)?floridagators\.com\//.test(u))) bad(w, 'Signed needs a FloridaGators.com source; a verbal commitment is not a signing');
     if ((r.status === 'Decommitted' || r.status === 'Flipped') && !ISO.test(r.statusDate || '')) bad(w, 'a departure needs statusDate');

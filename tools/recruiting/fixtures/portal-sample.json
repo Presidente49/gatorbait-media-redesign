@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "schema": 1,
+    "fixture": true,
+    "note": "TEST FIXTURE: fictional players and example.com/example.org URLs for tools/recruiting/test-portal.mjs and the browser QA. Not portal data: the build refuses any file with meta.fixture. Never copy a row from here into recruiting/portal.json.",
+    "asOf": "2027-01-12",
+    "cycle": "2026-27",
+    "sports": ["football", "mens-basketball", "womens-basketball"],
+    "windows": [
+      { "sport": "football", "label": "Football", "start": "2027-01-04", "end": "2027-01-13", "source": "NCAA", "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf", "readDate": "2027-01-12" },
+      { "sport": "mens-basketball", "label": "Men's basketball", "start": "2027-04-06", "end": "2027-04-20", "source": "NCAA", "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf", "readDate": "2027-01-12" },
+      { "sport": "womens-basketball", "label": "Women's basketball", "start": null, "end": null, "note": "Fixture: an unconfirmed window stays null with a note." }
+    ],
+    "status": [
+      { "group": "coming", "sport": "mens-basketball", "empty": true, "text": "Example Outlet lists no transfer committed to Florida men's basketball.", "source": "Example Outlet", "sourceUrl": "https://example.com/portal/basketball", "readDate": "2027-01-12" },
+      { "group": "targets", "sport": "football", "empty": false, "text": "Example Outlet reported that Florida's staff wants help at offensive tackle.", "source": "Example Outlet", "sourceUrl": "https://example.com/portal/needs", "readDate": "2027-01-12" }
+    ],
+    "counts": { "leaving": 3, "coming": 2, "targets": 1 },
+    "sourcesRead": [
+      { "label": "Example Outlet portal page", "url": "https://example.com/portal", "readDate": "2027-01-12", "ok": true },
+      { "label": "Example Blocked Outlet", "url": "https://example.org/portal", "readDate": "2027-01-12", "ok": false }
+    ]
+  },
+  "leaving": [
+    { "sport": "football", "name": "Fixture Player A", "position": "WR", "eligibility": "Redshirt junior, one season left", "status": "Committed", "enteredDate": "2027-01-04", "statusDate": "2027-01-09", "destination": "Example State", "basis": "player", "verified": true, "sources": ["https://x.com/example/status/1", "https://example.com/portal/a"], "readDate": "2027-01-12", "publicNote": "Announced the commitment on his own account." },
+    { "sport": "football", "name": "Fixture Player B Who Has An Unusually Long Name For Wrapping", "position": "OT", "eligibility": "Senior", "status": "Entered", "enteredDate": "2027-01-05", "statusDate": "2027-01-05", "basis": "one-outlet", "verified": false, "sources": ["https://example.com/portal/b"], "readDate": "2027-01-12" },
+    { "sport": "mens-basketball", "name": "Fixture Player C", "position": "G", "eligibility": "Sophomore", "status": "Announced", "statusDate": "2027-01-10", "basis": "two-outlets", "verified": true, "sources": ["https://example.com/portal/c", "https://example.org/portal/c"], "readDate": "2027-01-12" }
+  ],
+  "coming": [
+    { "sport": "football", "name": "Fixture Transfer D", "position": "DL", "eligibility": "Junior, two seasons left", "previousSchool": "Example Tech", "status": "Signed", "commitDate": "2027-01-06", "statusDate": "2027-01-11", "basis": "school", "verified": true, "sources": ["https://floridagators.com/news/2027/1/11/example", "https://example.com/portal/d"], "readDate": "2027-01-12", "ratings": [{ "service": "Example Outlet", "rating": 92, "transferRank": 40, "positionRank": 5, "readDate": "2027-01-12", "url": "https://example.com/portal/rankings" }] },
+    { "sport": "football", "name": "Fixture Transfer E", "position": "CB", "previousSchool": "The Example University of Very Long Institutional Names", "status": "Committed", "commitDate": "2027-01-08", "statusDate": "2027-01-08", "basis": "two-outlets", "verified": true, "sources": ["https://example.com/portal/e", "https://example.org/portal/e"], "readDate": "2027-01-12" }
+  ],
+  "targets": [
+    { "sport": "football", "name": "Fixture Target F", "position": "OT", "eligibility": "Redshirt sophomore", "currentSchool": "Example A&M", "status": "Entered", "enteredDate": "2027-01-04", "statusDate": "2027-01-04", "floridaInterest": "Visit set for Jan. 14, per Example Outlet.", "basis": "one-outlet", "verified": false, "sources": ["https://example.com/portal/f"], "readDate": "2027-01-12" }
+  ]
+}

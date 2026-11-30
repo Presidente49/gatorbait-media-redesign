@@ -1,0 +1,368 @@
+{
+ "summary": {
+  "label": "before-webkit-1366-article-home-logo",
+  "engine": "webkit",
+  "videoClickOffsetS": 9.36,
+  "width": 1366,
+  "kind": "article-home-logo",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "/",
+  "endUrl": "https://www.gatorbaitmedia.com/",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "t2f3w",
+   "t": 1796004634179,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 25,
+  "newDocFirstSampleMs": 1811,
+  "firstInMs": 1973,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 3227,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console TypeError: Load failed",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://static.parastorage.com/services/auto-frontend-modules/dist/webworker/auto-frontend-modules.68dbdc1c.umd.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://static.parastorage.com/services/auto-frontend-modules/dist/webworker/auto-frontend-modules.68dbdc1c.umd.min.js due to access control checks.",
+   "console Fetch API cannot load https://bundler-velo.parastorage.com/v3_metaSiteId_18fb3a4e-d7f6-414a-aeb9-3047db3ea115/gridAppId_141e21f0-8e19-4b18-a396-ea906d249a5a/filePath_public_delimiter_pages_delimiter_m",
+   "console Fetch API cannot load https://bundler-velo.parastorage.com/v3_metaSiteId_18fb3a4e-d7f6-414a-aeb9-3047db3ea115/gridAppId_141e21f0-8e19-4b18-a396-ea906d249a5a/filePath_public_delimiter_pages_delimiter_u",
+   "console TypeError: Error running platform app 14bcded7-0066-7c35-14d7-466cb3f09103 : Load failed",
+   "console TypeError: Error running platform app 14bcded7-0066-7c35-14d7-466cb3f09103 : Load failed",
+   "console Fetch API cannot load https://www.gatorbaitmedia.com/_api/cloud-user-code-analyzer/v1/apps/141e21f0-8e19-4b18-a396-ea906d249a5a/pages-imported-namespaces?metaSiteId=18fb3a4e-d7f6-414a-aeb9-3047db3ea11",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/1643/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=2062d0a4929b45348643784b5cb39c36 due to access control checks.",
+   "console Unhandled Promise Rejection: TypeError: Load failed",
+   "console Error: could not load component SDKs from loadComponentSdks function",
+   "console TypeError: Error running platform app 14bcded7-0066-7c35-14d7-466cb3f09103 Controller: 211b5287-14e2-4690-bb71-525908938c81 componentId: TPAMultiSection_jui5fga7: undefined is not an object (evaluatin",
+   "console TypeError: Error running platform app 14bcded7-0066-7c35-14d7-466cb3f09103 : Load failed",
+   "console TypeError: Error running platform app 675bbcef-18d8-41f5-800e-131ec9e08762 : Cannot call a class as a function",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/806/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=76e577208263430cb7ab8e220bd84349 due to access control checks.",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks.",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/14654/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=381ccf376f864db0bf2a7f7eeacca14d due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/715/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=e0ad700df5e446b5bfe61965b613e52d due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/1643/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=2062d0a4929b45348643784b5cb39c36 due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/806/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=76e577208263430cb7ab8e220bd84349 due to access control checks.",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/14654/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=381ccf376f864db0bf2a7f7eeacca14d due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/154/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=760a5dce5978409b86a97e1ccd21aa7a due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Fetch API cannot load https://frog.wix.com/bpm due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/5896/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=831e1d96e7944c6aae0c9ed9d6babd35 due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/5896/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=831e1d96e7944c6aae0c9ed9d6babd35 due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/5896/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=831e1d96e7944c6aae0c9ed9d6babd35 due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/5896/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=831e1d96e7944c6aae0c9ed9d6babd35 due to access control checks.",
+   "pageerror https://www.gatorbaitmedia.com/post/the-weekend-review Fetch API cannot load https: /www.gatorbaitmedia.com/_serverless/analytics-reporter/facebook/event due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "pageerror https://www.gatorbaitmedia.com/post/the-weekend-review Unhandled Promise Rejection: TypeError: Load failed",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/5896/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=831e1d96e7944c6aae0c9ed9d6babd35 due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://frog.wix.com/bolt-performance due to access control checks.",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks.",
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate",
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA due to access control checks.",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate",
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 403",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3 due to access contro",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 403"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.978,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.848,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.398,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1850,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1950,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

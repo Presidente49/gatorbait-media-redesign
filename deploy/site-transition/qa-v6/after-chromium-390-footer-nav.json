@@ -1,0 +1,428 @@
+{
+ "summary": {
+  "label": "after-chromium-390-footer-nav",
+  "engine": "chromium",
+  "videoClickOffsetS": 8.48,
+  "width": 390,
+  "kind": "footer-nav",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "/",
+  "endUrl": "https://www.gatorbaitmedia.com/",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "rfob6",
+   "t": 1796004499679,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 16,
+  "newDocFirstSampleMs": 417,
+  "firstInMs": 614,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1734,
+  "clsNewPage": 0.0285,
+  "shiftsNewPage": [
+   {
+    "ms": 7156,
+    "v": 0.0285,
+    "src": [
+     "sh-main"
+    ]
+   }
+  ],
+  "errors": [
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA' from origin 'https://www.gatorbaitmedia.com' has been blocked by CORS policy: No 'Access-Control-Allow",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3' from origin 'https://",
+   "console Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.824,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.426,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0913,
+   "y": 4887
+  },
+  {
+   "ms": 400,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.26,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.378,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1650,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.685,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.907,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1850,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1950,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2000,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2600,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

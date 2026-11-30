@@ -1,0 +1,309 @@
+{
+ "summary": {
+  "label": "before-webkit-1366-magazine",
+  "engine": "webkit",
+  "videoClickOffsetS": 7.49,
+  "width": 1366,
+  "kind": "magazine",
+  "startUrl": "https://www.gatorbaitmedia.com/",
+  "href": "/magazine",
+  "endUrl": "https://www.gatorbaitmedia.com/magazine",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "turl7",
+   "t": 1796004702654,
+   "path": "/"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/magazine"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 16,
+  "newDocFirstSampleMs": 199,
+  "firstInMs": 535,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 1,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1363,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA due to access control checks.",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info",
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 403",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3 due to access contro",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 403",
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate",
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.228,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.445,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.6,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.878,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.874,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.874,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2300,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

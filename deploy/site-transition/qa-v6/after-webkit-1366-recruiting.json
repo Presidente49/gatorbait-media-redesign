@@ -1,0 +1,266 @@
+{
+ "summary": {
+  "label": "after-webkit-1366-recruiting",
+  "engine": "webkit",
+  "videoClickOffsetS": 6.97,
+  "width": 1366,
+  "kind": "recruiting",
+  "startUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs",
+  "href": "/gatorbait-media-blogs/categories/gator-recruiting",
+  "endUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "p05iu",
+   "t": 1796004756614,
+   "path": "/gatorbait-media-blogs"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/gatorbait-media-blogs/categories/gator-recruiting"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 5,
+  "newDocFirstSampleMs": 838,
+  "firstInMs": 1175,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-go",
+   "gbm-vt-in"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 2723,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/8076.7656b986.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/error-handler-commonErrorsMapping.ce29abd1.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/2333.a3a53378.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/error-handler-commonErrorsMapping.ce29abd1.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/2333.a3a53378.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/error-handler-commonErrorsMapping.ce29abd1.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/2333.a3a53378.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/error-handler-commonErrorsMapping.ce29abd1.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/2333.a3a53378.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/1027.715e5a86.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/14654/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=381ccf376f864db0bf2a7f7eeacca14d due to access control checks.",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs Unhandled Promise Rejection: TypeError: undefined is not an object (evaluating 'e.site.notifyEventToEditorApp')",
+   "console Fetch API cannot load https://static.parastorage.com/services/website-sdk-dummy-viewer-app/1.0.0/viewer-script.js due to access control checks.",
+   "console Unhandled Promise Rejection: TypeError: undefined is not an object (evaluating 'e.site.notifyEventToEditorApp')",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs TypeError: undefined is not an object (evaluating 'e.site.notifyEventToEditorApp')",
+   "console Unhandled Promise Rejection: TypeError: undefined is not an object (evaluating 'e.site.notifyEventToEditorApp')",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks.",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console Unhandled Promise Rejection: TypeError: Load failed",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/common-errors_en-json.d626e22e.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks.",
+   "console Fetch API cannot load https://frog.wix.com/bpm due to access control checks."
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.193,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.737,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "-",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

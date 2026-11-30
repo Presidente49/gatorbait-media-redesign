@@ -1,0 +1,56 @@
+name: Recruiting Watch
+
+# Every 20 minutes: a read-only sweep of public Florida recruiting and transfer-portal sources (ESPN's recruiting API and
+# class pages, 247Sports, ESPN team news JSON, FloridaGators.com RSS, Google News RSS as tips) that flags changes for the
+# Recruiting Desk. The outputs (latest.json, events.ndjson, NEW.md, portal.json) go to the bot-only branch
+# data/recruiting-watch, created on the first run, never to main, so main's history, Pages and CI stay quiet.
+# Plain GETs with a generic User-Agent and timeouts; a blocked source is recorded and skipped, never fought.
+# A run where every source fails keeps the previous snapshot: stale data is carried forward and nothing is wiped.
+# X is off here: Actions has no proxy and no key. X runs only from Recruiting Desk sweeps in a Claude cloud session.
+# Same Node version, bot identity and one-run-at-a-time concurrency as uptime.yml and rss-digest.yml. Default GITHUB_TOKEN.
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/recruiting/watch.mjs'
+      - 'tools/recruiting/watch-branch.mjs'
+      - 'tools/recruiting/watch-sources/**'
+      - 'recruiting/recruits.json'
+      - '.github/workflows/recruiting-watch.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recruiting-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      RECRUITING_WATCH_X: 'off'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit tests
+        run: node --test tools/recruiting/watch.test.mjs tools/recruiting/watch-sources/x.test.mjs
+      - name: Bot identity for data commits
+        run: |
+          git config user.name 'gatorbait-newsroom-bot'
+          git config user.email 'brenden@gatorbaitmedia.com'
+      - name: Restore the last snapshot from data/recruiting-watch
+        run: node tools/recruiting/watch-branch.mjs restore
+      - name: Read the sources and flag changes
+        run: node tools/recruiting/watch.mjs
+      - name: Publish to data/recruiting-watch when an output changed (main is never written)
+        run: node tools/recruiting/watch-branch.mjs publish

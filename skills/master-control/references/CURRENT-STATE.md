@@ -1,5 +1,17 @@
 # Master Control Current State
 
+## Overnight handoff — Nov. 30, 2026, 12:20 a.m. ET (Jarvis)
+
+Brenden signed off for the night ("no more checks"). Pick up here in the morning.
+
+- **Done tonight:** Page Transition v6 live on embed e795bd67 (rev 2, len 7116, djb2 530dc05f; PR #655 merged; receipt in #34). Live check passed on a phone profile; Brenden still to confirm on his iPhone. Rollback: the v5 file in deploy/site-transition/.
+- **7:23 a.m. ET:** publish Retention Week (draft 75d173e2, check the portrait cover crop) then Sunshine State Shake-Up (draft e9ad2d51). Recheck the 247Sports rank and overnight news first. Send Brenden the links.
+- **7:51 a.m.:** Recruiting Desk daily story. **8:07 a.m.:** copy desk resumes. **Tuesday 7:43 a.m.:** Duke preview. **Dec. 2:** Signing Day desk; promo removal at 12:10 a.m.
+- **Waiting on Brenden:** iPhone check of the fade; "account fixed" before anything paid (X key, Claude key, Cloudflare token, Meta ad stays paused); info@ alias.
+- **Open, not urgent:** board polish (description, old welcome post, menu link); 3 contact-level pending subscribers to recheck; after Signing Day: desk audit and org chart, fresh-session routines, Ask GatorBait concierge plan.
+- **Token note:** Brenden is conserving. Keep replies short; no new agents unless he asks.
+
+
 ## Nov. 29 afternoon: sign-up email capture, Magazine top signup, smooth page changes (Jarvis)
 
 Brenden: "We don't have any spots for me taking advantage of the signing in" and "do we have no smooth transition". Scope and receipts: #34.

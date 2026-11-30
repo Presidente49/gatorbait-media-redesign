@@ -11,7 +11,8 @@ export const ISO = /^\d{4}-\d{2}-\d{2}$/;
 export const HTTPS = /^https:\/\/[^\s"'<>]+$/;
 export const BANNED = /gator\s*country|gatorcountry/i;
 const STATUSES = ['Committed', 'Signed', 'Target', 'Decommitted', 'Flipped'];
-// Recruits are often minors: football only. No photos either (no permitted, credited source).
+export const BB_SPORTS = ['mens-basketball', 'womens-basketball'];
+// Recruits are often minors: football or basketball facts only. No photos either (no permitted, credited source).
 export const PRIVATE_KEYS = /^(address|street|zip|phone|email|gpa|grades?|transcript|parents?|guardian|family|income|nil(value|deal)?|dob|birth(date|day)?|age|health|injury|medical|photo|image|headshot|avatar|twitter|instagram|social)$/i;
 const num = (v) => typeof v === 'number' && Number.isFinite(v);
 
@@ -24,8 +25,8 @@ export function validate(data) {
   if (meta.schema !== 1) bad('meta.schema', 'must be 1');
   if (!ISO.test(meta.asOf || '')) bad('meta.asOf', 'needs an ISO date (the "as of" date on the page)');
 
-  (meta.classRanks || []).forEach((c, i) => {
-    const w = `meta.classRanks[${i}] ${c && c.service || ''}`.trim();
+  // One class rank. Shared by the football ranks in meta and the ranks of each basketball class.
+  const rank = (c, w) => {
     if (!c || !c.service) bad(w, 'ranking lacks a service');
     if (!c || !ISO.test(c.readDate || '')) bad(w, 'ranking lacks the date it was read');
     if (c && c.rank != null) {
@@ -34,7 +35,8 @@ export function validate(data) {
       if (!Number.isInteger(c.classYear)) bad(w, 'a shown rank needs the class year it ranks');
       if (c.secondhand && (!c.secondhand.by || !ISO.test(c.secondhand.date || ''))) bad(w, 'a secondhand rank needs who reported it and the date');
     }
-  });
+  };
+  (meta.classRanks || []).forEach((c, i) => rank(c, `meta.classRanks[${i}] ${c && c.service || ''}`.trim()));
 
   // Latest moves (class summary line): each a commitment change with its date, the outlet that reported it, a link and a read date.
   if (meta.latestMoves != null && !Array.isArray(meta.latestMoves)) bad('meta.latestMoves', 'must be a list');
@@ -54,8 +56,8 @@ export function validate(data) {
 
   if (!Array.isArray(data.recruits) || !data.recruits.length) { bad('recruits', 'no rows'); return errors; }
   const seen = new Set(), counts = {};
-  data.recruits.forEach((r, i) => {
-    const w = `recruits[${i}] ${r && r.name || '(no name)'}`;
+  // One player row. Shared by the football rows and the rows of each basketball class, which carry their own "as of" date.
+  const row = (r, w, seen, counts, asOf) => {
     if (!r || !r.name) { bad(w, 'row lacks a name'); return; }
     const key = `${r.name}|${r.classYear}`;
     if (seen.has(key)) bad(w, 'duplicate row'); seen.add(key);
@@ -75,7 +77,7 @@ export function validate(data) {
         if (!s || !HTTPS.test(s.url || '')) bad(sw, 'a logged source needs an https URL');
         else if (!(r.sources || []).includes(s.url)) bad(sw, 'a logged source URL must also be in sources');
         if (!s || !ISO.test(s.readDate || '')) bad(sw, 'a logged source needs the date it was read');
-        else if (ISO.test(meta.asOf || '') && s.readDate > meta.asOf) bad(sw, `readDate ${s.readDate} is after meta.asOf`);
+        else if (ISO.test(asOf || '') && s.readDate > asOf) bad(sw, `readDate ${s.readDate} is after ${asOf === meta.asOf ? 'meta.asOf' : 'its asOf'}`);
         if (s && s.published != null && !ISO.test(s.published)) bad(sw, 'published must be an ISO date or null');
       });
     }
@@ -97,7 +99,43 @@ export function validate(data) {
       if (x && ![x.rating, x.nationalRank, x.positionRank, x.stateRank].some(num)) bad(rw, 'ranking has no number to show');
       if (x && x.url != null && !HTTPS.test(x.url)) bad(rw, 'url must be https');
     });
-  });
+  };
+  data.recruits.forEach((r, i) => row(r, `recruits[${i}] ${r && r.name || '(no name)'}`, seen, counts, meta.asOf));
+
+  // Basketball (optional, added Nov. 30, 2026): its own block, so the football rows, counts and "as of" date above are untouched
+  // and a page bundle pinned before it existed still reads this file. One team per program; the same row and rank rules apply.
+  const bb = data.basketball;
+  if (bb != null) {
+    if (typeof bb !== 'object' || Array.isArray(bb)) bad('basketball', 'must be an object');
+    else {
+      if (!ISO.test(bb.asOf || '')) bad('basketball.asOf', 'needs an ISO date (the date the basketball rows were read)');
+      else if (ISO.test(meta.asOf || '') && bb.asOf < meta.asOf) bad('basketball.asOf', 'is before meta.asOf');
+      if (!Array.isArray(bb.teams) || !bb.teams.length) bad('basketball.teams', 'list at least one team');
+      const sports = new Set();
+      (Array.isArray(bb.teams) ? bb.teams : []).forEach((t, i) => {
+        const tw = `basketball.teams[${i}] ${t && t.sport || ''}`.trim();
+        if (!t || !BB_SPORTS.includes(t.sport)) { bad(tw, `sport must be one of ${BB_SPORTS.join(', ')}`); return; }
+        if (sports.has(t.sport)) bad(tw, 'duplicate team'); sports.add(t.sport);
+        if (!t.label) bad(tw, 'needs a label');
+        if (!Number.isInteger(t.classYear)) bad(tw, 'needs the class year');
+        (t.classRanks || []).forEach((c, j) => {
+          const cw = `${tw} classRanks[${j}] ${c && c.service || ''}`.trim();
+          rank(c, cw);
+          if (c && ISO.test(c.readDate || '') && ISO.test(bb.asOf || '') && c.readDate > bb.asOf) bad(cw, `readDate ${c.readDate} is after basketball.asOf`);
+        });
+        if (!Array.isArray(t.recruits)) { bad(tw, 'recruits must be a list (it may be empty)'); return; }
+        const seenB = new Set();
+        t.recruits.forEach((r, j) => {
+          const w = `${tw} recruits[${j}] ${r && r.name || '(no name)'}`;
+          row(r, w, seenB, {}, bb.asOf);
+          if (r && r.name && r.classYear !== t.classYear) bad(w, `classYear must be the team's, ${t.classYear}`);
+          if (r && r.status === 'Signed' && !ISO.test(r.signedDate || '')) bad(w, 'Signed needs signedDate');
+          (r && Array.isArray(r.ratings) ? r.ratings : []).forEach((x) => { if (x && ISO.test(x.readDate || '') && ISO.test(bb.asOf || '') && x.readDate > bb.asOf) bad(w, `rating readDate ${x.readDate} is after basketball.asOf`); });
+        });
+      });
+      (bb.sourcesRead || []).forEach((s, i) => { if (!s || !s.label || !ISO.test(s.readDate || '') || (s.url != null && !HTTPS.test(s.url))) bad(`basketball.sourcesRead[${i}]`, 'needs a label, a read date and an https URL or null'); });
+    }
+  }
   Object.entries(meta.counts || {}).forEach(([k, n]) => { if ((counts[k] || 0) !== n) bad(`meta.counts["${k}"]`, `says ${n}, rows say ${counts[k] || 0}`); });
   return errors;
 }

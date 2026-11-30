@@ -3267,5 +3267,625 @@
     }
    ]
   }
- ]
+ ],
+ "basketball": {
+  "asOf": "2026-11-30",
+  "note": "Added Nov. 30, 2026 (Brenden Martin, Nov. 29: \"Yes add basketball to the recruiting tracker\"). Read Nov. 30. Kept apart from `recruits` so the football lists and any page bundle already pinned are unchanged. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Signed is used where the school release exists and two named outlets report the signing. Minors: basketball facts only.",
+  "teams": [
+   {
+    "sport": "mens-basketball",
+    "label": "Men's basketball",
+    "classYear": 2027,
+    "classRanks": [
+     {
+      "service": "247Sports Composite",
+      "rank": 29,
+      "readDate": "2026-11-30",
+      "url": "https://247sports.com/season/2027-basketball/compositeteamrankings/",
+      "classYear": 2027,
+      "note": "2 commits, both four-star; 48.25 points. Page last updated 11/29/26 10:15 a.m. CST. The Florida commit page showed \"Overall Rank 30\" on the same read."
+     },
+     {
+      "service": "247Sports",
+      "rank": 30,
+      "readDate": "2026-11-30",
+      "url": "https://247sports.com/season/2027-basketball/teamrankings/",
+      "classYear": 2027,
+      "note": "Tied at 30 with Boston College and Texas A&M; 2 commits, 38.01 points. Page last updated 11/29/26 10:15 a.m. CST."
+     },
+     {
+      "service": "Rivals",
+      "rank": 21,
+      "readDate": "2026-11-30",
+      "url": "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+      "classYear": 2027,
+      "secondhand": {
+       "by": "SI",
+       "date": "2026-11-13"
+      },
+      "note": "Secondhand: SI, Nov. 13, \"ranks 21st nationally and sixth in the SEC in the Rivals Industry Ranking.\" Rivals/On3 pages return 403."
+     }
+    ],
+    "recruits": [
+     {
+      "name": "Kamsi Awaka",
+      "position": "C",
+      "highSchool": "Blair Academy",
+      "city": "Blairstown",
+      "state": "NJ",
+      "classYear": 2027,
+      "height": "6-10",
+      "weight": 250,
+      "status": "Signed",
+      "commitDate": "2026-10-07",
+      "signedDate": "2026-11-13",
+      "ratings": [
+       {
+        "service": "247Sports",
+        "stars": null,
+        "rating": 92,
+        "nationalRank": 42,
+        "positionRank": 7,
+        "stateRank": 1,
+        "readDate": "2026-11-30",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/"
+       },
+       {
+        "service": "247Sports Composite",
+        "stars": null,
+        "rating": 0.9858,
+        "nationalRank": 37,
+        "positionRank": 7,
+        "stateRank": 1,
+        "readDate": "2026-11-30",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/?rankings=composite"
+       },
+       {
+        "service": "ESPN",
+        "stars": null,
+        "rating": 86,
+        "nationalRank": 50,
+        "positionRank": 7,
+        "stateRank": 2,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/261877"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/13/mens-basketball-inks-kamsi-awaka",
+       "https://247sports.com/college/florida/season/2027-basketball/commits/",
+       "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/261877",
+       "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+       "https://www.wruf.com/headlines/2026/10/07/florida-mens-basketball-adds-two-four-star-bigs-to-2027-class/",
+       "https://www.saturdaydownsouth.com/news/college-basketball/florida-basketball-lands-4-star-2027-center-over-michigan-uconn/"
+      ],
+      "verified": true,
+      "note": "Signed: FloridaGators.com release \"Men's Basketball Inks Kamsi Awaka\" (URL dated Nov. 13; headline read, body blocked by bot protection), 247Sports and ESPN both show Signed, and SI (Nov. 13) reports the signing. Commit date Oct. 7 from Saturday Down South (published Oct. 7, 3:37 p.m. EDT, \"Wednesday afternoon\") and WRUF (published Oct. 7); SI says Oct. 8. SI credits Rivals with No. 32 overall and No. 6 center; Rivals/On3 pages return 403, so no Rivals rating is stored. WRUF on Oct. 7 gave 247Sports No. 41 overall and No. 5 center; the 247Sports list read Nov. 30 shows 42 and 7.",
+      "publicNote": "ESPN lists him at 6-9, 225. SI gives his commitment as Oct. 8; WRUF and Saturday Down South reported it Oct. 7.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/13/mens-basketball-inks-kamsi-awaka",
+        "readDate": "2026-11-30",
+        "published": "2026-11-13",
+        "read": "signing release, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "247Sports",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/",
+        "readDate": "2026-11-30",
+        "read": "Florida 2027 basketball commit list, 247Sports and Composite views: Signed"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/261877",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): Signed, Florida"
+       },
+       {
+        "service": "SI",
+        "url": "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+        "readDate": "2026-11-30",
+        "published": "2026-11-13",
+        "read": "Florida Gators On SI, Cam Parker: both 2027 signees, commit dates, rankings"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/10/07/florida-mens-basketball-adds-two-four-star-bigs-to-2027-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-10-07",
+        "read": "Adam Poupko: Awaka and Condon commitments; 6-10, 250"
+       },
+       {
+        "service": "Saturday Down South",
+        "url": "https://www.saturdaydownsouth.com/news/college-basketball/florida-basketball-lands-4-star-2027-center-over-michigan-uconn/",
+        "readDate": "2026-11-30",
+        "published": "2026-10-07",
+        "read": "Jacob Moss: committed Wednesday afternoon, Oct. 7"
+       }
+      ]
+     },
+     {
+      "name": "Ian Condon",
+      "position": "PF",
+      "highSchool": "Sidwell Friends School",
+      "city": "Washington",
+      "state": "DC",
+      "classYear": 2027,
+      "height": "6-7",
+      "weight": 220,
+      "status": "Signed",
+      "commitDate": "2026-09-29",
+      "signedDate": "2026-11-11",
+      "ratings": [
+       {
+        "service": "247Sports",
+        "stars": null,
+        "rating": 90,
+        "nationalRank": 79,
+        "positionRank": 14,
+        "stateRank": 1,
+        "readDate": "2026-11-30",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/"
+       },
+       {
+        "service": "247Sports Composite",
+        "stars": null,
+        "rating": 0.9456,
+        "nationalRank": 105,
+        "positionRank": 20,
+        "stateRank": 1,
+        "readDate": "2026-11-30",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/?rankings=composite"
+       },
+       {
+        "service": "ESPN",
+        "stars": null,
+        "rating": 81,
+        "nationalRank": 122,
+        "positionRank": 22,
+        "stateRank": 2,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/268086"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/11/mens-basketball-gators-sign-ian-condon-to-2027-class",
+       "https://247sports.com/college/florida/season/2027-basketball/commits/",
+       "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/268086",
+       "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+       "https://www.wruf.com/headlines/2026/10/07/florida-mens-basketball-adds-two-four-star-bigs-to-2027-class/"
+      ],
+      "verified": true,
+      "note": "Signed: FloridaGators.com release \"Men's Basketball Signs Ian Condon to 2027 Class\" (URL dated Nov. 11; headline read, body blocked by bot protection), 247Sports and ESPN both show Signed, and SI (Nov. 13) reports the signing. signedDate is the release URL date, Wednesday Nov. 11; SI's Nov. 13 story says \"He signed on Thursday.\" Commit date Sept. 29 per WRUF and SI. SI says the release calls him D.C.'s No. 1 recruit (247, ESPN); the ESPN record read Nov. 30 shows No. 2 in his state list.",
+      "publicNote": "ESPN lists him at 6-6, 190.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/11/mens-basketball-gators-sign-ian-condon-to-2027-class",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "signing release, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "247Sports",
+        "url": "https://247sports.com/college/florida/season/2027-basketball/commits/",
+        "readDate": "2026-11-30",
+        "read": "Florida 2027 basketball commit list, 247Sports and Composite views: Signed"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/268086",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): Signed, Florida"
+       },
+       {
+        "service": "SI",
+        "url": "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+        "readDate": "2026-11-30",
+        "published": "2026-11-13",
+        "read": "Florida Gators On SI, Cam Parker: both 2027 signees, commit dates, rankings"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/10/07/florida-mens-basketball-adds-two-four-star-bigs-to-2027-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-10-07",
+        "read": "Adam Poupko: committed Sept. 29; 6-7, 220"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "sport": "womens-basketball",
+    "label": "Women's basketball",
+    "classYear": 2027,
+    "classRanks": [
+     {
+      "service": "ESPN",
+      "rank": 8,
+      "readDate": "2026-11-30",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+      "classYear": 2027,
+      "note": "ESPN class rankings, Shane Laflin, Nov. 22: No. 8, previous ranking 8. The school release headline (Nov. 11) and WCJB say sixth; WRUF (Nov. 12) says No. 7. The page shows ESPN's own Nov. 22 figure."
+     }
+    ],
+    "recruits": [
+     {
+      "name": "Bella Owumi",
+      "position": "G",
+      "highSchool": "Tilton School",
+      "city": "Lynn",
+      "state": "MA",
+      "classYear": 2027,
+      "height": "6-0",
+      "weight": null,
+      "status": "Signed",
+      "commitDate": null,
+      "signedDate": "2026-11-11",
+      "ratings": [
+       {
+        "service": "ESPN",
+        "stars": null,
+        "nationalRank": 26,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+       "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+       "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+       "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+       "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/266655"
+      ],
+      "verified": true,
+      "note": "WRUF and WCJB (Nov. 11-12) gave her ESPN rank as 29; ESPN's Nov. 22 class rankings list her 26. ESPN record: SF, 6-0, Tilton School, hometown Lynn, Mass.",
+      "publicNote": "From Lynn, Mass.; Tilton School is in New Hampshire. ESPN lists her as a wing.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "signing release for the four-player class, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-12",
+        "read": "Caroline Walsh: four signees with position, height, school and ESPN rank"
+       },
+       {
+        "service": "WCJB",
+        "url": "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "Olivia Eisenhauer: Reiss announced four signings Wednesday, Nov. 11"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+        "readDate": "2026-11-30",
+        "published": "2026-11-22",
+        "read": "2027 class rankings, Shane Laflin: Florida No. 8, with each signee's SC Next 100 rank"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/266655",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): still shown as a Florida verbal; no rank on the record"
+       }
+      ]
+     },
+     {
+      "name": "Madi Mignery",
+      "position": "G",
+      "highSchool": null,
+      "city": null,
+      "state": "FL",
+      "classYear": 2027,
+      "height": "6-0",
+      "weight": null,
+      "status": "Signed",
+      "commitDate": null,
+      "signedDate": "2026-11-11",
+      "ratings": [
+       {
+        "service": "ESPN",
+        "stars": null,
+        "nationalRank": 48,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+       "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+       "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+       "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+       "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/266656"
+      ],
+      "verified": true,
+      "note": "ESPN names her Madeline Mignery. School unresolved: ESPN record says Tilton School, Tilton, N.H.; WRUF says IMG Academy, Sarasota; WCJB says she is from Lakewood Ranch, Fla., and won a 2024-25 state title at Cardinal Mooney. ESPN's Nov. 22 story says she is from Florida. School and city left empty until two outlets agree.",
+      "publicNote": "Outlets disagree on her school: ESPN lists Tilton School in New Hampshire, WRUF lists IMG Academy.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "signing release for the four-player class, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-12",
+        "read": "Caroline Walsh: four signees with position, height, school and ESPN rank"
+       },
+       {
+        "service": "WCJB",
+        "url": "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "Olivia Eisenhauer: Reiss announced four signings Wednesday, Nov. 11"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+        "readDate": "2026-11-30",
+        "published": "2026-11-22",
+        "read": "2027 class rankings, Shane Laflin: Florida No. 8, with each signee's SC Next 100 rank"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/266656",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): still shown as a Florida verbal; no rank on the record"
+       }
+      ]
+     },
+     {
+      "name": "Aila Courtenay",
+      "position": "F",
+      "highSchool": "St. Francis High School",
+      "city": "Marietta",
+      "state": "GA",
+      "classYear": 2027,
+      "height": "6-3",
+      "weight": null,
+      "status": "Signed",
+      "commitDate": null,
+      "signedDate": "2026-11-11",
+      "ratings": [
+       {
+        "service": "ESPN",
+        "stars": null,
+        "nationalRank": 61,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+       "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+       "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+       "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+       "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/268366"
+      ],
+      "verified": true,
+      "note": "WRUF and WCJB give 6-3; ESPN record PF, 6-2, St. Francis High School, Marietta, Ga. On3 and 247Sports state ranks quoted by WRUF were not read at the service and are not stored.",
+      "publicNote": "ESPN lists her at 6-2.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "signing release for the four-player class, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-12",
+        "read": "Caroline Walsh: four signees with position, height, school and ESPN rank"
+       },
+       {
+        "service": "WCJB",
+        "url": "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "Olivia Eisenhauer: Reiss announced four signings Wednesday, Nov. 11"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+        "readDate": "2026-11-30",
+        "published": "2026-11-22",
+        "read": "2027 class rankings, Shane Laflin: Florida No. 8, with each signee's SC Next 100 rank"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/268366",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): still shown as a Florida verbal; no rank on the record"
+       }
+      ]
+     },
+     {
+      "name": "Anna Moser",
+      "position": "PG",
+      "highSchool": "Hoosac School",
+      "city": "Rutland",
+      "state": "VT",
+      "classYear": 2027,
+      "height": "5-8",
+      "weight": null,
+      "status": "Signed",
+      "commitDate": null,
+      "signedDate": "2026-11-11",
+      "ratings": [
+       {
+        "service": "ESPN",
+        "stars": null,
+        "nationalRank": 70,
+        "readDate": "2026-11-30",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
+       }
+      ],
+      "sources": [
+       "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+       "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+       "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+       "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+       "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/272365"
+      ],
+      "verified": true,
+      "note": "WRUF and WCJB both say Hoosac School and 5-8, and tie her to Rutland (WCJB: previously Rutland High School, Vermont; WRUF calls her \"a Rutland, Virginia, native\" in one line). ESPN record: PG, 6-0, Hoosac Valley High School, Cheshire, Mass. The school's own location was not confirmed.",
+      "publicNote": "From Rutland, Vt., per WRUF and WCJB. ESPN's record lists Hoosac Valley High School in Cheshire, Mass., and 6-0.",
+      "sourceLog": [
+       {
+        "service": "FloridaGators.com",
+        "url": "https://floridagators.com/news/2026/11/11/womens-basketball-gators-sign-sixth-ranked-recruiting-class-in-nation",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "signing release for the four-player class, headline and URL date only; the release text is behind bot protection and was not read"
+       },
+       {
+        "service": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-12",
+        "read": "Caroline Walsh: four signees with position, height, school and ESPN rank"
+       },
+       {
+        "service": "WCJB",
+        "url": "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+        "readDate": "2026-11-30",
+        "published": "2026-11-11",
+        "read": "Olivia Eisenhauer: Reiss announced four signings Wednesday, Nov. 11"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+        "readDate": "2026-11-30",
+        "published": "2026-11-22",
+        "read": "2027 class rankings, Shane Laflin: Florida No. 8, with each signee's SC Next 100 rank"
+       },
+       {
+        "service": "ESPN",
+        "url": "https://www.espn.com/high-school/girls-basketball/recruiting/player/_/id/272365",
+        "readDate": "2026-11-30",
+        "read": "recruit record (sports.core.api.espn.com): still shown as a Florida verbal; no rank on the record"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sourcesRead": [
+   {
+    "label": "247Sports Florida 2027 basketball commit list",
+    "url": "https://247sports.com/college/florida/season/2027-basketball/commits/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "2 players, both Signed; 247Sports and Composite views."
+   },
+   {
+    "label": "247Sports 2027 basketball team rankings",
+    "url": "https://247sports.com/season/2027-basketball/compositeteamrankings/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Composite No. 29; 247Sports own No. 30 (tie). Updated 11/29/26 10:15 a.m. CST."
+   },
+   {
+    "label": "ESPN recruiting database, men and women, class of 2027",
+    "url": null,
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "sports.core.api.espn.com: 405 men, 112 women. Men: Awaka and Condon Signed with Florida, no other Florida commit. Women: Owumi, Mignery, Courtenay and Moser listed as Florida verbals."
+   },
+   {
+    "label": "ESPN 2027 women's class rankings, Nov. 22",
+    "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Florida No. 8 with four top-100 signees."
+   },
+   {
+    "label": "ESPN men's and women's basketball news feeds",
+    "url": null,
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "No Florida signing or portal item beyond the above (site.api.espn.com news, team 57)."
+   },
+   {
+    "label": "SI, Nov. 13 (what Todd Golden said about the 2027 class)",
+    "url": "https://www.si.com/college/florida/recruiting/what-todd-golden-said-about-florida-s-2027-recruiting-class-01m7bgj88q36",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Two men's signees; Rivals Industry Ranking No. 21."
+   },
+   {
+    "label": "WRUF, Oct. 7 (men's commitments)",
+    "url": "https://www.wruf.com/headlines/2026/10/07/florida-mens-basketball-adds-two-four-star-bigs-to-2027-class/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Condon committed Sept. 29; Awaka the same week."
+   },
+   {
+    "label": "Saturday Down South, Oct. 7 (Awaka)",
+    "url": "https://www.saturdaydownsouth.com/news/college-basketball/florida-basketball-lands-4-star-2027-center-over-michigan-uconn/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Committed Wednesday, Oct. 7."
+   },
+   {
+    "label": "WRUF, Nov. 12 (women's signing class)",
+    "url": "https://www.wruf.com/headlines/2026/11/12/tammi-reiss-florida-womens-basketball-sign-top-10-recruiting-class/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Four signees, Nov. 11."
+   },
+   {
+    "label": "WCJB, Nov. 11 (women's signing class)",
+    "url": "https://www.wcjb.com/2026/11/11/gators-womens-basketball-signs-sixth-ranked-recruiting-class-country/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "Four signings announced Wednesday, Nov. 11."
+   },
+   {
+    "label": "247Sports Florida basketball portal page",
+    "url": "https://247sports.com/college/florida/season/2027-basketball/transferportal/",
+    "readDate": "2026-11-30",
+    "ok": true,
+    "result": "0 incoming, 0 outgoing; latest update 11/18/2026 9:04 a.m. CST."
+   },
+   {
+    "label": "FloridaGators.com signing releases (headlines only; the text is behind bot protection)",
+    "url": null,
+    "readDate": "2026-11-30",
+    "ok": false,
+    "result": "Three release URLs resolve with their headlines (Awaka Nov. 13, Condon Nov. 11, women's class Nov. 11); bodies returned an Incapsula block to curl and WebFetch."
+   },
+   {
+    "label": "On3 and Rivals",
+    "url": null,
+    "readDate": "2026-11-30",
+    "ok": false,
+    "result": "403 on every page."
+   },
+   {
+    "label": "Gainesville Sun",
+    "url": null,
+    "readDate": "2026-11-30",
+    "ok": false,
+    "result": "402 on every page."
+   }
+  ]
+ }
 }

@@ -1,0 +1,30 @@
+{
+ "summary": {
+  "label": "before-webkit-1366-article-article",
+  "engine": "webkit",
+  "videoClickOffsetS": 8.39,
+  "width": 1366,
+  "kind": "article-article",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "endUrl": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "candidate": "live-v5",
+  "navigation": "same document (Wix client nav or none)",
+  "clickCaptureFirst": false,
+  "afterDispatch": null,
+  "bubbleReachedDocument": false,
+  "navigateEvents": [],
+  "pushStates": [],
+  "firstOutMs": null,
+  "newDocFirstSampleMs": null,
+  "firstInMs": null,
+  "vtClassesSeen": [],
+  "minOpacityOld": null,
+  "minOpacityNew": null,
+  "fullyVisibleMs": null,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": []
+ },
+ "strip50ms": []
+}

@@ -1,0 +1,353 @@
+{
+ "summary": {
+  "label": "after-chromium-1366-home-article",
+  "engine": "chromium",
+  "videoClickOffsetS": 6.54,
+  "width": 1366,
+  "kind": "home-article",
+  "startUrl": "https://www.gatorbaitmedia.com/",
+  "href": "/post/behind-the-sticks-three-seasons-in-one",
+  "endUrl": "https://www.gatorbaitmedia.com/post/behind-the-sticks-three-seasons-in-one",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "lrnbh",
+   "t": 1796004604411,
+   "path": "/"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/post/behind-the-sticks-three-seasons-in-one"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 5,
+  "newDocFirstSampleMs": 478,
+  "firstInMs": 686,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1828,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Access to fetch at 'https://www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA' from origin 'https://www.gatorbaitmedia.com' has been blocked by CORS policy: No 'Access-Control-Allow",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3' from origin 'https://",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.976,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.426,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.0828,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.135,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.135,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1850,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1950,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2000,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

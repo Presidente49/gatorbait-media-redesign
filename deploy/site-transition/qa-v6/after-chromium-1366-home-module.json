@@ -1,0 +1,395 @@
+{
+ "summary": {
+  "label": "after-chromium-1366-home-module",
+  "engine": "chromium",
+  "videoClickOffsetS": 7.4,
+  "width": 1366,
+  "kind": "home-module",
+  "startUrl": "https://www.gatorbaitmedia.com/",
+  "href": "/post/gator-bowl-looms-as-florida-s-bowl-game-landing-spot",
+  "endUrl": "https://www.gatorbaitmedia.com/post/gator-bowl-looms-as-florida-s-bowl-game-landing-spot",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "xu77f",
+   "t": 1796004934309,
+   "path": "/"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/post/gator-bowl-looms-as-florida-s-bowl-game-landing-spot"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 8,
+  "newDocFirstSampleMs": 432,
+  "firstInMs": 757,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1707,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "pageerror https://www.gatorbaitmedia.com/ ReferenceError: wixTagManager is not defined",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Access to fetch at 'https://www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA' from origin 'https://www.gatorbaitmedia.com' has been blocked by CORS policy: No 'Access-Control-Allow",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console loadAndRegisterComponent -> Component loader for tpaWidgetNative_c8e6cca8-3a46-4dd5-8ae4-9a809e2d2939 is not defined.\n\nWidget ID: c8e6cca8-3a46-4dd5-8ae4-9a809e2d2939\n\nThis error occurs when the widge",
+   "pageerror https://www.gatorbaitmedia.com/ ReferenceError: wixTagManager is not defined",
+   "console \n\t\t\t\t\t\tWidget with widgetId: c8e6cca8-3a46-4dd5-8ae4-9a809e2d2939 is not registered in ooiComponentsData.\n\t\t\t\t\t\tThis is likely a clientSpecMap configuration issue, or a caching issue.\n\t\t\t\t\t",
+   "console OOI component c8e6cca8-3a46-4dd5-8ae4-9a809e2d2939 not found in ooiComponentsData",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.824,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.576,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.078,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.5065,
+   "y": 2601
+  },
+  {
+   "ms": 400,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1650,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.26,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.906,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1850,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1950,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2400,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

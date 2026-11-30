@@ -1,0 +1,377 @@
+{
+ "summary": {
+  "label": "before-chromium-1366-footer-nav",
+  "engine": "chromium",
+  "videoClickOffsetS": 8.46,
+  "width": 1366,
+  "kind": "footer-nav",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "/",
+  "endUrl": "https://www.gatorbaitmedia.com/",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "obgg0",
+   "t": 1796004831249,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 22,
+  "newDocFirstSampleMs": 252,
+  "firstInMs": 345,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0.426,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1295,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA' from origin 'https://www.gatorbaitmedia.com' has been blocked by CORS policy: No 'Access-Control-Allow",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3' from origin 'https://",
+   "console Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.0556,
+   "y": 3596
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0.0556,
+   "y": 3596
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.824,
+   "cls": 0.0556,
+   "y": 3596
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.426,
+   "cls": 0.0556,
+   "y": 3596
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.426,
+   "cls": 0.0556,
+   "y": 3596
+  },
+  {
+   "ms": 250,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.134,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.488,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.769,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.844,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1650,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2300,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2400,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

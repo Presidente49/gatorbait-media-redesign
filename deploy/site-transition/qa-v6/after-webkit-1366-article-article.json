@@ -1,0 +1,180 @@
+{
+ "summary": {
+  "label": "after-webkit-1366-article-article",
+  "engine": "webkit",
+  "videoClickOffsetS": 7.71,
+  "width": 1366,
+  "kind": "article-article",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "endUrl": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "ldzj7",
+   "t": 1796004860676,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 3,
+  "newDocFirstSampleMs": 1832,
+  "firstInMs": 2487,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-go",
+   "gbm-vt-in"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 4335,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://frog.wix.com/bolt-performance due to access control checks.",
+   "console TypeError: Load failed"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.339,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.358,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.358,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1900,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1950,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

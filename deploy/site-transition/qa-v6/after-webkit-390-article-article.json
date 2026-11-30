@@ -1,0 +1,183 @@
+{
+ "summary": {
+  "label": "after-webkit-390-article-article",
+  "engine": "webkit",
+  "videoClickOffsetS": 9.45,
+  "width": 390,
+  "kind": "article-article",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "endUrl": "https://www.gatorbaitmedia.com/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "q9cvt",
+   "t": 1796004513408,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/post/flowers-in-flight-the-florida-state-postgame-magazine-is-out"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 405,
+  "newDocFirstSampleMs": 1251,
+  "firstInMs": 1797,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0.536,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 3107,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "pageerror https://www.gatorbaitmedia.com/post/the-weekend-review ResizeObserver loop completed with undelivered notifications.",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate",
+   "pageerror https://www.gatorbaitmedia.com/post/the-weekend-review Unhandled Promise Rejection: TypeError: Load failed",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks."
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.536,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.554,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

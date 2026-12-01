@@ -1,11 +1,12 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Nov. 30 at 9:51 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Nov. 30 at 10:02 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
 ## Recruiting: football, 2027 and 2028 classes
 
+- **10:02 p.m.** · RANK CHANGE · one outlet: 247Sports Composite has Florida's 2027 class at No. 6 (287.7 points), down from No. 5 at the last read. [247Sports Composite](https://247sports.com/season/2027-football/compositeteamrankings/)
 - **8:27 p.m.** · NEW COMMIT · **Samuel Bailey** (2028) · two outlets: 247Sports lists Samuel Bailey (OT, Mae Jemison, Huntsville, AL) as a Florida 2028 commitment, dated Sept. 28, 2026. ESPN lists him too. Already in recruits.json. A verbal commitment, not a signing. [247Sports](https://247sports.com/Player/samuel-bailey-46163246/)
 - **8:27 p.m.** · NEW COMMIT · **Cyion Smith** (2028) · two outlets: 247Sports lists Cyion Smith (S, Blountstown, Blountstown, FL) as a Florida 2028 commitment, dated Sept. 26, 2026. ESPN lists him too. Already in recruits.json. A verbal commitment, not a signing. [247Sports](https://247sports.com/Player/cyion-smith-46150336/)
 - **8:27 p.m.** · NEW COMMIT · **Armani Strong** (2028) · two outlets: 247Sports lists Armani Strong (WR, Chaminade-Madonna, Hollywood, FL) as a Florida 2028 commitment, dated June 28, 2026. ESPN lists him too. Already in recruits.json. A verbal commitment, not a signing. [247Sports](https://247sports.com/Player/armani-strong-46164062/)
@@ -36,34 +37,34 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 9:51 p.m.) | 27 commits (read 9:51 p.m.) |
-| 2028 | 3 committed | 3 commits (read 9:51 p.m.) | 3 commits at the last good read, Nov. 30 8:27 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 10:02 p.m.) | 27 commits (read 10:02 p.m.) |
+| 2028 | 3 committed | 3 commits (read 10:02 p.m.) | 3 commits at the last good read, Nov. 30 8:27 p.m.; not loading now |
 
-- 247Sports Composite class rank (2027): No. 5 at the last good read.
-- 247Sports class rank (2027): No. 10 at the last good read.
+- 247Sports Composite class rank (2027): No. 6.
+- 247Sports class rank (2027): No. 10.
 
 ## Sources this run
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Nov. 30 9:51 p.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Nov. 30 9:51 p.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Nov. 30 10:02 p.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Nov. 30 10:02 p.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Nov. 30 8:52 p.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Nov. 30 8:52 p.m. |
-| 247Sports Florida 2027 commits | loaded | 27 | Nov. 30 9:51 p.m. |
-| 247Sports Florida 2028 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Nov. 30 8:27 p.m. |
-| 247Sports Composite 2027 team rankings | not loaded: HTTP 406 |  | Nov. 30 9:03 p.m. |
-| 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Nov. 30 9:03 p.m. |
-| 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Nov. 30 1:42 p.m. |
+| 247Sports Florida 2027 commits | loaded | 27 | Nov. 30 10:02 p.m. |
+| 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | Nov. 30 8:27 p.m. |
+| 247Sports Composite 2027 team rankings | loaded | 50 | Nov. 30 10:02 p.m. |
+| 247Sports 2027 team rankings | loaded | 50 | Nov. 30 10:02 p.m. |
+| 247Sports Florida 2027 targets | not loaded: bot check (JavaScript "Client Challenge" page) |  | Nov. 30 1:42 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Nov. 30 9:51 p.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Nov. 30 9:51 p.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Nov. 30 9:51 p.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Nov. 30 10:02 p.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Nov. 30 10:02 p.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Nov. 30 10:02 p.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 63 | Nov. 30 9:51 p.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Nov. 30 9:51 p.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 63 | Nov. 30 10:02 p.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 54 | Nov. 30 10:02 p.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

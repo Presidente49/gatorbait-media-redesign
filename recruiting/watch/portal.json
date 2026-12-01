@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-01T23:02:34.612Z",
+ "generatedAt": "2026-12-01T23:25:50.719Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "JaReylan McCoy eyes transfer after one season at Florida",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemMtYnZYNjlka09PY3o0cnpaOTE2TW9hNnp6cjUzQ2J6TG5zcXBfcUZlWjJpcVFaNmtHaDVXMi0wRjAzeWtMLW5OUDhCeGRSNVhwd281V3Awc3pwdzVyd09FSlhyM0lIMkVJMzZzNmU5X042MXJYS3pTaW9qR29IQ3BBVm1IbWhwd1NEUXBpS0ZaM1lMUVlUTzZpMVRxdGc?oc=5",
+   "publishedAt": "2026-12-01T23:03:14.000Z",
+   "firstSeenAt": "2026-12-01T23:25:50.719Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"JaReylan McCoy eyes transfer after one season at Florida\" (6:03 p.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -294,13 +306,52 @@
  ],
  "headlines": [
   {
+   "title": "JaReylan McCoy eyes transfer after one season at Florida",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemMtYnZYNjlka09PY3o0cnpaOTE2TW9hNnp6cjUzQ2J6TG5zcXBfcUZlWjJpcVFaNmtHaDVXMi0wRjAzeWtMLW5OUDhCeGRSNVhwd281V3Awc3pwdzVyd09FSlhyM0lIMkVJMzZzNmU5X042MXJYS3pTaW9qR29IQ3BBVm1IbWhwd1NEUXBpS0ZaM1lMUVlUTzZpMVRxdGc?oc=5",
+   "publishedAt": "2026-12-01T23:03:14.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida OT Javarii Luckas to explore transfer after freshman year",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDVqOWtXNlFHRWxxcjR2ZzdFMXhhNnZRRzFLZGhraVZKaHd5a2lvUHZ5b3VzeXczNEdnZjVKYTdsRFpLbGJCTEVDR2c4Vm1HRjZJTEk1eGJFYXpldFNHa0FVWUpYZG84amdSOEJ1Y2tkdGJKT2I5VVFnblVSS0xkRzQ2NUdTWE1mWUN2Yzh4TktDTklQZzZLbElmR0RyUEpX?oc=5",
+   "publishedAt": "2026-12-01T22:55:36.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Javarii Luckas",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Davian Groce to enter portal before making his Florida debut",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnBjcjRKYUt6cHR0d19HZXBLQS1ObmtRUWhoYU1HQUszWVlmX2E5RHk5U012cnhfOGlOSG5lZXRDRENXazl0YkNsYTBtbkExelduZkhzRHZrX3UxSTRNV1BtazZ0N3FocW01N3ZrQmUxU0x1LVNOcHpocVVwR2lBT1hsb2xkNzFPYk5PQVZhaEtmU0VUT0xoMEpFN19aUzQ?oc=5",
+   "publishedAt": "2026-12-01T22:52:17.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida CB Dijon Johnson plans to enter transfer portal",
    "outlet": "Yahoo Sports",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWMtNVhlWU9Jem91Y0ZaZGRpRGdpVnhfbE54bHpXbjd1M1JWcnNGMFNyLW5VMXlxOHlQWmhxdVA5MW91UVJudUYzbU45bVM2RWl4YUpybEU2c3RoZW5BQnZERFpjVUdNbzlqcFpWM1p3MWlHSGlNZnY3aTAwRHlSOVFwTHNuZXZFWkxkR0ROdDlnTUliMTlfZ2JUVVE?oc=5",
    "publishedAt": "2026-12-01T22:07:11.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Dijon Johnson",
@@ -554,19 +605,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Cornerback Dijon Johnson Enters Transfer Portal",
-   "outlet": "Wisevoter",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlhRN2FDU2dOTzhKd3JhR21uWFlGQy1keHZhazFlbG9WNlZTTmFscmxBRURQZDhVd3FXVnQ2YWhGVlgzX1VHSU00NjVJLXU0U2FVTmtxVjJKQmdyRkNBZ2YxSGlnYmNkTjVGTmZJMEpBekVqSGY3bHl6RlQxTjhSa083TkRfSmRJOWRfa1Y3S2szSDlEWVU2TQ?oc=5",
-   "publishedAt": "2026-12-01T16:52:34.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida freshman DL JaReylan McCoy plans to enter NCAA Transfer Portal",
    "outlet": "247Sports",
    "via": "Google News",
@@ -685,10 +723,10 @@
   },
   {
    "title": "Florida Gators Transfer Portal Plan: Aaron Philo as QB1 and Get Him a Supporting Cast",
-   "outlet": "WFAA",
+   "outlet": "kare11.com",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNUGZ3ZDVrcTZReC1MQTVINjlaOVAtOEdMTzk0Mm94TDJMMW9Lc2g3MnZKbEVGa182QWl0eC1WUHJZbk5mem80OTFuNUJ3cFJseXVtVi16MzRQOHotdGtpM2lKUW5nQTJLQjhibnBpSjNNbmJjUTRhdmRFYnE0THVlSWhOSkxSM2kya3A1UE54SlBNOE0xT0xTY2MxTGNEOXFBQ2Z4SnhPWFVsU0FMaE1YaWdFVHR6ekJ4cDZLVjhDRHo1MnpOS3FoelhMc2xPQi1OZFRyenBEZExRNlNiTklBd3hJUEJMbDctZ2lVX3ZlOVhCbjBJenRLVG80LUI1aUVFaUI0aWU3VHNVWmdLdllud0UzbnR4U2k3Rl9YUlptZDYzQWRvVHJNOWdR?oc=5",
-   "publishedAt": "2026-11-30T02:09:24.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQd1RSTFFkZ2s4LVNGYXJlRGViUUFac3BmZzNTeTJtV1duMVhNQ1I3ZUdUd21kN1JEb2FYVjl6N3JOX1J4UnFXSVFMU0dwQjBrNHIwRmZQc0JzTExvUjM2LXN4ZWg4R0w2RTgxM3hLalVKUm0wMmtUV3JibnMzUDhSRW10Z1MxZWRVQ3g2VGxvYkJuZ3ZieUo3QTc1U1VtZE5XN1QtejdCYUtFTnVPdTlXSGhRb1RrV3JWLWpkVkRObUl4SWk1NWdzS3psY1ZIU0NHVTRMbmNNazd5aDZQd0U4QmRRZVhKbTd1NzhPVUplcHVFQlpoUlNBUUlMUXJ3bzhlejVHQ0pYNFByWXQ0WENfTGpyX1ZiQ3JFMXNYTl9hYWNPSElWVW5jR1Bia1I?oc=5",
+   "publishedAt": "2026-11-30T02:08:18.000Z",
    "sport": "football",
    "feed": "google-news-portal",
    "topic": "portal",
@@ -698,10 +736,10 @@
   },
   {
    "title": "Florida Gators SURVIVE vs Vanderbilt Commodores, Transfer Portal Window Coming Up!",
-   "outlet": "KVUE",
+   "outlet": "cbs19.tv",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOWVRN19Ya1V4WUVwRTdsbGxoNF9uSXRrSWNnTHBSaWhtSkVCZTJiaFlieGxyZnAzRnQyR2JibU5zY0paN0I1ajRRZ2dnR1VtLVlNaV9MaEhVSXJwcEtuTlVxa05sc0xJVG54Y2pqQzBwYXpvck9yWGd6c3hMS1hwU1ZVSERlMTZNOTdyX3NoYnRJS3FlbXNjZ3IyeHVOQVlPY1lBTHgxSURjSVZlWldaLXhNdFoxMDBSRDR6Tkc5S0dkTldRMmZSNUZQN1U2WHNMYXp2SjVzb2NvaDJFMHRXVVpiOGVLWjM2NVlqMGJ3RHlkX24tQUFHRkVpS1hFUjhIZmQ0cGxLWTZBN1hsNkotRmgwTWlFeTh4czhMQXRhME9NY0Nk?oc=5",
-   "publishedAt": "2026-11-30T02:07:17.000Z",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPWURnc01TTFMxTWxXZzFyRDhsbVRLUzg5VzRNakpOT3h4N3UyVTZxTEs5bkkxN2RaQ0hCVGtOd1h5SW1nUXlyOGlNdlpkU3pzWHZTeU9MajhfNWV0dXZVZm93TFlrMkk3R0Qyd1JjMHdMVmx0YzEzU01yeExoaTdTbUk2bTg1dU9LMW8xakN5RDQ4RUpXRzNqZmdaR2FoVElZdTNUTDl5cEJYdHlndURfYVl5Z005VzAzYWx5WUF3akpuT1RKc09BZl82cGdZRHhRT2hVYWhYYmgweUo4WEVHRHRCaXdURTBjNF80cjZmN2NwVENkdTdTcGlXZUFReE9UQjgteDdpTGtYRXctQVBLSndOR1lvd0FaRWtBby1pVVlxdnhk?oc=5",
+   "publishedAt": "2026-11-30T02:05:19.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -750,10 +788,10 @@
   },
   {
    "title": "Tramell Jones SHOULD Start for Florida Gators Against Kentucky Wildcats, Transfer Portal Evals",
-   "outlet": "kiiitv.com",
+   "outlet": "kens5.com",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOVHprVVJoRHE4UV91ZExVWXZ4ZFk2U08wdVY0OWxWNUZiRE5Lb3RueU5ab0Z4d0dqN0VpT3BMZnJPRWxULW5vdUpkTm9vcEZYRHJHUzFtYUI2RzNSWnNfZXVybVN1dXVVUkkzWWd1WGRyekFNQi16RzZsbHNPdFNwbXBjRmp2bG9fZXl2dGxhNEstckJRbWpjNV9XalB0VWtqeXFjbVNuR1VPeU04MVA3ZUpPYUpPOUctY1NwWE5MSEVpY0NmR3JrczFUWVB0b1o2ZmVNcWgxdHJ2bmRuTmFMLWdOakVydS1rZjlxQWF0WHJWY1EtQkx2TTdhbWRwVUtpRVNGLUZLZV9xMHhsTW9td1FZQkNlVjQxLXU4RW1oX3o3T2FxNzc2UG9vY2J0MVZYQ2wxb00teVg?oc=5",
-   "publishedAt": "2026-11-30T01:04:27.000Z",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOdGJtMnZmNE5xT0MzTXFXZkV0VlYtazc4UF8tSVVTUTJfcmQzOV8xWTEyazR1TVc5Mmpyc3NOTVpqMWVOMEtNSjVBd2RLcEo2NmdsaXBaamg1U3lic1g0aWxXSFBUblBVZE9Kb0tyZWV5TDl6NllDYlVNYTdrdXd4cUM5bV85SXlqTkNvNFpzaHFhSTI4NHE5RU1HX0NHTnZpeFV4U3UxaHJyUE9fWEc4ZHphNm13ZzFfNW1GT2ZZbzQ2ckhpVUxZZVBzZXRPVUc2U3hUcUx1VXNkUm5ySzNCdjhNckNKU1RDVkotOER4WFh2YnNnR1Y1V0NmaGR2NGZUV1ctcTlfbjhEczBkYkRLUTZYNGpQT2hHYTNSZnF3Y0p3akFOaGg4R0RXZ2ZzYUNJTG02MWh5dw?oc=5",
+   "publishedAt": "2026-11-30T01:01:35.000Z",
    "sport": "football",
    "feed": "google-news-portal",
    "topic": "portal",
@@ -778,6 +816,6 @@
  "counts": {
   "portal_entry_out": 22,
   "portal_commit_in": 1,
-  "portal_target": 0
+  "portal_target": 1
  }
 }

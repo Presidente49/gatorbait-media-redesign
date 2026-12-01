@@ -11,5 +11,24 @@
         ]
       }
     ]
+  },
+  "permissions": {
+    "allow": [
+      "mcp__Wix__SearchWixRESTDocumentation",
+      "mcp__Wix__ReadFullDocsArticle",
+      "mcp__Wix__ReadFullDocsMethodSchema",
+      "mcp__Wix__SearchWixAPISpec",
+      "mcp__Google_Drive__search_files",
+      "mcp__Google_Drive__read_file_content",
+      "mcp__Google_Drive__download_file_content",
+      "mcp__Google_Drive__get_file_metadata",
+      "mcp__Gmail__search_threads",
+      "mcp__Gmail__get_thread",
+      "mcp__Gmail__get_message",
+      "mcp__Claude_Code_Remote__get_trigger",
+      "mcp__Claude_Code_Remote__list_triggers",
+      "mcp__Claude_Code_Remote__get_session",
+      "mcp__Claude_Code_Remote__list_sessions"
+    ]
   }
 }

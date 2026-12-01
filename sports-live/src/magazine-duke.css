@@ -169,3 +169,5 @@
   #gbm-magazine-page.pg .dk-art,#gbm-magazine-page.pg .dk-bg i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 @media (prefers-reduced-motion:reduce){#gbm-magazine-page.pg .dk-art *{animation:none!important}}
+
+#gbm-magazine-page.pg .pg-card .dk-orig{font:500 12.5px/1.35 var(--mz-sans);color:#9fb0e6;letter-spacing:.01em}

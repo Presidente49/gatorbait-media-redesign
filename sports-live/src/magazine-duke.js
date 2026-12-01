@@ -56,7 +56,7 @@
     var h = big ? 'h2' : 'h3';
     return '<a class="pg-card' + (big ? ' dk-lead' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '"' + (text(c.tip, 200) ? ' title="' + esc('Original post: ' + text(c.tip, 200)) + '"' : '') + '>' + frame(c.image, { main: big ? 1200 : 800, sizes: big ? '(max-width: 899px) 100vw, 560px' : '(max-width: 699px) 100vw, (max-width: 1099px) 50vw, 33vw' }) +
       '<span class="dk-cb"><span class="pg-kick">' + esc(text(c.kicker, 80)) + (text(c.date, 20) ? ' · ' + esc(text(c.date, 20)) : '') + '</span><' + h + '>' + esc(text(c.title, 200)) + '</' + h + '><span class="dk-ex">' + esc(text(c.excerpt || c.dek, 340)) + '</span>' +
-      (c.image && text(c.image.credit, 160) ? '<small class="pg-cr">' + esc(text(c.image.credit, 160)) + '</small>' : '') + '<span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
+      (c.image && text(c.image.credit, 160) ? '<small class="pg-cr">' + esc(text(c.image.credit, 160)) + '</small>' : '') + (text(c.tip, 200) ? '<small class="dk-orig">Original post: ' + esc(text(c.tip, 200)) + '</small>' : '') + '<span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
   }
   function dkCards(X, id) {
     X = obj(X); var items = X ? list(X.items, 6).map(obj).filter(Boolean) : []; if (!items.length) return '';

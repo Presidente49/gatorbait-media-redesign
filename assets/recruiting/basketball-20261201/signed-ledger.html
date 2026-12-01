@@ -8,11 +8,18 @@
 html,body{width:1600px;height:900px}
 body{background:#FAF7F0;color:#08143A}
 .bar{position:absolute;left:0;top:0;width:28px;height:900px;background:#FA4616}
-.side{position:absolute;left:28px;top:0;width:560px;height:900px;background:#0021A5;color:#fff;padding:56px 48px}
+.side{position:absolute;left:28px;top:0;width:560px;height:900px;background:radial-gradient(120% 80% at 18% 30%,#1a44e0 0%,#0021A5 42%,#00115c 100%);color:#fff;padding:56px 48px;overflow:hidden;box-shadow:14px 0 40px rgba(8,20,58,.35);z-index:2}
+.side:before{content:'27';position:absolute;right:-70px;bottom:-150px;font:800 640px/1 BC,sans-serif;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.10);letter-spacing:-.04em}
+.side:after{content:'';position:absolute;left:-200px;top:-260px;width:760px;height:760px;border-radius:50%;border:3px solid rgba(255,255,255,.07);box-shadow:0 0 0 90px rgba(255,255,255,.025),0 0 0 180px rgba(255,255,255,.02)}
+.side>*{position:relative;z-index:2}
+.wmk{position:absolute!important;right:-120px;top:150px;width:520px;opacity:.10;z-index:1!important;filter:brightness(3) saturate(0)}
 .mark{font-size:40px}
 .k{font:800 22px/1 B,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#FA4616;margin-top:64px}
 .h{font:800 176px/.86 BC,sans-serif;text-transform:uppercase;margin-top:18px;letter-spacing:-.005em}
-.h i{font-style:normal;color:#FA4616}
+.h{text-shadow:0 1px 0 #c9d2f5,0 2px 0 #9fb0ee,0 3px 0 #6f86de,0 4px 0 #3f57c0,0 5px 0 #00115c,0 18px 30px rgba(0,8,50,.65)}
+.h i{font-style:normal;color:#FA4616;text-shadow:0 1px 0 #e03d12,0 2px 0 #c2330e,0 3px 0 #a12a0b,0 4px 0 #7d2008,0 5px 0 #00115c,0 18px 30px rgba(0,8,50,.65)}
+.s{text-shadow:0 2px 10px rgba(0,8,50,.6)}
+.k{text-shadow:0 2px 8px rgba(0,8,50,.5)}
 .s{font:700 28px/1.25 B,sans-serif;color:#cfd8ff;margin-top:30px;max-width:440px}
 .u{position:absolute;left:48px;bottom:48px;font:700 24px/1 B,sans-serif;border-bottom:4px solid #FA4616;padding-bottom:6px}
 .main{position:absolute;left:640px;top:60px;right:56px}
@@ -30,7 +37,7 @@ body{background:#FAF7F0;color:#08143A}
 .ft{position:absolute;left:640px;right:56px;bottom:30px;font:500 18px/1.35 B,sans-serif;color:#44507a}
 </style></head><body>
 <div class="bar"></div>
-<div class="side"><div class="mark">GATOR<b>BAIT</b> MEDIA</div><div class="k">Class of 2027</div><div class="h">The ink<br>is <i>dry</i></div><div class="s">Six signed in November. Two for Todd Golden, four for the women.</div></div>
+<div class="side"><img class="wmk" src="../../gameday/basketball-20261201/logos/florida.png" alt=""><div class="mark">GATOR<b>BAIT</b> MEDIA</div><div class="k">Class of 2027</div><div class="h">The ink<br>is <i>dry</i></div><div class="s">Six signed in November. Two for Todd Golden, four for the women.</div></div>
 <div class="main">
 <div class="sec"><b>Men's basketball</b><span>RIVALS INDUSTRY NO. 21 &middot; 247 COMPOSITE NO. 29</span></div>
 <div class="r"><div class="p">C</div><div class="w"><div class="nm">Kamsi Awaka</div><div class="m">6-10 &middot; Blair Academy, Blairstown, N.J.</div></div><div class="c">Signed Nov. 13</div></div>

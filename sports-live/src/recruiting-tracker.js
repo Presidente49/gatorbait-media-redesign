@@ -64,6 +64,7 @@
   }
   function badge(r) {
     return (r.status === 'Signed' ? '<span class="rt-b ok">Signed</span>' : '') +
+      (r.bubble ? '<span class="rt-b un">On the bubble</span>' : '') +
       (r.verified === true ? '' : '<span class="rt-b un">Single report, unconfirmed</span>');
   }
   function left(r) {
@@ -148,6 +149,7 @@
     dd('Ratings', rs.length ? '<ul class="rt-r">' + rs.map(pratingHtml).join('') + '</ul>' : '');
     dd('Sources', sources(r) + readOn(r.readDate).replace(/^ /, ''));
     var b = (g === 'coming' && (r.status === 'Signed' || r.status === 'Enrolled') ? '<span class="rt-b ok">' + esc(r.status) + '</span>' : '') +
+      (r.bubble ? '<span class="rt-b un">On the bubble</span>' : '') +
       (r.verified === true ? '' : '<span class="rt-b un">Single report, unconfirmed</span>');
     return '<li class="rt-card"><div class="rt-ct"><h4 class="rt-nm">' + esc(r.name) + '</h4>' + b + '</div>' + (meta ? '<p class="rt-mm">' + esc(meta) + '</p>' : '') +
       (has(r.publicNote) && !BANNED.test(r.publicNote) ? '<p class="rt-nt">' + esc(r.publicNote) + '</p>' : '') + (rows ? '<dl>' + rows + '</dl>' : '') + '</li>';
@@ -301,6 +303,8 @@
 
     var more = '';
     if (c28.length) more += fold('rt-g-2028', 2, '2028 commitments', c28.length, PLAYER, '<p class="rt-pi">Early verbal commitments for the class after next.</p>' + cards(c28, 3, 'commit'));
+    var bub = c28.concat(c27).filter(function (r) { return r.bubble; });
+    if (bub.length) more += fold('rt-g-bubble', 2, 'On the bubble', bub.length, PLAYER, '<p class="rt-pi">Still listed as Florida commits by at least one outlet, but one service has dropped them. Nothing is confirmed either way until the player, the school or a second outlet reports it.</p>' + cards(bub, 3, 'commit'));
     if (tg.length) {
       var b = '<p class="rt-pi">Uncommitted high school players whom the outlets read for this page connect to Florida. A player with no badge is listed by two outlets; “Single report, unconfirmed” means one. This is not a ranking of Florida’s interest, and it is not a prediction.</p>', seen = [];
       [2027, 2028].forEach(function (y) { var m = tg.filter(function (r) { return r.classYear === y; }); seen = seen.concat(m); if (m.length) b += '<h3 class="rt-sub">Class of ' + y + ' <span class="rt-gc">' + m.length + '<span class="rt-sr"> ' + PLAYER[m.length === 1 ? 0 : 1] + '</span></span></h3>' + cards(m, 4, ''); });

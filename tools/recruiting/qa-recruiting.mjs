@@ -17,7 +17,7 @@ import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright');
 const WIDTHS = [320, 390, 430, 1024, 1366, 1920];
-const BUDGET = { 390: 1400, 1366: 670 };
+const BUDGET = { 390: 1460, 1366: 670 };
 const SHOTS = [390, 1366];
 const shots = process.argv[2];
 if (shots) fs.mkdirSync(shots, { recursive: true });

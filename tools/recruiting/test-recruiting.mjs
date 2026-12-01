@@ -50,6 +50,7 @@ test('every 2027 commitment carries two or more non-ESPN outlets', () => {
 test('desk rules: no Gator Country, no private detail, no ranking hidden in a note, verbal is not signed', () => {
   fails((d) => { d.recruits[2].sources.push('https://www.gatorcountry.com/x'); }, /Gator Country/);
   fails((d) => { d.recruits[2].publicNote = 'Per Gator Country.'; }, /Gator Country/);
+  fails((d) => { d.recruits[2].bubble = 'Nov. 30'; }, /bubble needs an ISO date/);
   fails((d) => { d.recruits[4].gpa = 3.9; }, /private detail/);
   fails((d) => { d.recruits[4].photo = 'https://example.com/a.jpg'; }, /photo/);
   fails((d) => { d.recruits[6].publicNote = 'He is the No. 5 player in the country.'; }, /publicNote carries a ranking/);

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T03:24:19.212Z",
+ "generatedAt": "2026-12-01T04:23:33.428Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-01T03:24:19.212Z",
+  "checkedAt": "2026-12-01T04:23:33.428Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,19 +27,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 6
   },
   {
    "id": "floridagators",
@@ -51,5 +49,97 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Sources: CSU places coach Mora, AD Weber on administrative leave",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50649195/sources-csu-places-mora-ad-weber-administrative-leave",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Texas A&M hires ex-Florida State coach Norvell as new OC",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648134/sources-texas-targeting-mike-norvell-new-oc",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "TCU targets New Mexico's Eck to be next coach, sources say",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646456/tcu-eyes-new-mexico-jason-eck-next-coach-sources-say",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Oklahoma promotes Witten to offensive coordinator; will still coach TEs",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648187/oklahoma-sooners-promote-witten-offensive-coordinator",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Prime days continue: Sanders to return as Colorado coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50645521/colorado-announces-deion-sanders-return-coach",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Beamer to remain South Carolina's coach as AD preaches accountability",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "UGA RB Frazier will try to practice on injured ankle ahead of SEC clash vs. Texas",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Vols lose QB Brandon (knee) ahead of likely CFP berth",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "❄️ UConn superfan endures Wyoming snowstorm in T-shirt",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50637799/uconn-football-fan-189-consecutive-games",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "CFP top 12 projection: Who's in playoff position with one week to go?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
+   "publishedAt": "2026-11-30T23:53:19.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "College Football Playoff, bowl projections following Week 13",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+   "publishedAt": "2026-11-30T23:53:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Week 13 takeaways: What will Texas need to do to knock off Georgia?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/page/mondaytakeaways113026/2026-college-football-takeaways-week-13",
+   "publishedAt": "2026-11-30T22:50:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
+   "publishedAt": "2026-11-30T19:23:25.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

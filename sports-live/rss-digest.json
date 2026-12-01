@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T12:27:29.528Z",
+ "generatedAt": "2026-12-01T14:19:07.370Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-01T12:27:29.528Z",
+  "checkedAt": "2026-12-01T14:19:07.370Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,19 +27,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 5
   },
   {
    "id": "floridagators",
@@ -51,5 +49,111 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "2027 recruiting class rankings: Miami surges to take over No. 1 spot",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/recruiting/story/_/id/48503376/2027-college-football-recruiting-class-rankings-top-teams-schools",
+   "publishedAt": "2026-12-01T14:16:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Early signing day intel: Struggles at A&M, Ohio State; flips to watch",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
+   "publishedAt": "2026-12-01T14:16:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Heisman race: Jeremiah Smith, Devon Dampier and Darian Mensah all worthy candidates",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
+   "publishedAt": "2026-12-01T12:38:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Power Rankings: Top 5 teams stay put following Rivalry Week",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+   "publishedAt": "2026-12-01T12:38:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Who's on the CFP bubble ahead of committee's penultimate ranking?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+   "publishedAt": "2026-12-01T12:34:49.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "College Football Playoff, bowl projections following Week 13",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+   "publishedAt": "2026-12-01T12:34:49.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Has the era of the multimillion-dollar QB recruit come to an end?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646948/football-recruiting-qbs-2027",
+   "publishedAt": "2026-12-01T11:52:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: CSU places coach Mora, AD Weber on administrative leave",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50649195/sources-csu-places-mora-ad-weber-administrative-leave",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Texas A&M hires ex-Florida State coach Norvell as new OC",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648134/sources-texas-targeting-mike-norvell-new-oc",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "TCU targets New Mexico's Eck to be next coach, sources say",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646456/tcu-eyes-new-mexico-jason-eck-next-coach-sources-say",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Oklahoma promotes Witten to offensive coordinator; will still coach TEs",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648187/oklahoma-sooners-promote-witten-offensive-coordinator",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Prime days continue: Sanders to return as Colorado coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50645521/colorado-announces-deion-sanders-return-coach",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Beamer to remain South Carolina's coach as AD preaches accountability",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "UGA RB Frazier will try to practice on injured ankle ahead of SEC clash vs. Texas",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle",
+   "publishedAt": "2026-12-01T01:40:38.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
+   "publishedAt": "2026-11-30T19:23:25.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

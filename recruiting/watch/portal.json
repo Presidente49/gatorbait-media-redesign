@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-01T16:02:50.740Z",
+ "generatedAt": "2026-12-01T16:31:06.601Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,42 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Dijon Johnson",
+   "title": "Florida DB Dijon Johnson plans to enter NCAA Transfer Portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2lUOHZ2LXJkcnh0RExYWTZobUhVWU1GSHoxV1F0N1NTcURlRTVRaDdfX2hlbFB4T2JZT1NqWnQ5TVVEUEFEZVUwdjhYRS1DUmNxLUdwd3hfM09PbkZVYXlNMmxkNjIxTGRPUFJnWFJGSVg1RXYyekM4RUlQYXZBTXhXS1lSZEFkb0lSTE9MZk9UVVFoU21lT1dabGxNRTdVMjRkMmpFb3NLdGM?oc=5",
+   "publishedAt": "2026-12-01T15:57:37.000Z",
+   "firstSeenAt": "2026-12-01T16:31:06.601Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Florida DB Dijon Johnson plans to enter NCAA Transfer Portal\" (10:57 a.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Dijon Johnson",
+   "title": "Florida CB Dijon Johnson plans to enter NCAA transfer portal",
+   "outlet": "247Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnlpUkg0Rmk4Zm1ZaWdaM25VTXRmcnF2LTg4cy1XdUlLeFd3aHVzU3BzU1l4VnJJWUtVUG5MUjN1OHNOam9HUWZLMnhCS0VoNTBnYXdfSFdMTXBwNXBsQ3NNUVBYdUtZaF9UdkJCM3hGNzktWVJLUXY5U1hNVU5DV3I5QzNsenJmV0FZZURLTG9JTUJyZDhDa244VndnR0ZBaWV1RGJaR3JNWnFRcWtIVG5YS1VkNzJuQ2NhNEI4am1oc1hVMWk4T1FR?oc=5",
+   "publishedAt": "2026-12-01T16:05:13.000Z",
+   "firstSeenAt": "2026-12-01T16:31:06.601Z",
+   "confirmation": "tip",
+   "summary": "247Sports (via Google News): \"Florida CB Dijon Johnson plans to enter NCAA transfer portal\" (11:05 a.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators Lose First Player to Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWo1b2dUTUhhaUlOaEVZSUt2aDFOSGt2RjFmQmFPS09BNDM0V24yNGFIYnd4VHpEVWJseVduM1d0V0FYLXZiUnV4Qml5TWVkRzZ5bXBRQzU4RlRnX3Z5TXRnUEhnWm5sS1J2OE1SSjhzVksyVzNZUnVyblZ3MWxMVjJWT1ptRVA3ZnJlZFlIejFCdVZTSmQzZE1aSQ?oc=5",
+   "publishedAt": "2026-12-01T16:17:40.000Z",
+   "firstSeenAt": "2026-12-01T16:31:06.601Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Florida Gators Lose First Player to Transfer Portal\" (11:17 a.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -66,11 +102,50 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators Lose First Player to Transfer Portal",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWo1b2dUTUhhaUlOaEVZSUt2aDFOSGt2RjFmQmFPS09BNDM0V24yNGFIYnd4VHpEVWJseVduM1d0V0FYLXZiUnV4Qml5TWVkRzZ5bXBRQzU4RlRnX3Z5TXRnUEhnWm5sS1J2OE1SSjhzVksyVzNZUnVyblZ3MWxMVjJWT1ptRVA3ZnJlZFlIejFCdVZTSmQzZE1aSQ?oc=5",
+   "publishedAt": "2026-12-01T16:17:40.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida CB Dijon Johnson plans to enter NCAA transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnlpUkg0Rmk4Zm1ZaWdaM25VTXRmcnF2LTg4cy1XdUlLeFd3aHVzU3BzU1l4VnJJWUtVUG5MUjN1OHNOam9HUWZLMnhCS0VoNTBnYXdfSFdMTXBwNXBsQ3NNUVBYdUtZaF9UdkJCM3hGNzktWVJLUXY5U1hNVU5DV3I5QzNsenJmV0FZZURLTG9JTUJyZDhDa244VndnR0ZBaWV1RGJaR3JNWnFRcWtIVG5YS1VkNzJuQ2NhNEI4am1oc1hVMWk4T1FR?oc=5",
+   "publishedAt": "2026-12-01T16:05:13.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators cornerback Dijon Johnson plans to enter transfer portal",
    "outlet": "On3",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc204NG5UOUJZc2dOR0lWN0FXWm95T3BvVGxoT2ZpNnZIM3R4T1k3MWE4cHA3RGRGWkc2UTUzWXE2aHNDN3VrdEtseGRkUExzRnhIZ3NWUnVpSmVRNmxtQ3kxVVpGcC1sb3JfRXNXWDk2aEF2bGYweDJualV0Wk9BYWRnV25sRE9nTmlxUVFQaVBFekZfMEFrdTliTmxGc05UalVhVTZkbUJTUDlqbEE?oc=5",
    "publishedAt": "2026-12-01T15:57:43.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida DB Dijon Johnson plans to enter NCAA Transfer Portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2lUOHZ2LXJkcnh0RExYWTZobUhVWU1GSHoxV1F0N1NTcURlRTVRaDdfX2hlbFB4T2JZT1NqWnQ5TVVEUEFEZVUwdjhYRS1DUmNxLUdwd3hfM09PbkZVYXlNMmxkNjIxTGRPUFJnWFJGSVg1RXYyekM4RUlQYXZBTXhXS1lSZEFkb0lSTE9MZk9UVVFoU21lT1dabGxNRTdVMjRkMmpFb3NLdGM?oc=5",
+   "publishedAt": "2026-12-01T15:57:37.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -210,12 +285,12 @@
   },
   {
    "title": "Florida Gators Transfer Portal Strategy NEEDS to be Improved Heading Into 2027",
-   "outlet": "THV11",
+   "outlet": "myfoxzone.com",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOaDUzVFM1ZE1ZcTB4ODlrSFlPVDN5bXgtUHVxbmRmMXZ4NFZMekJXVzJ0NzZTbmhia2VWZjNKZ3pCZDZfVEg0OG9yRjNfcXFGbEFFYlNnakluZjFmUEF6NVFqeGRpcXRMOV9xeHB2WmNpUlVGTmd5czZuM2FrRVFZbHY3WTVXdXJQU0Z4WFlMODJTbHowRlJXclZaOXlwYUZrc3NwVVc0dWVaek82WFc0YklqdnVod2xfcXdGOUFIczl6ZEJNZHB5Qk85QXpDUlR0Tm1lQ0xReVRSQXJlc29XNm94TlU3elItckVlZ3BkVTh3ejhoaW9DNnQyLXZ1QzAyVDRtZ0t5SzZicWlRYng0bVVyR3JPMlkyLVR5Q2RLTzVhUlE?oc=5",
-   "publishedAt": "2026-11-30T00:49:37.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQaWNGaGJIc1RnT1JmdzZpeDhPTEpCM3d4aC1BaWJKeVIzUEd3Q2RtUWdnNGpvUXF2X1QzYXlTOGYtblJfNFh3aVNWQ1pONWFTdkJiWVhVeFpLU1RjcWVXRTVvM1FfZG1kY1FjOFdGVjY5OEJ2a0lrZzhjdkZDQUtLczRzaW93UGNKc0FtUzJGSzU0WllTTGNIeWVsczBoY0VGMmQ0TU9MMVpfc2hqWFdXTmNwNFppbXRYR0Y4dFk0czV4MUVGa24zM3Zqa3B6TnhKdUdSMEExZzFrb1ZzUzZnWllxRDNFZ01vMm5KR1NqVk45c0pfUmw1N095WWEtSy1RalFqZy1xX2FRcnZMV0NMOExZRENZclk5ZHROVTYzRU5HWHdEM0ZFdA?oc=5",
+   "publishedAt": "2026-11-30T00:48:56.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -236,7 +311,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 3,
+  "portal_entry_out": 6,
   "portal_commit_in": 1,
   "portal_target": 0
  }

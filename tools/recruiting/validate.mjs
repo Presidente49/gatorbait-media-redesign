@@ -82,6 +82,7 @@ export function validate(data) {
       });
     }
     if (typeof r.verified !== 'boolean') bad(w, 'verified must be true or false');
+    if (r.bubble != null && (!ISO.test(r.bubble) || r.status !== 'Committed' || !r.publicNote)) bad(w, 'bubble needs an ISO date, a Committed status and a publicNote saying what is unconfirmed');
     if (r.status === 'Signed' && !(r.sources || []).some((u) => /^https:\/\/(www\.)?floridagators\.com\//.test(u))) bad(w, 'Signed needs a FloridaGators.com source; a verbal commitment is not a signing');
     if ((r.status === 'Decommitted' || r.status === 'Flipped') && !ISO.test(r.statusDate || '')) bad(w, 'a departure needs statusDate');
     for (const k of ['commitDate', 'statusDate', 'signedDate']) if (r[k] != null && !ISO.test(r[k])) bad(w, `${k} must be an ISO date or null`);

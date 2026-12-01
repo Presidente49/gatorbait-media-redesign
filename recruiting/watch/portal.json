@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-01T17:03:11.771Z",
+ "generatedAt": "2026-12-01T17:28:25.333Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,30 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators lose talented player to the transfer portal at a position that already had major concerns",
+   "outlet": "Yardbarker (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN1Z2UFZaRng5ekJrLTFXOERLNmNLUWtIODVOcjBmVHVsQlkteHJXSUxaQTV0aHpjZjBjdXlLczZCYkt1MXhaMjJIQ2hBQjlGNEc4dzJJY2xyQWpic0lrS2tkVmpMNWFmWHZ5QjRmSFVYTjk0a3pCTDI0c1Y5dWJXWWtKeHBzR2l4MnkzQnMyZUlSb0JYNGVfMnlFWTlodXA2cm8zMjlsVmNJNm5hZ0w0QklRZmdCaF9MeExvSW9UWTItc0NPeVE0ZVYyLTYzeU53eTUwTVNJc3BGUDdYMmlHM2dXUnZNZi1NYlhhNDl4c0Y4U1Rlck1Ec2w1ODhJQkFKSGJmaXl3?oc=5",
+   "publishedAt": "2026-12-01T17:08:21.000Z",
+   "firstSeenAt": "2026-12-01T17:28:25.333Z",
+   "confirmation": "tip",
+   "summary": "Yardbarker (via Google News): \"Florida Gators lose talented player to the transfer portal at a position that already had major concerns\" (12:08 p.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Key Florida Gators Defender To Enter Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXpid3hSVVc5d1RDSXJRXzMzTF94SHRrVi0zTWhPTG04SDR2WVpSWmkwWUhaZklQdGgwUllBNVhyQnBrUXp4VjBmYnFuYjRmQjh1eDlCN0hBN09reHVCRzFTYnAxUnRsd0YwX3J5YVNjR3I3QVpnY3YwQTlZOUVNT1FJLTN3Sy04bnJYRkNIOGtET2p0aWFzNFQ1dUhsM1V3c1dFSmRR?oc=5",
+   "publishedAt": "2026-12-01T17:24:43.000Z",
+   "firstSeenAt": "2026-12-01T17:28:25.333Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Key Florida Gators Defender To Enter Transfer Portal\" (12:24 p.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -101,6 +125,32 @@
   }
  ],
  "headlines": [
+  {
+   "title": "Key Florida Gators Defender To Enter Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXpid3hSVVc5d1RDSXJRXzMzTF94SHRrVi0zTWhPTG04SDR2WVpSWmkwWUhaZklQdGgwUllBNVhyQnBrUXp4VjBmYnFuYjRmQjh1eDlCN0hBN09reHVCRzFTYnAxUnRsd0YwX3J5YVNjR3I3QVpnY3YwQTlZOUVNT1FJLTN3Sy04bnJYRkNIOGtET2p0aWFzNFQ1dUhsM1V3c1dFSmRR?oc=5",
+   "publishedAt": "2026-12-01T17:24:43.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators lose talented player to the transfer portal at a position that already had major concerns",
+   "outlet": "Yardbarker",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN1Z2UFZaRng5ekJrLTFXOERLNmNLUWtIODVOcjBmVHVsQlkteHJXSUxaQTV0aHpjZjBjdXlLczZCYkt1MXhaMjJIQ2hBQjlGNEc4dzJJY2xyQWpic0lrS2tkVmpMNWFmWHZ5QjRmSFVYTjk0a3pCTDI0c1Y5dWJXWWtKeHBzR2l4MnkzQnMyZUlSb0JYNGVfMnlFWTlodXA2cm8zMjlsVmNJNm5hZ0w0QklRZmdCaF9MeExvSW9UWTItc0NPeVE0ZVYyLTYzeU53eTUwTVNJc3BGUDdYMmlHM2dXUnZNZi1NYlhhNDl4c0Y4U1Rlck1Ec2w1ODhJQkFKSGJmaXl3?oc=5",
+   "publishedAt": "2026-12-01T17:08:21.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
   {
    "title": "Florida Gators Lose First Player to Transfer Portal",
    "outlet": "Sports Illustrated",
@@ -311,7 +361,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 6,
+  "portal_entry_out": 8,
   "portal_commit_in": 1,
   "portal_target": 0
  }

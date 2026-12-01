@@ -28,6 +28,10 @@ New widget, same embed. Nothing in News Wire's source or bundle is edited, so ro
 
 Known limits, by design: excerpts exist only for the newest 20 (the feed carries them; the native list does not), and older stories show their printed date or "N days ago". A static ItemList in the embed is not possible; JSON-LD is added by script after load, which Google renders.
 
+## Candidate pin (this PR)
+
+`loader.html` is pinned to commit `007a0b470a4c907333e5d79385088cf3c8c11c66` (the source commit on the PR branch; `verify-pin.mjs` confirmed jsDelivr serves the committed bundle there). 4,481 characters, djb2 `65727834`. If the PR is squash-merged, re-pin to the main commit as in step 1 below; the loader fingerprint changes with the pin.
+
 ## Deploy (Jarvis, one writer)
 
 Claim in #34 first. Not during a game window. This is one embed, no site publish.

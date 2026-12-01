@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-01T17:28:25.333Z",
+ "generatedAt": "2026-12-01T17:45:43.966Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,30 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "JaReylan McCoy",
+   "title": "Gators DL JaReylan McCoy plans to enter transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
+   "publishedAt": "2026-12-01T16:44:58.000Z",
+   "firstSeenAt": "2026-12-01T17:45:43.966Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Gators DL JaReylan McCoy plans to enter transfer portal\" (11:44 a.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Javarii Luckas",
+   "title": "Gators OL Javarii Luckas plans to enter the transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0gxNjVBWVVoMi1nZlo1YkZQZkpTOUJJa0JhWHpKRDU0TWo4QTREZnlENDJBN1hLbW5rZzdKVXZpbmcwa0VLWDFvWnFkTEZWN2FLT2drSTlPMlNUbmJYaV8ySUZQS2I3S2FKR3pYdVRmaDByVW16RjlOclRLTG1WUy1nUVNWeUVwX0lNOS1FTzJwTWFtSUlYNkE4ajkzYzRtb0hxSExNZUJhZw?oc=5",
+   "publishedAt": "2026-12-01T17:16:14.000Z",
+   "firstSeenAt": "2026-12-01T17:45:43.966Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Gators OL Javarii Luckas plans to enter the transfer portal\" (12:16 p.m. Dec. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -126,6 +150,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida CB Dijon Johnson is first transfer portal departure for Jon Sumrall's big offseason",
+   "outlet": "Hail Florida Hail",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTBIemEtazZ5TEZabDF2RkZURFA3b3RsdEdGb21vcFhpcmlYTncwMkFKN0JQSWYzbWEwdjIyTEJLQWlLajRCVWNzZ1BLTWtET2dUX3J2aEdqbk0wZnlmVElBcFFqZnVfZVZDVUctMDlPVllvR3ZqYkNqTVVWT0JDcjRjTDlGZWczaXBxLUhDd1dzMTRoc3BUd1pjTHRhVXJyNGNwYmNSaTNoVDhYYXRrbnNjY1lKNXhFd1p2ZURDOUNkZHlRLWlMUDdneU0?oc=5",
+   "publishedAt": "2026-12-01T17:30:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
    "title": "Key Florida Gators Defender To Enter Transfer Portal",
    "outlet": "roundtable.io",
    "via": "Google News",
@@ -139,6 +176,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Gators OL Javarii Luckas plans to enter the transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0gxNjVBWVVoMi1nZlo1YkZQZkpTOUJJa0JhWHpKRDU0TWo4QTREZnlENDJBN1hLbW5rZzdKVXZpbmcwa0VLWDFvWnFkTEZWN2FLT2drSTlPMlNUbmJYaV8ySUZQS2I3S2FKR3pYdVRmaDByVW16RjlOclRLTG1WUy1nUVNWeUVwX0lNOS1FTzJwTWFtSUlYNkE4ajkzYzRtb0hxSExNZUJhZw?oc=5",
+   "publishedAt": "2026-12-01T17:16:14.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Javarii Luckas",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators lose talented player to the transfer portal at a position that already had major concerns",
    "outlet": "Yardbarker",
    "via": "Google News",
@@ -149,6 +199,19 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Gators DL JaReylan McCoy plans to enter transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
+   "publishedAt": "2026-12-01T16:44:58.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "JaReylan McCoy",
    "confirmation": "tip"
   },
   {
@@ -361,7 +424,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 8,
+  "portal_entry_out": 10,
   "portal_commit_in": 1,
   "portal_target": 0
  }

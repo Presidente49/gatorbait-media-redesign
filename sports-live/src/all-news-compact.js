@@ -46,7 +46,7 @@ if (!W.__GBM_NP__ && !W.__GBM_LF__ && FEED.test(location.pathname) && !W.__GBM_N
 
   /*CSS*/
   var CSS = `
-#gbm-np{--o:#fa4616;--od:#b83208;--b:#0021a5;--n:#0b1f4d;--ink:#07122e;--tx:#1f2a44;--mu:#4a5670;--ln:#d9deea;--wash:#f3f5f9;--c:"Barlow Condensed","Barlow",Arial,sans-serif;--f:"Barlow",Arial,sans-serif;--tw:96px;--th:72px;
+#gbm-np{--o:#fa4616;--od:#b83208;--b:#0021a5;--n:#0b1f4d;--ink:#07122e;--tx:#1f2a44;--mu:#4a5670;--ln:#d9deea;--wash:#f3f5f9;--c:"Barlow Condensed","Barlow",Arial,sans-serif;--f:"Barlow",Arial,sans-serif;--tw:120px;--th:68px;
 position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:0 0 0 calc(50% - var(--np-vw,100vw)/2);padding:0;box-sizing:border-box;background:#fff;color:var(--tx);font-family:var(--f);text-align:left;text-transform:none;letter-spacing:0;-webkit-text-size-adjust:100%}
 #gbm-np *,#gbm-np *::before,#gbm-np *::after{box-sizing:border-box}
 #gbm-np a{color:inherit;text-decoration:none;font-family:inherit}
@@ -69,7 +69,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
 #gbm-np .np-list{display:grid;grid-template-columns:minmax(0,1fr);column-gap:36px;margin-top:6px}
 #gbm-np .np-list>li{min-width:0;border-bottom:1px solid var(--ln)}
 #gbm-np .np-row{position:relative;display:flow-root;padding:10px 0 9px}
-#gbm-np .np-th{float:left;width:var(--tw);height:var(--th);margin:1px 11px 3px 0;object-fit:cover;object-position:50% 30%;background:var(--wash);border-bottom:3px solid var(--o)}
+#gbm-np .np-th{float:left;width:var(--tw);height:var(--th);margin:1px 11px 3px 0;object-fit:cover;object-position:50% 50%;background:var(--wash);border-bottom:3px solid var(--o)}
 #gbm-np .np-k{display:flex;align-items:center;gap:8px;margin:0 0 3px;font:800 12px/1.2 var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--od)}
 #gbm-np .np-k a{position:relative;z-index:2;color:var(--od)}
 #gbm-np .np-k a:hover{text-decoration:underline}
@@ -91,8 +91,8 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
 #gbm-np .np-pg a:hover{background:var(--n);color:#fff}
 #gbm-np .np-pg a[aria-current=page]{background:var(--o);border-color:var(--o);color:var(--ink)}
 #gbm-np .np-empty{padding:60px 0;text-align:center;font:600 20px/1.3 var(--f);color:var(--mu)}
-@media(min-width:390px){#gbm-np{--tw:108px;--th:81px}#gbm-np .np-hl{font-size:20px}}
-@media(min-width:700px){#gbm-np{--tw:120px;--th:90px}#gbm-np .np-in{padding:0 24px 8px}#gbm-np .np-nav{margin:16px 0 0;padding:0;flex-wrap:wrap;overflow:visible}#gbm-np .np-hl{font-size:23px}#gbm-np .np-ex{font-size:15px}#gbm-np .np-meta{font-size:13px}}
+@media(min-width:390px){#gbm-np{--tw:136px;--th:77px}#gbm-np .np-hl{font-size:20px}}
+@media(min-width:700px){#gbm-np{--tw:160px;--th:90px}#gbm-np .np-in{padding:0 24px 8px}#gbm-np .np-nav{margin:16px 0 0;padding:0;flex-wrap:wrap;overflow:visible}#gbm-np .np-hl{font-size:23px}#gbm-np .np-ex{font-size:15px}#gbm-np .np-meta{font-size:13px}}
 @media(min-width:1024px){#gbm-np .np-nav a{min-height:38px}#gbm-np .np-list{grid-template-columns:repeat(2,minmax(0,1fr))}#gbm-np .np-hl{font-size:22px}}
 @media(prefers-reduced-motion:reduce){#gbm-np *{transition:none!important}}
 `;
@@ -113,7 +113,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
   function thumb(u, w) {
     if (!u) return '';
     if (u.indexOf('static.wixstatic.com/media/') < 0) return u;
-    u = u.replace(/\/v1\/(?:fill|fit)\/[^/]+\//, '/v1/fill/w_' + w + ',h_' + Math.round(w * 3 / 4) + ',al_c,q_75/');
+    u = u.replace(/\/v1\/(?:fill|fit)\/[^/]+\//, '/v1/fill/w_' + w + ',h_' + Math.round(w * 9 / 16) + ',al_c,q_75/');
     return u.replace(/\/file\.(png|jpe?g)$/i, '/file.webp');
   }
   function mediaId(u) { var m = (u || '').match(/\/media\/([^/]+)/); return m ? m[1] : u || ''; }
@@ -249,7 +249,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
     var im = '';
     if (x.img) {
       var alt = (x.alt || '').trim(); if (/^featured image for/i.test(alt)) alt = '';
-      im = '<img class="np-th" src="' + esc(thumb(x.img, 240)) + '" srcset="' + esc(thumb(x.img, 120) + ' 1x, ' + thumb(x.img, 240) + ' 2x') + '" width="120" height="90" alt="' + esc(alt) + '"' + (i < EAGER ? ' decoding="async"' : ' loading="lazy" decoding="async"') + '>';
+      im = '<img class="np-th" src="' + esc(thumb(x.img, 320)) + '" srcset="' + esc(thumb(x.img, 160) + ' 1x, ' + thumb(x.img, 320) + ' 2x') + '" width="160" height="90" alt="' + esc(alt) + '"' + (i < EAGER ? ' decoding="async"' : ' loading="lazy" decoding="async"') + '>';
     }
     var ab = !x.exact && /^[A-Za-z]{3}[a-z]*\.?\s+\d{1,2}/.test(x.ago || '') ? et(approxTs(x.ago)) : null;
     var when = x.exact ? '<time datetime="' + new Date(x.ts).toISOString() + '">' + esc(stamp(x.ts)) + '</time>' : ab ? '<time datetime="' + ab.y + '-' + (ab.m < 9 ? '0' : '') + (ab.m + 1) + '-' + (ab.d < 10 ? '0' : '') + ab.d + '">' + esc(AP_MONTHS[ab.m] + ' ' + ab.d + (ab.y !== et(Date.now()).y ? ', ' + ab.y : '')) + '</time>' : (x.ago ? '<span>' + esc(x.ago) + '</span>' : '');

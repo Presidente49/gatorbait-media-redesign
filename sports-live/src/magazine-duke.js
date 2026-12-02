@@ -17,8 +17,10 @@
     var C = obj(D.cover); if (!C || !text(C.h1, 120)) return '';
     // Brenden's finished cover (a complete designed portrait): shown whole, never cropped. The headline, jump button and Game Center button sit under it.
     var pic = picture(C.image, { eager: true, main: 1086, w: 1086, h: 1448, sizes: '(max-width: 560px) 100vw, 520px' });
+    var rows = obj(D.info) ? list(obj(D.info).items, 12).filter(Array.isArray) : [], want = ['Tip-off', 'TV', 'Venue', 'AP poll', 'Records'], facts = want.map(function (k) { return rows.filter(function (r) { return r[0] === k; })[0]; }).filter(Boolean);
     return '<section class="dk-cover" id="pm-cover" aria-labelledby="dk-h1">' + (pic ? '<div class="dk-art">' + pic + '</div>' : '') +
-      '<div class="dk-line"><h1 id="dk-h1"><span class="dk-h1a">' + esc(text(C.line, 60)) + '</span><span class="pg-hide"> ' + esc(text(C.h1, 120)) + '</span></h1><div class="dk-go"><a class="pg-btn" href="#dk-lead">' + esc(text(C.cta, 50)) + '</a><a class="dk-b2" href="#dk-gc">' + esc(text(C.gcCta, 40)) + '</a></div></div></section>';
+      '<div class="dk-line"><div class="dk-lt"><span class="pg-kick">' + esc(text(C.kicker, 60)) + '</span><h1 id="dk-h1"><span class="dk-h1a">' + esc(text(C.line, 60)) + '</span><span class="dk-h1b"> ' + esc(text(C.h1, 120)) + '</span></h1><p class="dk-dek">' + esc(text(C.dek, 300)) + '</p><div class="dk-go"><a class="pg-btn" href="#dk-lead">' + esc(text(C.cta, 50)) + '</a><a class="dk-b2" href="#dk-gc">' + esc(text(C.gcCta, 40)) + '</a></div></div>' +
+      (facts.length ? '<dl class="dk-cf">' + facts.map(function (r) { return '<div><dt>' + esc(text(r[0], 24)) + '</dt><dd>' + esc(text(r[1], 120)) + '</dd></div>'; }).join('') + '</dl>' : '') + '</div></section>';
   }
   function dkGc(D) {
     var G = obj(D.gc); if (!G) return '';

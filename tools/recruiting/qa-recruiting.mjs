@@ -107,7 +107,7 @@ for (const w of WIDTHS) {
   // and Florida's stated plan in one closed group.
   check(w, P && P.groups.join() === 'rt-p-plan' && P.openG === 0, `portal shows only the closed plan group while no group has rows: ${P && P.groups}`);
   // With a Basketball group on the page the Transfer Portal section is football's: its window, credited to the NCAA, on one line.
-  check(w, P && P.sum === 'Football portal window: Jan. 4-13, per the NCAA. No Florida moves yet; every entry and commitment will be listed here.' && P.ncaa && P.win === '', `portal summary line: ${P && P.sum} | ${P && P.win}`);
+  check(w, P && P.sum === 'Football portal window: Jan. 4-13, per the NCAA. No Florida entry is confirmed yet; reports are below.' && P.ncaa && P.win === '', `portal summary line: ${P && P.sum} | ${P && P.win}`);
   // Basketball: one closed group after the football groups and stories and right before Sources and method, same cards, a count,
   // and each team's signees followed by that team's transfer portal window.
   const B = m.bb;

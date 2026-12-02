@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-11-29",
+    "asOf": "2026-12-02",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. No Florida football or basketball portal move has been reported for this cycle: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
+    "note": "Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
     "windows": [
       {
         "sport": "football",
@@ -45,6 +45,16 @@
       }
     ],
     "status": [
+      {
+        "group": "leaving",
+        "sport": "football",
+        "empty": false,
+        "text": "Per reports, four Gators plan to enter the transfer portal: cornerback Dijon Johnson, defensive lineman JaReylan McCoy, offensive lineman Javarii Luckas and wide receiver Davian Groce. GatorBait Media reported it Dec. 1. None has entered yet: the NCAA football window opens Jan. 4.",
+        "source": "GatorBait Media",
+        "sourceUrl": "https://www.gatorbaitmedia.com/post/portal-watch-four-gators-plan-to-enter-transfer-portal-dec-1",
+        "readDate": "2026-12-02",
+        "note": "GatorBait Media post, Dec. 1, 2026 (title and excerpt read from the repo's newsroom feed on Dec. 2; the post page itself returned a bot check): 'Dijon Johnson, JaReylan McCoy, Javarii Luckas and Davian Groce plan to enter the transfer portal, according to reports on the eve of signing day.' Positions from the repo's Florida roster file (sports-live/florida-roster.json). Reported, not announced by the players or confirmed by the school; the Recruiting Watch lists the same names in single-outlet reports from Dec. 1 (Gainesville Sun, Yahoo Sports, On3, 247Sports via Google News). Not a row until the player, the school or two named outlets confirm."
+      },
       {
         "group": "leaving",
         "sport": "football",

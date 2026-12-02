@@ -19,7 +19,8 @@ const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'p
 const WIDTHS = [320, 390, 430, 1024, 1366, 1920];
 // Dec. 2: the desktop budget rises from 670 to 705 (measured 698). Once the page date moved to Dec. 2 for the signings, each class-rank tile and
 // rating read Nov. 29-30 prints its own read date, which adds one line on desktop.
-const BUDGET = { 390: 1460, 1366: 705 };
+// The confirmed signing-period line ("opens Dec. 2, per ...") wraps to one more line: phone 1,460 to 1,480 (measured 1,477), desktop to 720 (718).
+const BUDGET = { 390: 1480, 1366: 720 };
 const SHOTS = [390, 1366];
 const shots = process.argv[2];
 if (shots) fs.mkdirSync(shots, { recursive: true });

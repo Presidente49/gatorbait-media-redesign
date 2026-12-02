@@ -4,6 +4,17 @@ Worker build for Jarvis. **Nothing here touches Wix, sends mail or posts.** The 
 
 Owner, Dec. 2: "Change the magazine then to be, you know, about national signing day."
 
+## Round 2: depth, density, full width (branch `jarvis/signing-day-magazine-depth-20261202`, Dec. 2)
+
+Brenden on the live round 1: the text "looks so like 20 years ago", "way too much negative space", and on desktop "everything is condensed down until like the middle of the page"; on phones the sizes and spacing were "a little bit off". Visual rework only; data, count, lists, URLs and words unchanged.
+
+- **Display type with depth** (display only; body text stays plain): GATOR and the cover headline in a brushed-chrome fill (horizon line plus fine vertical brushing, `background-clip:text`) with a stepped blue extrusion and soft shadow; BAIT, the big numeral, the "signed" line, the contents numerals and the plate type in a hot orange gradient with a blue extrusion edge and glow (no burnt orange). Section heads sit in a produced blue head band on each white sheet: chrome headline, an orange slash, an orange light rule under the band.
+- **Masthead:** its own markup (`sdMast`), no print button, no arrow, no second "National Signing Day" (ticker and cover kicker only; QA counts exactly 2). Right side: the date and the week line in white with an orange rule. Desktop masthead is about 150 px tall (was about 280).
+- **Density:** one 8 px rhythm; paddings, gaps and section margins cut by about 40 percent; 16 px gutter on phones shared by masthead, cover, sheets and cards; one even gap between sections. Page height: 1366 px 5,799 to 4,250; 390 px 10,759 to 9,374.
+- **Width:** content runs to the viewport less 28 px gutters, capped at 1,760 px (QA checks it). Cover plus In this issue spread across the full width (contents in two columns from 1,400 px); from 1,000 px the count is a horizontal band (numeral and lockup beside meter, still-to-sign and source) and the dek sits beside the buttons. From 1,280 px both lists split into two equal columns under twin head rows (first half left), and the class snapshot puts the position groups beside the class ranks. More from GatorBait runs 4-up.
+- **No jump with two columns:** each list's first column holds ceil(n/2) rows (`--r`, set by the same render the live refresh uses). With 27 in the class, ceil(n/2) + ceil((27-n)/2) is 14 for every n below 27, so a new signing never changes the height of the two lists together (checked by QA at 1366 with one more signing).
+- **Phones:** one type scale (wordmark 46-62 px, cover headline 40-56, numeral 112-148 with a 24-32 px lockup centered against it, section heads 28-34, contents titles 18, card titles 22, body 15-16, labels 11-13), `text-wrap: balance` on headings and `pretty` on titles and deks, the count as one full-width band in the cover (no double inset).
+
 ## New look (branch `jarvis/signing-day-magazine-new-look-20261202`, Dec. 2)
 
 Brenden rejected the near-black panels and flat type cards and supplied his background (`docs/design/BRAND-BACKGROUND.md`); he said yes to redoing the Magazine in it first, and to folding in the "New Directions" structure (contents page, split spread). Visual rework only: same data, count, lists, URLs, words and live refresh.
@@ -66,7 +77,7 @@ At 390 and 1366 also: one more signing on the feed (count goes to N+1 everywhere
 
 Also run: `MAG_VARIANT=signing|duke|fsu-postgame node sports-live/build-magazine.mjs --check`, the weekly `--check`, `check-magazine-parity.py --self-test`, `test-magazine-contracts.mjs`, `qa-magazine-reader.mjs` and the homepage tests from `live-presentation-qc.yml`. All pass.
 
-`shots/` holds the 390 and 1366 top-of-page screenshots (256-color PNGs to stay under 400 KB). The full-page ones are 2-4 MB and were left out.
+`shots/` holds the 320, 390, 1366 and 1920 top-of-page screenshots (256-color PNGs to stay under 400 KB). The full-page ones are 2-6 MB and were left out. QA also checks the masthead (no print button, no arrow, "National Signing Day" exactly twice) and the content width at 1366 and 1920.
 
 ## Pinning (controller)
 Live now: embed `1dd74333-ee02-40da-9c93-cf8fd787c129`, rev 192, pin `9f816e1cce6150db294ea573cb33fe402610bbbd`, the Duke edition. Never rebase or force-push a branch holding a live pin; merge with a merge commit and pin the `main` commit.

@@ -80,14 +80,18 @@ const audit = (page) => page.evaluate(() => {
   all.concat([root]).forEach((e) => { const s = getComputedStyle(e); for (const pseudo of [null, '::before', '::after']) { const ps = pseudo ? getComputedStyle(e, pseudo) : s; if (pseudo && ps.content === 'none') continue; for (const c of cols(ps.backgroundColor).concat(cols(ps.backgroundImage))) if (isDark(...c)) dark.push((e.className || e.tagName) + (pseudo || '') + ' rgb(' + c.slice(0, 3).join(',') + ')'); } });
   // Contrast (WCAG AA) on the reading text: the effective background is the first opaque fill up the tree; text over an image or a part-transparent fill cannot be measured and fails.
   const lum = (r, g, b) => { const f = (c) => { c /= 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
-  const bgOf = (el) => { for (let p = el; p; p = p.parentElement) { const s = getComputedStyle(p); if (s.backgroundImage !== 'none' && !/gradient/.test(s.backgroundImage)) return null; const c = cols(s.backgroundColor)[0]; if (c && c[3] >= 0.99) return c; if (c && c[3] > 0.05) return null; if (/gradient/.test(s.backgroundImage)) return null; } return null; };
+  // The backgrounds behind a text box: the first opaque fill up the tree, or every stop of an opaque gradient (worst case is measured). A fill clipped to the
+  // text itself (the chrome and orange display type) is not behind it and is skipped. Text over a photo, the owner image or a part-transparent fill cannot be measured.
+  const bgOf = (el) => { for (let p = el; p; p = p.parentElement) { const s = getComputedStyle(p); if (/text/.test(s.backgroundClip || s.webkitBackgroundClip || '')) continue;
+    if (/url\(/.test(s.backgroundImage)) return null; if (/gradient/.test(s.backgroundImage)) { const st = cols(s.backgroundImage); return st.length && st.every((c) => c[3] >= 0.99) ? st : null; }
+    const c = cols(s.backgroundColor)[0]; if (c && c[3] >= 0.99) return [c]; if (c && c[3] > 0.05) return null; } return null; };
   const lowContrast = [];
   let measured = 0;
   root.querySelectorAll('.sd-t *, .sd-snap *, .sd-idx *, .sd-sheet .pg-card .dk-cb *, .sd-next *, .sd-sheet .pg-sh *, .sd-sheet .pg-src').forEach((e) => {
     if (hid(e) || ![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) return; const s = getComputedStyle(e); if (s.visibility === 'hidden' || e.getBoundingClientRect().width === 0) return;
     const fg = cols(s.color)[0], bg = bgOf(e), size = parseFloat(s.fontSize), bold = +s.fontWeight >= 700, need = size >= 24 || (bold && size >= 18.66) ? 3 : 4.5;
     if (!bg) { lowContrast.push((e.className || e.tagName) + ': no solid background behind the text'); return; }
-    const a = fg[3], mix = [0, 1, 2].map((i) => fg[i] * a + bg[i] * (1 - a)), L1 = lum(...mix), L2 = lum(...bg), ratio = (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05); measured++;
+    const a = fg[3], ratio = Math.min(...bg.map((b) => { const mix = [0, 1, 2].map((i) => fg[i] * a + b[i] * (1 - a)), L1 = lum(...mix), L2 = lum(...b); return (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05); })); measured++;
     if (ratio < need) lowContrast.push((e.className || e.tagName) + ' "' + e.textContent.trim().slice(0, 24) + '" ' + ratio.toFixed(2) + ' < ' + need);
   });
   const bgImg = getComputedStyle(root).backgroundImage, bgUrls = [...new Set([...bgImg.matchAll(/url\("?([^")]+)"?\)/g)].map((m) => m[1]))];
@@ -107,7 +111,9 @@ const audit = (page) => page.evaluate(() => {
     fam: Object.fromEntries(fam), badFont: [...fam.keys()].filter((f) => !/^Barlow( Condensed)?$/.test(f)), dark: [...new Set(dark)].slice(0, 8), lowContrast: [...new Set(lowContrast)].slice(0, 8), measured, bgUrls, gaps, uneven, hrefs, cardBox, small, clipped,
     badAnchor: hrefs.filter((h) => h.startsWith('#') && h.length > 1 && !document.querySelector(h)), issue: root.getAttribute('data-issue'), title: document.title,
     marks: { pmCover: !!document.querySelector('#pm-cover'), pmCapb: !!document.querySelector('.pm-capb'), pmWrap: !!document.querySelector('.pm-wrap') }, gbgc: !!document.getElementById('gbgc'), gbgcBar: !!document.getElementById('gbgc-bar'),
-    banned: /gator\s*country/i.test(textAll + root.innerHTML), stars: /[★☆⭐]|five-star|four-star|three-star/i.test(textAll), nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none' };
+    banned: /gator\s*country/i.test(textAll + root.innerHTML), stars: /[★☆⭐]|five-star|four-star|three-star/i.test(textAll), mast: { print: !!root.querySelector('.pg-mast .pg-print,[data-pg-print]'), edition: /national signing day/i.test((root.querySelector('.pg-mast') || {}).textContent || ''), arrow: getComputedStyle(root.querySelector('.pg-mast a'), '::before').content },
+    editionCount: [...root.querySelectorAll('.pg-ticker, .pg-mast, #sd-cover')].map((e) => (e.innerText.match(/national signing day/gi) || []).length).reduce((x, y) => x + y, 0),
+    wrapW: Math.round(root.querySelector('.pg-wrap').getBoundingClientRect().width), nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none' };
 });
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const posts = [issue.lead, ...issue.cards.items, ...issue.more.items].map((c) => c.url);
@@ -119,7 +125,7 @@ for (const [name, width, height] of widths) {
   s.release(); await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 });
   await s.page.waitForTimeout(300);
   const after = await measure(s.page), info = await audit(s.page), bgSeen = { ...s.bgBytes }; // background bytes as a reader loads them (a full-page screenshot can fetch other cuts)
-  if (['390', '1366'].includes(name)) { await s.page.screenshot({ path: `${out}/signing-${name}-top.png`, animations: 'disabled' }); await s.page.screenshot({ path: `${out}/signing-${name}-full.png`, fullPage: true, animations: 'disabled' }); }
+  if (['320', '390', '1366', '1920'].includes(name)) { await s.page.evaluate(() => Promise.all([...document.images].map((i) => i.decode ? i.decode().catch(() => 0) : 0))); await s.page.screenshot({ path: `${out}/signing-${name}-top.png`, animations: 'disabled' }); await s.page.screenshot({ path: `${out}/signing-${name}-full.png`, fullPage: true, animations: 'disabled' }); }
   const t = name;
   if (first.live !== null) fails.push(`${t}: the feed answered before the first paint was measured`);
   if (after.live !== feed.meta.asOf) fails.push(`${t}: live data not applied (data-sd-live=${after.live})`);
@@ -153,7 +159,10 @@ for (const [name, width, height] of widths) {
   if (info.marks.pmCover || info.marks.pmCapb || info.marks.pmWrap) fails.push(`${t}: a Game Center mount point is on the page ${JSON.stringify(info.marks)}`);
   if (info.banned || info.stars) fails.push(`${t}: banned outlet name or star rating on the page`);
   if (!info.nativeHidden) fails.push(`${t}: the native Wix page is not hidden`);
-  results.push({ tag: t, bgBytes: bgSeen, contrastMeasured: info.measured, pageH: [first.pageH, after.pageH], docH: [first.docH, after.docH], count: after.counts[0], rows: [after.signedRows.length, after.pendingRows.length], imgs: info.imgsTotal, fonts: info.fam, feedCalls: s.feedCalls.length, small: info.small, ranks: after.ranks, groups: after.groups, title: info.title, h1: info.h1Text });
+  if (info.mast.print || info.mast.edition || !/^(none|normal)$/.test(info.mast.arrow)) fails.push(`${t}: masthead still has the print button, the edition name or the arrow ${JSON.stringify(info.mast)}`);
+  if (info.editionCount !== 2) fails.push(`${t}: "National Signing Day" shows ${info.editionCount} times in the ticker, masthead and cover (want 2: ticker and cover kicker)`);
+  if (width >= 1366 && info.wrapW < Math.min(width - 16, 1760)) fails.push(`${t}: content is ${info.wrapW}px wide at ${width}px (want near full width, cap 1760)`);
+  results.push({ tag: t, wrapW: info.wrapW, bgBytes: bgSeen, contrastMeasured: info.measured, pageH: [first.pageH, after.pageH], docH: [first.docH, after.docH], count: after.counts[0], rows: [after.signedRows.length, after.pendingRows.length], imgs: info.imgsTotal, fonts: info.fam, feedCalls: s.feedCalls.length, small: info.small, ranks: after.ranks, groups: after.groups, title: info.title, h1: info.h1Text });
   await s.ctx.close();
 }
 // ---- 2. Changed, older and failed feeds at 390 and 1366: nothing above the lists may move ----

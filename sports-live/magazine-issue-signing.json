@@ -58,6 +58,10 @@
   "ranks": "Class rank",
   "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
  },
+ "index": {
+  "label": "In this issue",
+  "note": "Every story, numbered. Tap to jump to it."
+ },
  "lead": {
   "label": "Stories",
   "kicker": "GatorBait Staff \u00b7 Live",
@@ -134,6 +138,13 @@
      "top": "Final",
      "big": "74-63",
      "sub": "Duke over No. 3 Florida"
+    },
+    "photo": {
+     "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@bb2dcff7e16d7b8e65a7167f6871ab137a2f0760/assets/gameday/basketball-20261201/photos/duke-condon-890x501.jpg",
+     "width": 890,
+     "height": 501,
+     "alt": "Florida\u2019s Alex Condon (21) holds the ball between two Duke defenders on Tuesday night.",
+     "credit": "Photo: Chris Spears"
     }
    },
    {
@@ -190,12 +201,26 @@
   "label": "What\u2019s next",
   "items": [
    {
+    "kick": "Signing Day",
     "k": "4 p.m.",
     "v": "Florida\u2019s signing-day page lists a press conference at 4 p.m."
    },
    {
+    "kick": "Signing period",
     "k": "Through Friday",
     "v": "The early signing period runs through Friday, according to the Gainesville Sun and the Orlando Sentinel."
+   },
+   {
+    "kick": "Recruiting desk",
+    "k": "Recruiting tracker",
+    "v": "Every Gators commitment and signing on one page.",
+    "url": "/recruiting"
+   },
+   {
+    "kick": "The Board",
+    "k": "Talk it over",
+    "v": "Signing Day talk with other Gators fans on the GatorBait Board.",
+    "url": "/group/the-gatorbait-board/discussion"
    }
   ],
   "source": "Sources: FloridaGators.com signing-day page (nsd.floridagators.com), 247Sports. Read Dec. 2."
@@ -286,7 +311,7 @@
     "city": "East St. Louis",
     "state": "IL",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -302,7 +327,7 @@
     "city": "Roanoke",
     "state": "VA",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -318,7 +343,7 @@
     "city": "Anna",
     "state": "TX",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -398,7 +423,7 @@
     "city": "Cottondale",
     "state": "FL",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -414,7 +439,7 @@
     "city": "Swainsboro",
     "state": "GA",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -494,7 +519,7 @@
     "city": "Princeton",
     "state": "NJ",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -526,7 +551,7 @@
     "city": "Rochester",
     "state": "NY",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -542,7 +567,7 @@
     "city": "Fort Lauderdale",
     "state": "FL",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -574,7 +599,7 @@
     "city": "Jenks",
     "state": "OK",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -590,7 +615,7 @@
     "city": "Mobile",
     "state": "AL",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",
@@ -670,7 +695,7 @@
     "city": "Mendenhall",
     "state": "MS",
     "classYear": 2027,
-    "status": "Committed",
+    "status": "Signed",
     "ratings": [
      {
       "service": "247Sports",

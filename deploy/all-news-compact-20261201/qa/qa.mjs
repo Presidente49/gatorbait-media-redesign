@@ -177,7 +177,7 @@ try {
     expect(`${w}: all thumbnails have width, height and an alt attribute`, p.imgNoDims === 0 && p.imgNoAltAttr === 0, [p.imgNoDims, p.imgNoAltAttr]);
     expect(`${w}: thumbnails below the fold are lazy (first 4 eager)`, p.imgEager <= 4 && p.imgLazy === p.imgs - p.imgEager && p.eagerBelowFold === 0, [p.imgEager, p.imgLazy]);
     expect(`${w}: every thumbnail loaded`, summary[w].imgBroken === 0, summary[w].imgBroken);
-    expect(`${w}: thumbnail is 96-120 px wide, text wraps beside it`, p.thumb && p.thumb[0] >= 96 && p.thumb[0] <= 120 && p.textBesideThumb, [p.thumb, p.textBesideThumb]);
+    expect(`${w}: thumbnail is 120-160 px wide, text wraps beside it`, p.thumb && p.thumb[0] >= 120 && p.thumb[0] <= 160 && p.textBesideThumb, [p.thumb, p.textBesideThumb]);
     expect(`${w}: ItemList JSON-LD matches the visible stories in order`, p.ldItems === p.rows && p.ldNumberOf === p.rows && p.ldUrlsMatch && p.ldPositionsOk && p.ldErrors === 0, [p.ldItems, p.rows, p.ldUrlsMatch]);
     expect(`${w}: time elements carry valid datetime`, p.times > 0 && p.badTimes === 0, [p.times, p.badTimes]);
     expect(`${w}: no duplicate ids`, p.dupIds.length === 0, p.dupIds);

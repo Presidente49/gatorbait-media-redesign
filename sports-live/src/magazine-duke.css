@@ -1,32 +1,8 @@
 /* ================= Florida vs. Duke basketball pregame (#gbm-magazine-page.pg, edition "duke") =================
-   Broadcast matchup cover (Florida blue and orange against Duke navy), then the information panels in the pregame skin. Barlow and Barlow Condensed only. */
+   The cover is Brenden's finished portrait art, then the information panels in the pregame skin. Barlow and Barlow Condensed only. */
 #gbm-magazine-page.pg .dk-cover{margin-top:18px;border-radius:var(--pg-r);overflow:hidden;border:1px solid #2a4aa8;box-shadow:0 24px 60px #000a,0 0 0 1px #000;background:#040817;container-type:inline-size}
-#gbm-magazine-page.pg .dk-art{position:relative;isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;aspect-ratio:16/9;overflow:hidden;color:#fff;background:#040817;font-family:var(--mz-cond)}
-#gbm-magazine-page.pg .dk-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
-#gbm-magazine-page.pg .dk-bg i{position:absolute;inset:0;display:block}
-#gbm-magazine-page.pg .dk-bf{background:radial-gradient(60cqw 40cqw at 20% 48%,#4d7bff88,#0000 70%),repeating-linear-gradient(115deg,#ffffff0a 0 .25cqw,#0000 .25cqw 1.6cqw),linear-gradient(115deg,#1038e0 0,#0021a5 48%,#02145f 100%);clip-path:polygon(0 0,61% 0,39% 100%,0 100%)}
-#gbm-magazine-page.pg .dk-bd{background:radial-gradient(55cqw 38cqw at 80% 48%,#2c5fd666,#0000 70%),repeating-linear-gradient(65deg,#ffffff08 0 .25cqw,#0000 .25cqw 1.6cqw),linear-gradient(245deg,#0c2f86 0,#001a57 52%,#01072b 100%);clip-path:polygon(61% 0,100% 0,100% 100%,39% 100%)}
-#gbm-magazine-page.pg .dk-bs{background:linear-gradient(180deg,#ff8a57,#fa4616 60%,#c8340c);clip-path:polygon(59.6% 0,62.4% 0,40.4% 100%,37.6% 100%);filter:drop-shadow(0 0 1.4cqw #fa4616cc)}
-#gbm-magazine-page.pg .dk-top{display:flex;justify-content:space-between;gap:2cqw;padding:2cqw 3cqw 0;font:800 max(11px,1.55cqw)/1.2 var(--mz-cond);letter-spacing:.24em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px #000a}
-#gbm-magazine-page.pg .dk-top span:last-child{color:#ffb39a}
-#gbm-magazine-page.pg .dk-mid{display:grid;grid-template-columns:minmax(0,1fr) 14cqw minmax(0,1fr);align-items:center;padding:0 2cqw;min-height:0}
-#gbm-magazine-page.pg .dk-t{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4cqw;min-width:0}
-#gbm-magazine-page.pg .dk-no{position:absolute;z-index:-1;bottom:-9cqw;font:800 46cqw/.8 var(--mz-cond);color:#ffffff12;-webkit-text-stroke:.25cqw #ffffff4d;letter-spacing:-.02em;pointer-events:none}
-#gbm-magazine-page.pg .dk-f .dk-no{left:-3cqw}
-#gbm-magazine-page.pg .dk-d .dk-no{right:-3cqw;font-size:40cqw}
-#gbm-magazine-page.pg .dk-d .dk-lg{width:19cqw}
-#gbm-magazine-page.pg .dk-lg{display:block;width:25cqw;height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 1.2cqw 1.6cqw #000c) drop-shadow(0 0 2.6cqw #ffffff59)}
-#gbm-magazine-page.pg .dk-tx{display:flex;flex-direction:column;align-items:center;gap:.2cqw;text-align:center}
-#gbm-magazine-page.pg .dk-rk{display:inline-block;margin:0;padding:.35cqw 1.4cqw .25cqw;background:#fa4616;color:#fff;font:800 max(12px,2.5cqw)/1 var(--mz-cond);letter-spacing:.12em;text-transform:uppercase;transform:skewX(-10deg);box-shadow:0 .5cqw 1.4cqw #0008}
-#gbm-magazine-page.pg .dk-rk b{font:inherit}
-#gbm-magazine-page.pg .dk-nm{display:block;font:800 max(22px,8.4cqw)/.88 var(--mz-cond);letter-spacing:.015em;text-transform:uppercase;color:#fff;text-shadow:0 .5cqw 1.6cqw #000b;margin-top:.6cqw}
-#gbm-magazine-page.pg .dk-rc{font:800 max(14px,3.3cqw)/1 var(--mz-cond);letter-spacing:.14em;color:#ffd5c7;text-shadow:0 .3cqw 1cqw #000a}
-#gbm-magazine-page.pg .dk-vs{justify-self:center;display:grid;place-items:center;width:10.5cqw;height:10.5cqw;background:#050a1c;border:.45cqw solid #fff;transform:rotate(45deg);box-shadow:0 0 0 .5cqw #fa4616,0 1cqw 3cqw #000c}
-#gbm-magazine-page.pg .dk-vs span{transform:rotate(-45deg);font:800 max(14px,4.2cqw)/1 var(--mz-cond);letter-spacing:.06em;color:#fff}
-#gbm-magazine-page.pg .dk-bot{display:flex;align-items:center;flex-wrap:wrap;gap:.6cqw 2.4cqw;padding:1.5cqw 3cqw 1.7cqw;background:linear-gradient(180deg,#02061ae0,#02061af5);border-top:.35cqw solid #fa4616;font-family:var(--mz-cond);text-transform:uppercase}
-#gbm-magazine-page.pg .dk-bot b{font:800 max(22px,4.6cqw)/1 var(--mz-cond);letter-spacing:.04em;color:#fff}
-#gbm-magazine-page.pg .dk-tv{padding:.5cqw 1.5cqw .35cqw;background:#fff;color:#c4001a;font:800 max(13px,2.3cqw)/1 var(--mz-cond);letter-spacing:.08em}
-#gbm-magazine-page.pg .dk-pl{margin-left:auto;font:800 max(11px,1.7cqw)/1.2 var(--mz-cond);letter-spacing:.18em;color:#c9d3f3;text-align:right}
+#gbm-magazine-page.pg .dk-art{display:block;max-width:520px;margin:0 auto;background:#040817}
+#gbm-magazine-page.pg .dk-art img{display:block;width:100%;height:auto;object-fit:contain}
 #gbm-magazine-page.pg .dk-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;padding:14px 18px 18px;background:linear-gradient(180deg,#0a1740,#060b1c)}
 #gbm-magazine-page.pg .dk-line h1{margin:0;font:800 clamp(30px,6vw,52px)/.95 var(--mz-cond);letter-spacing:.01em;text-transform:uppercase;color:#fff}
 #gbm-magazine-page.pg .dk-h1a{color:#fff;border-bottom:4px solid #fa4616;padding-bottom:3px}
@@ -34,36 +10,6 @@
 #gbm-magazine-page.pg .dk-go .pg-btn,#gbm-magazine-page.pg .dk-gc-a .pg-btn{margin-top:0}
 #gbm-magazine-page.pg .dk-b2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid #fff;border-radius:2px;color:#fff;font:800 15px/1 var(--mz-cond);letter-spacing:.1em;text-transform:uppercase;text-align:center}
 #gbm-magazine-page.pg .dk-b2:hover{background:#ffffff1c}
-@container (max-width:699px){
-  #gbm-magazine-page.pg .dk-art{aspect-ratio:4/5}
-  #gbm-magazine-page.pg .dk-bf{clip-path:polygon(0 0,100% 0,100% 45.5%,0 54.5%);background:radial-gradient(70cqw 40cqw at 24% 26%,#4d7bff88,#0000 70%),repeating-linear-gradient(115deg,#ffffff0a 0 .5cqw,#0000 .5cqw 3cqw),linear-gradient(115deg,#1038e0 0,#0021a5 55%,#02145f 100%)}
-  #gbm-magazine-page.pg .dk-bd{clip-path:polygon(0 54.5%,100% 45.5%,100% 100%,0 100%);background:radial-gradient(70cqw 40cqw at 76% 74%,#2c5fd666,#0000 70%),repeating-linear-gradient(65deg,#ffffff08 0 .5cqw,#0000 .5cqw 3cqw),linear-gradient(245deg,#0c2f86 0,#001a57 55%,#01072b 100%)}
-  #gbm-magazine-page.pg .dk-bs{clip-path:polygon(0 52%,100% 43.5%,100% 47.5%,0 56%)}
-  #gbm-magazine-page.pg .dk-top{padding:3.6cqw 5cqw 0;font-size:max(11px,3.1cqw)}
-  #gbm-magazine-page.pg .dk-mid{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 9cqw minmax(0,1fr);padding:0 4cqw}
-  #gbm-magazine-page.pg .dk-t{flex-direction:row;justify-content:flex-start;gap:3cqw}
-  #gbm-magazine-page.pg .dk-d{flex-direction:row-reverse;justify-content:flex-start}
-  #gbm-magazine-page.pg .dk-tx{align-items:flex-start;text-align:left;gap:.5cqw}
-  #gbm-magazine-page.pg .dk-d .dk-tx{align-items:flex-end;text-align:right}
-  #gbm-magazine-page.pg .dk-lg,#gbm-magazine-page.pg .dk-d .dk-lg{width:35cqw}
-  #gbm-magazine-page.pg .dk-d .dk-lg{width:30cqw;margin-right:2.5cqw}
-  #gbm-magazine-page.pg .dk-no{bottom:auto;top:-4cqw;font-size:66cqw}
-  #gbm-magazine-page.pg .dk-f .dk-no{left:auto;right:-2cqw}
-  #gbm-magazine-page.pg .dk-d .dk-no{right:auto;left:-2cqw;font-size:58cqw;top:-8cqw}
-  #gbm-magazine-page.pg .dk-rk{font-size:max(13px,5cqw);padding:.8cqw 3cqw .6cqw}
-  #gbm-magazine-page.pg .dk-nm{font-size:max(30px,15cqw);margin-top:1cqw}
-  #gbm-magazine-page.pg .dk-rc{font-size:max(16px,7.2cqw)}
-  #gbm-magazine-page.pg .dk-vs{width:11cqw;height:11cqw;border-width:.9cqw;box-shadow:0 0 0 1cqw #fa4616,0 2cqw 5cqw #000c}
-  #gbm-magazine-page.pg .dk-vs span{font-size:max(13px,4.4cqw)}
-  #gbm-magazine-page.pg .dk-bot{padding:3.4cqw 5cqw 3.8cqw;gap:1.6cqw 3.6cqw}
-  #gbm-magazine-page.pg .dk-bot b{font-size:max(24px,8.4cqw);flex:1 0 100%}
-  #gbm-magazine-page.pg .dk-tv{font-size:max(14px,4.4cqw);padding:1cqw 3cqw .8cqw}
-  #gbm-magazine-page.pg .dk-pl{margin-left:0;font-size:max(11px,3.2cqw);text-align:left;flex:1 1 0;min-width:0}
-}
-/* the 1200x630 share card: same art, shorter frame */
-#gbm-magazine-page.pg .dk-og .dk-art{aspect-ratio:1200/630}
-#gbm-magazine-page.pg .dk-og .dk-lg{width:20cqw}
-#gbm-magazine-page.pg .dk-og .dk-nm{font-size:7.4cqw}
 #gbm-magazine-page.pg #gbgc{margin:0}
 #gbm-magazine-page.pg .dk-gc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:0;padding:18px 18px 20px;border:1px solid #2a4aa8;border-top:0;border-radius:0 0 var(--pg-r) var(--pg-r);background:linear-gradient(135deg,#102a78,#0a1740 70%)}
 #gbm-magazine-page.pg .dk-gc-x{flex:1 1 320px;min-width:0}
@@ -166,8 +112,7 @@
 }
 @media print{
   #gbm-magazine-page.pg .dk-gc-a,#gbm-magazine-page.pg .dk-go,#gbm-magazine-page.pg .dk-jump{display:none}
-  #gbm-magazine-page.pg .dk-art,#gbm-magazine-page.pg .dk-bg i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #gbm-magazine-page.pg .dk-art{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
-@media (prefers-reduced-motion:reduce){#gbm-magazine-page.pg .dk-art *{animation:none!important}}
 
 #gbm-magazine-page.pg .pg-card .dk-orig{font:500 12.5px/1.35 var(--mz-sans);color:#9fb0e6;letter-spacing:.01em}

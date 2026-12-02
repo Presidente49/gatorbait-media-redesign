@@ -269,9 +269,7 @@ issue = {
     'id': '2026-12-01-duke-at-florida', 'layout': 'pregame', 'edition': 'duke', 'liveFeed': False,
     'issue': copy['issue'], 'asOf': S['asOf'].replace('{read}', read_stamp),
     'tip': {'iso': tip.strftime('%Y-%m-%dT%H:%M:%SZ'), 'label': '9:30 p.m. ET', 'tv': tv, 'venue': venue + ', Gainesville, Fla.', 'event': event.replace('SEC/ACC', 'SEC-ACC').replace("Men's Challenge", 'Challenge')},
-    'cover': dict(copy['cover'], teams=[
-        {'n': 'Florida', 'r': rank[FLA], 'rec': rec[FLA], 'logo': FLA},
-        {'n': 'Duke', 'r': rank[DUKE], 'rec': rec[DUKE], 'logo': DUKE}]),
+    'cover': copy['cover'],  # Brenden's finished cover image (cover.image); the old CSS-built art and its team logos are gone
     'gc': copy['gc'],
     'info': {'label': 'Game info', 'note': 'As of ' + read_stamp, 'items': [],
              'source': 'Source: ESPN game page and AP and Coaches polls (read %s); FloridaGators.com for the venue. Last meeting per Franz Beard.' % read_stamp},

@@ -1,7 +1,6 @@
   /* ================= Florida vs. Duke basketball pregame (Dec. 1, 2026). issue.edition === 'duke'. =================
    * Same contract as the other layouts: the issue JSON holds every word and number, this file lays them out. Built only for the duke edition
    * (build-magazine.mjs, MAG_VARIANT=duke). The cover keeps #pm-cover and .pm-wrap because the Game Center embed mounts there. */
-  function dkLogo(id) { return /^[0-9]{1,5}$/.test(String(id)) ? 'https://a.espncdn.com/i/teamlogos/ncaa/500-dark/' + id + '.png' : ''; }
   function dkIn(h) { var m = /^(\d+)-(\d+)$/.exec(String(h || '')); return m ? m[1] * 12 + +m[2] : 0; }
   function dkFt(n) { var f = Math.floor(n / 12), i = Math.round(n - f * 12); if (i === 12) { f++; i = 0; } return f + '-' + i; }
   function dkCount(iso) {
@@ -15,15 +14,10 @@
     return '<div class="pg-ticker"><span class="pg-live"><i aria-hidden="true"></i>' + esc(text(I.number, 60)) + '</span><span>' + esc(text(I.name, 60)) + '</span><span class="pg-ticker-c" data-dk-count data-iso="' + esc(text(T.iso, 30)) + '">' + esc(dkCount(T.iso)) + '</span></div>';
   }
   function dkCover(D) {
-    var C = obj(D.cover), T = list(C && C.teams, 2).map(obj).filter(Boolean); if (!C || T.length < 2 || !text(C.h1, 120)) return '';
-    function side(t, k) {
-      var r = num(t.r) || '';
-      return '<div class="dk-t dk-' + k + '"><span class="dk-no" aria-hidden="true">' + r + '</span><img class="dk-lg" src="' + esc(dkLogo(t.logo)) + '" alt="" width="500" height="500" decoding="async"' + (k === 'f' ? ' fetchpriority="high"' : '') + '><div class="dk-tx"><p class="dk-rk">No. <b>' + r + '</b></p><b class="dk-nm">' + esc(text(t.n, 20)) + '</b><span class="dk-rc">' + esc(text(t.rec, 10)) + '</span></div></div>';
-    }
-    return '<section class="dk-cover" id="pm-cover" aria-labelledby="dk-h1"><div class="dk-art" role="img" aria-label="' + esc(text(C.alt, 300)) + '"><span class="dk-bg" aria-hidden="true"><i class="dk-bf"></i><i class="dk-bd"></i><i class="dk-bs"></i></span>' +
-      '<div class="dk-top"><span>' + esc(text(C.kicker, 40)) + '</span><span>' + esc(text(C.date, 40)) + '</span></div>' +
-      '<div class="dk-mid">' + side(T[0], 'f') + '<div class="dk-vs" aria-hidden="true"><span>VS</span></div>' + side(T[1], 'd') + '</div>' +
-      '<div class="dk-bot"><b>' + esc(text(C.tip, 40)) + '</b><span class="dk-tv">' + esc(text(C.tv, 12)) + '</span><span class="dk-pl">' + esc(text(C.place, 80)) + '</span></div></div>' +
+    var C = obj(D.cover); if (!C || !text(C.h1, 120)) return '';
+    // Brenden's finished cover (a complete designed portrait): shown whole, never cropped. The headline, jump button and Game Center button sit under it.
+    var pic = picture(C.image, { eager: true, main: 1086, w: 1086, h: 1448, sizes: '(max-width: 560px) 100vw, 520px' });
+    return '<section class="dk-cover" id="pm-cover" aria-labelledby="dk-h1">' + (pic ? '<div class="dk-art">' + pic + '</div>' : '') +
       '<div class="dk-line"><h1 id="dk-h1"><span class="dk-h1a">' + esc(text(C.line, 60)) + '</span><span class="pg-hide"> ' + esc(text(C.h1, 120)) + '</span></h1><div class="dk-go"><a class="pg-btn" href="#dk-lead">' + esc(text(C.cta, 50)) + '</a><a class="dk-b2" href="#dk-gc">' + esc(text(C.gcCta, 40)) + '</a></div></div></section>';
   }
   function dkGc(D) {

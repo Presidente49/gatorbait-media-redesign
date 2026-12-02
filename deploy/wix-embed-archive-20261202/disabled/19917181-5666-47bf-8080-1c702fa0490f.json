@@ -1,0 +1,12 @@
+{
+  "id": "19917181-5666-47bf-8080-1c702fa0490f",
+  "revision": "2",
+  "name": "GBM - Magazine Subscribe Prompt v1",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "HEAD",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<!-- GBM_MAGSUB_V1 src=ab946d21e41e8f243ae5efb82ee35b76d2ed704b immutable=1 bundle=sports-live/magazine-subscribe-prompt.js route=/magazine -->\n<script id=\"gbm-magsub-loader\">(function(){\nif(window.__GBMMS_LOADER__)return;window.__GBMMS_LOADER__=1;\nvar loaded=false,R=/^\\/magazine\\/?$/i;\nfunction on(){return R.test(location.pathname||'')}\nfunction sync(){var a=window.__gbmMagSub;if(a&&a.ready){a.sync();return}\nif(!on()||loaded)return;loaded=true;\nvar s=document.createElement('script');s.id='gbm-magsub-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@ab946d21e41e8f243ae5efb82ee35b76d2ed704b/sports-live/magazine-subscribe-prompt.js';s.onerror=function(){loaded=false};document.head.appendChild(s)}\nsync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);\n})();</script>\n"
+  }
+}

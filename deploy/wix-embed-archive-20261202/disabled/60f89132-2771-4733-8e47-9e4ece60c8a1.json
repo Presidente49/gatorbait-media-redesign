@@ -1,0 +1,12 @@
+{
+  "id": "60f89132-2771-4733-8e47-9e4ece60c8a1",
+  "revision": "7",
+  "name": "GBM - Game Center v1 (game update - edit me)",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "HEAD",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<script id=\"gbm-gc-update\">window.__GBM_GC_UPDATE__={\"at\":\"Final\",\"head\":\"Final: Missouri 45, Florida 17\",\"lines\":[\"Jamal Roberts ran for 211 yards and three touchdowns, including an 80-yard score, as Missouri scored 35 straight points after a 10-10 tie.\",\"Austin Simmons threw for 340 yards and two TDs. Missouri outgained Florida 560-325; the Gators ran for 42 yards.\",\"Florida (4-1, 2-1 SEC) hosts South Carolina on Oct. 10, then visits No. 1 Texas on Oct. 17.\"],\"img\":\"https://static.wixstatic.com/media/d3cfa5_726f3a64929145bf88f702859743c8b9~mv2.jpg/v1/fill/w_1200,h_675,al_c,q_85,enc_auto/final.jpg\",\"alt\":\"GatorBait final scorecard: Missouri 45, Florida 17\",\"story\":\"/post/roberts-runs-away-with-it-no-25-missouri-routs-no-8-florida-45-17\"};(function(){if(window.__GBM_GC_IMG__)return;window.__GBM_GC_IMG__=1;setInterval(function(){var u=window.__GBM_GC_UPDATE__;if(!u||!u.img)return;[].forEach.call(document.querySelectorAll('.gb-up'),function(b){var i=b.querySelector('img.gb-up-img');if(i&&i.getAttribute('src')===u.img)return;if(!i){i=document.createElement('img');i.className='gb-up-img';i.style.cssText='display:block;width:100%;height:auto;margin:10px 0 12px;border-radius:6px';var h=b.querySelector('h2');if(h)h.insertAdjacentElement('afterend',i);else b.appendChild(i)}i.src=u.img;i.alt=u.alt||''})},1500)})();window.__GBM_GC_RENDER__&&window.__GBM_GC_RENDER__();</script>"
+  }
+}

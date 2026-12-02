@@ -126,7 +126,7 @@
 /* story photos: one 16:9 box per card, whole picture (no fixed-height crop) */
 #gbm-magazine-page.pg .pg-card .mz-frame{aspect-ratio:16/9!important;background:#050913}
 #gbm-magazine-page.pg .pg-card .mz-frame img{object-fit:cover;object-position:50% 30%}
-#gbm-magazine-page.pg .pg-card.dk-ct .mz-frame img,#gbm-magazine-page.pg .dk-lead .mz-frame img{object-fit:contain;object-position:50% 50%}
+#gbm-magazine-page.pg .dk-lead .mz-frame img{object-fit:cover;object-position:50% 30%}
 @media (min-width:900px){
   #gbm-magazine-page.pg .dk-lead{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:stretch}
   #gbm-magazine-page.pg .dk-lead .mz-frame{align-self:center}

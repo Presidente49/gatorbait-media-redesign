@@ -37,6 +37,12 @@
     var I = obj(D.issue) || {};
     return '<div class="pg-ticker"><span class="pg-live"><i aria-hidden="true"></i>' + esc(text(I.number, 60)) + '</span><span>' + esc(text(I.name, 60)) + '</span><span class="pg-ticker-c sd-tc" data-sd="count">' + esc(sdCountText(m)) + '</span></div>';
   }
+  /* Masthead: the wordmark (GATOR in brushed silver, BAIT in orange), and on the right the date and the week line. The edition name lives in the ticker and the cover kicker only. */
+  function sdMast(D) {
+    var I = obj(D.issue) || {};
+    return '<header class="pg-mast sd-mast"><div class="sd-mw"><a class="sd-home" href="/">' + esc(text(I.tagline, 120) || 'GatorBait Media') + '</a><span class="pg-wm sd-wm" role="img" aria-label="GatorBait"><span class="sd-wg">Gator</span><em class="sd-wb">Bait</em></span><span class="pg-plate-mz">Magazine</span></div>' +
+      '<p class="sd-mi"><b>' + esc(text(I.date, 60)) + '</b><span>' + esc(text(I.week, 120)) + '</span></p></header>';
+  }
   function sdMeter(m) { var s = ''; for (var i = 0; i < m.total; i++) s += '<i' + (i < m.n ? ' class="sd-on"' : '') + '></i>'; return s; }
   function sdCover(D, m) {
     var C = obj(D.cover); if (!C || !text(C.h1, 120)) return '';
@@ -49,7 +55,7 @@
   }
   function sdRows(rows, none) {
     if (!rows.length) return '<p class="sd-none">' + esc(none) + '</p>';
-    return '<div class="sd-tb" role="rowgroup">' + rows.map(function (r) {
+    return '<div class="sd-tb" role="rowgroup" style="--r:' + Math.ceil(rows.length / 2) + '">' + rows.map(function (r) {
       return '<div class="sd-tr" role="row"><b class="sd-nm" role="cell">' + esc(r.name) + '</b><span class="sd-ps" role="cell">' + esc(r.pos) + '</span><span class="sd-hs" role="cell">' + esc(r.school) + '</span><span class="sd-tw" role="cell">' + esc(r.town) + '</span>' +
         '<span class="sd-rt" role="cell">' + (r.rating !== null ? '<b>' + esc(r.rating) + '</b><small><i>247Sports </i>read ' + esc(r.read) + '</small>' : '<small>Not rated</small>') + '</span></div>';
     }).join('') + '</div>';
@@ -57,7 +63,7 @@
   function sdTable(D, m, which) {
     var T = obj(D.tables) || {}, X = obj(T[which]) || {}, rows = which === 'signed' ? m.signed : m.pending, cols = list(T.cols, 5), id = 'sd-' + which;
     return '<section class="sd-list sd-sheet sd-' + which + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40), text(X.note, 200)) +
-      '<div class="sd-t" role="table" aria-labelledby="' + id + '-t"><div class="sd-th" role="rowgroup"><div class="sd-tr" role="row">' + cols.map(function (c) { return '<span role="columnheader">' + esc(text(c, 30)) + '</span>'; }).join('') + '</div></div>' +
+      '<div class="sd-t" role="table" aria-labelledby="' + id + '-t"><div class="sd-th" role="rowgroup"><div class="sd-tr" role="row">' + cols.map(function (c) { return '<span role="columnheader">' + esc(text(c, 30)) + '</span>'; }).join('') + '</div><div class="sd-tr sd-tr2" aria-hidden="true">' + cols.map(function (c) { return '<span>' + esc(text(c, 30)) + '</span>'; }).join('') + '</div></div>' +
       '<div data-sd="' + which + '">' + sdRows(rows, text(X.none, 120)) + '</div></div>' + (which === 'pending' ? pgSrc(T.source) : '') + '</section>';
   }
   function sdGroups(m) {
@@ -107,14 +113,14 @@
   function sdStories(D) { return [obj(D.lead)].concat(list((obj(D.cards) || {}).items, 6), list((obj(D.more) || {}).items, 6)).map(obj).filter(function (c) { return c && safeUrl(c.url) && text(c.title, 200); }); }
   function sdIndex(D) {
     var X = obj(D.index) || {}, all = sdStories(D); if (!all.length) return '';
-    return '<nav class="sd-idx" id="sd-idx" aria-labelledby="sd-idx-t"><h2 id="sd-idx-t">' + esc(text(X.label, 40) || 'In this issue') + (text(X.note, 80) ? '<small>' + esc(text(X.note, 80)) + '</small>' : '') + '</h2><ol>' +
+    return '<nav class="sd-idx" id="sd-idx" aria-labelledby="sd-idx-t"><div class="pg-sh sd-ih"><h2 id="sd-idx-t">' + esc(text(X.label, 40) || 'In this issue') + '</h2>' + (text(X.note, 80) ? '<p>' + esc(text(X.note, 80)) + '</p>' : '') + '</div><ol>' +
       all.map(function (c, i) { return '<li><a href="#' + (i ? 'sd-s' + i : 'dk-lead') + '"><b>' + (i < 9 ? '0' : '') + (i + 1) + '</b><span>' + esc(text(c.title, 200)) + '</span><small>' + esc(text(c.kicker, 80)) + '</small></a></li>'; }).join('') + '</ol></nav>';
   }
   function sdYear(D) { return num((obj(D.feed) || {}).year) || 2027; }
   function renderSigning(D) {
     var m = sdModel(D.data, sdYear(D)); if (!m) throw new Error('signing edition: no class data');
     if (sdSeen.model && sdSeen.model.asOf >= m.asOf) m = sdSeen.model;
-    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + pgMast(D) + '<div class="sd-spread">' + sdCover(D, m) + sdIndex(D) + '</div>' + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D, m) + sdCards(D.cards, 'sd-more1', m, 1) + sdCards(D.more, 'sd-more2', m, 1 + list((obj(D.cards) || {}).items, 6).map(obj).filter(Boolean).length) + sdNext(D) + pgFoot(D) + '</div>';
+    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + sdMast(D) + '<div class="sd-spread">' + sdCover(D, m) + sdIndex(D) + '</div>' + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D, m) + sdCards(D.cards, 'sd-more1', m, 1) + sdCards(D.more, 'sd-more2', m, 1 + list((obj(D.cards) || {}).items, 6).map(obj).filter(Boolean).length) + sdNext(D) + pgFoot(D) + '</div>';
   }
   /* Put fresher data on the page. Text nodes and list bodies only: no box above the lists is rebuilt, and nothing is touched when the data is the same. */
   function sdApply(root, D, m) {

@@ -3,7 +3,7 @@
   "asOf": "2026-12-02",
   "latestMoves": [
    {
-    "text": "11 commits signed",
+    "text": "14 commits signed",
     "date": "2026-12-02",
     "source": "FloridaGators.com",
     "url": "https://nsd.floridagators.com/",
@@ -92,13 +92,13 @@
    }
   ],
   "counts": {
-   "2027:Committed": 16,
+   "2027:Committed": 13,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
    "2027:Target": 7,
    "2028:Committed": 3,
    "2028:Target": 4,
-   "2027:Signed": 11
+   "2027:Signed": 14
   },
   "sourcesRead": [
    "https://nsd.floridagators.com/",
@@ -762,7 +762,7 @@
    "classYear": 2027,
    "height": "6-0",
    "weight": 185,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-06-05",
    "ratings": [
     {
@@ -796,6 +796,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/271712",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -803,9 +804,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": false,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. WRUF and SI list him as ATH.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"KJ Johnson\"), read Dec. 2 at 8:38 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. WRUF and SI list him as ATH.",
    "publicNote": "WRUF and SI list him as an athlete.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"KJ Johnson\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -832,7 +839,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Aamaury Fountain",
@@ -1186,7 +1194,7 @@
    "classYear": 2027,
    "height": "6-5",
    "weight": 266,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-06-05",
    "ratings": [
     {
@@ -1220,6 +1228,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/271277",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1229,9 +1238,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists him as DE from Brooklandville, Md.; SI calls him an edge.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"Cahron Wheeler\"), read Dec. 2 at 8:38 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists him as DE from Brooklandville, Md.; SI calls him an edge.",
    "publicNote": "ESPN lists him as a defensive end from Brooklandville, Md.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"Cahron Wheeler\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1258,7 +1273,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Kamauri Whitfield",
@@ -2210,7 +2226,7 @@
    "classYear": 2027,
    "height": "6-7",
    "weight": 270,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-11-12",
    "ratings": [
     {
@@ -2244,6 +2260,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/272646",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -2254,9 +2271,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Backed off a Virginia pledge Oct. 14, committed to Florida Nov. 12 on social media, per SI. GatorBait's Nov. 18 post calls it a flip; he was uncommitted for four weeks. Weight: 247Sports/ESPN 270, Rivals post in SI 305.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"Moreno Fisher\"), read Dec. 2 at 8:38 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Backed off a Virginia pledge Oct. 14, committed to Florida Nov. 12 on social media, per SI. GatorBait's Nov. 18 post calls it a flip; he was uncommitted for four weeks. Weight: 247Sports/ESPN 270, Rivals post in SI 305.",
    "publicNote": "Backed off a Virginia pledge Oct. 14 and committed to Florida on Nov. 12, per SI.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"Moreno Fisher\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -2283,7 +2306,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Aaron McWilliams",

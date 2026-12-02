@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T09:21:52.830Z",
+ "generatedAt": "2026-12-02T10:19:41.547Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-02T09:21:52.830Z",
+  "checkedAt": "2026-12-02T10:19:41.547Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,17 +27,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 5
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -49,97 +51,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Alabama plummets out of 12-team CFP field, Indiana jumps back in at No. 11",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657985/alabama-12-team-cfp-field-indiana-no-11-latest-rankings",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Colorado State fires Mora for cause, citing 'intimidating, demeaning' conduct",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657883/colorado-state-notifies-jim-mora-fired-cause",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Notre Dame seals flip of No. 1 OLB Henderson from Texas A&M",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50659150/notre-dame-flips-no-1-olb-kaden-henderson-texas-am",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "TCU hires New Mexico's Eck, 'a winner at every level,' as new coach",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657243/sources-jason-eck-leaving-new-mexico-tcu-job",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: '27 S Polamalu flips commitment to dad's Trojans",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50660860/paisios-polamalu-son-troy-flips-stanford-usc",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Kienholz re-signs with Louisville for '27 season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50659031/qb-lincoln-kienholz-re-signs-louisville-2027",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "UCLA extends Chesney in deal worth $10.8M annually, sources say",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656196/ucla-extends-chesney-deal-close-11m-annually-sources-say",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "La. Gov. sees resolution in SEC-LSU standoff, vows not to get involved",
-   "source": "ESPN",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🎮 Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
-   "publishedAt": "2026-12-02T06:04:30.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Alabama drops to No. 13, so who's on the CFP bubble?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-   "publishedAt": "2026-12-02T04:00:46.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFP committee releases its fifth top 25 and bracket",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
-   "publishedAt": "2026-12-02T01:11:14.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Heisman race: Jeremiah Smith, Devon Dampier and Darian Mensah all worthy candidates",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
-   "publishedAt": "2026-12-01T17:09:28.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
-   "publishedAt": "2026-12-01T15:15:18.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

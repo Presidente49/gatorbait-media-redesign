@@ -12,7 +12,11 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit small{display:block;font:500 13px/1.4 var(--f);color:var(--mute)}
 #gbm-recruit .rt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #gbm-recruit .rt-w{max-width:1280px;margin:0 auto;padding:0 16px 10px}
-#gbm-recruit .rt-in{border-top:6px solid var(--or)}
+#gbm-recruit .rt-in{padding-top:8px}
+/* The hero (the page's h1) sits above the Signee Board, on the board's width, under the orange rule that used to cap the whole tracker. */
+#gbm-recruit .rt-wh{max-width:1760px;padding-bottom:0}
+#gbm-recruit .rt-wh .rt-hero{border-top:6px solid var(--or)}
+#gbm-recruit .rt-c27{scroll-margin-top:104px}
 
 #gbm-recruit .rt-hero{padding:12px 0 6px}
 #gbm-recruit h1{margin:4px 0 6px;font:800 34px/.95 var(--c);text-transform:uppercase;letter-spacing:-.005em;color:var(--blue)}
@@ -116,6 +120,7 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit .rt-cols.rt-one{grid-template-columns:minmax(0,1fr)}
 #gbm-recruit .rt-col{border-bottom:1px solid var(--line)}
 }
+@media(min-width:1000px){#gbm-recruit .rt-wh{padding-left:28px;padding-right:28px}}
 @media(min-width:1180px){
 #gbm-recruit .rt-in{display:grid;grid-template-columns:360px minmax(0,1fr);gap:0 40px;align-items:start}
 #gbm-recruit h1{font-size:40px}

@@ -1,19 +1,23 @@
 /* GatorBait Florida recruiting tracker: football, plus one closed Basketball group (recruits.json `basketball`). Data: recruiting/recruits.json and, for the Transfer Portal section, recruiting/portal.json.
    Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Every ranking names its service and the date it was read. A verbal
-   commitment is not a signing. A portal move is verified only by the player, the school or two named outlets. No stars, no photos, no empty values.
-   Compact by design: it sits above the Recruiting section's story list, so the summaries show and every list is a closed <details>. */
+   commitment is not a signing. A portal move is verified only by the player, the school or two named outlets. No empty values. Stars are a
+   service's own count with its read date (ratings[].stars); the only photos are Florida Athletics' signee portraits, drawn by the Signee Board.
+   The Signee Board (sports-live/recruiting-board.js, a second bundle) draws the 27 signees as photo cards at the top; this file draws the rest.
+   Compact by design below the board: it sits above the Recruiting section's story list, so the summaries show and every list is a closed <details>. */
 (function () {
   'use strict';
   var BUILD = '__BUILD__', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json';
   var PFEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/portal.json';
   var SNAP = /*RECRUITS*/null/*RECRUITS-END*/;
   var PSNAP = /*PORTAL*/null/*PORTAL-END*/;
-  /* Keys that never travel to the page. The build reads this same pattern to make both snapshots. */
-  var DROP = /^(note|stars|inGatorBaitPost|reportedUnverified|result|sourceLog)$/;
+  /* Keys that never travel to this bundle. The build reads this same pattern to make both snapshots. `bio` and `photo` are the Signee Board's
+     (its own bundle carries them); `stars` now travels, as a service's count inside ratings. */
+  var DROP = /^(note|inGatorBaitPost|reportedUnverified|result|sourceLog|bio|photo)$/;
   var CFG = window.__GBM_RECRUIT_CFG__ || {};
   var ROUTE = CFG.route ? new RegExp(CFG.route) : /^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
   var BANNED = /gator\s*country|gatorcountry/i;
   var WAIT = 400; /* ms the first paint waits for fresher data, so the page is drawn once and the stories under it never move */
+  var WAITB = 1500; /* ms it waits when the Signee Board bundle is still on its way (the loader starts it beside this one) */
   var MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
   var ST = { AL: 'Ala.', AK: 'Alaska', AZ: 'Ariz.', AR: 'Ark.', CA: 'Calif.', CO: 'Colo.', CT: 'Conn.', DE: 'Del.', DC: 'D.C.', FL: 'Fla.', GA: 'Ga.', HI: 'Hawaii', ID: 'Idaho', IL: 'Ill.', IN: 'Ind.', IA: 'Iowa', KS: 'Kan.', KY: 'Ky.', LA: 'La.', ME: 'Maine', MD: 'Md.', MA: 'Mass.', MI: 'Mich.', MN: 'Minn.', MS: 'Miss.', MO: 'Mo.', MT: 'Mont.', NE: 'Neb.', NV: 'Nev.', NH: 'N.H.', NJ: 'N.J.', NM: 'N.M.', NY: 'N.Y.', NC: 'N.C.', ND: 'N.D.', OH: 'Ohio', OK: 'Okla.', OR: 'Ore.', PA: 'Pa.', RI: 'R.I.', SC: 'S.C.', SD: 'S.D.', TN: 'Tenn.', TX: 'Texas', UT: 'Utah', VT: 'Vt.', VA: 'Va.', WA: 'Wash.', WV: 'W.Va.', WI: 'Wis.', WY: 'Wyo.' };
   /* Position group, the positions it holds, and its column on wide screens: 0 offense, 1 defense and specialists. */
@@ -23,7 +27,7 @@
   /* Class-rank tiles name the service for what it is. */
   var TILE = { '247Sports Composite': '247Sports Composite (blend of all services)', '247Sports': '247Sports’ own ranking' };
   var SPORT = { football: 'Football', 'mens-basketball': 'Men\'s basketball', 'womens-basketball': 'Women\'s basketball' };
-  var T0 = null, D0 = null, live = null, feedP = null, first = true, pending = false, shown = null;
+  var T0 = null, D0 = null, live = null, RAW = null, feedP = null, first = true, pending = false, shown = null;
   var livePortal = null, portalP = null, shownP = null, jumped = null;
   /* Set at each draw: the page's "As of" date (a line repeats its read date only when it differs) and GatorBait story dates by URL. */
   var ASOF = '', STORY = {};
@@ -44,10 +48,11 @@
 
   /* A rating is shown only with a service, a read date and at least one number. */
   function ratings(r) {
-    return (r.ratings || []).filter(function (x) { return x && has(x.service) && /^\d{4}-\d{2}-\d{2}/.test(x.readDate || '') && !BANNED.test(x.service) && (has(x.rating) || has(x.nationalRank) || has(x.positionRank) || has(x.stateRank)); });
+    return (r.ratings || []).filter(function (x) { return x && has(x.service) && /^\d{4}-\d{2}-\d{2}/.test(x.readDate || '') && !BANNED.test(x.service) && (has(x.stars) || has(x.rating) || has(x.nationalRank) || has(x.positionRank) || has(x.stateRank)); });
   }
   function ratingHtml(x) {
     var p = [];
+    if (has(x.stars)) p.push(esc(x.stars) + '-star');
     if (has(x.rating)) p.push('Rating ' + esc(x.rating));
     if (has(x.nationalRank)) p.push('No. ' + esc(x.nationalRank) + ' overall');
     if (has(x.positionRank)) p.push('No. ' + esc(x.positionRank) + ' at position');
@@ -80,7 +85,7 @@
     if (mode === 'commit') { dd('Committed', esc(date(r.commitDate))); if (r.status === 'Signed') dd('Signed', esc(date(r.signedDate))); }
     dd('Ratings', rs.length ? '<ul class="rt-r">' + rs.map(ratingHtml).join('') + '</ul>' : '');
     dd('Sources', sources(r));
-    return '<li class="rt-card"><div class="rt-ct"><h' + lvl + ' class="rt-nm">' + esc(r.name) + '</h' + lvl + '>' + badge(r) + '</div>' +
+    return '<li class="rt-card"><div class="rt-ct"><h' + lvl + ' class="rt-nm">' + esc(has(r.display) ? r.display : r.name) + '</h' + lvl + '>' + badge(r) + '</div>' +
       (meta ? '<p class="rt-mm">' + esc(meta) + '</p>' : '') +
       (has(r.publicNote) && !BANNED.test(r.publicNote) ? '<p class="rt-nt">' + esc(r.publicNote) + '</p>' : '') +
       (rows ? '<dl>' + rows + '</dl>' : '') + '</li>';
@@ -279,12 +284,15 @@
       return p.length ? '<li><b>' + esc(y) + '</b> ' + p.join(' · ') + '</li>' : '';
     }).join('');
     var sp = M.signingPeriod || {}, confirmed = date(sp.start) && url(sp.sourceUrl);
-    var top = '<div class="rt-top"><header class="rt-hero"><h1 id="rt-h">Florida Gators Recruiting Tracker</h1><p class="rt-intro">Every Florida football commitment and target' + (yl ? ' for ' + esc(yl) : '') + ', with the source for each.</p><p class="rt-asof">As of <b>' + esc(date(M.asOf)) + '</b></p></header>' +
+    /* The hero (the page's one h1) sits above the Signee Board; the summary stays in the left column below it. */
+    var hero = '<div class="rt-w rt-wh"><header class="rt-hero"><h1 id="rt-h">Florida Gators Recruiting Tracker</h1><p class="rt-intro">Every Florida football commitment and target' + (yl ? ' for ' + esc(yl) : '') + ', with the source for each.</p><p class="rt-asof">As of <b>' + esc(date(M.asOf)) + '</b></p></header></div>';
+    /* A class rank that Florida's own release gives for a service we cannot read (ESPN) reads "ESPN: No. 5, per Florida's release, Dec. 2"; any other second-hand rank says when it was last re-read. */
+    var top = '<div class="rt-top">' +
       '<section aria-labelledby="rt-sum"><h2 id="rt-sum" class="rt-sr">Class summary</h2>' +
       (tiles ? '<div class="rt-tiles">' + tiles + '</div>' : '') +
       (cnt ? '<ul class="rt-cnt">' + cnt + '</ul>' : '') +
       (moves.length ? '<p class="rt-lm"><b>Latest moves.</b> ' + moves.join(' · ') + '</p>' : '') +
-      second.map(function (x) { return '<p class="rt-p">' + esc(x.service) + ': not re-read since ' + esc(date(x.secondhand.date, 1)) + ' (' + link(x.url, esc(x.secondhand.by) + ' reported No. ' + esc(x.rank)) + ').</p>'; }).join('') +
+      second.map(function (x) { return x.secondhand.release ? '<p class="rt-p">' + esc(x.service) + ': No. ' + esc(x.rank) + ', per ' + link(x.url, 'Florida\'s release') + ', ' + esc(date(x.secondhand.date, 1)) + '.</p>' : '<p class="rt-p">' + esc(x.service) + ': not re-read since ' + esc(date(x.secondhand.date, 1)) + ' (' + link(x.url, esc(x.secondhand.by) + ' reported No. ' + esc(x.rank)) + ').</p>'; }).join('') +
       '<p class="rt-sign"><b>Signing period.</b> ' + (confirmed ? 'The early period ' + (date(sp.end) && sp.end !== sp.start ? 'runs ' + esc(date(sp.start)) + ' to ' + esc(date(sp.end)) : (sp.start <= M.asOf ? 'is open now' : 'opens ' + esc(date(sp.start)))) + ', per ' + link(sp.sourceUrl, host(sp.sourceUrl) || 'the published calendar') + '.' : 'Dates are not yet confirmed.') + ' Commitments are verbal until a player signs.</p>' +
       '</section></div>';
 
@@ -298,7 +306,7 @@
     var rest = c27.filter(function (r) { return used.indexOf(r) < 0; });
     if (rest.length) cols[1] += fold('rt-g-other', 3, 'Other', rest.length, PLAYER, cards(rest, 4, 'commit'));
     var stacks = cols.filter(has);
-    var list = c27.length ? '<section class="rt-c27" aria-labelledby="rt-27"><div class="rt-lh"><h2 id="rt-27">2027 commitments <span class="rt-gc">' + c27.length + '<span class="rt-sr"> ' + PLAYER[c27.length === 1 ? 0 : 1] + '</span></span></h2><button type="button" class="rt-all" data-all="0"></button></div>' +
+    var list = c27.length ? '<section class="rt-c27" aria-labelledby="rt-27"><div class="rt-lh"><h2 id="rt-27">Full list with sources <span class="rt-gc">' + c27.length + '<span class="rt-sr"> ' + PLAYER[c27.length === 1 ? 0 : 1] + '</span></span></h2><button type="button" class="rt-all" data-all="0"></button></div>' +
       '<div class="rt-cols' + (stacks.length < 2 ? ' rt-one' : '') + '">' + stacks.map(function (c) { return '<div class="rt-col">' + c + '</div>'; }).join('') + '</div></section>' : '';
 
     var more = '';
@@ -328,8 +336,8 @@
     var ex = (M.excluded || []).filter(function (x) { return x && has(x.name) && has(x.reason) && !BANNED.test(x.reason); });
     more += fold('rt-g-sources', 2, 'Sources and method', null, PLAYER, '<div class="rt-src">' +
       '<p>Everything on this page was read on ' + esc(date(M.asOf)) + ' unless a line gives another date. A commitment or target with no badge was listed by two or more outlets that day; “Single report, unconfirmed” means one outlet did. No player’s own announcement was read for this update, and Florida does not comment on a recruit before he signs.</p>' +
-      '<p>Ratings and rankings are shown exactly as each service listed them, with the service named and the date read. Services disagree, so where two were read, both appear. No star ratings are shown because none could be read. Heights and weights are 247Sports’ figures where 247Sports listed the player and ESPN’s otherwise.</p>' +
-      second.map(function (x) { return '<p>' + esc(x.service) + '’s own class ranking could not be read for this page. The last ' + esc(x.service) + ' figure we have is what ' + esc(x.secondhand.by) + ' reported on ' + esc(date(x.secondhand.date)) + '.</p>'; }).join('') +
+      '<p>Ratings and rankings are shown exactly as each service listed them, with the service named and the date read. Services disagree, so where two were read, both appear. A star count is that service’s own; the Signing Class board at the top shows the stars Florida’s class bios give, each with its service named. Positions, heights and weights in the lists are the services’ (247Sports’ figures where 247Sports listed the player, ESPN’s otherwise); the board shows Florida’s own, from the same bios. Photos on the board are Florida Athletics’ official signing-day portraits.</p>' +
+      second.map(function (x) { return x.secondhand.release ? '<p>' + esc(x.service) + '’s own class ranking could not be read for this page. The No. ' + esc(x.rank) + ' shown is the figure in Florida’s release of ' + esc(date(x.secondhand.date)) + '.</p>' : '<p>' + esc(x.service) + '’s own class ranking could not be read for this page. The last ' + esc(x.service) + ' figure we have is what ' + esc(x.secondhand.by) + ' reported on ' + esc(date(x.secondhand.date)) + '.</p>'; }).join('') +
       (missing.length ? '<p>' + esc(missing.join(' and ')) + ' could not be read on ' + esc(date(M.asOf)) + ', so no ' + esc(missing.join(' or ')) + ' ranking appears here.</p>' : '') +
       (confirmed ? '' : '<p>The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.</p>') +
       ex.map(function (x) { return '<p>Not listed: ' + esc(x.name) + '. ' + esc(x.reason) + '</p>'; }).join('') +
@@ -337,7 +345,9 @@
       '<p>' + esc(scope(P, D)) + ' Spot an error? <a href="https://www.gatorbaitmedia.com/contact">Tell GatorBait</a>.</p></div>');
 
     /* The summary and the portal share one stack (the left column on wide screens), so a portal group that opens moves only what is under it. */
-    return '<div class="rt-w"><div class="rt-in"><div class="rt-side">' + top + portal(D.basketball && Array.isArray(D.basketball.teams) ? psport(P, ['football']) : P) + '</div><div class="rt-list">' + list +
+    var board = '';
+    try { board = window.__GBM_BOARD__ && window.__GBM_BOARD__.html ? window.__GBM_BOARD__.html(RAW) : ''; } catch (err) { board = ''; }
+    return hero + board + '<div class="rt-w"><div class="rt-in"><div class="rt-side">' + top + portal(D.basketball && Array.isArray(D.basketball.teams) ? psport(P, ['football']) : P) + '</div><div class="rt-list">' + list +
       '<section class="rt-more" aria-labelledby="rt-mh"><h2 id="rt-mh" class="rt-sr">Other classes, targets, departures and sources</h2>' + more + '</section></div></div></div>';
   }
 
@@ -375,6 +385,7 @@
     } else { d = m.querySelectorAll('details[open]'); for (i = 0; i < d.length; i++) open.push(d[i].id); }
     m.className = cls;
     m.innerHTML = html(D, P); shown = D; shownP = P;
+    try { if (window.__GBM_BOARD__ && window.__GBM_BOARD__.mount) window.__GBM_BOARD__.mount(m); } catch (err) { if (window.console) console.warn('[GatorBait] signee board', err); }
     for (i = 0; i < open.length; i++) { d = document.getElementById(open[i]); if (d && m.contains(d)) d.open = true; }
     allLabel(m);
   }
@@ -428,7 +439,7 @@
     if (window.__GBM_RECRUIT__.ready) jump();
   }
   /* Fresher data from GitHub Pages replaces a built-in snapshot only if it is valid, not older, and passes the same key filter. */
-  function accept(d) { try { if (ok(d) && d.meta.asOf >= SNAP.meta.asOf) { var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(SNAP)) live = n; } } catch (err) { /* keep the snapshot */ } }
+  function accept(d) { try { if (ok(d) && d.meta.asOf >= SNAP.meta.asOf) { RAW = d; var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(SNAP)) live = n; } } catch (err) { /* keep the snapshot */ } }
   function acceptP(d) { try { if (okP(d) && (!PSNAP || d.meta.asOf >= PSNAP.meta.asOf)) { var n = JSON.parse(JSON.stringify(d, slim)); if (JSON.stringify(n) !== JSON.stringify(PSNAP)) livePortal = n; } } catch (err) { /* keep the snapshot */ } }
   function feed() {
     if (feedP || CFG.feed === '') return feedP;
@@ -444,19 +455,23 @@
     if (p) portalP = Promise.resolve(p).then(acceptP, function () {});
     return portalP;
   }
+  /* The Signee Board bundle: the loader starts it beside this one and leaves a promise. Resolves when it has loaded or failed; null when it is already here or never asked for. */
+  function boardWait() { var p = window.__GBM_BOARD_P__; return p && !window.__GBM_BOARD__ ? Promise.resolve(p).then(function () {}, function () {}) : null; }
   /* The first paint waits up to WAIT for both feeds, then draws once. Data that arrives later is used on the next visit, never redrawn under the reader. */
   function load() {
     if (!SNAP) { done(); return; }
     if (pending) return;
     if (!first) { render(); return; }
     first = false; pending = true;
-    var ps = [feed(), pfeed()].filter(Boolean), fired = false, t;
+    var bw = boardWait(), ps = [feed(), pfeed(), bw].filter(Boolean), fired = false, t;
     function go() { if (fired) return; fired = true; pending = false; clearTimeout(t); if (onRoute()) render(); else done(); }
     if (!ps.length) { go(); return; }
-    t = setTimeout(go, WAIT); Promise.all(ps).then(go, go);
+    t = setTimeout(go, bw ? WAITB : WAIT); Promise.all(ps).then(go, go);
   }
   function sync() { if (onRoute()) { load(); return; } var m = document.getElementById('gbm-recruit'); if (m) m.remove(); shown = null; shownP = null; jumped = null; meta(0); window.__GBM_RECRUIT__.ready = false; done(); }
-  window.__GBM_RECRUIT__ = { sync: sync, ready: false, build: BUILD };
+  /* A board bundle that arrives after the page was drawn fills in once, and only while the reader is still at the top, so nothing moves under them. */
+  function late() { try { var m = document.getElementById('gbm-recruit'); if (!window.__GBM_RECRUIT__.ready || !m || m.querySelector('.sb') || !window.__GBM_BOARD__ || scroller().scrollTop > 40) return; shown = null; paint(live || SNAP, livePortal || PSNAP); } catch (err) { /* the page stays as drawn */ } }
+  window.__GBM_RECRUIT__ = { sync: sync, ready: false, build: BUILD, board: late };
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   if (document.body) sync(); else document.addEventListener('DOMContentLoaded', sync, { once: true });
 })();

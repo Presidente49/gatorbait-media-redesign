@@ -3,7 +3,7 @@
   "asOf": "2026-12-02",
   "latestMoves": [
    {
-    "text": "Eight commits signed",
+    "text": "11 commits signed",
     "date": "2026-12-02",
     "source": "FloridaGators.com",
     "url": "https://nsd.floridagators.com/",
@@ -92,13 +92,13 @@
    }
   ],
   "counts": {
-   "2027:Committed": 19,
+   "2027:Committed": 16,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
    "2027:Target": 7,
    "2028:Committed": 3,
    "2028:Target": 4,
-   "2027:Signed": 8
+   "2027:Signed": 11
   },
   "sourcesRead": [
    "https://nsd.floridagators.com/",
@@ -584,7 +584,7 @@
    "classYear": 2027,
    "height": "5-10",
    "weight": 180,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-05-19",
    "ratings": [
     {
@@ -618,6 +618,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/271318",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -626,8 +627,14 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"Eli Pearl\"), read Dec. 2 at 8:20 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"Eli Pearl\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -654,7 +661,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Andrew Beard II",
@@ -835,7 +843,7 @@
    "classYear": 2027,
    "height": "6-3",
    "weight": 190,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-04-11",
    "ratings": [
     {
@@ -869,6 +877,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/268400",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -877,9 +886,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from South Carolina April 11, per WRUF. School conflict: 247Sports says Dodge County, ESPN says Dodge High School (both Eastman, Ga.); WRUF and SI's July tracker say Northside (Warner Robins, Ga.).",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"Aamaury Fountain\"), read Dec. 2 at 8:20 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from South Carolina April 11, per WRUF. School conflict: 247Sports says Dodge County, ESPN says Dodge High School (both Eastman, Ga.); WRUF and SI's July tracker say Northside (Warner Robins, Ga.).",
    "publicNote": "Flipped from South Carolina on April 11, per WRUF. WRUF and SI have listed his school as Northside in Warner Robins, Ga.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"Aamaury Fountain\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -906,7 +921,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Tramond Collins",
@@ -2102,7 +2118,7 @@
    "classYear": 2027,
    "height": "6-0",
    "weight": 200,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-11-17",
    "ratings": [
     {
@@ -2136,6 +2152,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/261902",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -2146,9 +2163,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from Maryland Nov. 17 (had committed May 31); reported by Hayes Fawcett of On3/Rivals and an Instagram post, per SI and Saturday Down South. Weight conflict: 247Sports 200, ESPN 220, Rivals post in SI 225. 247Sports RB rank read Nov. 29 is 68 (Composite 66); SI and GatorBait's Nov. 18 post said 61.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as \"TJ Grant\"), read Dec. 2 at 8:20 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from Maryland Nov. 17 (had committed May 31); reported by Hayes Fawcett of On3/Rivals and an Instagram post, per SI and Saturday Down South. Weight conflict: 247Sports 200, ESPN 220, Rivals post in SI 225. 247Sports RB rank read Nov. 29 is 68 (Composite 66); SI and GatorBait's Nov. 18 post said 61.",
    "publicNote": "Flipped from Maryland on Nov. 17, per SI and Saturday Down South. Listed weights differ: 200 on 247Sports, 220 on ESPN.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as \"TJ Grant\")"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -2175,7 +2198,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Moreno Fisher",

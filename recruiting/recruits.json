@@ -3,7 +3,7 @@
   "asOf": "2026-12-02",
   "latestMoves": [
    {
-    "text": "Seven commits signed",
+    "text": "Eight commits signed",
     "date": "2026-12-02",
     "source": "FloridaGators.com",
     "url": "https://nsd.floridagators.com/",
@@ -92,13 +92,13 @@
    }
   ],
   "counts": {
-   "2027:Committed": 20,
+   "2027:Committed": 19,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
    "2027:Target": 7,
    "2028:Committed": 3,
    "2028:Target": 4,
-   "2027:Signed": 7
+   "2027:Signed": 8
   },
   "sourcesRead": [
    "https://nsd.floridagators.com/",
@@ -1763,7 +1763,7 @@
    "classYear": 2027,
    "height": "6-4",
    "weight": 275,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-04-27",
    "ratings": [
     {
@@ -1797,6 +1797,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/271829",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1805,8 +1806,14 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com, read Dec. 2 about 8:05 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1833,7 +1840,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Kailib Dillard",

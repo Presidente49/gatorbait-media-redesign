@@ -43,7 +43,11 @@ const FSU_ED = POSTGAME && VARIANT === 'fsu-postgame' && issue.edition === 'edit
 // Florida vs. Duke basketball pregame (Dec. 1, 2026): src/magazine-duke.{js,css} replace the pregame page for this one issue (a basketball matchup cover, the
 // availability report, starters, size and experience, polls, the SEC-ACC slate, both rosters). Its cover keeps the ids the Game Center embed mounts on (#pm-cover, .pm-wrap).
 const DUKE = !POSTGAME && VARIANT === 'duke' && issue.layout === 'pregame' && issue.edition === 'duke';
-const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '') + (DUKE ? read('sports-live/src/magazine-pregame-standards.css') + read('sports-live/src/magazine-duke.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
+// National Signing Day (Dec. 2, 2026): src/magazine-signing.{js,css} draw the page on the Duke edition's shell (its ticker, masthead, story cards and neutral skin). The signed and
+// still-to-sign lists and the count come from issue.data (recruiting/recruits.json cut down by deploy/signing-day-magazine-20261202/build_issue.py) and are refreshed in the browser
+// from the Recruiting tracker's feed. This edition must not carry #pm-cover, .pm-capb or .pm-wrap: the Duke Game Center embed mounts on those.
+const SIGNING = !POSTGAME && VARIANT === 'signing' && issue.layout === 'pregame' && issue.edition === 'signing';
+const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '') + (DUKE ? read('sports-live/src/magazine-pregame-standards.css') + read('sports-live/src/magazine-duke.css') : '') + (SIGNING ? read('sports-live/src/magazine-duke.css') + read('sports-live/src/magazine-signing.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
 // capture.js goes first: magazine.js mounts synchronously at its end, and the postgame signup needs window.GBM_CAPTURE by then.
 const runtimeBase = (POSTGAME ? read('sports-live/src/capture.js') + '\n;' : '') + read('sports-live/src/magazine.js') + read('sports-live/src/magazine-feed.js') + read('sports-live/src/magazine-pregame.js') +
   (POSTGAME ? '\n' + read('sports-live/src/magazine-postgame.js') : '');
@@ -54,7 +58,7 @@ const baseRuntime = VARIANT === 'wednesday' ? runtimeBase.replace('Six complete 
   // its kickoff countdown (the only timer: one tick a minute, cleared on remount, blank after kickoff) and the membership block.
   NEWS ? newsRuntime(runtimeBase + '\n' + read('sports-live/src/magazine-news.js')) :
   STANDARDS ? standardsRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : runtimeBase;
-const runtime = DUKE ? dukeRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : FSU_ED ? fsuEditorialRuntime(baseRuntime) : baseRuntime;
+const runtime = SIGNING ? signingRuntime(runtimeBase) : DUKE ? dukeRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : FSU_ED ? fsuEditorialRuntime(baseRuntime) : baseRuntime;
 // The FSU web issue links to Wix for the articles. Keep the complete source manuscripts for print and editorial use.
 const readerIssue = FSU_STORIES ? fsuArticleIndex(issue) : issue;
 function fsuArticleIndex(data) {
@@ -76,6 +80,22 @@ function dukeRuntime(code) {
   const swaps = [['return renderPregame(D);', 'return renderDuke(D);'], ["if (D.layout === 'pregame') pgStart(m);", "if (D.layout === 'pregame') { pgStart(m); dkStart(m); }"]];
   for (const [from, to] of swaps) { if (code.split(from).length !== 2) throw new Error('Duke hook not found exactly once: ' + from); code = code.replace(from, to); }
   return code + '\n' + read('sports-live/src/magazine-duke.js');
+}
+// Signing Day: keep the shared helpers, the masthead and the footer; drop the football pregame cover and page, take the Duke edition's two story-card functions as they are
+// (one source for the card), then append the Signing Day page and route the pregame render and start hooks to it. No countdown or feed timer starts for this edition: the
+// page's only timer is its own five-minute data check. Every cut and hook must match exactly once.
+function signingRuntime(code) {
+  const once = (text, mark) => { if (text.split(mark).length !== 2) throw new Error('Signing Day: block not found exactly once: ' + mark); return text.indexOf(mark); };
+  for (const [from, to] of [['  function pgTop(D) {', '  function pgMast(D) {'], ['  function pgCoverHref(D) {', '  function pgPdf(D) {'], ['  function renderPregame(D) {', '  /* ================= Live refresh']]) {
+    const a = once(code, from), b = once(code, to);
+    if (b < a) throw new Error('Signing Day: blocks out of order: ' + from);
+    code = code.slice(0, a) + code.slice(b);
+  }
+  for (const [from, to] of [['return renderPregame(D);', 'return renderSigning(D);'], ["if (D.layout === 'pregame') pgStart(m);", "if (D.layout === 'pregame') { pgPrintInit(m); sdStart(m); }"]]) { once(code, from); code = code.replace(from, to); }
+  const duke = read('sports-live/src/magazine-duke.js'), a = once(duke, '  /* Card photos are exact 16:9 boxes'), b = once(duke, '  function dkCards(X, id) {');
+  const out = code + '\n' + duke.slice(a, b) + read('sports-live/src/magazine-signing.js');
+  if (/pm-cover|pm-capb|pm-wrap/.test(read('sports-live/src/magazine-signing.js'))) throw new Error('Signing Day: the page must not name the Game Center mount points');
+  return out;
 }
 function fsuStoriesRuntime(code) {
   if (!STANDARDS || issue.liveFeed !== false || issue.videos || issue.cards) throw new Error('FSU story-first requires standards, liveFeed:false and no video/card blocks');
@@ -128,8 +148,8 @@ const credits = JSON.parse(read('sports-live/front-page.config.json')).credits |
 const PM_SEL = '#gbm-magazine-page.pm';
 const MZ_SEL = '#gbm-magazine-page.mz26 '; // second token (tilde, absent from the CSS): 290 more repeats, ~6 KB
 const PG_SEL = '#gbm-magazine-page.pg '; // the Duke edition repeats the pregame page selector a few hundred times: it gets a third token, the first of these characters the CSS does not use
-const PG_TOK = DUKE ? ['^', '|', '!', '\u00a6'].find(c => !css.includes(c)) : '';
-const cssExpression = DUKE && PG_TOK && !css.includes('`') && !css.includes('~') ? JSON.stringify(css.split(PG_SEL).join(PG_TOK).split(PM_SEL).join('`').split(MZ_SEL).join('~')) + '.split("' + PG_TOK + '").join("' + PG_SEL + '").split("~").join("' + MZ_SEL + '").split("`").join("' + PM_SEL + '")' :
+const PG_TOK = DUKE || SIGNING ? ['^', '|', '!', '\u00a6'].find(c => !css.includes(c)) : '';
+const cssExpression = (DUKE || SIGNING) && PG_TOK && !css.includes('`') && !css.includes('~') ? JSON.stringify(css.split(PG_SEL).join(PG_TOK).split(PM_SEL).join('`').split(MZ_SEL).join('~')) + '.split("' + PG_TOK + '").join("' + PG_SEL + '").split("~").join("' + MZ_SEL + '").split("`").join("' + PM_SEL + '")' :
   css.includes('`') || css.includes('~') ? JSON.stringify(css) :
   JSON.stringify(css.split(PM_SEL).join('`').split(MZ_SEL).join('~')) + '.split("~").join("' + MZ_SEL + '").split("`").join("' + PM_SEL + '")';
 // The FSU web issue carries short previews and full game-day tables. Legacy FSU retains its original budget.

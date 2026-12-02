@@ -1,0 +1,12 @@
+{
+  "id": "2da582cf-6935-4255-b248-e14add7e82a8",
+  "revision": "10",
+  "name": "Google AdSense Auto Ads",
+  "enabled": false,
+  "loadOnce": true,
+  "position": "HEAD",
+  "embedData": {
+    "category": "ADVERTISING",
+    "html": "<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6592453291626199\" crossorigin=\"anonymous\"></script>"
+  }
+}

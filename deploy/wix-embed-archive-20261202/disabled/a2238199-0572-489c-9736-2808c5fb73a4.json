@@ -1,0 +1,12 @@
+{
+  "id": "a2238199-0572-489c-9736-2808c5fb73a4",
+  "revision": "3",
+  "name": "GBM - Newsletter CTA Bridge v2 (current labels only) [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<style id=\"gbm-newsletter-cta-bridge-css\">@media(max-width:750px){.gbm-newsletter-cta-wired{cursor:pointer!important}}</style><script>(function(){if(window.__gbmNewsletterBridge)return;window.__gbmNewsletterBridge=1;function home(){var p=(location.pathname||'').replace(/\\/+$/,'');return p===''||p==='/home'}function txt(el){return((el&&el.textContent)||'').replace(/\\s+/g,' ').trim().toUpperCase()}function emailInput(){var inputs=document.querySelectorAll('input[type=\"email\"],input[autocomplete=\"email\"],input[placeholder*=\"email\" i]');for(var i=0;i<inputs.length;i++){var e=inputs[i];if(e.offsetParent!==null&&!e.closest('[aria-hidden=\"true\"]'))return e}return inputs[0]||null}function signupHost(input){if(!input)return null;var n=input;for(var i=0;i<7&&n;i++,n=n.parentElement){var t=txt(n);if(/SIGN UP|ENTER YOUR EMAIL|GATORBAIT WEEKLY/.test(t))return n}return input}function go(e){if(e){e.preventDefault();e.stopPropagation()}var input=emailInput();if(!input)return false;var host=signupHost(input);try{host.scrollIntoView({behavior:'smooth',block:'center'})}catch(x){host.scrollIntoView()}setTimeout(function(){try{input.focus({preventScroll:true})}catch(x){try{input.focus()}catch(y){}}},500);return true}function wire(){if(!home())return;var all=document.querySelectorAll('a,button,[role=\"button\"]');for(var i=0;i<all.length;i++){var el=all[i],t=txt(el);if(t==='GET IT FREE'||t==='SIGN UP FREE'){if(el.dataset.gbmNewsletterBridge==='1')continue;el.dataset.gbmNewsletterBridge='1';el.classList.add('gbm-newsletter-cta-wired');el.setAttribute('aria-label','Sign up free for GatorBait email updates');if(el.tagName==='A')el.setAttribute('href','#gatorbait-email-signup');el.addEventListener('click',go,true)}}var input=emailInput();if(input){var host=signupHost(input);if(host&&!host.id)host.id='gatorbait-email-signup'}}function run(){try{wire()}catch(e){}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});else run();[500,1500,3000,6000].forEach(function(ms){setTimeout(run,ms)});try{var o=new MutationObserver(run);o.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},15000)}catch(e){}})();</script>"
+  }
+}

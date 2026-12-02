@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T00:44:54.657Z",
+ "generatedAt": "2026-12-02T01:27:10.480Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-02T00:44:54.657Z",
+  "checkedAt": "2026-12-02T01:27:10.480Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,17 +27,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 2
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -49,97 +51,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Alabama plummets out of 12-team CFP field, Indiana jumps back in at No. 11",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657985/alabama-12-team-cfp-field-indiana-no-11-latest-rankings",
-   "publishedAt": "2026-12-02T00:35:32.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Who's on the CFP bubble after committee's penultimate ranking?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-   "publishedAt": "2026-12-02T00:35:32.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Colorado State fires Mora for cause, citing 'intimidating, demeaning' conduct",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657883/colorado-state-notifies-jim-mora-fired-cause",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: New Mexico's Eck finalizes deal to become TCU coach",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657243/sources-jason-eck-leaving-new-mexico-tcu-job",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "UCLA extends Chesney in deal worth $10.8M annually, sources say",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656196/ucla-extends-chesney-deal-close-11m-annually-sources-say",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "State of Michigan football an 'immediate' priority for new president",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50655548/state-michigan-football-immediate-priority-new-president",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Maryland targeting Western Michigan's Taylor as next head coach",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50655789/sources-maryland-targeting-western-michigan-taylor-coach",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Belichick lands ESPN top 300 QB Roskopf for UNC's 2027 class",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656782/belichick-lands-espn-top-300-qb-roskop-unc-2027-class",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Cal moves GM Rivera to head coach for '27, starts search for long-term hire",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656497/cal-moves-gm-ron-rivera-head-coach-27-starts-search",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "NFL draft prospect Sorsby, ruled ineligible by NCAA, accepts Senior Bowl invite",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50655136/quarterback-brendan-sorsby-accepts-invitation-senior-bowl",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🎮 Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
-   "publishedAt": "2026-12-02T00:30:38.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFP committee releases its fifth top 25 and bracket",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
-   "publishedAt": "2026-12-02T00:13:50.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
-   "publishedAt": "2026-12-01T15:15:18.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

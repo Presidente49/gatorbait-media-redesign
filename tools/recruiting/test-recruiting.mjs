@@ -55,7 +55,7 @@ test('desk rules: no Gator Country, no private detail, no ranking hidden in a no
   fails((d) => { d.recruits[4].photo = 'https://example.com/a.jpg'; }, /photo/);
   fails((d) => { d.recruits[6].publicNote = 'He is the No. 5 player in the country.'; }, /publicNote carries a ranking/);
   fails((d) => { d.recruits[1].publicNote = "Flipped from Texas on Oct. 11, per SI, citing Rivals' Hayes Fawcett."; }, /name only the outlet read/);
-  fails((d) => { d.recruits[0].status = 'Signed'; d.meta.counts = {}; }, /verbal commitment is not a signing/);
+  fails((d) => { d.recruits.find((r) => r.status === 'Committed').status = 'Signed'; d.meta.counts = {}; }, /verbal commitment is not a signing/);
   fails((d) => { d.meta.signingPeriod.start = '2026-12-02'; d.meta.signingPeriod.sourceUrl = null; }, /leave them null until confirmed/);
   fails((d) => { d.recruits.pop(); }, /meta\.counts/);
 });

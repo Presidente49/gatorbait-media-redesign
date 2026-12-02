@@ -3,7 +3,7 @@
   "asOf": "2026-12-02",
   "latestMoves": [
    {
-    "text": "25 commits signed",
+    "text": "27 commits signed",
     "date": "2026-12-02",
     "source": "FloridaGators.com",
     "url": "https://nsd.floridagators.com/",
@@ -92,13 +92,13 @@
    }
   ],
   "counts": {
-   "2027:Committed": 2,
+   "2027:Committed": 0,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
    "2027:Target": 7,
    "2028:Committed": 3,
    "2028:Target": 4,
-   "2027:Signed": 25
+   "2027:Signed": 27
   },
   "sourcesRead": [
    "https://nsd.floridagators.com/",
@@ -169,7 +169,7 @@
    "classYear": 2027,
    "height": "6-5",
    "weight": 300,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-04-08",
    "ratings": [
     {
@@ -203,6 +203,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/260457",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -212,9 +213,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Listed OT on 247Sports and ESPN; GatorBait posts and SI call him an interior lineman. ESPN lists 6-5, 305. GatorBait Nov. 16 post gave 6-5 1/2, 305 (On3).",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com, read Dec. 2 (4:20 p.m. ET). FloridaGators.com's Dec. 2 item gives 6-foot-6, 309 pounds and calls him the No. 1 offensive lineman in the 2027 class; ESPN's player page (read Dec. 2) lists Coatesville High School, Coatesville, Pa. Before that: Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Listed OT on 247Sports and ESPN; GatorBait posts and SI call him an interior lineman. ESPN lists 6-5, 305. GatorBait Nov. 16 post gave 6-5 1/2, 305 (On3).",
    "publicNote": "ESPN lists him at 305 pounds.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (27 signed); \"Hiller, Royal Round Out Early Signing Day\" item, 4:08 p.m. ET"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -241,7 +248,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Easton Royal",
@@ -252,7 +260,7 @@
    "classYear": 2027,
    "height": "5-11.5",
    "weight": 214,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-10-11",
    "ratings": [
     {
@@ -286,6 +294,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/265179",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -296,9 +305,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from Texas to Florida Oct. 11; reported by Rivals' Hayes Fawcett per SI (not seen as his own post). 247Sports shows No. 10 nationally and the 247Sports Composite No. 7 (both read Nov. 29); GatorBait posts said No. 5 (On3 / Composite / Rivals Industry). WRUF quotes his own X post: \"I'm home.\" ESPN: No. 12, 6-0, 205.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com, read Dec. 2 (4:20 p.m. ET). FloridaGators.com's Dec. 2 item says Brother Martin High in Hammond, La., 5-foot-11, 209 pounds, a one-time Texas commit. ESPN's player page (read Dec. 2) lists Brother Martin High School, New Orleans, La. The city conflicts; the tracker keeps New Orleans, the school's actual city. Before that: Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Flipped from Texas to Florida Oct. 11; reported by Rivals' Hayes Fawcett per SI (not seen as his own post). 247Sports shows No. 10 nationally and the 247Sports Composite No. 7 (both read Nov. 29); GatorBait posts said No. 5 (On3 / Composite / Rivals Industry). WRUF quotes his own X post: \"I'm home.\" ESPN: No. 12, 6-0, 205.",
    "publicNote": "Flipped from Texas on Oct. 11, per SI. ESPN lists him at 6-0, 205.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (27 signed); \"Hiller, Royal Round Out Early Signing Day\" item, 4:08 p.m. ET"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -325,7 +340,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Raheem Floyd",

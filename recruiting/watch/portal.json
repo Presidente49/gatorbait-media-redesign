@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-02T19:27:34.032Z",
+ "generatedAt": "2026-12-02T19:44:33.153Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Lose Heralded Freshman DL to Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzBObzZRVDcwc0l6SjgxaUx0WndZWDFpV0dIN2NTeHFpWGpPbXJYNWU1Yzd4WHFjNVFabXhVUFN3bzNvaUIwTFRHaTM2RmxQMnZHTlRrMkpsTVJsa3YyemhaY3ROR0dHb3FHSXBha2h0ejIxdFlLVFBoYlRlWS1lYjd3LVF5VnBLU0thYUJUaXJMaVBDaFhERlJrSQ?oc=5",
+   "publishedAt": "2026-12-02T19:41:19.000Z",
+   "firstSeenAt": "2026-12-02T19:44:33.153Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Gators Lose Heralded Freshman DL to Transfer Portal\" (2:41 p.m. Dec. 2). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -378,6 +390,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Lose Heralded Freshman DL to Transfer Portal",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzBObzZRVDcwc0l6SjgxaUx0WndZWDFpV0dIN2NTeHFpWGpPbXJYNWU1Yzd4WHFjNVFabXhVUFN3bzNvaUIwTFRHaTM2RmxQMnZHTlRrMkpsTVJsa3YyemhaY3ROR0dHb3FHSXBha2h0ejIxdFlLVFBoYlRlWS1lYjd3LVF5VnBLU0thYUJUaXJMaVBDaFhERlJrSQ?oc=5",
+   "publishedAt": "2026-12-02T19:41:19.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida DL Kendall Guervil plans to enter NCAA transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -392,7 +417,7 @@
   },
   {
    "title": "Florida Gators Set to Lose Former 4-Star Recruit to Transfer Portal",
-   "outlet": "heavy.com",
+   "outlet": "Heavy.com",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUlmd055eWNSdVl2UmYyQ21pb0N5cmo1QjZ6aFVBSkM3bVVGdE5SUnBFSEU4cGxrbGZEVGpqOE9zMVh6cUloY0xmRVd0a0FUSVlQQUtyc3ZXQW51ZElqR2dnQWNpSGh2d3lYNWhHWDN5bHB2YUs4cXN3QzdReWZNekJBOWg0Q1B5TVlPVVM1VXZYbFRiZGtzZUNoVGRJd0JLNldrQ0o3RQ?oc=5",
    "publishedAt": "2026-12-02T19:24:45.000Z",
@@ -410,7 +435,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmJXeGZpOFFxMXdiZGNHZGRyVHhVYnJXR2w0aVJnX2FMS0JjOFl2TmxvS1BQTTM2Y3JtZzUzandtTVY1LUdRYWtCUEZMR0tLSC1admJHbHI5ZkxLbVA0VFhMLWI3Tk5fUDhoVWNkWTl6YTg0cWhLTHBkRmx3Q2hvbzZMNTQyVnNNN0E2cEc1d21OaTJETFVrQ2tlaHRMSVVQRld2SmZrZnplS2g4YmhFM1VsX1NpbFhOa2c?oc=5",
    "publishedAt": "2026-12-02T19:23:30.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kendall Guervil",
@@ -453,6 +478,19 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida's early transfer portal departures aren't a sign of trouble for Jon Sumrall—for now",
+   "outlet": "MSN",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMFR2ZDR4clQ2WWtmUkZNNVFjcFRRLXNUenpyZ2hfU3dMcVZ4clByUFJGLS1iNmdCMTlsN3ZDN1FfUjZqTDhBMnIwSXh1ZHNhNnlxQUt0RWFBOHlQeHg5M1VnSk1HZ0RRODRiT3JlUUNpSTVfQkt4NjZ5N283WEdfMTQ3Y1pyRElHbURmX0xzNTBfZzZVUEZDOF8ybE5OTnFQWFdWeGZZR25DVXppSms4Y3FyZ1I5aHlzMzVidHRtTzIyYlpuYXp1UkxIR1ZfdGdNcG1EVDRaY1RvdUFBMUZTZ0FDUnNibDZxdTZMcHBOWURoSjVjSjBxQWFObV9ZcEt2MkZTWHJhajV1ZEtuTGFhZEVNOENrdE9V?oc=5",
+   "publishedAt": "2026-12-02T12:17:18.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
    "confirmation": "tip"
   },
   {
@@ -586,19 +624,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida's early transfer portal departures aren't a sign of trouble for Jon Sumrall—for now",
-   "outlet": "Hail Florida Hail",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWllVU9NLXJCM0JqdUJaM1N0aWxzTFBYaGRTME9PRVRsQmlwM2ZEZnZqZGd3ZWlGTmZsN0Mwb01qelZrQnRPMGNBbk81d0JBcmdSeDBCc3RrZjFZeE80TUVaWmE4cnVkeHppeFlzWlJLYnVFNmcxWUxsZnIzRTRrYTlnVnFlYlBtTXhWNGQ3SUcxN0hfelVaY3hhdXNEVlU1OWRtRW14TjN1YXJmVEd5bjJ6NUFTdGc4bENjYzMtblk5LXJFVUJPVXloNjY?oc=5",
-   "publishedAt": "2026-12-01T19:08:34.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida Set to Lose Key True Freshman to the Transfer Portal",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -631,7 +656,7 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONF9ySTlIeFFLSUFSLXRCMUYxX0tVdjF2bXFCbzdZbXVESW5UY3ZGSGhFb1NQLVFERkhEYnNSV2xJd2xZdnlscFVseHYzdWplU1JXdTlGUnlzWkFKanlHa0d0NkQ3NXFoZ0dHelJ4azB0RnNPQjRYNkVmWEQ1LTJlUGFvOVFQSWhYTEI0MzZPQzRwQkdNUkNiem9uSEV5YkJ1M0djZXZmNzJDVlFkZXcyNlhlVDR4STVTT1VhcEhXMU9rWnJQNUYwWUY2Rzg2ZXJp?oc=5",
    "publishedAt": "2026-12-01T18:19:53.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Davian Groce",
@@ -703,6 +728,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Florida CB Dijon Johnson enters transfer portal for final college season",
+   "outlet": "懂球帝",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNkZKZHFsYjFmdHVDa0VQTVFTeGRQV0tVTkswdGs5UGtiUTlCc0dqX2o0LU1Qc1lVelJtUEViNW5aT21CMVNrVEN1Zlhyemc?oc=5",
+   "publishedAt": "2026-12-01T17:34:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida CB Dijon Johnson is first transfer portal departure for Jon Sumrall's big offseason",
    "outlet": "Hail Florida Hail",
    "via": "Google News",
@@ -742,6 +780,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Florida DB Dijon Johnson to Enter Transfer Portal After Four Seasons",
+   "outlet": "BVM Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWk5RcEdsdDB6RmVyTjM3OG50bEtZNEIyWTl1MUZSZ19INUxNNHRvWUxCNHBXU2MyRUx6eW5fc21ZeXlNNlVUYnZvUEx6T0hjTUpMS2RFdk5XVlcxWGpGVnMxb0xSNENKM3d3MDNSZVNMMU1tR2c1NTVYV1V0czVHUU1aU3R6Z0VJYmdQYjh5UVhBbnNLRDloLTdNV2hoQ096dEhQTg?oc=5",
+   "publishedAt": "2026-12-01T17:23:45.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Dijon Johnson",
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators OL Javarii Luckas plans to enter the transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -753,127 +804,10 @@
    "portalKind": "portal_entry_out",
    "player": "Javarii Luckas",
    "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators lose talented player to the transfer portal at a position that already had major concerns",
-   "outlet": "A to Z Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTDI3eExraThYeTlXZ3J3eGZVM0NPM1dTbzhkaWRSTHBwSjk4WnNlUzFGNUNVRjc0dkRVcXl0SXV6RTdTSnktQV9NbUoxSHhQNDVqd1FLQ3B6MlY4X3d2MmlyRzRfYWVwejZ0VEo0U09lZXV5M3hkbThZeFNZTjlqY1Y4QUVRc0VjSzBaeS01Njd2S2N6MHFvM2pscUt2RDZHSXRzZ1NfN3dyRkhBb0VHQ2hEa1YzX2I0Q2tFMDQ2U0luOHhNVXFDUzEybFdpdlFOSnZzRXlSTTJTRk51RVE?oc=5",
-   "publishedAt": "2026-12-01T17:06:10.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida Cornerback Dijon Johnson Enters Transfer Portal",
-   "outlet": "Wisevoter",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlhRN2FDU2dOTzhKd3JhR21uWFlGQy1keHZhazFlbG9WNlZTTmFscmxBRURQZDhVd3FXVnQ2YWhGVlgzX1VHSU00NjVJLXU0U2FVTmtxVjJKQmdyRkNBZ2YxSGlnYmNkTjVGTmZJMEpBekVqSGY3bHl6RlQxTjhSa083TkRfSmRJOWRfa1Y3S2szSDlEWVU2TQ?oc=5",
-   "publishedAt": "2026-12-01T16:52:34.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida set to lose veteran DB to transfer portal",
-   "outlet": "Saturday Down South",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmZaVHRCX0Z4blR0N1Z0aWZOWk5KTGFKSlgtMjRXaVc2d3lud19uZlRKZXJVRXdKc1dLSHJYbEM3bWpQb2l1ejNfLVR5TjJTX05zRGJtNjVxSWhFaHpGWEtoVzU4M3N3Yy1wa3ZjdnFBMWNGVWwyYnF4MUtFM1phX0QtcjlJTjBZU1JCZzlwZC1UWEhESG9fUE5XRGNFSE5VSGlZb2tWT3ZCZw?oc=5",
-   "publishedAt": "2026-12-01T16:46:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Gators DL JaReylan McCoy plans to enter transfer portal",
-   "outlet": "On3",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
-   "publishedAt": "2026-12-01T16:44:58.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "JaReylan McCoy",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators Lose First Player to Transfer Portal",
-   "outlet": "Sports Illustrated",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWo1b2dUTUhhaUlOaEVZSUt2aDFOSGt2RjFmQmFPS09BNDM0V24yNGFIYnd4VHpEVWJseVduM1d0V0FYLXZiUnV4Qml5TWVkRzZ5bXBRQzU4RlRnX3Z5TXRnUEhnWm5sS1J2OE1SSjhzVksyVzNZUnVyblZ3MWxMVjJWT1ptRVA3ZnJlZFlIejFCdVZTSmQzZE1aSQ?oc=5",
-   "publishedAt": "2026-12-01T16:17:40.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Gators cornerback Dijon Johnson plans to enter transfer portal",
-   "outlet": "On3",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc204NG5UOUJZc2dOR0lWN0FXWm95T3BvVGxoT2ZpNnZIM3R4T1k3MWE4cHA3RGRGWkc2UTUzWXE2aHNDN3VrdEtseGRkUExzRnhIZ3NWUnVpSmVRNmxtQ3kxVVpGcC1sb3JfRXNXWDk2aEF2bGYweDJualV0Wk9BYWRnV25sRE9nTmlxUVFQaVBFekZfMEFrdTliTmxGc05UalVhVTZkbUJTUDlqbEE?oc=5",
-   "publishedAt": "2026-12-01T15:57:43.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Dijon Johnson",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida DB Dijon Johnson plans to enter NCAA Transfer Portal",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1p6UmduNlhGYm14NWUwUThLdUF1eGJVVjNrcFJnT1JpMElGd3hSbVJTTl9RcHUtMVEzUk9uR0UxZlZVSGlUTTlnTndfQlVFdkQyUlQ1bUdyTUp3bURTaFJBSm5UYXFrTGZQREdMd0ZPdy1PWjJ0OHRYSUFmNTlJNXRkcmw4MGFBVDBHMG4zSzJuQWZOU0dnM2Rjalg?oc=5",
-   "publishedAt": "2026-12-01T15:54:22.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Dijon Johnson",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida freshman DL JaReylan McCoy plans to enter NCAA Transfer Portal",
-   "outlet": "247Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeE13OEtIbWdSUUhiQnJLVUxtWld6a25wbzhWWndhaHpaempZS211QVhwQXlwWm5WNHhyb3VBbkZVUzNHLXZCWTk5cWF5enppX3lCMkxOSkJucFNjdUZsc3dWTVRyYzJla0c0cHZSM2Fjbm9vLUN1UWlIc2Z5blVMbjlWbmY4YTRLR3FSUmg0aUliWmFsYnF3eW9RaXNFX1ZRT29FcTVSbFhOMDA2aVNlMXRWbmZ3WGI4aXhsOFBUSE0walJmRllTVGM5d2d5cVk?oc=5",
-   "publishedAt": "2026-12-01T14:43:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "JaReylan McCoy",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators have intriguing option available in the transfer portal, but something stands in the way",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT05aUUpTWGVmeTkzakhsN0otMWJ0ZDU4REhOM1BzbWVPU19rWVRGYS1aNWJJb2tIbnlrWi1PdlpDdDVPS1BFS0FJTzNROUQxWEMtTlV1cTFNT0s2d0x6NjNLU2VVNFVjVzNKS3N2QVF2Z3UzeEJMdHN4cEFkeW1LTjJaUVpieHAxWWIxOGFCeS1iTnFpQ0E1X1hqVVJPRW5WekhsZ2xlaFZmLVBr?oc=5",
-   "publishedAt": "2026-12-01T12:00:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
   }
  ],
  "counts": {
-  "portal_entry_out": 28,
+  "portal_entry_out": 29,
   "portal_commit_in": 1,
   "portal_target": 1
  }

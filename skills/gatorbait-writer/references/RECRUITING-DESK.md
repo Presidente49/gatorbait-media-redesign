@@ -53,6 +53,7 @@ For game statistics the rule is still ESPN or FloridaGators.com only. For recrui
 - Categories: Gator Recruiting, plus Gator Football or Gator Basketball.
 - **Never the front-page lead.** The homepage leads with the newest post, so set the recruiting post's publish time a few minutes behind the current newest non-recruiting post.
 - Art: the "Recruiting Notebook" series card, credited "Graphic: GatorBait Media". No recruit photos without a clear, permitted source and a credit.
+  - **Permitted source (Dec. 2, 2026):** Florida Athletics' official signing-day portraits, one per signee, posted on nsd.floridagators.com and copied to our Wix Media Manager folder "2027 Signing Class (Florida Athletics)". Credit line: "Photo: Florida Athletics". Signed football rows only (`photo` in `recruiting/recruits.json`; `node tools/recruiting/validate.mjs` refuses any other recruit picture). They run on the Recruiting tracker's Signee Board, with Florida's class bios as the source for stars, ranks and facts, each ranking naming its service.
 - Receipt on issue #34 after each publish: what ran and which sources it rests on.
 - No subscriber email, no automation change.
 

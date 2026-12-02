@@ -17,6 +17,17 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var D = null, timer = 0, tick = 0, root = null, bar = null;
   var tab = 'ros', userTab = false, sel = 'home', more = false, last = {};
+  /* Stable layout (Dec. 1): a refresh must never move what sits below the card. Heights only grow (hold), the logos are reused, and nothing above the reader's screen re-renders until the card is back near it (dirty). */
+  var hold = {}, dirty = false, fl = 0;
+  function grow(el, k) { if (!el) return; var h = el.offsetHeight; if (h > (hold[k] || 0)) { hold[k] = h; el.style.minHeight = h + 'px'; } }
+  function free(k, el) { hold[k] = 0; if (el) el.style.minHeight = ''; }
+  function away() { if (!root) return false; var r = root.getBoundingClientRect(); return r.bottom < 160; }
+  function setHtml(el, html) {
+    var old = {}; [].forEach.call(el.querySelectorAll('img'), function (i) { (old[i.getAttribute('src')] = old[i.getAttribute('src')] || []).push(i); });
+    el.innerHTML = html;
+    [].forEach.call(el.querySelectorAll('img'), function (i) { var o = old[i.getAttribute('src')]; if (o && o.length) { var n = o.shift(); if (n !== i) i.parentNode.replaceChild(n, i); } });
+  }
+  function onScroll() { if (!dirty || fl) return; fl = requestAnimationFrame(function () { fl = 0; if (dirty && root && !away()) { dirty = false; render(); } }); }
 
   var css = [
     '#gbgc,#gbgc-bar{font-family:Barlow,Arial,sans-serif;box-sizing:border-box}#gbgc *,#gbgc-bar *{box-sizing:border-box;font-family:inherit}',
@@ -231,7 +242,7 @@
       '<a class="gb-l" href="/post/the-big-question-for-florida-duke-where-is-the-defense">Read Franz Beard’s preview: Where is the defense?</a></div><section class="gb-lgs" id="gbgc-lg" aria-label="Around the league"></section></div><p class="gb-src" id="gbgc-ft"></p></div>';
     last = {};
   }
-  function put(id, html) { if (last[id] === html) return false; last[id] = html; var el = root.querySelector('#' + id); if (el) el.innerHTML = html; return true; }
+  function put(id, html) { if (last[id] === html) return false; last[id] = html; var el = root.querySelector('#' + id); if (el) setHtml(el, html); return true; }
   function setTabs() {
     [].forEach.call(root.querySelectorAll('.gb-tb'), function (b) { var on = b.getAttribute('data-tab') === tab; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
     var pn = root.querySelector('#gbgc-pn'); if (pn) pn.setAttribute('aria-labelledby', 'gbgc-t-' + tab);
@@ -240,21 +251,25 @@
   function render() {
     if (!root) return;
     var p = D ? parse(D) : null, s = p ? stateOf(p) : 'pre';
+    if (bar) { var b = barText(p); bar.innerHTML = '<span class="gb-live">' + esc(b[0]) + '</span><span class="gb-t">' + esc(b[1]) + '</span><span class="gb-go">' + esc(b[2]) + ' &rarr;</span>'; }
+    if (root.querySelector('#gbgc-hd') && away()) { dirty = true; return; }
+    dirty = false;
     if (!userTab) tab = defTab(s);
     if (!root.querySelector('#gbgc-hd')) skeleton();
     var pl = p && s !== 'pre' ? players(p) : {};
     put('gbgc-hd', headHtml(p, s)); put('gbgc-wp', wpHtml(p, s)); put('gbgc-ld', p ? leadersHtml(p, s, pl) : '');
     setTabs();
     var pn = root.querySelector('#gbgc-pn'), sx = [], html = panelHtml(p, s);
+    if (pn.getAttribute('data-t') !== tab) { free('pn', pn); pn.setAttribute('data-t', tab); }
     if (last.pn !== html) {
       [].forEach.call(pn.querySelectorAll('.gb-wrap'), function (w) { sx.push(w.scrollLeft); });
-      last.pn = html; pn.innerHTML = html;
+      last.pn = html; setHtml(pn, html);
       [].forEach.call(pn.querySelectorAll('.gb-wrap'), function (w, i) { if (sx[i]) w.scrollLeft = sx[i]; });
     }
+    grow(pn, 'pn'); grow(root.querySelector('#gbgc-ld'), 'ld');
     var ft = 'Live numbers: ESPN' + (s === 'in' ? '. Refreshes every 20 seconds.' : s === 'post' ? '. Final numbers. The GatorBait game story follows after the game.' : '. Numbers update here once the game tips off.');
     put('gbgc-ft', esc(ft));
     lgDraw();
-    if (bar) { var b = barText(p); bar.innerHTML = '<span class="gb-live">' + esc(b[0]) + '</span><span class="gb-t">' + esc(b[1]) + '</span><span class="gb-go">' + esc(b[2]) + ' &rarr;</span>'; }
   }
   /* Around the league: every other Division I men's game tonight, straight from ESPN's public scoreboard (same feed, read in the reader's browser). */
   var LG_EVERY = 30000, LG_RETRY = 15000, LG_CAP = { in: 8, pre: 6, post: 4 }, LG_SEC_ACC = { '23': 1, '2': 1 };
@@ -354,10 +369,12 @@
     });
     while (host.firstChild) host.removeChild(host.firstChild);
     host.appendChild(frag);
+    grow(host, 'lgl');
     var mb = root.querySelector('#gbgc-lgm'); if (mb) { mb.textContent = ''; if (total && (over || lg.all)) { var b = el('button', 'gb-more', lg.all ? 'Show fewer games' : 'Show all ' + total + ' games'); b.type = 'button'; b.setAttribute('data-lg', '1'); b.setAttribute('aria-expanded', lg.all ? 'true' : 'false'); mb.appendChild(b); } }
   }
   function lgDraw() {
     var box = root && root.querySelector('#gbgc-lg'); if (!box) return;
+    if (box.firstChild && away()) { dirty = true; return; }
     if (!box.firstChild) {
       var hd = el('div', 'gb-lgh'); hd.appendChild(el('p', 'gb-k', 'Around the league')); var u = el('span', 'gb-lu'); u.id = 'gbgc-lgu'; hd.appendChild(u);
       var card = el('div', 'gb-card'), nt = el('p', 'gb-lgn', 'Loading scores'); nt.id = 'gbgc-lgs'; nt.setAttribute('role', 'status');
@@ -372,19 +389,19 @@
   }
   function onClick(e) {
     var lb = e.target.closest ? e.target.closest('[data-lg]') : null;
-    if (lb && root.contains(lb)) { lg.all = !lg.all; lgList(); var nb = root.querySelector('[data-lg]'); if (nb && nb.focus) nb.focus(); return; }
+    if (lb && root.contains(lb)) { lg.all = !lg.all; free('lgl', root.querySelector('#gbgc-lgl')); lgList(); var nb = root.querySelector('[data-lg]'); if (nb && nb.focus) nb.focus(); return; }
     var t = e.target.closest ? e.target.closest('[data-tab],[data-side],[data-more]') : null; if (!t || !root.contains(t)) return;
-    if (t.hasAttribute('data-tab')) { tab = t.getAttribute('data-tab'); userTab = true; render(); return; }
+    if (t.hasAttribute('data-tab')) { tab = t.getAttribute('data-tab'); userTab = true; free('pn', root.querySelector('#gbgc-pn')); render(); return; }
     var key = t.hasAttribute('data-side') ? 'side=' + t.getAttribute('data-side') : 'more=1';
     if (t.hasAttribute('data-side')) sel = t.getAttribute('data-side'); else more = !more;
-    render();
+    free('pn', root.querySelector('#gbgc-pn')); render();
     var again = root.querySelector('[data-' + (key === 'more=1' ? 'more' : 'side="' + sel + '"') + ']'); if (again && again.focus) again.focus();
   }
   function onKey(e) {
     var t = e.target; if (!t || !t.getAttribute || t.getAttribute('role') !== 'tab') return;
     var ids = TABS.map(function (x) { return x[0]; }), i = ids.indexOf(t.getAttribute('data-tab')), n = -1;
     if (e.key === 'ArrowRight') n = (i + 1) % ids.length; else if (e.key === 'ArrowLeft') n = (i + ids.length - 1) % ids.length; else if (e.key === 'Home') n = 0; else if (e.key === 'End') n = ids.length - 1;
-    if (n < 0) return; e.preventDefault(); tab = ids[n]; userTab = true; render(); var b = root.querySelector('#gbgc-t-' + tab); if (b) b.focus();
+    if (n < 0) return; e.preventDefault(); tab = ids[n]; userTab = true; free('pn', root.querySelector('#gbgc-pn')); render(); var b = root.querySelector('#gbgc-t-' + tab); if (b) b.focus();
   }
   function onImgErr(e) { var i = e.target; if (i && i.tagName === 'IMG') i.style.display = 'none'; }
   function load() {
@@ -399,7 +416,7 @@
     var wait = s === 'in' ? 20000 : (SHOW_FROM + 3.5 * 3600e3 > now() && (Date.UTC(2026, 11, 2, 2, 30) - now()) < 3600e3 ? 30000 : 120000);
     timer = setTimeout(function () { if (document.hidden) { schedule(); return; } load().then(schedule); }, wait);
   }
-  function teardown() { clearTimeout(timer); clearTimeout(lg.timer); lg = { rows: null, at: 0, err: false, all: false, timer: 0, busy: 0, key: '' }; clearInterval(tick); tick = 0; if (root && root.parentNode) root.parentNode.removeChild(root); if (bar && bar.parentNode) bar.parentNode.removeChild(bar); root = bar = null; last = {}; var s = document.getElementById('gbgc-css'); if (s) s.remove(); }
+  function teardown() { clearTimeout(timer); clearTimeout(lg.timer); lg = { rows: null, at: 0, err: false, all: false, timer: 0, busy: 0, key: '' }; clearInterval(tick); tick = 0; window.removeEventListener('scroll', onScroll); hold = {}; dirty = false; if (root && root.parentNode) root.parentNode.removeChild(root); if (bar && bar.parentNode) bar.parentNode.removeChild(bar); root = bar = null; last = {}; var s = document.getElementById('gbgc-css'); if (s) s.remove(); }
   function tickCd() {
     if (!root) return; var el = root.querySelector('.gb-cd'); if (!el) return;
     var tx = cdText(); if (el.textContent !== tx) el.textContent = tx;
@@ -416,7 +433,7 @@
     bar = document.createElement('a'); bar.id = 'gbgc-bar'; bar.href = '#gbgc';
     bar.addEventListener('click', function (e) { e.preventDefault(); root.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     cap.parentNode.insertBefore(root, cap.nextSibling); wrap.parentNode.insertBefore(bar, wrap);
-    clearInterval(tick); tick = setInterval(tickCd, 1000);
+    clearInterval(tick); tick = setInterval(tickCd, 1000); window.removeEventListener('scroll', onScroll); window.addEventListener('scroll', onScroll, { passive: true });
     render(); load().then(schedule); lgLoad();
   }
   var mo = null, t0 = 0;

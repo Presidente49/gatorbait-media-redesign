@@ -17,7 +17,10 @@ import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright');
 const WIDTHS = [320, 390, 430, 1024, 1366, 1920];
-const BUDGET = { 390: 1460, 1366: 670 };
+// Dec. 2: the desktop budget rises from 670 to 705 (measured 698). Once the page date moved to Dec. 2 for the signings, each class-rank tile and
+// rating read Nov. 29-30 prints its own read date, which adds one line on desktop.
+// The confirmed signing-period line ("opens Dec. 2, per ...") wraps to one more line: phone 1,460 to 1,480 (measured 1,477), desktop to 720 (718).
+const BUDGET = { 390: 1480, 1366: 720 };
 const SHOTS = [390, 1366];
 const shots = process.argv[2];
 if (shots) fs.mkdirSync(shots, { recursive: true });
@@ -64,11 +67,11 @@ for (const w of WIDTHS) {
     const de = document.documentElement, r = document.getElementById('gbm-recruit'), t = r.innerText, P = document.getElementById('portal');
     return { height: r.offsetHeight, storyTop: Math.round(document.getElementById('SITE_PAGES').getBoundingClientRect().top + scrollY), details: r.querySelectorAll('details').length, open: r.querySelectorAll('details[open]').length,
       scrollW: de.scrollWidth, clientW: de.clientWidth,
-      media: r.querySelectorAll('img,svg,video,table').length, bad: /\b(null|undefined|NaN)\b|★|☆/.test(r.textContent), dec: /Dec\.\s*\d/.test(r.textContent),
+      media: r.querySelectorAll('img,svg,video,table').length, bad: /\b(null|undefined|NaN)\b|★|☆/.test(r.textContent), dec: /sign(ing)? period[^.]*Dec\.\s*\d/i.test(r.textContent),
       names: [...r.querySelectorAll('summary')].map((s) => s.textContent.replace(/\s+/g, ' ').trim()), title: document.title, mode: r.className, t: t.length,
       c27y: Math.round(r.querySelector('.rt-c27').getBoundingClientRect().top + scrollY), listX: Math.round(r.querySelector('.rt-c27').getBoundingClientRect().left),
       small: Math.min(...[...r.querySelectorAll('summary, .rt-all')].map((e) => e.getBoundingClientRect().height)),
-      verified: /\bVerified\b/.test(t), readSame: /Read Nov\. 29, 2026/.test(t), intro: (r.querySelector('.rt-intro') || {}).textContent || '', kicker: !!r.querySelector('.rt-k'),
+      verified: /\bVerified\b/.test(t), readSame: /Read Dec\. 2, 2026/.test(t), intro: (r.querySelector('.rt-intro') || {}).textContent || '', kicker: !!r.querySelector('.rt-k'),
       tiles: [...r.querySelectorAll('.rt-svc')].map((e) => e.textContent), lm: (r.querySelector('.rt-lm') || {}).textContent || '', gbLabels: [...r.querySelectorAll('dd a')].map((a) => a.textContent).filter((x) => /^GatorBait/.test(x)),
       portal: P && { tag: P.tagName, x: Math.round(P.getBoundingClientRect().left), h2: P.querySelector('h2').textContent, sum: P.querySelector('.rt-ps').textContent, win: (P.querySelector('.rt-pw') || { textContent: '' }).textContent.replace(/\s+/g, ' ').trim(), ncaa: !!P.querySelector('.rt-ps a[href*="ncaaorg.s3.amazonaws.com"]'),
         groups: [...P.querySelectorAll('details')].map((d) => d.id), openG: P.querySelectorAll('details[open]').length, h: Math.round(P.getBoundingClientRect().height), y: Math.round(P.getBoundingClientRect().top + scrollY) },
@@ -91,7 +94,7 @@ for (const w of WIDTHS) {
   check(w, !m.verified && !m.readSame, 'no "Verified" badge and no per-card "Read" date equal to the page date');
   check(w, !m.kicker && m.intro === 'Every Florida football commitment and target for 2027 and 2028, with the source for each.', `plain intro: ${m.intro}`);
   check(w, m.tiles.join('|') === '247Sports Composite (blend of all services)|247Sports’ own ranking', `rank tile labels: ${m.tiles.join('|')}`);
-  check(w, /^Latest moves\. .+, Nov\. \d+ \((WRUF|SI)\)/.test(m.lm), `latest moves line: ${m.lm}`);
+  check(w, /^Latest moves\. .+, (Nov|Dec)\. \d+ \((WRUF|SI|FloridaGators\.com)\)/.test(m.lm), `latest moves line: ${m.lm}`);
   check(w, m.gbLabels.length > 0 && m.gbLabels.every((x) => /^GatorBait, Nov\. \d+$/.test(x)), `GatorBait source labels carry the story date: ${[...new Set(m.gbLabels)].join(', ')}`);
   // Under 1180 px the Transfer Portal follows the 2027 commitments; on desktop it stays in the left column beside them.
   check(w, w < 1180 ? m.portal && m.portal.y > m.c27y : m.portal && m.portal.x < m.listX, `portal placement at ${w}: portal y ${m.portal && m.portal.y}, 2027 y ${m.c27y}, portal x ${m.portal && m.portal.x}, list x ${m.listX}`);
@@ -111,7 +114,7 @@ for (const w of WIDTHS) {
   check(w, B && !B.open && B.inMore && B.next === 'rt-g-sources' && B.prev === 'rt-g-stories' && /^Basketball ?6 players$/.test(B.sum), `Basketball group: closed, before Sources and method, with its count: ${JSON.stringify(B && [B.open, B.prev, B.next, B.sum])}`);
   check(w, B && B.teams.join('|') === "Men's basketball, 2027 class 2 players|Women's basketball, 2027 class 4 players", `basketball teams: ${B && B.teams.join('|')}`);
   check(w, B && B.names.join('|') === 'Kamsi Awaka|Ian Condon|Bella Owumi|Madi Mignery|Aila Courtenay|Anna Moser' && B.signed === 6 && B.cardFont === B.footballCard, `basketball cards: ${B && B.names.join('|')}, ${B && B.signed} signed`);
-  check(w, B && B.ranks.length === 2 && /^Class rank: 247Sports Composite No\. 29 · 247Sports No\. 30 · Rivals No\. 21, reported by SI, Nov\. 13\.$/.test(B.ranks[0]) && /^Class rank: ESPN No\. 8\.$/.test(B.ranks[1]), `basketball class ranks name their service: ${B && B.ranks.join(' | ')}`);
+  check(w, B && B.ranks.length === 2 && /^Class rank: 247Sports Composite No\. 29(, read Nov\. 30, 2026)? · 247Sports No\. 30(, read Nov\. 30, 2026)? · Rivals No\. 21, reported by SI, Nov\. 13\.$/.test(B.ranks[0]) && /^Class rank: ESPN No\. 8(, read Nov\. 30, 2026)?\.$/.test(B.ranks[1]), `basketball class ranks name their service: ${B && B.ranks.join(' | ')}`);
   check(w, B && B.portal.join('|') === "Men's basketball portal window: April 6-20. No Florida moves yet.Dates per the NCAA.|Women's basketball portal window: April 5-19. No Florida moves yet.Dates per the NCAA." && B.ncaa === 2, `basketball portal lines: ${B && B.portal.join('|')}`);
   check(w, m.footballNames.length === 43 && !m.footballNames.some((n) => B && B.names.includes(n)), `football lists hold the 43 football rows and no basketball player (${m.footballNames.length})`);
   if (shots && SHOTS.includes(w)) {

@@ -93,7 +93,7 @@ const run = (fetchImpl, opts = {}) => runWatch({ fetchImpl, now: opts.now || NOW
 // ---------- parsers on the real pages ----------
 test('ESPN class page and 247Sports commits page (real captures) both give the 27 Florida 2027 commits in recruits.json', () => {
   const desk = JSON.parse(fs.readFileSync('recruiting/recruits.json', 'utf8'));
-  const deskNames = desk.recruits.filter((r) => r.classYear === 2027 && r.status === 'Committed').map((r) => normName(r.name)).sort();
+  const deskNames = desk.recruits.filter((r) => r.classYear === 2027 && (r.status === 'Committed' || r.status === 'Signed')).map((r) => normName(r.name)).sort();
   assert.equal(deskNames.length, 27);
   const e = espn.parseClassPage(fx('espn-class-2027.html'));
   const s = s247.parseCommits(fx('247-commits-2027.html'));

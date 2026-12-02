@@ -1517,12 +1517,11 @@
  },
  "lead": {
   "kicker": "Franz Beard · Lead story",
-  "title": "Pizza for the students, a question at point guard: Florida readies for Duke",
+  "title": "The wait is over: No. 3 Gators host Duke tonight",
   "dek": "Tommy Haugh has had this game circled since last year’s one-point loss at Cameron. Todd Golden says the Gators do not need Duke to validate them, but he wants the win, and Boogie Fland’s status is still open.",
   "author": "Franz Beard",
   "date": "Dec. 1",
   "url": "/post/the-wait-is-over-no-3-gators-host-duke-tonight",
-  "tip": "The wait is over: No. 3 Gators host Duke tonight",
   "cta": "Read Franz Beard’s column",
   "image": {
    "id": "d3cfa5_4f843a0a5613490584be82842ffbf631",
@@ -1537,6 +1536,23 @@
   "label": "More on Florida-Duke",
   "items": [
    {
+    "kicker": "Buddy Martin · Column",
+    "date": "Dec. 1",
+    "title": "Free pizza for diligent camper-fans was like fishes and loaves",
+    "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped four days for the Duke game, Buddy Martin writes.",
+    "url": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
+    "tip": "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves",
+    "image": {
+     "id": "d3cfa5_861c8a00159a4079b14bdac9a7348710",
+     "al": "n",
+     "ext": "jpg",
+     "width": 960,
+     "height": 885,
+     "alt": "Students packed in line outside Gate 3 at the arena waiting for the Duke game. Photo by Chris Spears.",
+     "credit": "Photo: Chris Spears"
+    }
+   },
+   {
     "kicker": "GatorBait Staff · Rosters",
     "date": "Dec. 1",
     "title": "Seven seniors, six freshmen: Florida and Duke, roster by roster",
@@ -1545,6 +1561,7 @@
     "tip": "Florida goes deep, Duke goes tall: The two rosters compared",
     "image": {
      "id": "16b519_42ed85d3056d4115bc41187e34fc1fc0",
+     "al": "n",
      "ext": "jpg",
      "width": 3000,
      "height": 2416,
@@ -1581,6 +1598,7 @@
     "url": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller",
     "image": {
      "id": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251",
+     "al": "n",
      "ext": "jpg",
      "width": 2000,
      "height": 1333,
@@ -1645,6 +1663,7 @@
     "tip": "Retention Week: Sumrall’s 2027 roster reckoning starts at quarterback",
     "image": {
      "id": "16b519_83edbb612ce447179d2d3d59ef908374",
+     "al": "n",
      "ext": "jpg",
      "width": 458,
      "height": 700,

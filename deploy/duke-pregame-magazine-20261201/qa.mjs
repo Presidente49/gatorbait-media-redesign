@@ -18,7 +18,7 @@ const results = [], consoleErrors = [];
 const widths = [['320', 320, 800], ['390', 390, 844], ['430', 430, 932], ['1366', 1366, 900], ['1920', 1920, 1000]];
 for (const withGc of gc ? [false, true] : [false]) for (const [name, width, height] of widths) {
   if (withGc && !['390', '1366'].includes(name)) continue;
-  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1 });
+  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36', extraHTTPHeaders: { 'sec-ch-ua': '"Chromium";v="126", "Google Chrome";v="126", "Not-A.Brand";v="8"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"' } }); // normal Chrome client hints: headless defaults make ESPN answer 403
   const page = await ctx.newPage();
   page.on('console', (m) => { if (m.type() === 'error' && !withGc) consoleErrors.push(`${name}${withGc ? '+gc' : ''}: ${m.text().slice(0, 200)}`); });
   page.on('pageerror', (e) => withGc ? 0 : consoleErrors.push(`${name}${withGc ? '+gc' : ''}: pageerror ${String(e).slice(0, 200)}`));
@@ -48,8 +48,9 @@ for (const withGc of gc ? [false, true] : [false]) for (const [name, width, heig
     const tw = [...root.querySelectorAll('.dk-tw,.dk-jump')].map((e) => ({ c: e.className, sw: e.scrollWidth, cw: e.clientWidth }));
     const tables = [...root.querySelectorAll('table')].map((t) => { const r = t.getBoundingClientRect(); return { cls: t.className, right: Math.round(r.right), within: r.right <= vw + 1 || scrolls(t) }; });
     const small = [...root.querySelectorAll('a,button')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height < 40 && getComputedStyle(e).display !== 'inline'; }).slice(0, 5).map((e) => (e.textContent || '').trim().slice(0, 30) + ' ' + Math.round(e.getBoundingClientRect().height));
+    const cardBox = [...root.querySelectorAll('.pg-card .mz-frame')].map((f) => { const r = f.getBoundingClientRect(), i = f.querySelector('img'), ir = i.getBoundingClientRect(); return { ratio: +(r.width / r.height).toFixed(3), fills: Math.abs(ir.width - r.width) < 1 && Math.abs(ir.height - r.height) < 1, natRatio: +(i.naturalWidth / i.naturalHeight).toFixed(3), fit: getComputedStyle(i).objectFit }; });
     const cover = root.querySelector('#pm-cover'), gcEl = document.getElementById('gbgc'), bar = document.getElementById('gbgc-bar');
-    return { scrollW: doc.scrollWidth, clientW: vw, over, ids, h1: root.querySelectorAll('h1').length, imgsTotal: imgs.length, imgsBad: imgs.filter((i) => !i.ok).map((i) => i.src.slice(0, 120)), fam: Object.fromEntries(fam), badFont, hrefs, badAnchor, tw, tables, small, coverH: cover ? Math.round(cover.getBoundingClientRect().height) : 0,
+    return { cardBox, scrollW: doc.scrollWidth, clientW: vw, over, ids, h1: root.querySelectorAll('h1').length, imgsTotal: imgs.length, imgsBad: imgs.filter((i) => !i.ok).map((i) => i.src.slice(0, 120)), fam: Object.fromEntries(fam), badFont, hrefs, badAnchor, tw, tables, small, coverH: cover ? Math.round(cover.getBoundingClientRect().height) : 0,
       gc: { mounted: !!gcEl, afterCover: !!(cover && gcEl && cover.nextElementSibling === gcEl), barBeforeWrap: !!(bar && root.querySelector('.pm-wrap') && bar.nextElementSibling === root.querySelector('.pm-wrap')), insideWrap: !!(gcEl && gcEl.closest('.pm-wrap')) }, title: document.title, marginGc: gcEl ? getComputedStyle(gcEl).marginTop : '' };
   }, ['pm-cover', 'dk-gc', 'dk-info', 'pg-injuries', 'dk-lead', 'dk-starters', 'dk-size', 'dk-tape', 'dk-polls', 'dk-slate', 'pg-team-rosters', 'pg-team-schedules', 'dk-more1', 'dk-more2']);
   const tag = `${name}${withGc ? '-gc' : ''}`;
@@ -67,6 +68,7 @@ for (const r of results) {
   for (const [id, ok] of Object.entries(r.ids)) if (!ok) fails.push(`${r.tag}: missing #${id}`);
   if (r.h1 !== 1) fails.push(`${r.tag}: ${r.h1} h1`);
   if (r.imgsBad.length) fails.push(`${r.tag}: images not loaded ${r.imgsBad.join(' | ')}`);
+  for (const b of r.cardBox) if (Math.abs(b.ratio - 16 / 9) > 0.01 || !b.fills || Math.abs(b.natRatio - 16 / 9) > 0.03 || b.fit !== 'cover') fails.push(`${r.tag}: card photo not an exact 16:9 fill ${JSON.stringify(b)}`);
   if (r.badFont.length) fails.push(`${r.tag}: fonts ${r.badFont.join(', ')}`);
   if (r.badAnchor.length) fails.push(`${r.tag}: dead anchors ${r.badAnchor.join(', ')}`);
   for (const u of posts) if (r.hrefs.filter((h) => h === u).length !== 1) fails.push(`${r.tag}: ${u} appears ${r.hrefs.filter((h) => h === u).length} times`);

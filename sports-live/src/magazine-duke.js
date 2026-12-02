@@ -45,11 +45,19 @@
         (text(t.none, 120) ? '<p class="dk-none">' + esc(text(t.none, 120)) + '</p>' : '') + '</div>';
     }).join('') + '</div><p class="dk-check">' + esc(text(J.check, 140)) + '</p>' + pgStdSrc(J.source) + '</section>';
   }
+  /* Card photos are exact 16:9 boxes, filled edge to edge. Wix cuts the 16:9 itself (fill, aligned by image.al: n = top, c = centre), so the crop is chosen, not left to CSS. */
+  function dkFrame(img, big) {
+    var file = media(img); if (!file) return '';
+    var W = num(img.width) || 1600, H = num(img.height) || 900, al = /^(c|n|s|e|w|ne|nw|se|sw)$/.test(text(img.al, 2)) ? img.al : 'c', top = Math.min(W, Math.round(H * 16 / 9));
+    var ws = [480, 800, 1200, 1600].filter(function (x) { return x <= Math.max(top, 480); }), mid = big ? 1200 : 800, main = Math.min(mid, Math.max(top, 480));
+    var cutw = function (w) { return MEDIA + file + '/v1/fill/w_' + w + ',h_' + Math.round(w * 9 / 16) + ',al_' + al + ',q_80,enc_auto/gatorbait.jpg'; };
+    return '<span class="mz-frame" style="aspect-ratio:16/9"><img src="' + esc(cutw(main)) + '" srcset="' + esc(ws.map(function (w) { return cutw(w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="' + (big ? '(max-width: 899px) 100vw, 720px' : '(max-width: 699px) 100vw, (max-width: 1099px) 50vw, 33vw') + '" alt="' + esc(text(img.alt, 200)) + '" width="1600" height="900" loading="lazy" decoding="async"></span>';
+  }
   function dkCard(c, big) {
     var u = safeUrl(c.url); if (!u || !text(c.title, 200)) return '';
     var h = big ? 'h2' : 'h3';
     var rt = c.image ? (Number(c.image.width) || 16) / (Number(c.image.height) || 9) : 0;
-    return '<a class="pg-card' + (big ? ' dk-lead' : '') + (rt && rt < 1.6 ? ' dk-ct' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '"' + (text(c.tip, 200) ? ' title="' + esc('Original post: ' + text(c.tip, 200)) + '"' : '') + '>' + frame(c.image, { main: big ? 1200 : 800, sizes: big ? '(max-width: 899px) 100vw, 720px' : '(max-width: 699px) 100vw, (max-width: 1099px) 50vw, 33vw' }) +
+    return '<a class="pg-card' + (big ? ' dk-lead' : '') + (rt && rt < 1.6 ? ' dk-ct' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '"' + (text(c.tip, 200) ? ' title="' + esc('Original post: ' + text(c.tip, 200)) + '"' : '') + '>' + dkFrame(c.image, big) +
       '<span class="dk-cb"><span class="pg-kick">' + esc(text(c.kicker, 80)) + (text(c.date, 20) ? ' · ' + esc(text(c.date, 20)) : '') + '</span><' + h + '>' + esc(text(c.title, 200)) + '</' + h + '><span class="dk-ex">' + esc(text(c.excerpt || c.dek, 340)) + '</span>' +
       (c.image && text(c.image.credit, 160) ? '<small class="pg-cr">' + esc(text(c.image.credit, 160)) + '</small>' : '') + (text(c.tip, 200) ? '<small class="dk-orig">Original post: ' + esc(text(c.tip, 200)) + '</small>' : '') + '<span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
   }

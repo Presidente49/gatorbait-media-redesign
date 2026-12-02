@@ -3,7 +3,7 @@
   "asOf": "2026-12-02",
   "latestMoves": [
    {
-    "text": "14 commits signed",
+    "text": "21 commits signed",
     "date": "2026-12-02",
     "source": "FloridaGators.com",
     "url": "https://nsd.floridagators.com/",
@@ -92,13 +92,13 @@
    }
   ],
   "counts": {
-   "2027:Committed": 13,
+   "2027:Committed": 6,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
    "2027:Target": 7,
    "2028:Committed": 3,
    "2028:Target": 4,
-   "2027:Signed": 14
+   "2027:Signed": 21
   },
   "sourcesRead": [
    "https://nsd.floridagators.com/",
@@ -418,7 +418,7 @@
    "classYear": 2027,
    "height": "6-5",
    "weight": 275,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-05-05",
    "ratings": [
     {
@@ -452,6 +452,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/266353",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -461,9 +462,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. School conflict: 247Sports and ESPN say Roanoke Catholic; WRUF and SI's July tracker say North Cross.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Elijah Hutcheson), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. School conflict: 247Sports and ESPN say Roanoke Catholic; WRUF and SI's July tracker say North Cross.",
    "publicNote": "247Sports and ESPN list Roanoke Catholic. WRUF and SI have listed North Cross.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Elijah Hutcheson)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -490,7 +497,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Peyton Miller",
@@ -941,7 +949,7 @@
    "classYear": 2027,
    "height": "6-2",
    "weight": 183,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-03-11",
    "ratings": [
     {
@@ -975,6 +983,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/266493",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -983,9 +992,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Originally committed June 2025, decommitted after the coaching change, recommitted March 11, per WRUF and SI. ESPN lists him as ATH.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Tramond Collins), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. Originally committed June 2025, decommitted after the coaching change, recommitted March 11, per WRUF and SI. ESPN lists him as ATH.",
    "publicNote": "First committed in June 2025, decommitted after the coaching change and recommitted March 11, per WRUF and SI. ESPN lists him as an athlete.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Tramond Collins)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1012,7 +1027,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Ja'Bios Smith",
@@ -1465,7 +1481,7 @@
    "classYear": 2027,
    "height": "6-4.5",
    "weight": 235,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-04-16",
    "ratings": [
     {
@@ -1499,6 +1515,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/268290",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1506,8 +1523,14 @@
    ],
    "verified": true,
    "inGatorBaitPost": false,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Tommy Douglas), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Tommy Douglas)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1534,7 +1557,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Jackson Ballinger",
@@ -1633,7 +1657,7 @@
    "classYear": 2027,
    "height": "6-4",
    "weight": 235,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-06-03",
    "ratings": [
     {
@@ -1667,6 +1691,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/272453",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1674,9 +1699,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": false,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists DE, 6-4, 230.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Zahmar Tookes), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists DE, 6-4, 230.",
    "publicNote": "ESPN lists him as a defensive end at 230 pounds.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Zahmar Tookes)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1703,7 +1734,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Anthony Jennings",
@@ -1714,7 +1746,7 @@
    "classYear": 2027,
    "height": "6-0",
    "weight": 165,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-04-25",
    "ratings": [
     {
@@ -1748,6 +1780,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/266390",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1756,8 +1789,14 @@
    ],
    "verified": true,
    "inGatorBaitPost": true,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Anthony \"Speedy\" Jennings), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Anthony \"Speedy\" Jennings)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1784,7 +1823,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "De'Voun Kendrick",
@@ -1884,7 +1924,7 @@
    "classYear": 2027,
    "height": "6-0",
    "weight": 175,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-05-05",
    "ratings": [
     {
@@ -1918,6 +1958,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/267987",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -1925,9 +1966,15 @@
    ],
    "verified": true,
    "inGatorBaitPost": false,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists him as ATH.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Kailib Dillard), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list. ESPN lists him as ATH.",
    "publicNote": "ESPN lists him as an athlete.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Kailib Dillard)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -1954,7 +2001,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Ellis McGaskin",
@@ -2406,7 +2454,7 @@
    "classYear": 2027,
    "height": "6-1",
    "weight": 210,
-   "status": "Committed",
+   "status": "Signed",
    "commitDate": "2026-06-08",
    "ratings": [
     {
@@ -2440,6 +2488,7 @@
     }
    ],
    "sources": [
+    "https://nsd.floridagators.com/",
     "https://247sports.com/college/florida/season/2027-football/commits/",
     "https://www.espn.com/college-sports/football/recruiting/player/_/id/272647",
     "https://www.wruf.com/headlines/2026/11/13/florida-football-2027-recruiting-tracker-latest-commitments-rankings-and-updates/",
@@ -2447,8 +2496,14 @@
    ],
    "verified": true,
    "inGatorBaitPost": false,
-   "note": "Verbal commitment, not signed. Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
+   "note": "Signed Dec. 2, 2026: listed in Florida's 2027 signing class on nsd.floridagators.com (as Jaydee Lane), read Dec. 2 at 9:45 a.m. ET. Before that: Re-read Nov. 29 (8:25-8:35 p.m. ET): listed as a Florida commit by 247Sports and ESPN, in WRUF's tracker (updated Nov. 17, commit date matches 247Sports) and in SI's Nov. 18 class list.",
    "sourceLog": [
+    {
+     "service": "FloridaGators.com",
+     "url": "https://nsd.floridagators.com/",
+     "readDate": "2026-12-02",
+     "read": "Florida Gators Football 2027 Signing Class page: listed as signed (as Jaydee Lane)"
+    },
     {
      "service": "247Sports",
      "url": "https://247sports.com/college/florida/season/2027-football/commits/",
@@ -2475,7 +2530,8 @@
      "published": "2026-11-18",
      "read": "Florida Gators On SI class of 2027 list (27 names)"
     }
-   ]
+   ],
+   "signedDate": "2026-12-02"
   },
   {
    "name": "Cain Van Norden",

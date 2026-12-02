@@ -12,8 +12,18 @@ export const HTTPS = /^https:\/\/[^\s"'<>]+$/;
 export const BANNED = /gator\s*country|gatorcountry/i;
 const STATUSES = ['Committed', 'Signed', 'Target', 'Decommitted', 'Flipped'];
 export const BB_SPORTS = ['mens-basketball', 'womens-basketball'];
-// Recruits are often minors: football or basketball facts only. No photos either (no permitted, credited source).
-export const PRIVATE_KEYS = /^(address|street|zip|phone|email|gpa|grades?|transcript|parents?|guardian|family|income|nil(value|deal)?|dob|birth(date|day)?|age|health|injury|medical|photo|image|headshot|avatar|twitter|instagram|social)$/i;
+// Recruits are often minors: football or basketball facts only. The one photo we may hold is `photo`: the official portrait Florida
+// Athletics publishes for each signee on nsd.floridagators.com (a clear permitted source), credited "Photo: Florida Athletics",
+// on Signed football rows only. Any other picture key (image, headshot, avatar) stays banned.
+export const PRIVATE_KEYS = /^(address|street|zip|phone|email|gpa|grades?|transcript|parents?|guardian|family|income|nil(value|deal)?|dob|birth(date|day)?|age|health|injury|medical|image|headshot|avatar|twitter|instagram|social)$/i;
+export const PHOTO_CREDIT = 'Photo: Florida Athletics';
+export const PHOTO_URL = /^https:\/\/(static\.wixstatic\.com|nsd\.floridagators\.com)\/[^\s"'<>]+$/;
+export const BIO_SIDES = ['offense', 'defense', 'specialist'];
+export const BIO_POSITIONS = ['QB', 'RB', 'WR', 'TE', 'OL', 'DL', 'LB', 'DB', 'K', 'P', 'LS'];
+export const RANK_SCOPES = ['national', 'position', 'state'];
+// A fact is football only and never a ranking (rankings carry a service and a read date in bio.ranks) or private detail.
+const FACT_RANKING = /\bNo\.\s*\d|\b(?:\d|one|two|three|four|five|six)-star\b|\btop[- ](?:\d+|five|ten)\b/i;
+const FACT_PRIVATE = /\b(gpa|grades?|transcript|parents?|mother|father|brother|sister|family|girlfriend|injur\w*|surgery|health|diagnos\w*|address|birthday)\b/i;
 const num = (v) => typeof v === 'number' && Number.isFinite(v);
 
 export function validate(data) {
@@ -57,7 +67,8 @@ export function validate(data) {
   if (!Array.isArray(data.recruits) || !data.recruits.length) { bad('recruits', 'no rows'); return errors; }
   const seen = new Set(), counts = {};
   // One player row. Shared by the football rows and the rows of each basketball class, which carry their own "as of" date.
-  const row = (r, w, seen, counts, asOf) => {
+  // `football` rows are the main list; a Signed one carries the Signee Board's data: its portrait (photo) and Florida's class bio (bio).
+  const row = (r, w, seen, counts, asOf, football = false) => {
     if (!r || !r.name) { bad(w, 'row lacks a name'); return; }
     const key = `${r.name}|${r.classYear}`;
     if (seen.has(key)) bad(w, 'duplicate row'); seen.add(key);
@@ -97,11 +108,77 @@ export function validate(data) {
       const rw = `${w} ratings[${j}]`;
       if (!x || !x.service) bad(rw, 'ranking lacks a service');
       if (!x || !ISO.test(x.readDate || '')) bad(rw, 'ranking lacks the date it was read');
-      if (x && ![x.rating, x.nationalRank, x.positionRank, x.stateRank].some(num)) bad(rw, 'ranking has no number to show');
+      if (x && ![x.rating, x.nationalRank, x.positionRank, x.stateRank, x.stars].some(num)) bad(rw, 'ranking has no number to show');
+      // Stars are that service's own count, 1 to 5, as it listed them on the read date; null when it listed none.
+      if (x && x.stars != null && !(Number.isInteger(x.stars) && x.stars >= 1 && x.stars <= 5)) bad(rw, 'stars must be a whole number from 1 to 5 or null');
       if (x && x.url != null && !HTTPS.test(x.url)) bad(rw, 'url must be https');
     });
+
+    // The Florida Athletics portrait: only on Signed football rows, credited, from a permitted host, with its source page and read date.
+    if (r.photo != null) {
+      const p = r.photo, pw = `${w} photo`;
+      if (!football || r.status !== 'Signed') bad(pw, 'a portrait is allowed only on a Signed football row: Florida Athletics\' signing-day portraits are the only recruit photos we hold');
+      if (typeof p !== 'object' || Array.isArray(p)) bad(pw, 'must be an object {url, credit, sourceUrl, readDate}');
+      else {
+        if (p.credit !== PHOTO_CREDIT) bad(pw, `credit must read exactly "${PHOTO_CREDIT}"`);
+        if (!PHOTO_URL.test(p.url || '')) bad(pw, 'url must be an https URL on static.wixstatic.com or nsd.floridagators.com');
+        if (!/^https:\/\/nsd\.floridagators\.com\/[^\s"'<>]+$/.test(p.sourceUrl || '')) bad(pw, 'sourceUrl must be the nsd.floridagators.com image it came from');
+        if (!ISO.test(p.readDate || '')) bad(pw, 'needs the date it was read');
+        else if (ISO.test(asOf || '') && p.readDate > asOf) bad(pw, `readDate ${p.readDate} is after ${asOf === meta.asOf ? 'meta.asOf' : 'its asOf'}`);
+        Object.keys(p).filter((k) => !['url', 'credit', 'sourceUrl', 'readDate'].includes(k)).forEach((k) => bad(pw, `unexpected field "${k}"`));
+      }
+    } else if (football && r.status === 'Signed') bad(w, 'a Signed row needs its photo {url, credit, sourceUrl, readDate}: the Signee Board shows one for every signee');
+
+    // The name Florida prints for him, when it differs from the services' (Eli for Elias, KJ for Kamarion).
+    if (r.display != null && (typeof r.display !== 'string' || !r.display.trim() || r.display.length > 60 || !(football && r.status === 'Signed'))) bad(w, 'display must be a short name on a Signed football row');
+
+    // Florida's class bio for the Signee Board (the Dec. 2 media release): size, school, hometown, stars and ranks with the service named, up to three football facts.
+    if (r.bio != null || (football && r.status === 'Signed')) {
+      const b = r.bio, bw = `${w} bio`;
+      if (!b || typeof b !== 'object' || Array.isArray(b)) bad(bw, football && r.status === 'Signed' ? 'a Signed row needs its class bio object' : 'must be an object');
+      else {
+        if (!football || r.status !== 'Signed') bad(bw, 'a class bio is allowed only on a Signed football row');
+        if (!BIO_POSITIONS.includes(b.position)) bad(bw, `position must be one of ${BIO_POSITIONS.join(', ')}`);
+        if (!b.positionName || typeof b.positionName !== 'string') bad(bw, 'needs the position name as Florida prints it');
+        if (!BIO_SIDES.includes(b.side)) bad(bw, `side must be one of ${BIO_SIDES.join(', ')}`);
+        if (!/^\d-\d{1,2}$/.test(b.height || '')) bad(bw, 'height must look like 6-5');
+        if (!num(b.weight)) bad(bw, 'weight must be a number');
+        if (!b.highSchool || !b.city || !/^[A-Z]{2}$/.test(b.state || '')) bad(bw, 'needs the high school, the hometown city and a two-letter state');
+        if (!b.source || !/^https:\/\/nsd\.floridagators\.com\//.test(b.sourceUrl || '')) bad(bw, 'needs the source named and its nsd.floridagators.com URL');
+        if (!ISO.test(b.readDate || '')) bad(bw, 'needs the date it was read');
+        else if (ISO.test(asOf || '') && b.readDate > asOf) bad(bw, `readDate ${b.readDate} is after ${asOf === meta.asOf ? 'meta.asOf' : 'its asOf'}`);
+        // Stars: the service that gave them is always named ("consensus" is the release's own word); a null count says the bio gave none.
+        const s = b.stars;
+        if (!s || typeof s !== 'object') bad(bw, 'needs a stars object (value may be null)');
+        else {
+          if (s.value != null && ![3, 4, 5].includes(s.value)) bad(bw, 'stars.value must be 3, 4, 5 or null');
+          if (s.value != null && !s.by) bad(bw, 'stars need the service named in stars.by (or "consensus" as the release says)');
+          if (s.value != null && s.note && !ISO.test(s.readDate || '')) bad(bw, 'stars taken from a service read, not the bio, need the date they were read');
+          if (s.specialty != null && (!Number.isInteger(s.specialty.value) || !s.specialty.by || !s.specialty.label)) bad(bw, 'stars.specialty needs a whole-number value, the service and a label');
+        }
+        if (!Array.isArray(b.ranks)) bad(bw, 'ranks must be a list (it may be empty)');
+        else b.ranks.forEach((x, j) => {
+          const xw = `${bw} ranks[${j}]`;
+          if (!x || !x.service) bad(xw, 'a ranking names its service; leave out one the bio does not attribute');
+          if (!x || !RANK_SCOPES.includes(x.scope)) bad(xw, `scope must be one of ${RANK_SCOPES.join(', ')}`);
+          if (!x || !Number.isInteger(x.n) || x.n < 1) bad(xw, 'n must be a positive whole number');
+          if (x && x.scope === 'position' && !x.pos) bad(xw, 'a position rank names the position');
+          if (x && x.scope === 'state' && !x.state) bad(xw, 'a state rank names the state');
+        });
+        if (!Array.isArray(b.facts) || b.facts.length < 1 || b.facts.length > 3) bad(bw, 'facts must be a list of one to three football facts');
+        else b.facts.forEach((f, j) => {
+          const fw = `${bw} facts[${j}]`;
+          if (typeof f !== 'string' || f.length < 10 || f.length > 240) bad(fw, 'a fact is a sentence of 10 to 240 characters');
+          else {
+            if (FACT_RANKING.test(f)) bad(fw, 'carries a ranking; rankings go in bio.ranks with their service');
+            if (FACT_PRIVATE.test(f)) bad(fw, 'is private detail, not a football fact');
+            if (/https?:\/\//i.test(f)) bad(fw, 'carries a link');
+          }
+        });
+      }
+    }
   };
-  data.recruits.forEach((r, i) => row(r, `recruits[${i}] ${r && r.name || '(no name)'}`, seen, counts, meta.asOf));
+  data.recruits.forEach((r, i) => row(r, `recruits[${i}] ${r && r.name || '(no name)'}`, seen, counts, meta.asOf, true));
 
   // Basketball (optional, added Nov. 30, 2026): its own block, so the football rows, counts and "as of" date above are untouched
   // and a page bundle pinned before it existed still reads this file. One team per program; the same row and rank rules apply.

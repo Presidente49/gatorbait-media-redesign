@@ -1,7 +1,7 @@
-<!-- GBM_RECRUITING_V1 src=__SHA__ immutable=1 bundle=sports-live/recruiting-tracker.js route=/gatorbait-media-blogs/categories/gator-recruiting redirect=/recruiting mode=keep (compact tracker above the section's story list). The stories stay hidden only until the tracker is drawn above them, so nothing jumps; the bundle lifts gbm-rtpre, and 7 seconds is the safety net. -->
+<!-- GBM_RECRUITING_V1 src=__SHA__ immutable=1 bundle=sports-live/recruiting-tracker.js board=sports-live/recruiting-board.js (the Signee Board, started beside the tracker; the tracker waits up to 1.5 s for it, then draws without it) route=/gatorbait-media-blogs/categories/gator-recruiting redirect=/recruiting mode=keep (compact tracker above the section's story list). The stories stay hidden only until the tracker is drawn above them, so nothing jumps; the bundle lifts gbm-rtpre, and 7 seconds is the safety net. -->
 <style id="gbm-recruit-shell">html.gbm-rtpre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-recruit-loader">(function(){
 if(window.__GBMRT_LOADER__)return;window.__GBMRT_LOADER__=1;
-var loaded=false,H=document.documentElement.classList,R=/^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
+var B='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/sports-live/',loaded=false,H=document.documentElement.classList,R=/^\/(recruiting|gatorbait-media-blogs\/categories\/gator-recruiting)\/?$/;
 function on(){return R.test(location.pathname||'')}
 function stop(){clearTimeout(window.__GBMRT_T__);H.remove('gbm-rtpre')}
 function sync(){if(!on()){stop();return}
@@ -9,6 +9,7 @@ if(window.__GBM_RECRUIT__||loaded)return;
 loaded=true;H.add('gbm-rtpre');window.__GBMRT_T__=setTimeout(stop,7000);
 window.__GBM_RECRUIT_CFG__={keep:true};
 try{window.__GBM_RECRUIT_FEED__=fetch('https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json?b='+Math.floor(Date.now()/3e5)).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}catch(e){}
-var s=document.createElement('script');s.id='gbm-recruit-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/sports-live/recruiting-tracker.js';s.onerror=function(){loaded=false;stop()};s.onload=function(){setTimeout(stop,1500)};document.head.appendChild(s)}
+window.__GBM_BOARD_P__=new Promise(function(r){var b=document.createElement('script');b.id='gbm-recruit-board-bundle';b.async=true;b.src=B+'recruiting-board.js';b.onload=function(){r(1)};b.onerror=function(){r(0)};document.head.appendChild(b)});
+var s=document.createElement('script');s.id='gbm-recruit-bundle';s.async=true;s.src=B+'recruiting-tracker.js';s.onerror=function(){loaded=false;stop()};s.onload=function(){setTimeout(stop,1500)};document.head.appendChild(s)}
 sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
 })();</script>

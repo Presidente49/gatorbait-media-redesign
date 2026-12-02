@@ -74,7 +74,8 @@ export function validatePortal(data) {
       if (!r.position) bad(w, 'lacks a position');
       if (r.eligibility != null && typeof r.eligibility !== 'string') bad(w, 'eligibility must be text or null');
       if (!statuses.includes(r.status)) bad(w, `status must be one of ${statuses.join(', ')}`);
-      Object.keys(r).forEach((k) => { if (PRIVATE_KEYS.test(k)) bad(w, `field "${k}" is private detail or a photo and may not be stored`); });
+      // `photo` is allowed only on a Signed football row of recruits.json (Florida Athletics' signing-day portraits, validate.mjs); no portal row may carry one.
+      Object.keys(r).forEach((k) => { if (PRIVATE_KEYS.test(k) || k === 'photo') bad(w, `field "${k}" is private detail or a photo and may not be stored`); });
       Object.keys(r).filter((k) => /Date$/.test(k)).forEach((k) => when(w, k, r[k]));
       if (!real(r.readDate)) bad(w, 'row lacks the date it was read');
       const src = Array.isArray(r.sources) ? r.sources : [];

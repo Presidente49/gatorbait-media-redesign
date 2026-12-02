@@ -77,7 +77,9 @@ test('the bundle is current, small, ASCII, and shows nothing unverified', () => 
   const data = JSON.parse(snap);
   assert.equal(data.recruits.length, load().recruits.length);
   assert.ok(!/:null\b/.test(snap), 'no null travels to the page');
-  assert.ok(!/"stars"|"note"|reportedUnverified|2026-12-0[2-9]/.test(snap), 'no stars, working notes or unconfirmed signing dates in the bundle');
+  assert.ok(!/"stars"|"note"|reportedUnverified/.test(snap), 'no stars, working notes or unconfirmed signing dates in the bundle');
+  // Signed rows carry their own signedDate from Dec. 2 on; the signing PERIOD dates still travel only once confirmed.
+  if (load().meta.signingPeriod.start == null) assert.ok(!/"start"|"end"/.test(JSON.stringify((data.meta || {}).signingPeriod || {})), 'no unconfirmed signing-period dates in the bundle');
   assert.ok(!/gator\s*country/i.test(text.replace(/gator\\s\*country\|gatorcountry/g, '')), 'Gator Country appears only as the block pattern');
   assert.ok(!/<img|\\u2605|\\u2606|background-image/.test(text), 'no photos and no star icons');
   const families = [...text.matchAll(/family=([A-Za-z+]+)/g)].map((m) => m[1]);
@@ -98,7 +100,7 @@ test('basketball sits in its own block under the same desk rules, and football i
   assert.deepEqual(bb.teams.map((t) => t.sport), ['mens-basketball', 'womens-basketball']);
   assert.equal(d.recruits.length, 43, 'no basketball row was added to the football list');
   assert.ok(!d.recruits.some((r) => bb.teams.some((t) => t.recruits.some((x) => x.name === r.name))));
-  assert.equal(d.meta.asOf, '2026-11-29', 'the football "as of" date is not moved by a basketball read');
+  assert.equal(d.meta.asOf, '2026-12-02', 'the football "as of" date is the last football read (Dec. 2 signings), not moved by a basketball read');
   for (const t of bb.teams) for (const r of t.recruits) {
     assert.ok(r.sourceLog.length >= 2 && new Set(r.sources.map((u) => new URL(u).hostname)).size >= 2, `${r.name}: two or more sources`);
     assert.ok(r.status !== 'Signed' || (r.sources.some((u) => /floridagators\.com/.test(u)) && r.sources.filter((u) => !/floridagators\.com/.test(u)).length >= 2), `${r.name}: Signed stands on the school and two outlets`);
@@ -112,7 +114,7 @@ test('basketball sits in its own block under the same desk rules, and football i
   fails((x) => { x.basketball.teams[1].classRanks[0].readDate = null; }, /ranking lacks the date it was read/);
   fails((x) => { x.basketball.teams[1].recruits[2].gpa = 3.8; }, /private detail/);
   fails((x) => { x.basketball.teams[1].recruits[1].publicNote = 'Per Gator Country.'; }, /Gator Country/);
-  fails((x) => { x.basketball.teams[0].recruits[1].sourceLog[0].readDate = '2099-01-01'; }, /after its asOf/);
+  fails((x) => { x.basketball.teams[0].recruits[1].sourceLog[0].readDate = '2099-01-01'; }, /after (its|meta\.)asOf/);
   fails((x) => { x.basketball.asOf = '2026-11-01'; }, /before meta\.asOf/);
   const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
   assert.ok(src.includes("fold('rt-g-basketball'"), 'Basketball is a closed fold');

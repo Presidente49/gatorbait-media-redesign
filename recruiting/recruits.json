@@ -48,18 +48,18 @@
   "classRanks": [
    {
     "service": "247Sports Composite",
-    "rank": 5,
-    "readDate": "2026-11-29",
+    "rank": 6,
+    "readDate": "2026-12-02",
     "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
-    "note": "27 commits: 2 five-star, 18 four-star, 7 three-star; 287.70 points, 91.18 average. Page updated 11/29/26 5:15 p.m. CST, read 8:30 p.m. ET.",
+    "note": "Re-read Dec. 2, 1:54 p.m. ET: No. 6, 27 commits, 287.70 points. Was No. 5 on the Nov. 29 read (8:30 p.m. ET).",
     "classYear": 2027
    },
    {
     "service": "247Sports",
-    "rank": 10,
-    "readDate": "2026-11-29",
+    "rank": 11,
+    "readDate": "2026-12-02",
     "url": "https://247sports.com/season/2027-football/teamrankings/",
-    "note": "247Sports own (non-composite) team ranking; 27 commits, 261.24 points, 89.59 average. Page updated 11/29/26 5:15 p.m. CST.",
+    "note": "247Sports own (non-composite) team ranking, re-read Dec. 2, 1:54 p.m. ET: No. 11, 27 commits, 261.24 points. Was No. 10 on the Nov. 29 read.",
     "classYear": 2027
    },
    {
@@ -67,7 +67,7 @@
     "rank": 4,
     "readDate": "2026-11-29",
     "url": "https://www.si.com/college/florida/football/gators-get-big-jump-in-recruiting-rankings-after-5-star-flip",
-    "note": "Secondhand and dated: SI reported Oct. 16 that ESPN moved Florida from No. 8 to No. 4. ESPN's class-rankings pages returned an empty page to every reader Nov. 29 (HTTP 202); current rank unverified.",
+    "note": "Secondhand and dated: SI reported Oct. 16 that ESPN moved Florida from No. 8 to No. 4. ESPN's class-rankings pages returned an empty page (HTTP 202) to every reader Nov. 29 and again Dec. 2, 1:54 p.m. ET; ESPN's recruiting APIs list no class ranking. Current rank unverified, so the page says it was not re-read since Oct. 16.",
     "secondhand": {
      "by": "SI",
      "date": "2026-10-16"

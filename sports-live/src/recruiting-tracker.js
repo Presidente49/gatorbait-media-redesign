@@ -181,14 +181,14 @@
       if (rows[x[0]].length) groups += pgroup(P, x[0], x[1], rows[x[0]]);
       else plan = plan.concat(pnotes(P, x[0]).filter(function (s) { return s.empty !== true; }));
     });
-    if (plan.length) groups += fold('rt-p-plan', 3, 'Florida’s portal plan', plan.length, ['report', 'reports'], '<div class="rt-pqs">' + plan.map(pnote).join('') + '</div>');
+    if (plan.length) groups += fold('rt-p-plan', 3, 'Portal reports', plan.length, ['report', 'reports'], '<div class="rt-pqs">' + plan.map(pnote).join('') + '</div>');
     if (total) {
       head = '<p class="rt-ps">' + (date(P.meta.asOf) ? 'As of ' + esc(date(P.meta.asOf, 1)) + ': ' : '') + '<b>' + rows.leaving.length + '</b> leaving · <b>' + rows.coming.length + '</b> coming in · <b>' + rows.targets.length + '</b> ' + (rows.targets.length === 1 ? 'target' : 'targets') + '</p>' + pwindow(P);
     } else {
       var ws = (P.meta.windows || []).filter(function (x) { return x && has(x.label) && url(x.sourceUrl) && span(x.start, x.end) && !BANNED.test(JSON.stringify(x)); });
       var fb = ws.filter(function (x) { return x.sport === 'football'; })[0], other = ws.filter(function (x) { return x.sport !== 'football'; });
       var by = ws.length && ws.every(function (x) { return x.sourceUrl === ws[0].sourceUrl; }) ? ws[0] : fb;
-      head = '<p class="rt-ps">Football portal window: ' + (fb ? '<span class="rt-nw">' + esc(span(fb.start, fb.end, 1)) + '</span>' : 'dates not yet confirmed') + (!other.length && fb && by ? ', per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) : '') + '. No Florida moves yet; every entry and commitment will be listed here.</p>' +
+      head = '<p class="rt-ps">Football portal window: ' + (fb ? '<span class="rt-nw">' + esc(span(fb.start, fb.end, 1)) + '</span>' : 'dates not yet confirmed') + (!other.length && fb && by ? ', per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) : '') + '. No Florida entry is confirmed yet' + (plan.length ? '; reports are below' : '') + '.</p>' +
         (!other.length ? '' : '<p class="rt-pw">' + other.map(function (x) { return esc(x.label) + ' <span class="rt-nw">' + esc(span(x.start, x.end, 1)) + '</span>'; }).join(' · ') +
         (by ? (other.length ? '. ' : '') + 'Dates per ' + link(by.sourceUrl, /^NCAA$/.test(by.source || '') ? 'the NCAA' : (by.source || host(by.sourceUrl))) + '.' : '') + '</p>');
     }
@@ -284,8 +284,8 @@
       (tiles ? '<div class="rt-tiles">' + tiles + '</div>' : '') +
       (cnt ? '<ul class="rt-cnt">' + cnt + '</ul>' : '') +
       (moves.length ? '<p class="rt-lm"><b>Latest moves.</b> ' + moves.join(' · ') + '</p>' : '') +
-      second.map(function (x) { return '<p class="rt-p">' + esc(x.service) + ': No. ' + esc(x.rank) + ', ' + link(x.url, 'reported by ' + x.secondhand.by + ', ' + date(x.secondhand.date, 1)) + '.</p>'; }).join('') +
-      '<p class="rt-sign"><b>Signing period.</b> ' + (confirmed ? 'The early period ' + (date(sp.end) && sp.end !== sp.start ? 'runs ' + esc(date(sp.start)) + ' to ' + esc(date(sp.end)) : 'opens ' + esc(date(sp.start))) + ', per ' + link(sp.sourceUrl, host(sp.sourceUrl) || 'the published calendar') + '.' : 'Dates are not yet confirmed.') + ' Commitments are verbal until a player signs.</p>' +
+      second.map(function (x) { return '<p class="rt-p">' + esc(x.service) + ': not re-read since ' + esc(date(x.secondhand.date, 1)) + ' (' + link(x.url, esc(x.secondhand.by) + ' reported No. ' + esc(x.rank)) + ').</p>'; }).join('') +
+      '<p class="rt-sign"><b>Signing period.</b> ' + (confirmed ? 'The early period ' + (date(sp.end) && sp.end !== sp.start ? 'runs ' + esc(date(sp.start)) + ' to ' + esc(date(sp.end)) : (sp.start <= M.asOf ? 'is open now' : 'opens ' + esc(date(sp.start)))) + ', per ' + link(sp.sourceUrl, host(sp.sourceUrl) || 'the published calendar') + '.' : 'Dates are not yet confirmed.') + ' Commitments are verbal until a player signs.</p>' +
       '</section></div>';
 
     /* 2027 commitments: one closed group per position. Offense and defense are separate stacks, so an open group moves only what is under it. */
@@ -329,7 +329,7 @@
     more += fold('rt-g-sources', 2, 'Sources and method', null, PLAYER, '<div class="rt-src">' +
       '<p>Everything on this page was read on ' + esc(date(M.asOf)) + ' unless a line gives another date. A commitment or target with no badge was listed by two or more outlets that day; “Single report, unconfirmed” means one outlet did. No player’s own announcement was read for this update, and Florida does not comment on a recruit before he signs.</p>' +
       '<p>Ratings and rankings are shown exactly as each service listed them, with the service named and the date read. Services disagree, so where two were read, both appear. No star ratings are shown because none could be read. Heights and weights are 247Sports’ figures where 247Sports listed the player and ESPN’s otherwise.</p>' +
-      second.map(function (x) { return '<p>' + esc(x.service) + '’s own class ranking was not read for this page. The ' + esc(x.service) + ' figure shown is what ' + esc(x.secondhand.by) + ' reported on ' + esc(date(x.secondhand.date)) + '.</p>'; }).join('') +
+      second.map(function (x) { return '<p>' + esc(x.service) + '’s own class ranking could not be read for this page. The last ' + esc(x.service) + ' figure we have is what ' + esc(x.secondhand.by) + ' reported on ' + esc(date(x.secondhand.date)) + '.</p>'; }).join('') +
       (missing.length ? '<p>' + esc(missing.join(' and ')) + ' could not be read on ' + esc(date(M.asOf)) + ', so no ' + esc(missing.join(' or ')) + ' ranking appears here.</p>' : '') +
       (confirmed ? '' : '<p>The dates of the early signing period are not yet confirmed' + (url(sp.sourceUrl) ? ' from ' + link(sp.sourceUrl, 'the NCAA recruiting calendar') : '') + '. This page will carry them once a primary source publishes them.</p>') +
       ex.map(function (x) { return '<p>Not listed: ' + esc(x.name) + '. ' + esc(x.reason) + '</p>'; }).join('') +

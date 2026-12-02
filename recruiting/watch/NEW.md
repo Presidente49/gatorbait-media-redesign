@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 2 at 4:29 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 2 at 4:45 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -80,6 +80,8 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
+- **4:45 p.m.** · NEW HEADLINE · **Peyton Miller** (2027) · tip: AOL.com (via Google News): "Florida signs four-star interior lineman Peyton Miller" (4:16 p.m. Dec. 2). A tip: read the story and confirm with a named source. [AOL.com (via Google News)](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVmYtM0xQdmNkWmdabkV1U1JmUnJiQ2RHY0hlOHhHZ2hqbFc5T0FEeUtCM0tUeThUcWNpd24yWmhnNXJsdVZDQUgyQXdGVkFseE43U2U3bU5YWHVOU0M2OF9UZE1kMW1xa0xhaEpFMHAyTDRMRWhEUDZSdFBaWkN5dW5R?oc=5)
+- **4:45 p.m.** · NEW HEADLINE · tip: WCJB (via Google News): "Sumrall signs 27 student athletes for Gators on National Signing Day" (4:15 p.m. Dec. 2). A tip: read the story and confirm with a named source. [WCJB (via Google News)](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFg1MmJYZHA4RHFjcjdaNkdtSGR0Y1k0c1FwbEZsbjduTFZ2Nk0ya0RMalhaRWRvTkJWSHBZWkstdHBmMEF4NUNnZTFROW1kZy1OcHpScng3ZHg0TWlvOUFfTFJLY01ZbDc5a0EwU0VSd19IdnBoNnlxMTdsUlpKUGszdFZTV2xiYU04eHFUWG5jemxoa0dYY3Rn?oc=5)
 - **4:29 p.m.** · NEW HEADLINE · **Easton Royal** (2027) · tip: Wisevoter (via Google News): "Florida Signs 5-Star Receiver Easton Royal" (4:23 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Wisevoter (via Google News)](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHNVR1d2ZDJGQUJybWhBa2RrSDBwaXdlQ0xKeUVsM2NpSy01VzN3UVVsZ2dfeVJoUmpySUZQb01BZ2VyV0RJTEhyMU9lTTlUZlM2VUdMTTlydk0wVmtWT1VLVS04UEJ4NDdfSC1IZG40U29BVmRnZXFub2RRMm5FYUFrS19pY3ZDU0FTR1R4ck5TN1l5LTJ1R1RmdFptTFk2TWxEYQ?oc=5)
 - **4:29 p.m.** · NEW HEADLINE · **Maxwell Hiller** (2027) · tip: Yahoo Sports (via Google News): "Top-four recruit, 5-star OL Maxwell Hiller signs with Florida" (4:12 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Yahoo Sports (via Google News)](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUd0UlRrUGdKWHdVRWl4Q3h5Q3FrN2JrR1Nfb09uczlzZDRIMlVkLWFjRW42dEtudHFERHJXWlVZWGxTX3RUTzNaUzBxUjNWTUlQRUw4ZWp6a3l5cDNsMUZVdm1xU2FtY2RTelpyS1VhbDhpVnJDUFRqM1BhT19Wa25UUVhvUUZnQ1pvcEpxVHpVNE0?oc=5)
 - **4:29 p.m.** · NEW HEADLINE · **De'Voun Kendrick** (2027) · tip: 247Sports (via Google News): "Three-star DL De'Voun Kendrick signs with Florida" (11:45 a.m. Dec. 2). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0l3U3JIYTNLTkE5QjBWSUhFRE1fdVJDODVfaUlOUExQR3gwOG9zTXJxNjFNc1AxbkdTNmYyN2NJaE5sVklValpBNTYtcEQwa1VZczZ3THNranJ6RTdPSWM4b3RSWUoxT2Q3TF80ckZBSzhqNjlKYkp4UkFkOVM2ZkZCOEdHOC0zdXpRSjBKYzZhSWNhdWhqYjhwZnlLcm9pMGJuUmRjaXFJaTNBSFRhbnBENjExTW8?oc=5)
@@ -141,8 +143,8 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 4:29 p.m.) | 27 commits (read 4:29 p.m.) |
-| 2028 | 3 committed | 3 commits (read 4:29 p.m.) | 3 commits (read 4:29 p.m.) |
+| 2027 | 27 committed | 27 commits (read 4:45 p.m.) | 27 commits (read 4:45 p.m.) |
+| 2028 | 3 committed | 3 commits (read 4:45 p.m.) | 3 commits at the last good read, Dec. 2 4:29 p.m.; not loading now |
 
 - ESPN shows Maxwell Hiller, Easton Royal (2027) as signed; recruits.json says committed.
 - 247Sports shows Maxwell Hiller, Easton Royal (2027) as signed; recruits.json says committed.
@@ -153,24 +155,24 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 2 4:29 p.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 2 4:29 p.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 2 4:45 p.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 2 4:45 p.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 2 11:29 a.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 2 11:29 a.m. |
-| 247Sports Florida 2027 commits | loaded | 27 | Dec. 2 4:29 p.m. |
-| 247Sports Florida 2028 commits | loaded | 3 | Dec. 2 4:29 p.m. |
+| 247Sports Florida 2027 commits | loaded | 27 | Dec. 2 4:45 p.m. |
+| 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | Dec. 2 4:29 p.m. |
 | 247Sports Composite 2027 team rankings | not loaded: HTTP 406 |  | Dec. 2 3:44 p.m. |
-| 247Sports 2027 team rankings | not loaded: HTTP 406 |  | Dec. 2 3:44 p.m. |
-| 247Sports Florida 2027 targets | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 2 2:27 p.m. |
+| 247Sports 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 2 3:44 p.m. |
+| 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 2 2:27 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 2 4:29 p.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 2 4:29 p.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 2 4:29 p.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 2 4:45 p.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 2 4:45 p.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 2 4:45 p.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 35 | Dec. 2 4:29 p.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 85 | Dec. 2 4:29 p.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 39 | Dec. 2 4:45 p.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 89 | Dec. 2 4:45 p.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

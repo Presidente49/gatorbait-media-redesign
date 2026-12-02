@@ -1,6 +1,6 @@
 /* GatorBait Game Center: Florida vs. Duke, Tue. Dec. 1, 2026 (ESPN event 401906775).
    Time-boxed module for the Magazine page. The reader's browser pulls live numbers from ESPN; nothing is republished during the game.
-   Tabbed score card (Plays, Box score, Team stats, Rosters). Kill switch: disable the loader embed. Self-removes after SHOW_UNTIL. Barlow only. */
+   Tabbed score card (Plays, Box score, Team stats, Rosters) plus an Around the league scoreboard (ESPN, all other D-I games). Kill switch: disable the loader embed. Self-removes after SHOW_UNTIL. Barlow only. */
 (function () {
   'use strict';
   if (window.__GBGC__) return; window.__GBGC__ = 1;
@@ -54,7 +54,15 @@
     '#gbgc .gb-ro{margin:0;padding:0;list-style:none}#gbgc .gb-ro li{display:flex;align-items:center;gap:12px;padding:9px 2px;border-bottom:1px solid #1A2A5E}#gbgc .gb-jb{flex:none;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#1B2F78;color:#fff;font:800 18px/1 "Barlow Condensed",Barlow,sans-serif}#gbgc .gb-ro div{min-width:0;flex:1 1 auto}#gbgc .gb-ro strong{display:block;font-size:17px;font-weight:700;line-height:1.15;color:#fff}#gbgc .gb-ro small{display:block;margin-top:2px;font-size:13px;line-height:1.25;color:#9FB0E8}#gbgc .gb-co{margin:10px 0 0;font-size:14px;color:#D5DAEA}' +
     '#gbgc a.gb-btn{display:flex;align-items:center;justify-content:center;min-height:52px;margin:14px 0 0;padding:12px 16px;line-height:1.2;text-align:center;border-radius:12px;background:#FA4616;color:#08143A;font-weight:800;font-size:17px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}' +
     '#gbgc a.gb-l{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:4px;padding:8px 6px;text-align:center;color:#fff;font-weight:700;font-size:15px;line-height:1.25;text-decoration:underline;text-decoration-color:#FA4616;text-underline-offset:3px}#gbgc .gb-src{margin:8px 0 0;text-align:center;font-size:12px;line-height:1.35;color:#9FB0E8}' +
-    '@media(min-width:768px){#gbgc{padding:30px 32px 36px}#gbgc .gb-scs{font-size:72px;gap:14px}#gbgc .gb-tn{font-size:30px}#gbgc .gb-lg{width:72px;height:72px}#gbgc .gb-lg img{width:56px;height:56px}#gbgc .gb-tip{font-size:44px}#gbgc .gb-cd{font-size:17px}#gbgc .gb-pn{padding:16px 18px 18px}#gbgc .gb-tb{font-size:19px}#gbgc .gb-chips{padding:14px 16px 0}#gbgc .gb-sbd{padding:22px 24px 18px}#gbgc .gb-wp,#gbgc .gb-ld{padding-left:20px;padding-right:20px}#gbgc td,#gbgc th{padding:9px 10px}#gbgc td:first-child,#gbgc th:first-child{max-width:190px;min-width:170px}}';
+    '#gbgc .gb-lgs{margin:22px 0 0}#gbgc .gb-lgh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}#gbgc .gb-lgh .gb-k{margin:0}#gbgc .gb-lu{font-size:13px;font-weight:700;color:#9FB0E8;font-variant-numeric:tabular-nums;white-space:nowrap}' +
+    '#gbgc .gb-lgn{margin:0;padding:10px 14px;font-size:14px;line-height:1.3;color:#D5DAEA;border-bottom:1px solid #23346A}#gbgc .gb-lgn.bad{color:#FFB39A;font-weight:700}' +
+    '#gbgc .gb-lgl{margin:0;padding:0;list-style:none}#gbgc .gb-lt{display:flex;align-items:center;gap:8px;margin:0;padding:9px 12px 6px;background:#0A1640;border-top:1px solid #23346A;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#FFB39A}#gbgc .gb-lt:first-child{border-top:0}#gbgc .gb-lt .gb-dot{flex:none}' +
+    '#gbgc .gb-g{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;padding:9px 12px;border-top:1px solid #1A2A5E}#gbgc .gb-lt+.gb-g{border-top:0}#gbgc .gb-gm{flex:1 1 auto;min-width:0}' +
+    '#gbgc .gb-gt{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:16px;line-height:1.35;color:#9FB0E8;font-weight:600}#gbgc .gb-gt.w{color:#fff;font-weight:700}#gbgc .gb-gn{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#gbgc .gb-gr{margin-right:2px;font-size:12px;font-weight:700;color:#9FB0E8}#gbgc .gb-gp{flex:none;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}' +
+    '#gbgc .gb-gc{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:10px;background:#162866;color:#D5DAEA;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}' +
+    '#gbgc .gb-gs{flex:none;width:76px;text-align:right;font-size:14px;line-height:1.25;font-weight:700;color:#D5DAEA;font-variant-numeric:tabular-nums}#gbgc .gb-gs b{display:block;font-weight:800}#gbgc .gb-gs small{display:block;font-size:12px;font-weight:600;color:#9FB0E8}#gbgc .gb-g.lv .gb-gs b{color:#FFB39A}' +
+    '#gbgc .gb-lgs .gb-more{margin:12px 0 0}' +
+    '@media(min-width:768px){#gbgc{padding:30px 32px 36px}#gbgc .gb-scs{font-size:72px;gap:14px}#gbgc .gb-tn{font-size:30px}#gbgc .gb-lg{width:72px;height:72px}#gbgc .gb-lg img{width:56px;height:56px}#gbgc .gb-tip{font-size:44px}#gbgc .gb-cd{font-size:17px}#gbgc .gb-pn{padding:16px 18px 18px}#gbgc .gb-tb{font-size:19px}#gbgc .gb-chips{padding:14px 16px 0}#gbgc .gb-sbd{padding:22px 24px 18px}#gbgc .gb-wp,#gbgc .gb-ld{padding-left:20px;padding-right:20px}#gbgc td,#gbgc th{padding:9px 10px}#gbgc td:first-child,#gbgc th:first-child{max-width:190px;min-width:170px}#gbgc .gb-g{padding:10px 16px}#gbgc .gb-gs{width:96px}}';
 
   function parse(j) {
     var c = j.header.competitions[0], ty = (c.status && c.status.type) || {};
@@ -210,7 +218,7 @@
       '<div class="gb-tabs" role="tablist" aria-label="Game Center sections" id="gbgc-tabs">' + TABS.map(function (t) { return '<button type="button" role="tab" class="gb-tb" id="gbgc-t-' + t[0] + '" data-tab="' + t[0] + '" aria-controls="gbgc-pn">' + t[1] + '</button>'; }).join('') + '</div>' +
       '<div class="gb-pn" id="gbgc-pn" role="tabpanel"></div></div>' +
       '<a class="gb-btn" href="/group/the-gatorbait-board/discussion">Talk about the game on the GatorBait Board</a>' +
-      '<a class="gb-l" href="/post/the-big-question-for-florida-duke-where-is-the-defense">Read Franz Beard’s preview: Where is the defense?</a><p class="gb-src" id="gbgc-ft"></p></div>';
+      '<a class="gb-l" href="/post/the-big-question-for-florida-duke-where-is-the-defense">Read Franz Beard’s preview: Where is the defense?</a><section class="gb-lgs" id="gbgc-lg" aria-label="Around the league"></section><p class="gb-src" id="gbgc-ft"></p></div>';
     last = {};
   }
   function put(id, html) { if (last[id] === html) return false; last[id] = html; var el = root.querySelector('#' + id); if (el) el.innerHTML = html; return true; }
@@ -235,9 +243,122 @@
     }
     var ft = 'Live numbers: ESPN' + (s === 'in' ? '. Refreshes every 20 seconds.' : s === 'post' ? '. Final numbers. The GatorBait game story follows after the game.' : '. Numbers update here once the game tips off.');
     put('gbgc-ft', esc(ft));
+    lgDraw();
     if (bar) { var b = barText(p); bar.innerHTML = '<span class="gb-live">' + esc(b[0]) + '</span><span class="gb-t">' + esc(b[1]) + '</span><span class="gb-go">' + esc(b[2]) + ' &rarr;</span>'; }
   }
+  /* Around the league: every other Division I men's game tonight, straight from ESPN's public scoreboard (same feed, read in the reader's browser). */
+  var LG_EVERY = 30000, LG_RETRY = 15000, LG_CAP = { in: 8, pre: 6, post: 4 }, LG_SEC_ACC = { '23': 1, '2': 1 };
+  var lg = { rows: null, at: 0, err: false, all: false, timer: 0, busy: 0, key: '' };
+  function etp(ms) {
+    var o = { ymd: '', H: 0, M: 0 };
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+      o.ymd = p.year + p.month + p.day; o.H = (+p.hour) % 24; o.M = +p.minute; return o;
+    } catch (e) {
+      var d = new Date(ms - 5 * 3600e3), z = function (n) { return (n < 10 ? '0' : '') + n; };
+      o.ymd = d.getUTCFullYear() + z(d.getUTCMonth() + 1) + z(d.getUTCDate()); o.H = d.getUTCHours(); o.M = d.getUTCMinutes(); return o;
+    }
+  }
+  function apTime(ms) { if (!(ms > 0)) return 'TBD'; var t = etp(ms), h = t.H % 12 || 12; if (t.M === 0 && (t.H === 12 || t.H === 0)) return t.H === 12 ? 'noon' : 'midnight'; return h + (t.M ? ':' + (t.M < 10 ? '0' : '') + t.M : '') + ' ' + (t.H < 12 ? 'a.m.' : 'p.m.'); }
+  function hm(ms) { var t = etp(ms); return (t.H % 12 || 12) + ':' + (t.M < 10 ? '0' : '') + t.M; }
+  function lgUrl(ymd) { return 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=' + ymd + '&groups=50&limit=200'; }
+  function lgFetch(url) {
+    var ac = window.AbortController ? new AbortController() : null, to = ac ? setTimeout(function () { ac.abort(); }, 12000) : 0;
+    return fetch(url, { cache: 'no-store', signal: ac ? ac.signal : undefined }).then(function (r) { clearTimeout(to); if (!r.ok) throw new Error('http'); return r.json(); }, function (e) { clearTimeout(to); throw e; });
+  }
+  function lgSide(x) {
+    var tm = (x && x.team) || {}, r = (x && x.curatedRank && +x.curatedRank.current) || 0;
+    return { n: tm.shortDisplayName || tm.location || tm.abbreviation || 'TBD', full: tm.displayName || '', rank: r >= 1 && r <= 25 ? r : 0, conf: String(tm.conferenceId || ''), score: x && x.score != null ? String(x.score) : '' };
+  }
+  function lgPer(n) { return n === 1 ? '1st half' : n === 2 ? '2nd half' : n === 3 ? 'OT' : (n - 2) + 'OT'; }
+  function lgRows(ev) {
+    var out = [];
+    ev.forEach(function (e) {
+      if (!e || String(e.id) === EV) return;
+      var c = e.competitions && e.competitions[0]; if (!c || !c.status || !c.status.type || !c.competitors) return;
+      var xa = null, xh = null; c.competitors.forEach(function (x) { if (x.homeAway === 'away') xa = x; else if (x.homeAway === 'home') xh = x; });
+      if (!xa || !xh) return;
+      var ty = c.status.type, st = ty.state === 'pre' ? 'pre' : ty.state === 'in' ? 'in' : 'post', n = +c.status.period || 0, main = '', sub = '';
+      if (st === 'pre') main = apTime(Date.parse(e.date));
+      else if (st === 'in') { if (ty.name === 'STATUS_HALFTIME') main = 'Halftime'; else if (ty.name === 'STATUS_IN_PROGRESS' && n) { main = c.status.displayClock || ''; sub = lgPer(n); } else main = ty.shortDetail || ty.description || 'Live'; }
+      else if (ty.completed) { main = 'Final'; sub = n > 2 ? lgPer(n) : ''; }
+      else main = ty.description || 'Not played';
+      var a = lgSide(xa), h = lgSide(xh), ch = (c.notes || []).some(function (z) { return /SEC\s*[\/-]\s*ACC/i.test(z && z.headline || ''); });
+      var br = Math.min(a.rank || 99, h.rank || 99), sa = LG_SEC_ACC[a.conf] || LG_SEC_ACC[h.conf];
+      out.push({ id: String(e.id), st: st, done: st === 'post' && !!ty.completed, t: Date.parse(e.date) || 0, a: a, h: h, main: main, sub: sub, ch: ch, br: br, pr: br < 99 ? 0 : sa ? 1 : 2 });
+    });
+    out.sort(function (x, y) {
+      if (x.st !== y.st) return x.st === 'in' ? -1 : y.st === 'in' ? 1 : x.st === 'pre' ? -1 : 1;
+      if (x.st === 'post' && x.done !== y.done) return x.done ? -1 : 1;
+      if (x.st === 'pre') { if (x.t !== y.t) return x.t - y.t; }
+      return (x.pr - y.pr) || (x.br - y.br) || (x.t - y.t) || (x.id < y.id ? -1 : 1);
+    });
+    return out;
+  }
+  function lgLoad() {
+    if (!root || (lg.busy && Date.now() - lg.busy < 20000)) return Promise.resolve();
+    lg.busy = Date.now();
+    var t = etp(now()), days = [t.ymd]; if (t.H < 4) days.push(etp(now() - 864e5).ymd);
+    return Promise.all(days.map(function (d, i) { var q = lgFetch(lgUrl(d)).then(function (j) { if (!j || !j.events) throw new Error('shape'); return j.events; }); return i ? q.catch(function () { return []; }) : q; })).then(function (res) {
+      var seen = {}, ev = []; res.forEach(function (a) { a.forEach(function (e) { if (e && e.id != null && !seen[e.id]) { seen[e.id] = 1; ev.push(e); } }); });
+      lg.rows = lgRows(ev); lg.at = now(); lg.err = false;
+    }).catch(function () { lg.err = true; }).then(function () { lg.busy = 0; lgDraw(); lgSchedule(); });
+  }
+  function lgSchedule() {
+    clearTimeout(lg.timer); lg.timer = 0;
+    if (!root || !document.body.contains(root)) return;
+    if (now() > SHOW_UNTIL) { teardown(); return; }
+    if (document.hidden) return;
+    lg.timer = setTimeout(function () { lg.timer = 0; if (!document.hidden) lgLoad(); }, lg.err ? LG_RETRY : LG_EVERY);
+  }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function lgTeam(x, scored, win) {
+    var d = el('div', 'gb-gt' + (win ? ' w' : '')), nm2 = el('span', 'gb-gn');
+    if (x.rank) { nm2.appendChild(el('span', 'gb-gr', 'No. ' + x.rank)); nm2.appendChild(document.createTextNode(' ')); }
+    nm2.appendChild(document.createTextNode(x.n)); if (x.full) nm2.title = x.full;
+    d.appendChild(nm2); if (scored) d.appendChild(el('b', 'gb-gp', x.score || '0')); return d;
+  }
+  function lgRow(r) {
+    var scored = r.st === 'in' || r.done, sa = +r.a.score || 0, sh = +r.h.score || 0, li = el('li', 'gb-g' + (r.st === 'in' ? ' lv' : '')), m = el('div', 'gb-gm'), s = el('div', 'gb-gs');
+    m.appendChild(lgTeam(r.a, scored, scored && sa >= sh)); m.appendChild(lgTeam(r.h, scored, scored && sh >= sa));
+    if (r.ch) m.appendChild(el('span', 'gb-gc', 'SEC-ACC Challenge'));
+    s.appendChild(el('b', '', r.main)); if (r.sub) s.appendChild(el('small', '', r.sub));
+    li.appendChild(m); li.appendChild(s); return li;
+  }
+  function lgList() {
+    var host = root && root.querySelector('#gbgc-lgl'); if (!host) return;
+    var rows = lg.rows || [], sec = [['in', 'Live'], ['pre', 'Upcoming'], ['post', 'Final']], total = rows.length, over = false;
+    var key = (lg.all ? 'A' : 'C') + '|' + rows.map(function (r) { return [r.id, r.st, r.a.score, r.h.score, r.main, r.sub, r.a.rank, r.h.rank].join(','); }).join(';');
+    if (key === lg.key && host.firstChild) return; lg.key = key;
+    var frag = document.createDocumentFragment();
+    sec.forEach(function (S) {
+      var all = rows.filter(function (r) { return r.st === S[0]; }); if (!all.length) return;
+      var shown = lg.all ? all : all.slice(0, LG_CAP[S[0]]); if (shown.length < all.length) over = true;
+      var h = el('li', 'gb-lt'); if (S[0] === 'in') { var dt = el('span', 'gb-dot'); dt.setAttribute('aria-hidden', 'true'); h.appendChild(dt); }
+      h.appendChild(document.createTextNode(S[1] + ' (' + all.length + ')')); frag.appendChild(h);
+      shown.forEach(function (r) { frag.appendChild(lgRow(r)); });
+    });
+    while (host.firstChild) host.removeChild(host.firstChild);
+    host.appendChild(frag);
+    var mb = root.querySelector('#gbgc-lgm'); if (mb) { mb.textContent = ''; if (total && (over || lg.all)) { var b = el('button', 'gb-more', lg.all ? 'Show fewer games' : 'Show all ' + total + ' games'); b.type = 'button'; b.setAttribute('data-lg', '1'); b.setAttribute('aria-expanded', lg.all ? 'true' : 'false'); mb.appendChild(b); } }
+  }
+  function lgDraw() {
+    var box = root && root.querySelector('#gbgc-lg'); if (!box) return;
+    if (!box.firstChild) {
+      var hd = el('div', 'gb-lgh'); hd.appendChild(el('p', 'gb-k', 'Around the league')); var u = el('span', 'gb-lu'); u.id = 'gbgc-lgu'; hd.appendChild(u);
+      var card = el('div', 'gb-card'), nt = el('p', 'gb-lgn', 'Loading scores'); nt.id = 'gbgc-lgs'; nt.setAttribute('role', 'status');
+      var ul = el('ul', 'gb-lgl'); ul.id = 'gbgc-lgl'; var mb = el('div'); mb.id = 'gbgc-lgm'; var ft = el('p', 'gb-src', 'Other games: ESPN. All times Eastern. Refreshes every 30 seconds while this tab is open.');
+      card.appendChild(nt); card.appendChild(ul); box.appendChild(hd); box.appendChild(card); box.appendChild(mb); box.appendChild(ft); lg.key = '';
+    }
+    var u2 = box.querySelector('#gbgc-lgu'), nt2 = box.querySelector('#gbgc-lgs'), tx, bad = false;
+    u2.textContent = lg.at ? 'updated ' + hm(lg.at) + ' ET' : '';
+    if (lg.err) { tx = 'Scores unavailable, retrying.'; bad = true; } else if (!lg.rows) tx = 'Loading scores'; else if (!lg.rows.length) tx = 'No other games right now.'; else tx = '';
+    nt2.textContent = tx; nt2.className = 'gb-lgn' + (bad ? ' bad' : ''); nt2.style.display = tx ? '' : 'none';
+    lgList();
+  }
   function onClick(e) {
+    var lb = e.target.closest ? e.target.closest('[data-lg]') : null;
+    if (lb && root.contains(lb)) { lg.all = !lg.all; lgList(); var nb = root.querySelector('[data-lg]'); if (nb && nb.focus) nb.focus(); return; }
     var t = e.target.closest ? e.target.closest('[data-tab],[data-side],[data-more]') : null; if (!t || !root.contains(t)) return;
     if (t.hasAttribute('data-tab')) { tab = t.getAttribute('data-tab'); userTab = true; render(); return; }
     var key = t.hasAttribute('data-side') ? 'side=' + t.getAttribute('data-side') : 'more=1';
@@ -264,7 +385,7 @@
     var wait = s === 'in' ? 20000 : (SHOW_FROM + 3.5 * 3600e3 > now() && (Date.UTC(2026, 11, 2, 2, 30) - now()) < 3600e3 ? 30000 : 120000);
     timer = setTimeout(function () { if (document.hidden) { schedule(); return; } load().then(schedule); }, wait);
   }
-  function teardown() { clearTimeout(timer); clearInterval(tick); tick = 0; if (root && root.parentNode) root.parentNode.removeChild(root); if (bar && bar.parentNode) bar.parentNode.removeChild(bar); root = bar = null; last = {}; var s = document.getElementById('gbgc-css'); if (s) s.remove(); }
+  function teardown() { clearTimeout(timer); clearTimeout(lg.timer); lg = { rows: null, at: 0, err: false, all: false, timer: 0, busy: 0, key: '' }; clearInterval(tick); tick = 0; if (root && root.parentNode) root.parentNode.removeChild(root); if (bar && bar.parentNode) bar.parentNode.removeChild(bar); root = bar = null; last = {}; var s = document.getElementById('gbgc-css'); if (s) s.remove(); }
   function tickCd() {
     if (!root) return; var el = root.querySelector('.gb-cd'); if (!el) return;
     var tx = cdText(); if (el.textContent !== tx) el.textContent = tx;
@@ -282,11 +403,11 @@
     bar.addEventListener('click', function (e) { e.preventDefault(); root.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     cap.parentNode.insertBefore(root, cap.nextSibling); wrap.parentNode.insertBefore(bar, wrap);
     clearInterval(tick); tick = setInterval(tickCd, 1000);
-    render(); load().then(schedule);
+    render(); load().then(schedule); lgLoad();
   }
   var mo = null, t0 = 0;
   function watch() { mount(); if (!window.MutationObserver) return; if (mo) mo.disconnect(); mo = new MutationObserver(function () { if (t0) return; t0 = setTimeout(function () { t0 = 0; mount(); }, 150); }); mo.observe(document.body, { childList: true, subtree: true }); setTimeout(function () { if (mo) { mo.disconnect(); mo = null; } }, 30000); }
   window.addEventListener('popstate', function () { setTimeout(watch, 50); }); window.addEventListener('gbmroutechange', function () { setTimeout(watch, 50); });
-  document.addEventListener('visibilitychange', function () { if (!document.hidden && root) { load().then(schedule); } });
+  document.addEventListener('visibilitychange', function () { if (!root) return; if (document.hidden) { clearTimeout(lg.timer); lg.timer = 0; return; } load().then(schedule); lgLoad(); });
   watch();
 })();

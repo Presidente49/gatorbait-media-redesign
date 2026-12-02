@@ -1,0 +1,9 @@
+<!-- GBM_GAMECENTER_V1 src=__SHA__ bundle=deploy/gameday-20261201-basketball/game-center.built.js route=/magazine window=Dec. 1 5 p.m. ET to Dec. 2 11 a.m. ET (self-removing). Kill switch: disable this embed. -->
+<script id="gbm-gc-loader">(function(){
+if(window.__GBGC_LOADER__)return;window.__GBGC_LOADER__=1;
+var T1=Date.UTC(2026,11,1,22,0),T2=Date.UTC(2026,11,2,16,0),loaded=false;
+function now(){return typeof window.__GBGC_NOW==='number'?window.__GBGC_NOW:Date.now()}
+function sync(){if(loaded||!/^\/magazine\/?$/.test(location.pathname||''))return;var n=now();if(n<T1||n>T2)return;loaded=true;
+var s=document.createElement('script');s.id='gbm-gc-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/deploy/gameday-20261201-basketball/game-center.built.js';s.onerror=function(){loaded=false};document.head.appendChild(s)}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

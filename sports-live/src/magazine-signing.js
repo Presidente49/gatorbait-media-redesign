@@ -56,7 +56,7 @@
   }
   function sdTable(D, m, which) {
     var T = obj(D.tables) || {}, X = obj(T[which]) || {}, rows = which === 'signed' ? m.signed : m.pending, cols = list(T.cols, 5), id = 'sd-' + which;
-    return '<section class="sd-list sd-' + which + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40), text(X.note, 200)) +
+    return '<section class="sd-list sd-sheet sd-' + which + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40), text(X.note, 200)) +
       '<div class="sd-t" role="table" aria-labelledby="' + id + '-t"><div class="sd-th" role="rowgroup"><div class="sd-tr" role="row">' + cols.map(function (c) { return '<span role="columnheader">' + esc(text(c, 30)) + '</span>'; }).join('') + '</div></div>' +
       '<div data-sd="' + which + '">' + sdRows(rows, text(X.none, 120)) + '</div></div>' + (which === 'pending' ? pgSrc(T.source) : '') + '</section>';
   }
@@ -69,36 +69,52 @@
   function sdRanks(m) { return m.ranks.map(function (x) { return '<li><b><small>No.</small> ' + esc(x.rank) + '</b> <span>' + esc(x.service) + '</span> <small>' + esc(x.line) + '</small></li>'; }).join(''); }
   function sdSnap(D, m) {
     var S = obj(D.snapshot) || {};
-    return '<section class="sd-snap" id="sd-snap" aria-labelledby="sd-snap-t">' + pgHeadSec('sd-snap', text(S.label, 40), text(S.note, 200)) + '<h3>' + esc(text(S.groups, 60)) + '</h3><ul class="sd-tiles" data-sd="groups">' + sdGroups(m) + '</ul>' +
+    return '<section class="sd-snap sd-sheet" id="sd-snap" aria-labelledby="sd-snap-t">' + pgHeadSec('sd-snap', text(S.label, 40), text(S.note, 200)) + '<h3>' + esc(text(S.groups, 60)) + '</h3><ul class="sd-tiles" data-sd="groups">' + sdGroups(m) + '</ul>' +
       '<h3>' + esc(text(S.ranks, 60)) + '</h3><ul class="sd-tiles sd-ranks" data-sd="ranks">' + sdRanks(m) + '</ul>' + pgSrc(S.source) + '</section>';
   }
   /* A story with no photo of its own gets a type plate in the same 16:9 box the photo cards use. plate.count puts the live count on it. */
   function sdPlate(P, m, big) {
     return '<span class="mz-frame sd-plate' + (big ? ' sd-plate-b' : '') + '" style="aspect-ratio:16/9" aria-hidden="true"><span class="sd-pt">' + esc(text(P.top, 40)) + '</span><b>' + esc(text(P.big, 14)) + '</b><span class="sd-pb"' + (P.count ? ' data-sd="count"' : '') + '>' + esc(P.count ? sdCountText(m) : text(P.sub, 60)) + '</span></span>';
   }
+  /* A game photo kept in this repository (not yet in Wix media), served from a pinned commit: exact 16:9 file, the plate's score laid over it as a chip. */
+  var SD_PHOTO = /^https:\/\/(cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/[\w.\/-]+\.jpg$/;
+  function sdPhoto(F, P) {
+    var src = text(F.src, 300); if (!SD_PHOTO.test(src)) return '';
+    return '<span class="mz-frame sd-ph" style="aspect-ratio:16/9"><img src="' + esc(src) + '" alt="' + esc(text(F.alt, 200)) + '" width="' + (num(F.width) || 1600) + '" height="' + (num(F.height) || 900) + '" loading="lazy" decoding="async">' +
+      (P ? '<span class="sd-chip" aria-hidden="true"><i>' + esc(text(P.top, 40)) + '</i><b>' + esc(text(P.big, 14)) + '</b></span>' : '') + '</span>';
+  }
   function sdCard(c, m, big) {
-    var P = obj(c.plate); if (!P) return dkCard(c, big);
+    var P = obj(c.plate), F = obj(c.photo), ph = F ? sdPhoto(F, P) : ''; if (!P && !ph) return dkCard(c, big);
     var u = safeUrl(c.url); if (!u || !text(c.title, 200)) return '';
     var h = big ? 'h2' : 'h3';
-    return '<a class="pg-card' + (big ? ' dk-lead' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '">' + sdPlate(P, m, big) + '<span class="dk-cb"><span class="pg-kick">' + esc(text(c.kicker, 80)) + (text(c.date, 20) ? ' · ' + esc(text(c.date, 20)) : '') + '</span><' + h + '>' + esc(text(c.title, 200)) + '</' + h + '><span class="dk-ex">' + esc(text(c.excerpt || c.dek, 340)) + '</span><span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
+    return '<a class="pg-card' + (big ? ' dk-lead' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '">' + (ph || sdPlate(P, m, big)) + '<span class="dk-cb"><span class="pg-kick">' + esc(text(c.kicker, 80)) + (text(c.date, 20) ? ' · ' + esc(text(c.date, 20)) : '') + '</span><' + h + '>' + esc(text(c.title, 200)) + '</' + h + '><span class="dk-ex">' + esc(text(c.excerpt || c.dek, 340)) + '</span>' + (ph && text(F.credit, 160) ? '<small class="pg-cr">' + esc(text(F.credit, 160)) + '</small>' : '') + '<span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
   }
-  function sdCards(X, id, m) {
+  function sdCards(X, id, m, at) {
     X = obj(X); var items = X ? list(X.items, 6).map(obj).filter(Boolean) : []; if (!items.length) return '';
-    return '<section class="pg-cards dk-cards sd-cards sd-n' + items.length + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40)) + '<div class="pg-cgrid">' + items.map(function (c) { return sdCard(c, m, 0); }).join('') + '</div></section>';
+    return '<section class="pg-cards dk-cards sd-cards sd-sheet sd-n' + items.length + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40)) + '<div class="pg-cgrid">' + items.map(function (c, i) { return sdCard(c, m, 0).replace(/^<a /, '<a id="sd-s' + (at + i) + '" '); }).join('') + '</div></section>';
   }
   function sdLead(D, m) {
     var L = obj(D.lead); if (!L) return '';
-    return '<section class="dk-leadsec sd-stories" id="sd-stories" aria-labelledby="sd-stories-t">' + pgHeadSec('sd-stories', text(L.label, 40)) + sdCard(L, m, 1) + '</section>';
+    return '<section class="dk-leadsec sd-stories sd-sheet" id="sd-stories" aria-labelledby="sd-stories-t">' + pgHeadSec('sd-stories', text(L.label, 40)) + sdCard(L, m, 1) + '</section>';
   }
+  /* Departments: the closing band. Each item a small kicker, a bold headline (a link when it has a site URL) and one line. */
   function sdNext(D) {
     var N = obj(D.next), items = N ? list(N.items, 4).map(obj).filter(function (x) { return x && text(x.v, 300); }) : []; if (!items.length) return '';
-    return '<section class="sd-next" id="sd-next" aria-labelledby="sd-next-t">' + pgHeadSec('sd-next', text(N.label, 40)) + '<ul>' + items.map(function (x) { return '<li><b>' + esc(text(x.k, 30)) + '</b><p>' + esc(text(x.v, 300)) + '</p></li>'; }).join('') + '</ul>' + pgSrc(N.source) + '</section>';
+    return '<section class="sd-next sd-sheet" id="sd-next" aria-labelledby="sd-next-t">' + pgHeadSec('sd-next', text(N.label, 40)) + '<ul>' + items.map(function (x) { var u = x.url ? pgReferenceUrl(x.url) : '';
+      return '<li>' + (text(x.kick, 30) ? '<i>' + esc(text(x.kick, 30)) + '</i>' : '') + '<b>' + (u ? '<a href="' + esc(u) + '">' + esc(text(x.k, 30)) + '</a>' : esc(text(x.k, 30))) + '</b><p>' + esc(text(x.v, 300)) + '</p></li>'; }).join('') + '</ul>' + pgSrc(N.source) + '</section>';
+  }
+  /* The right page of the spread: every story in the issue, numbered, each a jump to its card below (the card keeps the one link to the post). */
+  function sdStories(D) { return [obj(D.lead)].concat(list((obj(D.cards) || {}).items, 6), list((obj(D.more) || {}).items, 6)).map(obj).filter(function (c) { return c && safeUrl(c.url) && text(c.title, 200); }); }
+  function sdIndex(D) {
+    var X = obj(D.index) || {}, all = sdStories(D); if (!all.length) return '';
+    return '<nav class="sd-idx" id="sd-idx" aria-labelledby="sd-idx-t"><h2 id="sd-idx-t">' + esc(text(X.label, 40) || 'In this issue') + (text(X.note, 80) ? '<small>' + esc(text(X.note, 80)) + '</small>' : '') + '</h2><ol>' +
+      all.map(function (c, i) { return '<li><a href="#' + (i ? 'sd-s' + i : 'dk-lead') + '"><b>' + (i < 9 ? '0' : '') + (i + 1) + '</b><span>' + esc(text(c.title, 200)) + '</span><small>' + esc(text(c.kicker, 80)) + '</small></a></li>'; }).join('') + '</ol></nav>';
   }
   function sdYear(D) { return num((obj(D.feed) || {}).year) || 2027; }
   function renderSigning(D) {
     var m = sdModel(D.data, sdYear(D)); if (!m) throw new Error('signing edition: no class data');
     if (sdSeen.model && sdSeen.model.asOf >= m.asOf) m = sdSeen.model;
-    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + pgMast(D) + sdCover(D, m) + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D, m) + sdCards(D.cards, 'sd-more1', m) + sdCards(D.more, 'sd-more2', m) + sdNext(D) + pgFoot(D) + '</div>';
+    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + pgMast(D) + '<div class="sd-spread">' + sdCover(D, m) + sdIndex(D) + '</div>' + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D, m) + sdCards(D.cards, 'sd-more1', m, 1) + sdCards(D.more, 'sd-more2', m, 1 + list((obj(D.cards) || {}).items, 6).map(obj).filter(Boolean).length) + sdNext(D) + pgFoot(D) + '</div>';
   }
   /* Put fresher data on the page. Text nodes and list bodies only: no box above the lists is rebuilt, and nothing is touched when the data is the same. */
   function sdApply(root, D, m) {

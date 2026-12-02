@@ -4,6 +4,17 @@ Worker build for Jarvis. **Nothing here touches Wix, sends mail or posts.** The 
 
 Owner, Dec. 2: "Change the magazine then to be, you know, about national signing day."
 
+## New look (branch `jarvis/signing-day-magazine-new-look-20261202`, Dec. 2)
+
+Brenden rejected the near-black panels and flat type cards and supplied his background (`docs/design/BRAND-BACKGROUND.md`); he said yes to redoing the Magazine in it first, and to folding in the "New Directions" structure (contents page, split spread). Visual rework only: same data, count, lists, URLs, words and live refresh.
+
+- **Background:** the owner's image from Wix media (`d3cfa5_df82139702ce4150b59790b0f4489030`), one cut per screen: phones `fill/w_600,h_920,al_r` (62 KB, a portrait crop that keeps the scales, the silver band and the orange streak), 700-1399 px `w_1280,h_720` (83 KB), 1400 px and up `w_1920,h_1080` (165 KB). It sits behind the ticker, masthead and spread and again behind the footer (same file, no second download), fading into its own ground `#061e4d`, which is also the color while it loads. It scrolls with the page rather than `background-attachment: fixed` (iOS ignores fixed, and a transformed Wix ancestor would stretch it over the whole 6,000-11,000 px page).
+- **Spread (Concept B):** cover on the left page (kicker, the one h1, the "25 of 27 signed" hero with its meter, dek, two buttons) as blue glass over the background with a silver band and orange glow; **In this issue (Concept A)** on the right page, white, numbered 01-08 in big orange numerals with headline and byline and thin rules. Each entry jumps to its card on the page (`#dk-lead`, `#sd-s1`...`#sd-s7`), so each article URL is still linked once, by its card. Phones stack: cover, then contents.
+- **Reading sheets:** Signed, Still to sign, Class snapshot, Stories, More and What's next are white sheets with Gators-blue type and an orange top rule. Nothing readable sits on the texture; the masthead and footer sit on blue glass.
+- **Cards:** real photos at exact 16:9. The Duke final now carries a Chris Spears game photo (Alex Condon, 16:9 crop of `duke-game-07.jpg`, EXIF credit Chris Spears Photography) with a "Final 74-63" chip. It is not in Wix media yet, so it is served from this repository at a pinned commit through jsDelivr (`assets/gameday/basketball-20261201/photos/duke-condon-890x501.jpg`, 88 KB); the page accepts only that host pattern. The Signing Day Live and Tracker cards are type laid over a crop of the owner background (silver band, glow), not flat plates.
+- **Departments (Concept A):** What's next closes the page as four columns divided by thin rules: 4 p.m., Through Friday, Recruiting tracker, the GatorBait Board.
+- **Pull quote (Concept B):** skipped. No sourced quote is on the page or in the reused excerpts, and none was made up.
+
 ## What shipped (branch `jarvis/signing-day-magazine-20261202`)
 
 - `sports-live/magazine-issue-signing.json` (issue `2026-12-02-signing-day`), `sports-live/magazine-signing.js` (built bundle), `sports-live/magazine-signing-frame.html` (QA fixture), built by `MAG_VARIANT=signing node sports-live/build-magazine.mjs` (`--check` verifies).
@@ -14,7 +25,7 @@ Owner, Dec. 2: "Change the magazine then to be, you know, about national signing
 ### Page order
 Ticker (no countdown; the right slot is the count), masthead, **cover** (`#sd-cover`: kicker, date, the one h1, the count "N of 27 signed" with a 27-step meter, one-line dek, two buttons), **Signed** (`#sd-signed`), **Still to sign** (`#sd-pending`), **Class snapshot** (`#sd-snap`: position groups, class ranks), **Stories** (lead, three cards), **More from GatorBait** (four cards), **What's next**, reference footer.
 
-The cover is type only. No photos of recruits anywhere, no star icons, no star counts.
+The cover is type over the owner background. No photos of recruits anywhere, no star icons, no star counts.
 
 ## Where the numbers come from
 
@@ -41,7 +52,7 @@ Choices that differ from a plain reading of the brief:
 2. **Three cards carry a type plate instead of a photo** (same exact 16:9 box): Signing Day Live, the Tracker and the Duke final. The Live and Tracker posts use the Recruiting Notebook card as their image and the Duke final uses the halftime post's photo; the build refuses one image on two cards, so the Notebook card stays with the Notebook, the Haugh photo stays with the halftime card (as the brief says), and the others get type. The final's plate reads "Final 74-63, Duke over No. 3 Florida", all from its title.
 3. **Recruiting Notebook**: the Nov. 30 one, as it stands in the Duke issue. A newer Dec. 1 Notebook exists ("The Hillers come to town, and ESPN reshuffles its top five"); its headline states an ESPN rank that is not in `recruits.json`, so it was left out.
 4. **Excerpts were rewritten** where the Duke issue's excerpt stated a rank, a star rating or a number that is not in `recruits.json` or the brief. Titles, URLs, images and credits are the Duke issue's, unchanged.
-5. The Recruiting Notebook card art is itself blue. It is that post's own image and was kept; nothing the page draws is blue.
+5. (Superseded by the new look: the Duke final now has a real game photo, and blue is the page's color.)
 
 ## Game Center (embed `bd00e5e4`, not edited)
 `game-center.js` mounts when `#gbm-magazine-page` has `#pm-cover` (or `.pm-capb`) and `.pm-wrap`. This edition has none of them: the cover is `#sd-cover` and the wrapper is `.pg-wrap.dk.sd`. The build script and `build_issue.py` both refuse those names for this edition. QA loads the built `game-center.built.js` with its clock inside the game window at all five widths: `#gbgc`, `#gbgc-bar` and its style tag never appear. A control run on the Duke edition with the same script and clock does mount `#gbgc`, so the test is live.
@@ -49,13 +60,13 @@ Choices that differ from a plain reading of the brief:
 ## QA (this branch)
 `node deploy/signing-day-magazine-20261202/qa.mjs OUTDIR --game-center deploy/gameday-20261201-basketball/game-center.built.js` (Chromium, desktop Chrome user agent, real Wix photos and Google Fonts; the bundle and the feed are served from the working tree).
 
-At 320, 390, 430, 1366 and 1920 px: no horizontal overflow, one h1, all 5 images load with alt text, Barlow and Barlow Condensed only, each article URL once as a story card, no blue background (computed fills and gradients, pseudo-elements included), no empty band taller than 80 px, boxes in a row the same height and no short row, card art an exact 16:9 fill, the count equals the number of Signed rows (ticker, cover, meter, lead plate), `data-issue="2026-12-02-signing-day"`, no Game Center mount points, the native Wix page hidden, no console errors, and **page height identical before and after the live fetch** with the same data.
+At 320, 390, 430, 1366 and 1920 px: no horizontal overflow, one h1, all 6 images load with alt text, Barlow and Barlow Condensed only, each article URL once as a story card (the contents entries are in-page jumps), no navy-black panel (`#060b1c`, `#0d1222` at any opacity, or any fill at least half opaque darker than CIE L* 8; computed fills and gradients, pseudo-elements included), the owner's background is the page background and loads (its bytes per width are recorded), both Signing Day plates are on it, WCAG AA contrast on every text box in the lists, snapshot, contents, story cards, departments and sheet heads (300+ measured per width; text with no solid fill behind it fails), no empty band taller than 80 px, boxes in a row the same height and no short row, card art an exact 16:9 fill, the count equals the number of Signed rows (ticker, cover, meter, lead plate), `data-issue="2026-12-02-signing-day"`, no Game Center mount points, the native Wix page hidden, no console errors, and **page height identical before and after the live fetch** with the same data.
 
 At 390 and 1366 also: one more signing on the feed (count goes to N+1 everywhere, the player moves lists, nothing above the lists moves, page height unchanged); an older feed (ignored); a failed feed (built-in list holds). One feed request per load; a remount inside five minutes does not ask again.
 
 Also run: `MAG_VARIANT=signing|duke|fsu-postgame node sports-live/build-magazine.mjs --check`, the weekly `--check`, `check-magazine-parity.py --self-test`, `test-magazine-contracts.mjs`, `qa-magazine-reader.mjs` and the homepage tests from `live-presentation-qc.yml`. All pass.
 
-`shots/` holds the 390 and 1366 top-of-page screenshots. The full-page ones are over 400 KB and were left out.
+`shots/` holds the 390 and 1366 top-of-page screenshots (256-color PNGs to stay under 400 KB). The full-page ones are 2-4 MB and were left out.
 
 ## Pinning (controller)
 Live now: embed `1dd74333-ee02-40da-9c93-cf8fd787c129`, rev 192, pin `9f816e1cce6150db294ea573cb33fe402610bbbd`, the Duke edition. Never rebase or force-push a branch holding a live pin; merge with a merge commit and pin the `main` commit.

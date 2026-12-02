@@ -53,6 +53,7 @@
   "ranks": "Class rank",
   "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
  },
+ "index": { "label": "In this issue", "note": "Every story, numbered. Tap to jump to it." },
  "lead": {
   "label": "Stories",
   "kicker": "GatorBait Staff · Live",
@@ -93,7 +94,14 @@
     "title": "Turnovers Sink Gators: Duke Beats No. 3 Florida 74-63",
     "excerpt": "The game story from Florida’s loss to Duke on Tuesday night.",
     "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63",
-    "plate": { "top": "Final", "big": "74-63", "sub": "Duke over No. 3 Florida" }
+    "plate": { "top": "Final", "big": "74-63", "sub": "Duke over No. 3 Florida" },
+    "photo": {
+     "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@bb2dcff7e16d7b8e65a7167f6871ab137a2f0760/assets/gameday/basketball-20261201/photos/duke-condon-890x501.jpg",
+     "width": 890,
+     "height": 501,
+     "alt": "Florida’s Alex Condon (21) holds the ball between two Duke defenders on Tuesday night.",
+     "credit": "Photo: Chris Spears"
+    }
    },
    {
     "kicker": "GatorBait Staff · Basketball",
@@ -122,8 +130,10 @@
  "next": {
   "label": "What’s next",
   "items": [
-   { "k": "4 p.m.", "v": "Florida’s signing-day page lists a press conference at 4 p.m." },
-   { "k": "Through Friday", "v": "The early signing period runs through Friday, according to the Gainesville Sun and the Orlando Sentinel." }
+   { "kick": "Signing Day", "k": "4 p.m.", "v": "Florida’s signing-day page lists a press conference at 4 p.m." },
+   { "kick": "Signing period", "k": "Through Friday", "v": "The early signing period runs through Friday, according to the Gainesville Sun and the Orlando Sentinel." },
+   { "kick": "Recruiting desk", "k": "Recruiting tracker", "v": "Every Gators commitment and signing on one page.", "url": "/recruiting" },
+   { "kick": "The Board", "k": "Talk it over", "v": "Signing Day talk with other Gators fans on the GatorBait Board.", "url": "/group/the-gatorbait-board/discussion" }
   ],
   "source": "Sources: FloridaGators.com signing-day page (nsd.floridagators.com), 247Sports. Read Dec. 2."
  },

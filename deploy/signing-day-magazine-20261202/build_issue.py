@@ -77,9 +77,17 @@ stories = [issue['lead']] + issue['cards']['items'] + issue['more']['items']
 urls = [s['url'] for s in stories]
 if len(set(urls)) != len(urls) or not all(re.fullmatch(r'/post/[a-z0-9-]+', u) for u in urls): sys.exit('STOP: story URLs must be unique /post/ paths')
 for s in stories:
-    if not (s.get('image') or s.get('plate')): sys.exit('STOP: %s has neither a photo nor a type plate' % s['url'])
+    if not (s.get('image') or s.get('plate') or s.get('photo')): sys.exit('STOP: %s has neither a photo nor a type plate' % s['url'])
     if s.get('image') and not s['image'].get('credit'): sys.exit('STOP: %s photo has no credit' % s['url'])
-images = [s['image']['id'] for s in stories if s.get('image')]
+    # A repository photo (not yet in Wix media): a 16:9 file at a pinned commit of this repository, with alt text and a credit.
+    p = s.get('photo')
+    if p:
+        if s.get('image'): sys.exit('STOP: %s has both a Wix image and a repository photo' % s['url'])
+        if not re.fullmatch(r'https://(cdn|fastly)\.jsdelivr\.net/gh/Presidente49/gatorbait-media-redesign@[0-9a-f]{40}/assets/[A-Za-z0-9._/-]+\.jpg', p.get('src', '')): sys.exit('STOP: %s photo is not a pinned repository file' % s['url'])
+        if not (p.get('alt') and p.get('credit')): sys.exit('STOP: %s photo needs alt text and a credit' % s['url'])
+        if abs(p['width'] / p['height'] - 16 / 9) > 0.02: sys.exit('STOP: %s photo is not 16:9' % s['url'])
+        if not (REPO / p['src'].split('@', 1)[1].split('/', 1)[1]).exists(): sys.exit('STOP: %s photo file is not in the repository' % s['url'])
+images = [s['image']['id'] for s in stories if s.get('image')] + [s['photo']['src'] for s in stories if s.get('photo')]
 if len(set(images)) != len(images): sys.exit('STOP: one photo is used on two cards')
 
 text = json.dumps(issue, indent=1) + '\n'

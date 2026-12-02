@@ -2,7 +2,8 @@
 // QA for the National Signing Day Magazine (edition "signing"). Loads sports-live/magazine-signing-frame.html at https://qa.local/magazine, serves the local bundle in place of
 // the CDN pin and recruiting/recruits.json in place of the GitHub Pages feed (held back until the first paint has been measured), and lets Wix photos and Google Fonts go to
 // the real network. At 320, 390, 430, 1366 and 1920 px it checks: no horizontal overflow, one h1, every image loads, Barlow and Barlow Condensed only, each article URL once,
-// no blue background, no empty band taller than 80 px, card photos exact 16:9 fills, the count equals the number of Signed rows, and the page is exactly as tall after the live
+// no navy-black panel (#060b1c, #0d1222 or any fill darker than CIE L* 8), the owner's background image present and loaded, WCAG AA contrast on the lists, snapshot, contents,
+// story and departments text, no empty band taller than 80 px, card photos exact 16:9 fills, the count equals the number of Signed rows, and the page is exactly as tall after the live
 // data arrives as before it when the data is the same. At 390 and 1366 it then feeds changed data (one more signing), older data and a failed request, and checks that nothing
 // above the lists moves. With --game-center FILE it loads the built Duke Game Center with its clock inside the game window and checks #gbgc does not appear, with a control run
 // on the Duke edition showing the same script does mount there.
@@ -12,12 +13,12 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 let chromium; try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require(process.env.PLAYWRIGHT_DIR || '/opt/node-tools/node_modules/playwright')); }
 const args = process.argv.slice(2), gcAt = args.indexOf('--game-center'), gcFile = gcAt >= 0 ? args[gcAt + 1] : '';
-const out = args.find((a, i) => !a.startsWith('--') && i !== gcAt + 1) || '/tmp/signing-qa'; mkdirSync(out, { recursive: true });
+const out = args.find((a, i) => !a.startsWith('--') && (gcAt < 0 || i !== gcAt + 1)) || '/tmp/signing-qa'; mkdirSync(out, { recursive: true });
 const read = (p) => readFileSync(p, 'utf8');
 const bundle = read('sports-live/magazine-signing.js'), frame = read('sports-live/magazine-signing-frame.html'), issue = JSON.parse(read('sports-live/magazine-issue-signing.json'));
 const feed = JSON.parse(read('recruiting/recruits.json'));
 const gc = gcFile ? read(gcFile) : '';
-const YEAR = issue.feed.year, FEED_HOST = 'presidente49.github.io';
+const YEAR = issue.feed.year, FEED_HOST = 'presidente49.github.io', BG_ID = 'd3cfa5_df82139702ce4150b59790b0f4489030';
 const classRows = (d) => d.recruits.filter((r) => r.classYear === YEAR && (r.status === 'Signed' || r.status === 'Committed'));
 const signedOf = (d) => classRows(d).filter((r) => r.status === 'Signed').length;
 const EXPECT = { signed: signedOf(feed), total: classRows(feed).length };
@@ -33,7 +34,8 @@ const widths = [['320', 320, 800], ['390', 390, 844], ['430', 430, 932], ['1366'
 
 async function open(name, width, height, feedBody, { status = 200, withGc = false, duke = false } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, userAgent: UA, extraHTTPHeaders: { 'sec-ch-ua': '"Chromium";v="126", "Google Chrome";v="126", "Not-A.Brand";v="8"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"' } });
-  const page = await ctx.newPage(); const feedCalls = []; let release; const gate = new Promise((r) => { release = r; });
+  const page = await ctx.newPage(); const feedCalls = [], bgBytes = {}; let release; const gate = new Promise((r) => { release = r; });
+  page.on('response', async (r) => { if (r.url().includes(BG_ID)) { try { bgBytes[r.url().replace(/^.*\/fill\/([^/]+)\/.*$/, '$1')] = (await r.body()).length; } catch {} } });
   page.on('console', (m) => { if (m.type() === 'error' && !withGc && status === 200) consoleErrors.push(`${name}: ${m.text().slice(0, 200)}`); });
   page.on('pageerror', (e) => { if (!withGc) consoleErrors.push(`${name}: pageerror ${String(e).slice(0, 200)}`); });
   await page.route('**/*', async (route) => {
@@ -48,7 +50,7 @@ async function open(name, width, height, feedBody, { status = 200, withGc = fals
   await page.waitForSelector('#gbm-magazine-page.pg', { timeout: 10000 });
   await page.evaluate(async () => { const root = document.getElementById('gbm-magazine-page'); const imgs = [...root.querySelectorAll('img')]; imgs.forEach((i) => { i.loading = 'eager'; }); await Promise.all(imgs.map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 9000); }))); await document.fonts.ready; });
   await page.waitForTimeout(400);
-  return { ctx, page, feedCalls, release };
+  return { ctx, page, feedCalls, release, bgBytes };
 }
 // Sizes of the page and of every block above the two lists, and what the data-bound parts say.
 const measure = (page) => page.evaluate(() => {
@@ -69,11 +71,26 @@ const audit = (page) => page.evaluate(() => {
   const imgs = [...root.querySelectorAll('img')].map((i) => ({ src: i.currentSrc || i.src, ok: i.complete && i.naturalWidth > 0, alt: i.alt }));
   const fam = new Map();
   all.forEach((e) => { if (![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) return; const f = getComputedStyle(e).fontFamily.split(',')[0].replace(/["']/g, '').trim(); fam.set(f, (fam.get(f) || 0) + 1); });
-  // Blue: a fill whose blue channel clearly leads red and green and is bright enough to read as blue. The near-black ground (#060b1c) and panels (#0d1222) are not.
-  const isBlue = (r, g, b, a) => a > 0.05 && b >= 70 && b > r * 1.35 && b > g * 1.2;
+  // Navy-black: the old panels (#060b1c, #0d1222) at any opacity, or any fill at least half opaque darker than CIE L* 8. The owner's ground (#061e4d, L* about 12) is not.
+  const lab = (r, g, b) => { const f = (c) => { c /= 255; return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }; const Y = 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); return Y > 0.008856 ? 116 * Math.cbrt(Y) - 16 : 903.3 * Y; };
+  const OLD = ['6,11,28', '13,18,34'];
+  const isDark = (r, g, b, a) => a > 0.05 && (OLD.includes([r, g, b].join(',')) || (a >= 0.5 && lab(r, g, b) < 8));
   const cols = (s) => [...String(s).matchAll(/rgba?\(([^)]+)\)/g)].map((m) => m[1].split(/[, /]+/).map(Number)).map((c) => [c[0], c[1], c[2], c.length > 3 && !Number.isNaN(c[3]) ? c[3] : 1]);
-  const blue = [];
-  all.concat([root]).forEach((e) => { const s = getComputedStyle(e); for (const pseudo of [null, '::before', '::after']) { const ps = pseudo ? getComputedStyle(e, pseudo) : s; if (pseudo && ps.content === 'none') continue; for (const c of cols(ps.backgroundColor).concat(cols(ps.backgroundImage))) if (isBlue(...c)) blue.push((e.className || e.tagName) + (pseudo || '') + ' rgb(' + c.slice(0, 3).join(',') + ')'); } });
+  const dark = [];
+  all.concat([root]).forEach((e) => { const s = getComputedStyle(e); for (const pseudo of [null, '::before', '::after']) { const ps = pseudo ? getComputedStyle(e, pseudo) : s; if (pseudo && ps.content === 'none') continue; for (const c of cols(ps.backgroundColor).concat(cols(ps.backgroundImage))) if (isDark(...c)) dark.push((e.className || e.tagName) + (pseudo || '') + ' rgb(' + c.slice(0, 3).join(',') + ')'); } });
+  // Contrast (WCAG AA) on the reading text: the effective background is the first opaque fill up the tree; text over an image or a part-transparent fill cannot be measured and fails.
+  const lum = (r, g, b) => { const f = (c) => { c /= 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+  const bgOf = (el) => { for (let p = el; p; p = p.parentElement) { const s = getComputedStyle(p); if (s.backgroundImage !== 'none' && !/gradient/.test(s.backgroundImage)) return null; const c = cols(s.backgroundColor)[0]; if (c && c[3] >= 0.99) return c; if (c && c[3] > 0.05) return null; if (/gradient/.test(s.backgroundImage)) return null; } return null; };
+  const lowContrast = [];
+  let measured = 0;
+  root.querySelectorAll('.sd-t *, .sd-snap *, .sd-idx *, .sd-sheet .pg-card .dk-cb *, .sd-next *, .sd-sheet .pg-sh *, .sd-sheet .pg-src').forEach((e) => {
+    if (hid(e) || ![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) return; const s = getComputedStyle(e); if (s.visibility === 'hidden' || e.getBoundingClientRect().width === 0) return;
+    const fg = cols(s.color)[0], bg = bgOf(e), size = parseFloat(s.fontSize), bold = +s.fontWeight >= 700, need = size >= 24 || (bold && size >= 18.66) ? 3 : 4.5;
+    if (!bg) { lowContrast.push((e.className || e.tagName) + ': no solid background behind the text'); return; }
+    const a = fg[3], mix = [0, 1, 2].map((i) => fg[i] * a + bg[i] * (1 - a)), L1 = lum(...mix), L2 = lum(...bg), ratio = (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05); measured++;
+    if (ratio < need) lowContrast.push((e.className || e.tagName) + ' "' + e.textContent.trim().slice(0, 24) + '" ' + ratio.toFixed(2) + ' < ' + need);
+  });
+  const bgImg = getComputedStyle(root).backgroundImage, bgUrls = [...new Set([...bgImg.matchAll(/url\("?([^")]+)"?\)/g)].map((m) => m[1]))];
   // Empty bands: stretches of the page with no text, picture, plate or meter in them.
   const marks = all.filter((e) => e.tagName === 'IMG' || e.classList.contains('sd-plate') || e.classList.contains('sd-meter') || [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())).map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.height > 0).map((r) => [r.top + scrollY, r.bottom + scrollY]).sort((a, b) => a[0] - b[0]);
   const rr = root.getBoundingClientRect(); let edge = rr.top + scrollY; const gaps = [];
@@ -87,7 +104,7 @@ const audit = (page) => page.evaluate(() => {
   const clipped = [...root.querySelectorAll('.sd-plate b,.sd-plate span,.sd-big b,.sd-big span,.sd-cover h1,.sd-tiles li,.sd-tr>*')].filter((e) => { if (hid(e)) return false; const p = e.closest('.sd-plate,.sd-count,.sd-ct,.sd-tiles li,.sd-tr') || e.parentElement, r = e.getBoundingClientRect(), q = p.getBoundingClientRect(); return r.width > 0 && (r.left < q.left - 1 || r.right > q.right + 1 || e.scrollWidth > e.clientWidth + 1); }).slice(0, 6).map((e) => (e.className || e.tagName) + ':' + e.textContent.trim().slice(0, 20));
   const textAll = root.textContent;
   return { scrollW: doc.scrollWidth, clientW: vw, over, h1: root.querySelectorAll('h1').length, h1Text: (root.querySelector('h1') || {}).textContent, imgsTotal: imgs.length, imgsBad: imgs.filter((i) => !i.ok).map((i) => i.src.slice(0, 120)), noAlt: imgs.filter((i) => !i.alt).length,
-    fam: Object.fromEntries(fam), badFont: [...fam.keys()].filter((f) => !/^Barlow( Condensed)?$/.test(f)), blue: [...new Set(blue)].slice(0, 8), gaps, uneven, hrefs, cardBox, small, clipped,
+    fam: Object.fromEntries(fam), badFont: [...fam.keys()].filter((f) => !/^Barlow( Condensed)?$/.test(f)), dark: [...new Set(dark)].slice(0, 8), lowContrast: [...new Set(lowContrast)].slice(0, 8), measured, bgUrls, gaps, uneven, hrefs, cardBox, small, clipped,
     badAnchor: hrefs.filter((h) => h.startsWith('#') && h.length > 1 && !document.querySelector(h)), issue: root.getAttribute('data-issue'), title: document.title,
     marks: { pmCover: !!document.querySelector('#pm-cover'), pmCapb: !!document.querySelector('.pm-capb'), pmWrap: !!document.querySelector('.pm-wrap') }, gbgc: !!document.getElementById('gbgc'), gbgcBar: !!document.getElementById('gbgc-bar'),
     banned: /gator\s*country/i.test(textAll + root.innerHTML), stars: /[★☆⭐]|five-star|four-star|three-star/i.test(textAll), nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none' };
@@ -101,7 +118,7 @@ for (const [name, width, height] of widths) {
   const first = await measure(s.page);                       // first paint: the built-in list, the feed still unanswered
   s.release(); await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 });
   await s.page.waitForTimeout(300);
-  const after = await measure(s.page), info = await audit(s.page);
+  const after = await measure(s.page), info = await audit(s.page), bgSeen = { ...s.bgBytes }; // background bytes as a reader loads them (a full-page screenshot can fetch other cuts)
   if (['390', '1366'].includes(name)) { await s.page.screenshot({ path: `${out}/signing-${name}-top.png`, animations: 'disabled' }); await s.page.screenshot({ path: `${out}/signing-${name}-full.png`, fullPage: true, animations: 'disabled' }); }
   const t = name;
   if (first.live !== null) fails.push(`${t}: the feed answered before the first paint was measured`);
@@ -120,7 +137,13 @@ for (const [name, width, height] of widths) {
   if (info.badFont.length) fails.push(`${t}: fonts ${info.badFont.join(', ')}`);
   for (const u of posts) { const k = info.hrefs.filter((h) => h === u).length - (u === issue.cover.ctaUrl ? 1 : 0); if (k !== 1) fails.push(`${t}: ${u} appears ${k} times as a story link`); }
   if (info.hrefs.filter((h) => h === issue.cover.ctaUrl).length !== 2) fails.push(`${t}: the live post should be linked by the cover button and its story card only`);
-  if (info.blue.length) fails.push(`${t}: blue background ${info.blue.join(' | ')}`);
+  if (info.dark.length) fails.push(`${t}: navy-black panel ${info.dark.join(' | ')}`);
+  if (info.lowContrast.length || info.measured < 150) fails.push(`${t}: contrast below AA (${info.measured} text boxes measured) ${info.lowContrast.join(' | ')}`);
+  if (!info.bgUrls.length || !info.bgUrls.every((u) => u.includes(BG_ID))) fails.push(`${t}: the owner's background image is not the page background ${JSON.stringify(info.bgUrls)}`);
+  const bgOk = await s.page.evaluate((us) => Promise.all(us.map((u) => new Promise((r) => { const i = new Image(); i.onload = () => r(i.naturalWidth > 0); i.onerror = () => r(false); i.src = u; }))), info.bgUrls);
+  if (!bgOk.every(Boolean)) fails.push(`${t}: a background image did not load`);
+  const plateBg = await s.page.evaluate(() => [...document.querySelectorAll('#gbm-magazine-page .sd-plate')].map((p) => getComputedStyle(p).backgroundImage.includes('df82139702ce4150b59790b0f4489030')));
+  if (!plateBg.length || !plateBg.every(Boolean)) fails.push(`${t}: a Signing Day plate is not set on the owner's background`);
   if (info.gaps.length) fails.push(`${t}: empty band over 80px at ${JSON.stringify(info.gaps)}`);
   if (info.uneven.length) fails.push(`${t}: uneven boxes ${info.uneven.join(' | ')}`);
   if (info.clipped.length) fails.push(`${t}: text runs out of its box ${info.clipped.join(' | ')}`);
@@ -130,7 +153,7 @@ for (const [name, width, height] of widths) {
   if (info.marks.pmCover || info.marks.pmCapb || info.marks.pmWrap) fails.push(`${t}: a Game Center mount point is on the page ${JSON.stringify(info.marks)}`);
   if (info.banned || info.stars) fails.push(`${t}: banned outlet name or star rating on the page`);
   if (!info.nativeHidden) fails.push(`${t}: the native Wix page is not hidden`);
-  results.push({ tag: t, pageH: [first.pageH, after.pageH], docH: [first.docH, after.docH], count: after.counts[0], rows: [after.signedRows.length, after.pendingRows.length], imgs: info.imgsTotal, fonts: info.fam, feedCalls: s.feedCalls.length, small: info.small, ranks: after.ranks, groups: after.groups, title: info.title, h1: info.h1Text });
+  results.push({ tag: t, bgBytes: bgSeen, contrastMeasured: info.measured, pageH: [first.pageH, after.pageH], docH: [first.docH, after.docH], count: after.counts[0], rows: [after.signedRows.length, after.pendingRows.length], imgs: info.imgsTotal, fonts: info.fam, feedCalls: s.feedCalls.length, small: info.small, ranks: after.ranks, groups: after.groups, title: info.title, h1: info.h1Text });
   await s.ctx.close();
 }
 // ---- 2. Changed, older and failed feeds at 390 and 1366: nothing above the lists may move ----

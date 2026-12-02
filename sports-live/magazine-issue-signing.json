@@ -58,6 +58,15 @@
   "ranks": "Class rank",
   "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
  },
+ "rankNotes": [
+  {
+   "$comment": "Florida\u2019s own Dec. 2 media release (Scott Burns) says ESPN ranks the class No. 5. That is newer than the ESPN reading in recruits.json (No. 4, reported by SI, Oct. 16), so the page shows this one. It stops using this note the moment recruits.json carries an ESPN reading dated Dec. 2 or later.",
+   "service": "ESPN",
+   "rank": 5,
+   "readDate": "2026-12-02",
+   "line": "Per Florida\u2019s release, Dec. 2"
+  }
+ ],
  "index": {
   "label": "In this issue",
   "note": "Every story, numbered. Tap to jump to it."
@@ -67,13 +76,16 @@
   "kicker": "GatorBait Staff \u00b7 Live",
   "date": "Dec. 2",
   "title": "Signing Day Live: Florida\u2019s 2027 class signs",
-  "excerpt": "Live updates as Florida\u2019s 2027 recruiting class signs during the early signing period.",
+  "excerpt": "Florida\u2019s 2027 class signed Wednesday on the first day of the early signing period. All 27 are in, per Florida\u2019s signing-day page.",
   "url": "/post/signing-day-live-florida-s-2027-class-signs",
   "cta": "Follow live",
-  "plate": {
-   "top": "Signing Day",
-   "big": "Live",
-   "count": true
+  "image": {
+   "id": "16b519_44744c1fa85a4713b585ecf7f8e92f02",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 1846,
+   "alt": "Florida players gather on the field at Doak Campbell Stadium holding a handwritten sign after the win at Florida State on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+   "credit": "Photo: Chris Spears, GatorBait Media"
   }
  },
  "cards": {
@@ -83,12 +95,19 @@
     "kicker": "GatorBait Staff \u00b7 Recruiting",
     "date": "Dec. 2",
     "title": "Signing Day Tracker: Follow Every Gators Signing All Day",
-    "excerpt": "Track every Gators signing all day on the GatorBait Recruiting page.",
+    "excerpt": "All 27 of Florida\u2019s commitments signed Wednesday. Track every Gators signing on the GatorBait Recruiting page.",
     "url": "/post/signing-day-tracker-follow-every-gators-signing-all-day",
-    "plate": {
-     "top": "All day",
-     "big": "Tracker",
-     "sub": "Every Gators signing"
+    "image": {
+     "id": "16b519_def32a1436b9454a907cca7674a69058",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 2091,
+     "alt": "Florida players celebrate on the turf in front of Gators fans after the 26-10 win at Florida State on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.5,
+      0
+     ]
     }
    },
    {
@@ -103,7 +122,7 @@
      "ext": "jpg",
      "width": 1920,
      "height": 1080,
-     "alt": "A Florida football coach speaks at a press conference in front of a Gators sponsor backdrop.",
+     "alt": "Florida head coach Jon Sumrall at the postgame press conference after Florida's 26-10 win at Florida State on Nov. 27, 2026. Frame from Florida Gators/UAA video.",
      "credit": "Photo courtesy of the University of Florida (UAA)"
     }
    },
@@ -115,12 +134,16 @@
     "url": "/post/florida-recruiting-notebook-early-enrollees-dead-period-nov-30",
     "tip": "Recruiting Notebook: The road closes, and January fills up fast",
     "image": {
-     "id": "d3cfa5_58efa2e815034435a4f11f4cb838469b",
+     "id": "16b519_c39f0066989748f4932442a823596654",
      "ext": "jpg",
-     "width": 1600,
-     "height": 900,
-     "alt": "GatorBait Recruiting Notebook series card: Recruiting Desk, commitments, targets and signing day.",
-     "credit": "Cover graphic: GatorBait Media"
+     "width": 3000,
+     "height": 2216,
+     "alt": "Florida's No. 13 sprints upfield past a Florida State defender in the Gators' 26-10 win on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.5,
+      0.54
+     ]
     }
    }
   ]
@@ -134,17 +157,13 @@
     "title": "Turnovers Sink Gators: Duke Beats No. 3 Florida 74-63",
     "excerpt": "The game story from Florida\u2019s loss to Duke on Tuesday night.",
     "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63",
-    "plate": {
-     "top": "Final",
-     "big": "74-63",
-     "sub": "Duke over No. 3 Florida"
-    },
-    "photo": {
-     "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@bb2dcff7e16d7b8e65a7167f6871ab137a2f0760/assets/gameday/basketball-20261201/photos/duke-condon-890x501.jpg",
-     "width": 890,
-     "height": 501,
-     "alt": "Florida\u2019s Alex Condon (21) holds the ball between two Duke defenders on Tuesday night.",
-     "credit": "Photo: Chris Spears"
+    "image": {
+     "id": "d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca",
+     "ext": "jpg",
+     "width": 1368,
+     "height": 770,
+     "alt": "Florida's Thomas Haugh (No. 10) goes up for a shot over Duke's No. 21 under the basket. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media"
     }
    },
    {
@@ -154,11 +173,11 @@
     "excerpt": "The halftime report from Tuesday night: Florida led at the break behind its rebounding.",
     "url": "/post/gators-own-the-glass-lead-duke-32-30-at-the-half",
     "image": {
-     "id": "d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca",
+     "id": "d3cfa5_b774edb9313b47378c9071de19c55def",
      "ext": "jpg",
-     "width": 1368,
-     "height": 770,
-     "alt": "Thomas Haugh in action against Duke",
+     "width": 1280,
+     "height": 718,
+     "alt": "Fans and courtside guests watch from the baseline during the Florida-Duke game at the O'Connell Center on Dec. 1, 2026. Photo: Chris Spears, GatorBait Media.",
      "credit": "Photo: Chris Spears, GatorBait Media"
     }
    },
@@ -171,7 +190,6 @@
     "tip": "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves",
     "image": {
      "id": "d3cfa5_861c8a00159a4079b14bdac9a7348710",
-     "al": "n",
      "ext": "jpg",
      "width": 960,
      "height": 885,
@@ -187,12 +205,15 @@
     "url": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller",
     "image": {
      "id": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251",
-     "al": "n",
      "ext": "jpg",
      "width": 2000,
      "height": 1333,
-     "alt": "A Florida women\u2019s basketball player in a white No. 32 jersey dribbles past a defender in a red jersey. Photo: UAA Communications.",
-     "credit": "Photo: UAA Communications"
+     "alt": "Florida women's basketball guard Kiyomi McMiller drives to the basket. Photo: UAA Communications.",
+     "credit": "Photo: UAA Communications",
+     "fp": [
+      0.5,
+      0.45
+     ]
     }
    }
   ]
@@ -242,7 +263,7 @@
    }
   ]
  },
- "$comment": "Written by deploy/signing-day-magazine-20261202/build_issue.py from copy.json, recruiting/recruits.json and magazine-issue-duke.json. Edit those, not this file.",
+ "$comment": "Written by deploy/signing-day-magazine-20261202/build_issue.py from copy.json, covers.json, recruiting/recruits.json and magazine-issue-duke.json. Edit those, not this file.",
  "data": {
   "meta": {
    "asOf": "2026-12-02",

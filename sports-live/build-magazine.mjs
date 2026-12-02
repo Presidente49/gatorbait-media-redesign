@@ -81,8 +81,8 @@ function dukeRuntime(code) {
   for (const [from, to] of swaps) { if (code.split(from).length !== 2) throw new Error('Duke hook not found exactly once: ' + from); code = code.replace(from, to); }
   return code + '\n' + read('sports-live/src/magazine-duke.js');
 }
-// Signing Day: keep the shared helpers, the masthead and the footer; drop the football pregame cover and page, take the Duke edition's two story-card functions as they are
-// (one source for the card), then append the Signing Day page and route the pregame render and start hooks to it. No countdown or feed timer starts for this edition: the
+// Signing Day: keep the shared helpers, the masthead and the footer; drop the football pregame cover and page, take the Duke edition's story card (dkCard) as it is
+// (one source for the card markup; the card's photo frame, dkFrame, is the Signing Day page's own because it takes a crop focal point), then append the Signing Day page and route the pregame render and start hooks to it. No countdown or feed timer starts for this edition: the
 // page's only timer is its own five-minute data check. Every cut and hook must match exactly once.
 function signingRuntime(code) {
   const once = (text, mark) => { if (text.split(mark).length !== 2) throw new Error('Signing Day: block not found exactly once: ' + mark); return text.indexOf(mark); };
@@ -92,7 +92,7 @@ function signingRuntime(code) {
     code = code.slice(0, a) + code.slice(b);
   }
   for (const [from, to] of [['return renderPregame(D);', 'return renderSigning(D);'], ["if (D.layout === 'pregame') pgStart(m);", "if (D.layout === 'pregame') { pgPrintInit(m); sdStart(m); }"]]) { once(code, from); code = code.replace(from, to); }
-  const duke = read('sports-live/src/magazine-duke.js'), a = once(duke, '  /* Card photos are exact 16:9 boxes'), b = once(duke, '  function dkCards(X, id) {');
+  const duke = read('sports-live/src/magazine-duke.js'), a = once(duke, '  function dkCard(c, big) {'), b = once(duke, '  function dkCards(X, id) {'); // dkCard only: the photo frame (dkFrame) is the signing page's own, with a crop focal point
   const out = code + '\n' + duke.slice(a, b) + read('sports-live/src/magazine-signing.js');
   if (/pm-cover|pm-capb|pm-wrap/.test(read('sports-live/src/magazine-signing.js'))) throw new Error('Signing Day: the page must not name the Game Center mount points');
   return out;

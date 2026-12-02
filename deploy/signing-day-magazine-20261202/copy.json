@@ -1,5 +1,5 @@
 {
- "$comment": "The desk's words for the National Signing Day Magazine (Dec. 2, 2026). build_issue.py adds the class data from recruiting/recruits.json and the four reused story cards from sports-live/magazine-issue-duke.json, then writes sports-live/magazine-issue-signing.json. No number is typed here unless the brief listed it; the count, the lists, the position groups and the class ranks are computed from recruits.json.",
+ "$comment": "The desk's words for the National Signing Day Magazine (Dec. 2, 2026). build_issue.py adds the class data from recruiting/recruits.json, the four reused story cards from sports-live/magazine-issue-duke.json and every story's cover photo from covers.json (the live post's own cover, found by slug), then writes sports-live/magazine-issue-signing.json. No number is typed here unless the brief listed it; the count, the lists, the position groups and the class ranks are computed from recruits.json. A story's \"fp\" is the focal point of its crop, [x, y] from 0 to 1, chosen by looking at the photo so that no face is cut; without one the cut is centred. No story carries a type plate: every card is its post's real cover photo.",
  "id": "2026-12-02-signing-day",
  "layout": "pregame",
  "edition": "signing",
@@ -53,16 +53,21 @@
   "ranks": "Class rank",
   "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
  },
+ "rankNotes": [
+  {
+   "$comment": "Florida’s own Dec. 2 media release (Scott Burns) says ESPN ranks the class No. 5. That is newer than the ESPN reading in recruits.json (No. 4, reported by SI, Oct. 16), so the page shows this one. It stops using this note the moment recruits.json carries an ESPN reading dated Dec. 2 or later.",
+   "service": "ESPN", "rank": 5, "readDate": "2026-12-02", "line": "Per Florida’s release, Dec. 2"
+  }
+ ],
  "index": { "label": "In this issue", "note": "Every story, numbered. Tap to jump to it." },
  "lead": {
   "label": "Stories",
   "kicker": "GatorBait Staff · Live",
   "date": "Dec. 2",
   "title": "Signing Day Live: Florida’s 2027 class signs",
-  "excerpt": "Live updates as Florida’s 2027 recruiting class signs during the early signing period.",
+  "excerpt": "Florida’s 2027 class signed Wednesday on the first day of the early signing period. All 27 are in, per Florida’s signing-day page.",
   "url": "/post/signing-day-live-florida-s-2027-class-signs",
-  "cta": "Follow live",
-  "plate": { "top": "Signing Day", "big": "Live", "count": true }
+  "cta": "Follow live"
  },
  "cards": {
   "label": "More on Signing Day",
@@ -71,9 +76,9 @@
     "kicker": "GatorBait Staff · Recruiting",
     "date": "Dec. 2",
     "title": "Signing Day Tracker: Follow Every Gators Signing All Day",
-    "excerpt": "Track every Gators signing all day on the GatorBait Recruiting page.",
+    "excerpt": "All 27 of Florida’s commitments signed Wednesday. Track every Gators signing on the GatorBait Recruiting page.",
     "url": "/post/signing-day-tracker-follow-every-gators-signing-all-day",
-    "plate": { "top": "All day", "big": "Tracker", "sub": "Every Gators signing" }
+    "fp": [0.5, 0]
    },
    {
     "from": "/post/signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013",
@@ -81,7 +86,8 @@
    },
    {
     "from": "/post/florida-recruiting-notebook-early-enrollees-dead-period-nov-30",
-    "excerpt": "The road closes for recruiters, and Florida expects nearly all of its commitments to enroll in January, per Gators Wire."
+    "excerpt": "The road closes for recruiters, and Florida expects nearly all of its commitments to enroll in January, per Gators Wire.",
+    "fp": [0.5, 0.54]
    }
   ]
  },
@@ -93,37 +99,22 @@
     "date": "Dec. 1",
     "title": "Turnovers Sink Gators: Duke Beats No. 3 Florida 74-63",
     "excerpt": "The game story from Florida’s loss to Duke on Tuesday night.",
-    "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63",
-    "plate": { "top": "Final", "big": "74-63", "sub": "Duke over No. 3 Florida" },
-    "photo": {
-     "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@bb2dcff7e16d7b8e65a7167f6871ab137a2f0760/assets/gameday/basketball-20261201/photos/duke-condon-890x501.jpg",
-     "width": 890,
-     "height": 501,
-     "alt": "Florida’s Alex Condon (21) holds the ball between two Duke defenders on Tuesday night.",
-     "credit": "Photo: Chris Spears"
-    }
+    "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63"
    },
    {
     "kicker": "GatorBait Staff · Basketball",
     "date": "Dec. 1",
     "title": "Gators Own the Glass, Lead Duke 32-30 at the Half",
     "excerpt": "The halftime report from Tuesday night: Florida led at the break behind its rebounding.",
-    "url": "/post/gators-own-the-glass-lead-duke-32-30-at-the-half",
-    "image": {
-     "id": "d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca",
-     "ext": "jpg",
-     "width": 1368,
-     "height": 770,
-     "alt": "Thomas Haugh in action against Duke",
-     "credit": "Photo: Chris Spears, GatorBait Media"
-    }
+    "url": "/post/gators-own-the-glass-lead-duke-32-30-at-the-half"
    },
    {
     "from": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
     "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped out for the Duke game, Buddy Martin writes."
    },
    {
-    "from": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller"
+    "from": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller",
+    "fp": [0.5, 0.45]
    }
   ]
  },

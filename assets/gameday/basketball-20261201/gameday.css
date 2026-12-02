@@ -1,0 +1,15 @@
+/* GatorBait Media game-day shared styles. Fonts: Barlow + Barlow Condensed only (local files in ./fonts). */
+@font-face{font-family:BC;src:url(fonts/BarlowCondensed-800.ttf);font-weight:800}
+@font-face{font-family:BC;src:url(fonts/BarlowCondensed-700.ttf);font-weight:700}
+@font-face{font-family:B;src:url(fonts/Barlow-500.woff2);font-weight:500}
+@font-face{font-family:B;src:url(fonts/Barlow-700.woff2);font-weight:700}
+@font-face{font-family:B;src:url(fonts/Barlow-800.woff2);font-weight:800}
+:root{--navy:#08143A;--royal:#0021A5;--orange:#FA4616;--cream:#FAF7F0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow:hidden}
+body{position:relative;background:var(--navy);color:#fff;font-family:B,sans-serif}
+.abs{position:absolute}
+.mark{font:800 52px/1 BC,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.mark b{color:var(--orange);font-weight:800}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .22 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}

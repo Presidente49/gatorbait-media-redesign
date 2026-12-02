@@ -990,3 +990,145 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **What happened:** Brenden asked "Can you confirm that the email automation is on too" and then invoked the Claude in Chrome skill. No `mcp__claude-in-chrome__*` tools ever appeared, `list_computer_folders` listed his Mac folder as `not_available`, `ListAgents` showed no Mac session, and the Automations API shows status, revision, origin, trigger and actions but no run history.
 
 **The rule:** answer what the API can prove (`e4ff0da9`, "Notify when a blog post is published", PREINSTALLED, revision 14, ACTIVE, email then Spaces push, last changed Nov. 19, 9:56 p.m. ET) and say in one line what it cannot (whether a given post's email went out). Ask Brenden for the run-log line (Wix, Automations, the workflow, View run log), or for a Claude session on his Mac with Chrome connected, and give that session a paste-ready brief. Never write "delivered" without the run log or a received message, and never route around the missing browser by driving his logged-in Chrome from Desktop Commander.
+
+## Lesson 131: a "small" admin edit can email people, so know which surfaces notify (Nov. 29, 2026)
+
+**What happened:** an agent reviving the message board edited the descriptions of six Wix Groups rooms. Wix sent Brenden an email for every edit ("The description of the group ... was updated"), and it may have notified the rooms' members too. Brenden ordered "Stop your emailing." Every agent was told to stop, the board agent was shut down, and the two scheduled jobs that publish posts were paused. Publishing a post fires the email and push automation `e4ff0da9`. Brenden lifted the freeze the same night: "If we have a new story, we send a new story."
+
+**The rule:** before any Groups, Members, Forms or Automations write, ask whether it notifies anyone. Batch Groups edits into one sitting, and prefer the dashboard for room descriptions. "Stop emailing" means: stop the agents, pause the scheduled tasks that publish, hold drafts, and say exactly which emails already went out (Gmail `in:sent newer_than:1d`).
+
+## Lesson 132: a Magazine cover is art, built in layers, and approved by Brenden (Nov. 29, 2026)
+
+**What happened:** my first covers had these problems:
+- a weak headline ("The Win");
+- a crop that lost the helmets;
+- gradient overlays on the photo;
+- a headline that covered the air under a leaping player;
+- a green-scale masthead and the script logo.
+
+Brenden rejected each one. What he approved ("Flowers in Flight", made in ChatGPT from Chris Spears' photo p53) has:
+- one navy grade over the whole image;
+- the players cut out over the stadium;
+- a cream, paper-textured GATORBAIT masthead with MAGAZINE under it;
+- a huge two-line headline across the bottom, clear of the action;
+- a credit bar at the bottom that says "Photo illustration".
+
+A free, open-source cutout (rembg `isnet-general-use`) separated the player cleanly in this container, so layered depth is possible here too.
+
+**The rule:**
+- Build every cover to the house model in CURRENT-STATE.
+- Take the date, score and names from the issue data (`magazine-issue-*.json`), never from memory. My first art said Nov. 28; the game was Friday, Nov. 27.
+- Ship three sizes: the cover, a phone wallpaper and a desktop wallpaper.
+- Set the /magazine share image to a 16:9 card of the cover.
+- Show the first draft quickly and expect to iterate.
+
+## Lesson 133: syntax-check every hand-edited embed before PATCH (Nov. 29, 2026)
+
+**What happened:** a string splice into the sale embed dropped one closing quote (`old[:-2]` instead of `old[:-1]`). `node --check` on the extracted `<script>` caught it before the live PATCH. Without that check, the band would have died on every page during peak traffic.
+
+**The rule:** after any string-spliced embed edit, extract the script and run `node --check` on it, re-run the lab injection test, and only then PATCH with the revision and fingerprint guard.
+
+## Lesson 134: never put a subscriber's details in GitHub (Nov. 29, 2026)
+
+**What happened:** a duplicate signup with a typo email needed cleaning up. The #34 receipt named only the contact ID and the reason, not the person's name, email or phone. The repository is served publicly through jsDelivr.
+
+**The rule:** issue #34 and the repo get contact IDs and counts, never names, emails or phone numbers. Clean up a duplicate contact only by ID, after showing it to Brenden. Contacts go to the trash and can be restored for 90 days.
+
+## Lesson 135: email capture leaks where people join, not where they read (Nov. 29, 2026)
+
+**What happened:**
+- Of 24 members who joined between Oct. 30 and Nov. 29, only 5 were on the email list. The other 17 were free member signups, none of them plan buyers; their email status was NOT_SET because nobody asked them.
+- The paid-plan checkout form (`7f10a519`, namespace `wix.pricing_plans.v1.custom_form`) had its opt-in unchecked by default.
+- The "Ask Buddy" form has no opt-in at all.
+- The Magazine's signup box sits at the very bottom of the page.
+- The GatorBait Email List form (`6babfee8`) works: its opt-in is required, it uses double opt-in, and only 12 contacts are pending site-wide.
+
+**The rule:** count by status first (Count Contacts v5 with `memberInfo.memberId` and `email.subscriptionStatus.status` filters), then fix the doors people actually use:
+- the member signup form, an Editor-only setting under Member Authentication › Edit Form Fields;
+- the plan checkout;
+- the Ask Buddy form;
+- the top of the Magazine.
+
+Never mark anyone SUBSCRIBED without their consent.
+
+## Lesson 136: the member sign-up form is editable by API (Nov. 29, 2026)
+
+**What happened:** Lesson 135 said the member sign-up opt-in was an Editor-only setting. It isn't.
+- The sign-up dialog's fields are Wix Forms v4 form `78384e16`, in namespace `wix.identity.sm.v1.form`. Read it with `GET /form-schema-service/v4/forms?namespace=wix.identity.sm.v1.form`.
+- The providers-config list names that namespace. `wix.branded_unidash.signup_form`, which has 0 forms, was a red herring.
+- One guarded PATCH added the email box: `formFields`, the `steps` layout item and `postSubmissionTriggers`, sent with the current revision.
+- The live dialog showed the box at once, with no site publish.
+
+**The rule:** before handing Brenden an Editor chore, list the Forms providers config and query every plausible namespace. Check the change in the live dialog. Then prove it from real sign-ups with read-only checks, because the cloud session may not create test members.
+
+## Lesson 137: jsDelivr can refuse a new commit of this repo (Nov. 29, 2026)
+
+**What happened:**
+- For commit `0b6c6641`, cdn.jsdelivr.net and fastly.jsdelivr.net answered 403 "Package size exceeded the configured limit of 50 MB". The repo tree is about 290 MB.
+- At the same time, gcore.jsdelivr.net and rawcdn.githack.com served the same bytes.
+- Within the hour, cdn.jsdelivr.net served the commit too.
+
+**The rule:**
+- Before a repin, fetch the bundle from the exact URL you'll pin. Compare its sha256 with `git show <sha>:<path>`, saving to a file: shell capture drops the trailing newline.
+- Give every loader a one-shot retry on a second host with the same path. Magazine loader `1dd74333` rev 187 retries gcore.jsdelivr.net.
+- Keep large binaries out of the repo; the risk grows with it.
+
+## Lesson 138: our early DOM inserts make Wix re-render article pages (Nov. 29, 2026)
+
+**What happened:**
+- About 2–4 s after an article loads, Wix discards and rebuilds `#main_MF`. React hydration fails on nodes our embeds inserted before hydration.
+- Each of these alone triggers it: `6e7b2d79`, `a689dfef`, `59e31550`, `f285a38c`, `4d3ab24a`, plus `a13b04e3` when `fdc2127a` starts it. With all custom code removed, there's no rebuild.
+- The rebuild deletes the hero, scores strip, Share, story kit, sale card and Keep Reading until each embed's timer re-adds them. That's the "lands, then jumps again."
+
+**The rule:**
+- New article modules insert after hydration or outside `#SITE_CONTAINER`, and keep a throttled observer (Lesson 60).
+- Until the source embeds are fixed, Page Transition v5 (`e795bd67`) carries our seven modules into the new root. Add any new article module to its selector list.
+
+## Lesson 139: a tested exception to "no first-paint hiding" (Nov. 29, 2026)
+
+**What happened:**
+- Brenden said page changes "jump so hard."
+- Every in-site page change is a full reload that paints in stages: the navy shell, then the header flip, then the strip and hero popping in, then the rebuild blink.
+- In the lab on the live site, a page change had 2–5 visible cuts and took up to 6.4 s to stop moving.
+- Page Transition v5 cut that to 0–1 cuts and took homepage CLS to 0.
+
+**The rule:** v5 is the only sanctioned page hider.
+- It holds only pages reached from inside the site (a sessionStorage flag, valid 4 s).
+- It has hard caps: 1.5 s in JS and 1.6 s in CSS.
+- It reveals instantly under reduced motion and never holds direct visits from search, social or email.
+- Don't add another hider; tune v5's readiness checks.
+- If a page ever stays blank, disable `e795bd67` first.
+
+## Lesson 140: manual member approval silently blocked 31 sign-ups (Nov. 29, 2026)
+
+**What happened:**
+- The site was set to approve every new member by hand, and nobody was approving.
+- 32 members sat PENDING; the oldest dated from Oct. 17. Of 26 people who joined after Oct. 30, 19 were stuck.
+- 31 of those 32 had verified their email, but none could ever log in.
+- A fake member that Brenden approved found it, walking the real flow: register returned `REQUIRE_EMAIL_VERIFICATION`; the emailed code, entered through Verify During Authentication, returned `REQUIRE_OWNER_APPROVAL`.
+
+**The rule:**
+- When sign-ups or logins look low, walk the real member flow end to end with a test account on the owner's own inbox, with his OK. Capture `/_api/iam/authentication/v2/register`, finish with the code, then delete the test member and its contact.
+- Count PENDING members (Query Members with `status: PENDING` and the FULL fieldset) in every audit. Approve with `POST /members/v1/members/{id}/approve` and an empty `{}` body.
+- The "Who can be a site member?" switch exists only in the dashboard (Signup & Login Security), with no API. On an iPhone, use Safari › aA › Request Desktop Website.
+
+## Lesson 141: a recruiting post can't be backdated by API (Nov. 29, 2026)
+
+**What happened:** the desk rule puts a recruiting post's publish time just behind the newest non-recruiting post, so it never leads the homepage. The Blog API documents no way to set a past publish date, so "Ink Pending" (`975e699e`) published as the homepage lead. There was also no "Recruiting Notebook" series card; one now exists (`d3cfa5_58efa2e8…`, 1600x900, source in `assets/series/recruiting-notebook/`).
+
+**The rule:** tell Brenden before publishing that a recruiting post will lead until the next story. Reuse the series card, crediting "Graphic: GatorBait Media". A staff or agent story still waits for Buddy's "Approved" unless Brenden waives it for that piece; record which applied in #34.
+
+## Lesson 142: a routine with no connectors fails silently (Nov. 29, 2026)
+
+**What happened:** the "GatorBait morning recruiting check" (since Nov. 16) and the tracker refresh routine were created with no connectors, so their sessions had no Wix or GitHub tools. Every run "SUCCEEDED" in 14–51 seconds and did nothing. No recruiting story had gone out in weeks.
+
+**The rule:**
+- A run status of SUCCEEDED proves nothing. Check `last_run` duration against the work: a publish run takes minutes, not seconds. Check the output too: a post, a PR or a #34 line.
+- Routines that must write to Wix or GitHub either fire into the controller session, which holds every tool, or are created with explicit `connectors`.
+- Recruiting is now owned by "Recruiting Desk" `trig_01GQxry3…` (7:51 a.m., 1:51 and 7:51 p.m. ET), plus the Signing Day triggers for Dec. 2–4.
+
+## Lesson 143: Wix filters an IP after repeated test sign-ups (Nov. 29, 2026)
+
+**What happened:** after two test registrations from the cloud container, the third and fourth got Wix's generic "technical issue" in the dialog. The register call had returned 403 `IP_ADDRESS_FILTERED`.
+
+**The rule:** one test sign-up per change, with the owner's OK. If the dialog says "technical issue", capture the register response before blaming the site. Prove member-flow settings from real sign-ups afterward (Query Members, FULL fieldset, status counts).

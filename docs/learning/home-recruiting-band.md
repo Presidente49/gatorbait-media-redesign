@@ -71,3 +71,7 @@ All rounds ran on the real live homepage with the embed injected in the test bro
 4. **An element inside the box can still clip its text.** Check `scrollWidth > clientWidth` on each button, not only the button's box against the viewport.
 5. **The site's runtime owns route changes.** Firing `popstate` toward a non-home path makes the home runtime do a full navigation, so a test cannot fake an in-page route change; test home events in place and real navigation away and back.
 6. **A promo below the fold costs nothing in jump but needs a click check.** Placement that cannot move content is safe by construction; whether readers see it is a separate question, answered by the `src=home-band` clicks, not by the build.
+
+## Daily log
+
+- **Nov. 30, 10:45 a.m. ET (live run).** The band renders once at 320, 390, 430, 1366 and 1920 px. No overflow, no label clipped, every link is 44 px tall, Barlow only, and no layout shift came from the band. Change today (Brenden's request): a third link, Message Board (`/group/the-gatorbait-board/discussion?src=home-band`), and one sentence added to both copy modes (embed rev 2, 6,485 characters). The QA script still expected two links and the old evergreen sentence, so it reported six failures that were stale expectations, not page faults. `qa.mjs` now expects three links and the new evergreen sentence. Clicks: not read today (Wix Analytics and GA4 not queried this run); first click read is due Dec. 1.

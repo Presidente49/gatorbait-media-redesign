@@ -1,5 +1,172 @@
 # Master Control Current State
 
+## Overnight handoff — Nov. 30, 2026, 12:20 a.m. ET (Jarvis)
+
+Brenden signed off for the night ("no more checks"). Pick up here in the morning.
+
+- **Done tonight:** Page Transition v6 live on embed e795bd67 (rev 2, len 7116, djb2 530dc05f; PR #655 merged; receipt in #34). Live check passed on a phone profile; Brenden still to confirm on his iPhone. Rollback: the v5 file in deploy/site-transition/.
+- **7:23 a.m. ET:** publish Retention Week (draft 75d173e2, check the portrait cover crop) then Sunshine State Shake-Up (draft e9ad2d51). Recheck the 247Sports rank and overnight news first. Send Brenden the links.
+- **7:51 a.m.:** Recruiting Desk daily story. **8:07 a.m.:** copy desk resumes. **Tuesday 7:43 a.m.:** Duke preview. **Dec. 2:** Signing Day desk; promo removal at 12:10 a.m.
+- **Waiting on Brenden:** iPhone check of the fade; "account fixed" before anything paid (X key, Claude key, Cloudflare token, Meta ad stays paused); info@ alias.
+- **Open, not urgent:** board polish (description, old welcome post, menu link); 3 contact-level pending subscribers to recheck; after Signing Day: desk audit and org chart, fresh-session routines, Ask GatorBait concierge plan.
+- **Token note:** Brenden is conserving. Keep replies short; no new agents unless he asks.
+
+
+## Nov. 29 afternoon: sign-up email capture, Magazine top signup, smooth page changes (Jarvis)
+
+Brenden: "We don't have any spots for me taking advantage of the signing in" and "do we have no smooth transition". Scope and receipts: #34.
+
+**Live, checked on the live site:**
+- **Member sign-up form `78384e16`** (Wix Forms v4, namespace `wix.identity.sm.v1.form`), rev 1 → 2.
+  - The Wix Sign Up dialog now shows "Yes, send me GatorBait news, the Magazine and game alerts by email." under Email and Password.
+  - The box is checked by default and is single opt-in: `CONTACTS_SUBSCRIBE` → contact `SUBSCRIPTION`.
+  - Seen in the live dialog at 390.
+  - Not yet proven: no real test sign-up was run, because the auto-mode safety check blocks creating a member. Confirm from the first real sign-ups after about 15:20 UTC, Nov. 29 by reading new members' email status.
+  - Also unverified: Google and Facebook sign-ups.
+  - Rollback: `deploy/forms/signup-form-78384e16-rev1-rollback.json`.
+- **Magazine loader `1dd74333` rev 187**, pinned `0b6c6641` (PR #644).
+  - A second email signup band sits right under the cover row: form `6babfee8`, source tag `magazine-top`, unique ids. The bottom band stays.
+  - The "In this issue" underline is #FA4616.
+  - If cdn.jsdelivr.net errors, the loader retries once on gcore.jsdelivr.net (Lesson 137).
+  - At 390 and 1366: the bundle loads, both signups and the promo are present, there's no overflow and no errors besides Wix's `wixTagManager`.
+  - Rollback: `deploy/magazine-2026/postgame-fsu/flowers-in-flight/rollback-loader-1dd74333-rev186.html` (pin `c439a810`).
+- **New HEAD embed `e795bd67`, "GBM - Page Transition v5 (fade + hold, keep modules)":** 5,817 characters, ESSENTIAL, `loadOnce` false. Lessons 138 and 139.
+  - It fades the page out when a reader taps an in-site link.
+  - It holds the next page, only when reached from inside the site, until its shell is ready. Caps: 1.5 s in JS and 1.6 s in CSS.
+  - It keeps our seven article modules through Wix's `#main_MF` re-render.
+  - It skips the dead 44px homepage ticker reservation.
+  - Live at 390: home → article held 0.12–0.90 s and reached full opacity at 1.14 s. Article → home held 0.08–0.65 s and reached full opacity at 0.85 s. Both ended at opacity 1 with no leftover classes and one of each module.
+  - Source: `deploy/site-transition/GBM-page-transition-v5-e795bd67.html`. Rollback: disable the embed.
+
+**Later, Nov. 29 afternoon:**
+- **Member approvals:** all 31 real PENDING members were approved (Lesson 140). Brenden still needs to flip Signup & Login Security › "Who can be a site member?" › Everyone, which is dashboard-only. A check-in at 2:44 p.m. ET approves any new verified sign-ups.
+- **Sign-up checkbox proven:** a test member went straight to SUBSCRIBED.
+- **New automatic story email:** live since 10:42 a.m. ET (content only; automation `e4ff0da9` unchanged). Record and rollback: PR #645. Remove the promo after Tuesday with `remove-promo.js`.
+- **Recruiting story live:** "Ink Pending" `975e699e` at `/post/florida-2027-recruiting-class-signing-week`, published 11:43 a.m. ET. Brenden waived Buddy's approval. It was the first real send of the new email and is the homepage lead.
+- **Signing week:** update `recruits.json` as the 27 sign (task #28). Recheck the Nov. 13 Moreno Fisher "flip" headline.
+
+**Product direction, Nov. 29-30 (Brenden): the site concierge, a "lovable alligator with big black glasses."** One AI lives on the whole site (the swamp is its home).
+- It answers from our content, signs readers up by asking for their email, and helps with accounts.
+- Anything it can't do, it hands off: "Great, I've sent this to the right people and we'll be back to you shortly." It then notifies Brenden, Marlo or Muse.
+- Behind the scenes, the same persona is the site's caretaker: always checking SEO, links, broken pages and fixes.
+
+Build order:
+1. The Recruiting Desk AI (PR #648; needs the Claude and Cloudflare keys).
+2. Site-wide "Ask GatorBait" with email capture and a handoff queue.
+3. Account help, with email confirmation for anything touching money.
+4. A weekly desk audit and org-chart page for Brenden (after Signing Day).
+
+VR/immersive is a later idea. Keep the name and art light; no build until the keys arrive.
+
+**Brenden's vision, Nov. 29: "the new digital GatorBait."** The site should feel like the future: data and facts, the portal and recruiting live, betting information, and fan interaction (board, Ask the Recruiting Desk), all easy to understand at a glance. Use this as the bar for new features. Jarvis's open work as of 8:30 p.m. ET Nov. 29:
+- Agents running: recruiting data audit (branch jarvis/recruiting-audit-20261129), customer-eye QC of /recruiting, page-transition fix (jarvis/page-transition-fix-20261129), board moderation feasibility (jarvis/board-moderation-20261130).
+- Monday 7:23 a.m.: publish drafts 75d173e2 (Retention Week) and e9ad2d51 (Sunshine State Shake-Up), via a scheduled trigger.
+- Waiting on Brenden: the info@ alias; his account fix, then the X, Claude and Cloudflare keys.
+- Live Meta ad: paused. The schedule is in docs/OPERATING-SYSTEM-20261130.md.
+
+**Standing order, Nov. 29 (Brenden): "max out on what we can do. You're in charge of this whole thing."** Jarvis runs growth end to end without asking about routine calls:
+- a daily Facebook-group/social package emailed to Marlo and Muse (Muse admins the large recruiting Facebook group, and Meta posting stays theirs);
+- the copy desk;
+- the Recruiting Desk;
+- the message board.
+
+Board moderation: Jarvis removes clear spam, scams, slurs, threats and politics/religion posts on the GatorBait Board, logs every removal in #34, and sends borderline posts to Brenden. Money, subscriber email sends and DNS still need his explicit yes.
+
+**Standing order, Nov. 29 (Brenden): "Take it all the way through. Not stopping."** Any staff column that lands in the writers portal gets published all the way through without asking Brenden: Buddy Martin, Franz Beard, or any staff writer, whether or not a "ready to post" email arrives. That means draft in the house format, check stats against a primary source, publish, let the story email go out, check it live and record it in #34. Jarvis flags factual problems in the #34 receipt instead of holding the post. The first case was Franz's "Gator Bowl looms" column, a Google Doc dropped in the portal on Nov. 29.
+
+**Standing order, Nov. 29 (Brenden): Meta ads and social belong to Marlo and Muse.** They have direct access to the Meta back end. Jarvis doesn't run or switch on Meta campaigns and doesn't post to social. Jarvis builds the destinations (for example gatorbaitmedia.com/join) and hands them over. Before this order, Jarvis had built a PAUSED draft campaign: 120255553448000404, ad set ...120404 ($10/day), ad ...630404, in ad account 239203947033832. It's left paused for Marlo and Muse to use, change or delete.
+
+**Standing order, Nov. 29 (Brenden): writer-portal columns publish automatically.** "This should always be automated. You shouldn't have to ask me any questions. This should be just done." When Buddy Martin's team (or another staff columnist) emails that a column is "ready to post" in the writers portal, Jarvis converts it in the house format, checks the stats against a primary source, publishes it and lets the standard new-story email automation (e4ff0da9, the Nov. 29 template) send. Don't ask first. This covers columns the writers mark ready, not Jarvis's own staff drafts. A routine checks Gmail for "writers portal" emails every hour.
+
+**Standing order, Nov. 29 (Brenden): recruiting is the profit lane.** "It's important that we're doing and scouring and scraping the most recent recruiting information, because that is really where the margin line lies for profit."
+- **Daily story:** live by 12 p.m. ET. "Recruiting Desk" `trig_01GQxry3…` runs at 7:51 a.m. ET.
+- **Breaking-news sweeps:** 1:51 and 7:51 p.m. ET; they publish only on real news. Approved by Brenden, "Yes to both."
+- **Signing Day, Dec. 2:** hourly, one live post updated in place plus a nightly wrap (`trig_018qrqCB…`). Dec. 3–4: sweeps every 3 hours (`trig_01NAdhjR…`).
+- **Buddy's approval:** waived for the recruiting lane.
+- **Scraper:** Recruiting Watch, a GitHub Actions job every 20 minutes writing to the `data/recruiting-watch` branch, is being built.
+- **Calls to action:** every story email carries a Recruiting Desk band, and recruiting posts carry the orange TRACK EVERY GATORS COMMIT button.
+- **Members:** Brenden switched sign-ups to Everyone, about 16:50 UTC. The 2:44 p.m. ET check-in confirms it from real sign-ups.
+
+**Every way in now asks for email:**
+- the header SIGN UP button goes to email-list form `6babfee8`;
+- the member Sign Up dialog has the new box;
+- plan checkout `7f10a519` has a box, checked by default;
+- the Magazine has signup bands at the top and bottom.
+
+**Follow-ups:**
+- Read new members' email status once the first sign-ups land after the change.
+- On phones the custom header covers the top of the Wix Sign Up dialog title. Cosmetic: the fields, box and button are all visible.
+- `/account/my-account`, signed out, on desktop: Wix returned 403 once at 1366 in headless Chromium and 200 on recheck. It's linked from the menu ("Sign in / Account") and the sale band.
+- Ask Buddy form `8ab68d60` still has no opt-in.
+- From the page-jump lab:
+  - F2: add a DOMContentLoaded kick to `a689dfef`. Check who owns it first.
+  - F4: insert our article modules after hydration, so Wix stops re-rendering `#main_MF`.
+
+## Late Nov. 29 status: Magazine live, email capture audit, open items (Jarvis)
+
+**Live, all verified at 390 and 1366:**
+- **Magazine loader `1dd74333` rev 186:** pinned to `c439a810` (PR #644). Rollback pins: `57f6b99e` (rev 185), then `f77f6f23` (rev 184).
+  - The "Flowers in Flight" cover shows whole, with phone and desktop wallpaper downloads under it.
+  - At 1200px and wider, the Cyber Weekend promo sits beside the cover through `#gbm-mag-promo-slot`, and the "In this issue" panel (9 stories plus 5 game-widget links) sits on the other side.
+  - Every article has its own photo in a magazine layout, and the widgets are interleaved between the stories. Road Warriors is in.
+  - Bundle: 177,508 bytes.
+- **Sale embed `6e7b2d79` rev 2:** the Cyber Weekend band shows on the home page, at the top of the Magazine (or in its slot) and at the end of every article. It self-hides after Tuesday, Dec. 1, 11:59 p.m. ET.
+- **/magazine share tags (STATIC_PAGE `nh0hy`):** the title is "Flowers in Flight", and `og:image` and `twitter:image` use the 1600x900 cover card `d3cfa5_ec319961…`.
+- **Announcement post** `4be515d7`, "Flowers in Flight: The Florida State postgame Magazine is out":
+  - its cover image is the 16:9 card;
+  - all 9 articles are linked;
+  - it carries the GATOR49 block in the approved sale-band wording;
+  - it has wallpaper downloads;
+  - the 13-photo gallery was removed after it made the Spaces app preview cluttered.
+- **Road story `be4855ac`:** published.
+- **Recruiting tracker:** compact version `82098fb6` on embed `334a3a8d` rev 2. PR #640 is merged.
+- **Paid-plan checkout opt-in:** form `7f10a519` (namespace `wix.pricing_plans.v1.custom_form`) rev 7. The box is now checked by default, labelled "Yes, send me GatorBait news, the Magazine and game alerts by email." Rollback: `checked:false` and the label "Yes, subscribe me to your newsletter."
+
+**Email capture numbers (Count Contacts v5, Nov. 29):**
+- 2,733 contacts, of which 2,636 are members.
+- Members by email status: 1,770 SUBSCRIBED, 751 UNSUBSCRIBED, 107 NOT_SET, 5 PENDING.
+- New members Oct. 30 to Nov. 29: 24, of whom 5 are SUBSCRIBED and 17 NOT_SET. The NOT_SET ones are free signups, not plan buyers.
+- 54 bounced addresses.
+- The GatorBait Email List form `6babfee8` is healthy: the opt-in is required, it uses double confirmation and ADVANCED spam protection, and 12 contacts are pending site-wide.
+
+**Open items:**
+- ~~**Member signup form (Brenden in the Editor)**~~ DONE by API on Nov. 29 (see the afternoon block above): the form lives in namespace `wix.identity.sm.v1.form`.
+- **Ask Buddy form `8ab68d60`:** add an opt-in checkbox.
+- ~~**Magazine signup:** move the box from the bottom to under the cover~~ DONE in loader rev 187: a second band sits under the cover row and the bottom one stays.
+- **Signed-out direct loads of `/account/my-account` return 403.** The sale band's "Already a member? Manage membership" link points there. In-site clicks open the login popup; check this.
+- **Page-to-page jump:** an investigator is measuring the cause and testing a fade fix.
+- **Magazine PDF download** at the bottom of the page. Brenden wants it last.
+- **"In this issue" underline:** shows blue instead of orange.
+- **PRs:** #643 (cover standard plus these notes) and #644 (Magazine build) are open.
+- **Who owns what:** Brenden is directing Jarvis on the Magazine, the page jumps and email capture. These items are no longer with Codex.
+
+## Standing order: every Magazine issue gets cover art — Brenden, Nov. 29, 2026
+
+Brenden: "Every time we put out the magazine, I want a piece of art on the front page. I want to stand out. I wanna be the best." Each cover should be something people share, save as a screensaver and look forward to, in the spirit of the old AP Mode thumbnails.
+
+- **The cover is a designed piece of art.** It is never a plain photo plus a headline. It centers on one hero: one of our own photos (credited, e.g. Chris Spears) of a player, a coach or a moment, with layered depth, Barlow type and controlled orange/blue.
+- **Every issue ships three sizes:**
+  - the Magazine cover / share card, 1080x1350;
+  - a phone wallpaper, 1170x2532, with the masthead kept clear of the lock-screen clock;
+  - a desktop wallpaper, 2560x1440.
+  - Offer the wallpapers as downloads on the issue.
+- **Every fact on the art is verified.** That covers the score, date, venue and any name. Never put a player name on art without confirmation.
+- **House cover model (Brenden approved, Nov. 29):** "Flowers in Flight" (`assets/covers/flowers-in-flight-cover-1536x2048.jpg`). Build every cover to this standard:
+  - one navy color grade over the whole image;
+  - players cut out over the stadium, with real depth;
+  - a cream, paper-textured GATORBAIT masthead with MAGAZINE under it;
+  - a huge two-line headline across the bottom that never covers the action;
+  - a clean dateline at top and a credit bar at the bottom ("Photo illustration / Photo by Chris Spears" when the background is altered).
+- **Every new Magazine issue shares with its cover (Brenden, Nov. 29).** Set the /magazine page's (STATIC_PAGE `nh0hy`) SEO tags to the cover:
+  - `og:image` and `twitter:image` point to a 16:9 share card (1600x900) with the whole cover centered;
+  - the title, description, `og:` and `twitter:` text use the issue headline;
+  - the JSON-LD caption matches the cover.
+  - The call: PATCH `https://www.wixapis.com/promote/seo/v1/item-seo-tags/STATIC_PAGE/nh0hy` with `{itemSeoTags:{tags},fieldMask:"tags",publish:true}`. Never run a full-site publish after it.
+  - "Flowers in Flight" share card: `d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg`.
+  - A blog post announcing an issue uses the same 16:9 card as its cover image. Keep its photos to one cover image; the Spaces app turned a 13-photo gallery into a cluttered preview.
+- **Cyber Weekend promo on the Magazine:** the sale embed `6e7b2d79` (rev 2) also mounts the band on /magazine, inside `#gbm-mag-promo-slot` when the Magazine provides it (beside the cover on desktop), otherwise directly above the page. It self-hides after Tuesday, Dec. 1, 11:59 p.m. ET. Rollback: `deploy/magazine-2026/postgame-fsu/flowers-in-flight/rollback-sale-embed-6e7b2d79-rev1.html`.
+- Brenden rejected these on Nov. 29: gradient overlays on the photo, a headline that hides the air under a leaping player, the script logo and a green-scale masthead.
+
 ## Site status for every agent and desk — Nov. 29, 2026
 
 Florida's regular season is over: Florida 26, Florida State 10 on Nov. 27 (8-4). Brenden's standing direction today: Jarvis is the single controller ("you are the boss", "allow all" for routine work); the approval list in START-HERE still holds (subscriber sends, automations, money, pricing and coupon terms, account connections, deleting live content).

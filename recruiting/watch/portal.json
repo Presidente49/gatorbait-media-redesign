@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-03T17:03:12.493Z",
+ "generatedAt": "2026-12-03T17:28:37.703Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Dallas Wilson's cryptic social media post has Florida fans fearing he'll enter portal",
+   "outlet": "Hail Florida Hail (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb052MlhYSlAydktwdEljTmZVVmJQZjZtT0ZBRFVacmx3WkRNOXRlS0R4YTQ5NC1sazVraXpCOHRFX0t5cmM4OUxob2hOZkViTFpvc0ZPSUxDWWRiTEptaUExb3VYMko1eGtKdDl3cUpiYjVHdjhUTkNBb2Rnc3JBWDhxZUZBQzhEWTVqWTVDVENhczY1blVZR0VkWHJlYjJqblBXdllpMXFEM2piNEJlYldtZTg0SmhEU2VjZlN5RHlwT3FZ?oc=5",
+   "publishedAt": "2026-12-03T00:06:00.000Z",
+   "firstSeenAt": "2026-12-03T17:28:37.703Z",
+   "confirmation": "tip",
+   "summary": "Hail Florida Hail (via Google News): \"Dallas Wilson's cryptic social media post has Florida fans fearing he'll enter portal\" (7:06 p.m. Dec. 2). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -402,13 +414,52 @@
  ],
  "headlines": [
   {
-   "title": "Florida, Jon Sumrall Set to Lose Young Defender to Transfer Portal",
-   "outlet": "Yahoo",
+   "title": "Gators GM Dave Caldwell Reveals 80-20 Roster-Building Plan, Transfer Portal Strategy",
+   "outlet": "Sports Illustrated",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNLbjhNTnd5UmU2SGwzSEdyazVOOGc2ckJESV9UUFpiU25VdVJCWENiaWxYNWFUXzR6NlE4WEF0aGZ2T3BoMWxmZHZDdDlySFI0ZE9rZ0dFM0hsOXd6VVBRTU9TVTkwZ2Y3MUZxOU9PUGZ3dTI2X3lyOUZqYnlwal9B?oc=5",
-   "publishedAt": "2026-12-02T22:01:44.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlNKTUhfV3FsLWd5aTdQdk9MSW5ZSjA0QVJQRVdvVUdRbXV6aFZPbTBReXJ1VEszTlo4WGNyRTNGQXVMdHdoMDVEbVNKaXZRVEl6Q1EteWFEZXVZeUZoY0I0WlpzdjE0VmVOeVBFQVVCMjVMSmR1Y1J5LUlQbEtTS1Y5WUZYN0lSWjQzazk4OXJJZ0pjYWNGV1lGc1BWRmJvcUI0MFNwNGJjZFVGSjF5RWgyTjA3VE91ekE?oc=5",
+   "publishedAt": "2026-12-03T17:25:48.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida 44-Catch WR Hints at Transfer Decision",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzdhMUtUMUhSbDVTZlRRNWxiWVlra0M1SXBNLU5tcGdWSEZlQWlWREctYUw5Q0FtWVVtX28tWjB2Y0h3NmFQTWtwYlVuMTRITlVwWXZDRkxveVR1LV9qeXZaWFJlQkpySTdYNWxDWXlFaEo4VDVnRmN1RTJPOVlKb0R3TTQxVzdzbzlMYUlJdkVGSXliQmc?oc=5",
+   "publishedAt": "2026-12-03T00:21:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Dallas Wilson's cryptic social media post has Florida fans fearing he'll enter portal",
+   "outlet": "Hail Florida Hail",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb052MlhYSlAydktwdEljTmZVVmJQZjZtT0ZBRFVacmx3WkRNOXRlS0R4YTQ5NC1sazVraXpCOHRFX0t5cmM4OUxob2hOZkViTFpvc0ZPSUxDWWRiTEptaUExb3VYMko1eGtKdDl3cUpiYjVHdjhUTkNBb2Rnc3JBWDhxZUZBQzhEWTVqWTVDVENhczY1blVZR0VkWHJlYjJqblBXdllpMXFEM2piNEJlYldtZTg0SmhEU2VjZlN5RHlwT3FZ?oc=5",
+   "publishedAt": "2026-12-03T00:06:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida, Jon Sumrall Set to Lose Young Defender to Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
+   "publishedAt": "2026-12-02T22:26:29.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": null,
@@ -465,23 +516,10 @@
    "portalKind": "portal_entry_out",
    "player": "Kendall Guervil",
    "confirmation": "tip"
-  },
-  {
-   "title": "Sumrall talks potential early impact of Florida's signing class, transfer portal goals",
-   "outlet": "247Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVS10YnZOSmdUa1VncTlwb2lmNnlubGZqaGdaUXlPMVYxLTAxZUFrZjRhVGlQLUxvU1o3aURQQmpNaTRhRkJ0SzVjUDdaTTZYSExvYnE1cXJRSk12eGc5eFhLbFFYOTU0UUxzVVdlLWtRZ1JVQTgyVWJHY3dkejN3Um55b0FPbGFlRHZMd3VvdzRRb1lYYkpmSUFUc2Z2NW50cDFUczYtMHlESEJSYVVDeXZBVjdBWF8tTnlmR0xDZ2tXcDBOaUlQbVlpX0VTQlRBV1A0ZHRvaXY?oc=5",
-   "publishedAt": "2026-12-02T19:07:57.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
   }
  ],
  "counts": {
-  "portal_entry_out": 30,
+  "portal_entry_out": 31,
   "portal_commit_in": 1,
   "portal_target": 1
  }

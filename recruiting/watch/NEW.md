@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 3 at 10:46 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 3 at 11:03 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -33,6 +33,7 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
+- **11:03 a.m.** · NEW HEADLINE · tip: On3 (via Google News): "Bigger than advertised? Comparing Florida's 2027 signees' height and weight listings" (10:50 a.m. Dec. 3). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMixwFBVV95cUxOT0ZUUXR2Z29SMGFsMkxleGtBT1Ntd0IzNXFKQ0ZLMGJuZ0JpUy1nWDkzRlRGZHpJc3hKcVJib09kOE1lakxPUmp3WHhpLTRaOHNZWi1JOFdZZVZBdjh6bmlxNjNnR2VtRzFDRURVR2lfZnBXenluYnR6WEQ5Zm40U184b29CM2t3Q2RVN294LXBraWFsNHJEbGtGaVY0ZXplVnkzTDhoc1BwUm9LQm1WWHJtVE13VjJ0MnZUZFg3NnEzU0taeHdr?oc=5)
 - **8:47 a.m.** · NEW HEADLINE · **Easton Royal** (2027) · tip: Hail Florida Hail (via Google News): "Jon Sumrall explains how Florida’s changing culture helped flip Easton Royal" (8:30 a.m. Dec. 3). A tip: read the story and confirm with a named source. [Hail Florida Hail (via Google News)](https://news.google.com/rss/articles/CBMipwFBVV95cUxPejlPSjZVOXBCek54V1lnZEhxdWRDTEcwQWhsQy1Kb0RsUDNKbmdpeTYxZ3JKRTlfSEhCcHVaaGI0ZHlzeEstRjhZUGhPMmxMeGFwMWJpTHpXRVd6c1d6b1RtcVRpMUtaVnFNV014ZmNPVE9WQ3M1d2JUT25zOXAwT3g4cnFVNW1DUFJZejNTWHhxemVtUFdwQVZIRGxId2hwOEdTZ25tOA?oc=5)
 - **8:30 a.m.** · NEW HEADLINE · tip: On3 (via Google News): "The recruitments I'll remember most from Florida's 2027 class" (8:22 a.m. Dec. 3). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjVxakYxUTdTUmxyeXZ2ekRPMzMxTE1IWmxOVHVDeGYyTGtBbDFEbVN3Wko0ZGZKWHNSVEVZaTgwajRjZmluZVRUMUozUWNfWm9qM1VsNkpBRFh4RnVJMjRFX3FqU1RLUW91Rk8temQ5UjRIOUNJZGw0SFM2dGZKOFRwU0ExWERnT0JEQUJpcGZWNHNwZ0hpOU5FWjJpVVEtNXo1emliczZHMXExSHRjOTRra3k?oc=5)
 - **8:05 a.m.** · NEW HEADLINE · **De'Voun Kendrick** (2027) · tip: 247Sports (via Google News): "De'Voun Kendrick, Carrollwood Day , Defensive Lineman" (5:42 a.m. Dec. 3). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wNlFXRGVqcWpzSnprR1B3OXFjSGNla3RERlh3MDJGVWhBcVRjT1BSWGZxSGtRaWVCcDNzdlBNbUk3cmhVMGRDMkJUYU0xaEwzOV9BcEJaTDNsY2RUY1Q1Q19lOXk?oc=5)
@@ -119,8 +120,8 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 10:46 a.m.) | 27 commits at the last good read, Dec. 3 10:30 a.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 10:46 a.m.) | 3 commits at the last good read, Dec. 3 10:30 a.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 11:03 a.m.) | 27 commits at the last good read, Dec. 3 10:30 a.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 11:03 a.m.) | 3 commits at the last good read, Dec. 3 10:30 a.m.; not loading now |
 
 - 247Sports Composite class rank (2027): No. 6 at the last good read.
 - 247Sports class rank (2027): No. 11 at the last good read.
@@ -129,24 +130,24 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 10:46 a.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 10:46 a.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 11:03 a.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 11:03 a.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 3 4:32 a.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 3 4:32 a.m. |
-| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 3 10:30 a.m. |
+| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 3 10:30 a.m. |
 | 247Sports Florida 2028 commits | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 10:30 a.m. |
-| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 9:03 a.m. |
+| 247Sports Composite 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 3 9:03 a.m. |
 | 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 10:30 a.m. |
-| 247Sports Florida 2027 targets | not loaded: HTTP 406 |  | Dec. 2 11:32 p.m. |
+| 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 2 11:32 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 10:46 a.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 10:46 a.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 10:46 a.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 11:03 a.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 11:03 a.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 11:03 a.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 34 | Dec. 3 10:46 a.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Dec. 3 10:46 a.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 33 | Dec. 3 11:03 a.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Dec. 3 11:03 a.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

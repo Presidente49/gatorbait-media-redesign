@@ -186,8 +186,9 @@ export function validate(data) {
   if (bb != null) {
     if (typeof bb !== 'object' || Array.isArray(bb)) bad('basketball', 'must be an object');
     else {
+      // Its own date: the day the basketball rows were last read. A football-only read (a target who signed elsewhere, Dec. 3) moves
+      // meta.asOf past it without a basketball read, and the page prints this date, so it must never be moved to match.
       if (!ISO.test(bb.asOf || '')) bad('basketball.asOf', 'needs an ISO date (the date the basketball rows were read)');
-      else if (ISO.test(meta.asOf || '') && bb.asOf < meta.asOf) bad('basketball.asOf', 'is before meta.asOf');
       if (!Array.isArray(bb.teams) || !bb.teams.length) bad('basketball.teams', 'list at least one team');
       const sports = new Set();
       (Array.isArray(bb.teams) ? bb.teams : []).forEach((t, i) => {

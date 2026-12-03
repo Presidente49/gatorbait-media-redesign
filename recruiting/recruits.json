@@ -1,7 +1,14 @@
 {
  "meta": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "latestMoves": [
+   {
+    "text": "Roberts, Thompson and Aleu signed elsewhere",
+    "date": "2026-12-03",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/261559",
+    "readDate": "2026-12-03"
+   },
    {
     "text": "27 commits signed",
     "date": "2026-12-02",
@@ -96,12 +103,13 @@
    "2027:Committed": 0,
    "2027:Decommitted": 1,
    "2027:Flipped": 1,
-   "2027:Target": 7,
+   "2027:Target": 4,
    "2028:Committed": 3,
    "2028:Target": 4,
    "2027:Signed": 27
   },
   "sourcesRead": [
+   "ESPN recruit records and Alabama, NC State and UConn 2027 class lists, Dec. 3 (sports.core.api.espn.com recruits and teams/333, 152, 41 recruits lists)",
    "https://nsd.floridagators.com/",
    "Florida Athletics class bios, Dec. 2 (UF Communications media release: stars, ranks, size, school, hometown; official portraits)",
    "ESPN recruiting database re-read Dec. 2 by the Recruiting Watch (27 Florida 2027 commits, same names as this file); 247Sports commit list agreed the same morning",
@@ -138,6 +146,27 @@
     "urls": [
      "https://www.espn.com/college-sports/football/recruiting/player/_/id/271407",
      "https://247sports.com/college/florida/season/2028-football/targets/"
+    ]
+   },
+   {
+    "name": "Tranard Roberts",
+    "reason": "Removed from Florida's 2027 targets Dec. 3: signed with Alabama. ESPN's recruit record lists him as signed and he appears on ESPN's Alabama 2027 class list (read Dec. 3, 8:00 a.m. ET); 247Sports reported his Alabama commitment Nov. 30.",
+    "urls": [
+     "https://www.espn.com/college-sports/football/recruiting/player/_/id/261559"
+    ]
+   },
+   {
+    "name": "Majay Thompson",
+    "reason": "Removed from Florida's 2027 targets Dec. 3: signed with NC State. ESPN's recruit record lists him as signed and he appears on ESPN's NC State 2027 class list (read Dec. 3, 8:00 a.m. ET); 247Sports reported his NC State commitment Dec. 1 and his signing Dec. 2.",
+    "urls": [
+     "https://www.espn.com/college-sports/football/recruiting/player/_/id/265616"
+    ]
+   },
+   {
+    "name": "Lual Aleu",
+    "reason": "Removed from Florida's 2027 targets Dec. 3: signed with UConn. ESPN's recruit record lists him as signed and he appears on ESPN's UConn 2027 class list (read Dec. 3, 8:00 a.m. ET); On3 reported his UConn commitment Nov. 28.",
+    "urls": [
+     "https://www.espn.com/college-sports/football/recruiting/player/_/id/265992"
     ]
    }
   ],
@@ -4204,116 +4233,6 @@
    ]
   },
   {
-   "name": "Tranard Roberts",
-   "position": "RB",
-   "highSchool": "The Villages Charter",
-   "city": "The Villages",
-   "state": "FL",
-   "classYear": 2027,
-   "height": "5-11.5",
-   "weight": 195,
-   "status": "Target",
-   "commitDate": null,
-   "ratings": [
-    {
-     "service": "247Sports",
-     "stars": null,
-     "rating": 88,
-     "nationalRank": null,
-     "positionRank": null,
-     "stateRank": null,
-     "readDate": "2026-11-29",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/"
-    },
-    {
-     "service": "ESPN",
-     "stars": null,
-     "rating": 80,
-     "nationalRank": null,
-     "positionRank": 29,
-     "readDate": "2026-11-29",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/261559"
-    }
-   ],
-   "sources": [
-    "https://247sports.com/college/florida/season/2027-football/targets/",
-    "https://www.espn.com/college-sports/football/recruiting/player/_/id/261559"
-   ],
-   "verified": true,
-   "inGatorBaitPost": false,
-   "note": "Uncommitted on 247Sports' Florida target list and in ESPN's database, which lists Florida among his schools. 247Sports tier read Nov. 29: \"Interested\". 'verified' here means two outlets list him as an uncommitted Florida target, not that Florida leads.",
-   "sourceLog": [
-    {
-     "service": "247Sports",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/",
-     "readDate": "2026-11-29",
-     "read": "Florida 2027 target board, tier \"Interested\""
-    },
-    {
-     "service": "ESPN",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/261559",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
-    }
-   ],
-   "publicNote": "247Sports lists him on Florida's target board (\"Interested\")."
-  },
-  {
-   "name": "Majay Thompson",
-   "position": "WR",
-   "highSchool": "Crest",
-   "city": "Shelby",
-   "state": "NC",
-   "classYear": 2027,
-   "height": "5-11",
-   "weight": 181,
-   "status": "Target",
-   "commitDate": null,
-   "ratings": [
-    {
-     "service": "247Sports",
-     "stars": null,
-     "rating": 88,
-     "nationalRank": null,
-     "positionRank": null,
-     "stateRank": null,
-     "readDate": "2026-11-29",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/"
-    },
-    {
-     "service": "ESPN",
-     "stars": null,
-     "rating": 78,
-     "nationalRank": null,
-     "positionRank": 75,
-     "readDate": "2026-11-29",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/265616"
-    }
-   ],
-   "sources": [
-    "https://247sports.com/college/florida/season/2027-football/targets/",
-    "https://www.espn.com/college-sports/football/recruiting/player/_/id/265616"
-   ],
-   "verified": true,
-   "inGatorBaitPost": false,
-   "note": "Uncommitted on 247Sports' Florida target list and in ESPN's database. School conflict: 247Sports says Crest, ESPN says Shelby High. 247Sports tier read Nov. 29: \"Interested\". 'verified' here means two outlets list him as an uncommitted Florida target, not that Florida leads.",
-   "publicNote": "247Sports lists him on Florida's target board (\"Interested\"). 247Sports lists Crest. ESPN lists Shelby High.",
-   "sourceLog": [
-    {
-     "service": "247Sports",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/",
-     "readDate": "2026-11-29",
-     "read": "Florida 2027 target board, tier \"Interested\""
-    },
-    {
-     "service": "ESPN",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/265616",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
-    }
-   ]
-  },
-  {
    "name": "Caden Waye",
    "position": "RB",
    "highSchool": "Ola",
@@ -4367,61 +4286,6 @@
     }
    ],
    "publicNote": "247Sports lists him on Florida's target board (\"Scout Look\")."
-  },
-  {
-   "name": "Lual Aleu",
-   "position": "OT",
-   "highSchool": "Winton Woods",
-   "city": "Cincinnati",
-   "state": "OH",
-   "classYear": 2027,
-   "height": "6-5",
-   "weight": 300,
-   "status": "Target",
-   "commitDate": null,
-   "ratings": [
-    {
-     "service": "247Sports",
-     "stars": null,
-     "rating": 85,
-     "nationalRank": null,
-     "positionRank": null,
-     "stateRank": null,
-     "readDate": "2026-11-29",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/"
-    },
-    {
-     "service": "ESPN",
-     "stars": null,
-     "rating": 77,
-     "nationalRank": null,
-     "positionRank": 84,
-     "readDate": "2026-11-29",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/265992"
-    }
-   ],
-   "sources": [
-    "https://247sports.com/college/florida/season/2027-football/targets/",
-    "https://www.espn.com/college-sports/football/recruiting/player/_/id/265992"
-   ],
-   "verified": true,
-   "inGatorBaitPost": false,
-   "note": "Uncommitted on 247Sports' Florida target list and in ESPN's database. 247Sports tier read Nov. 29: \"Interested\". 'verified' here means two outlets list him as an uncommitted Florida target, not that Florida leads.",
-   "sourceLog": [
-    {
-     "service": "247Sports",
-     "url": "https://247sports.com/college/florida/season/2027-football/targets/",
-     "readDate": "2026-11-29",
-     "read": "Florida 2027 target board, tier \"Interested\""
-    },
-    {
-     "service": "ESPN",
-     "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/265992",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
-    }
-   ],
-   "publicNote": "247Sports lists him on Florida's target board (\"Interested\")."
   },
   {
    "name": "Antayvious Ellis",

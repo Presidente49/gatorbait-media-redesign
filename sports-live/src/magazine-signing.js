@@ -1,6 +1,7 @@
   /* ================= National Signing Day edition (Dec. 2, 2026). issue.edition === 'signing'. =================
    * Same contract as the other layouts: the issue JSON holds every word, this file lays them out. Built only for the signing edition
-   * (build-magazine.mjs, MAG_VARIANT=signing), on the Duke edition's shell: its ticker, masthead, story cards (dkCard, dkFrame) and skin.
+   * (build-magazine.mjs, MAG_VARIANT=signing), on the Duke edition's shell: its ticker, masthead, story card (dkCard) and skin.
+   * Every story is its post's real cover photo (no type plates): the photo's frame, dkFrame below, takes a crop focal point so no face is cut.
    * The lists and the count are data: issue.data is recruiting/recruits.json cut down at build time (the fallback), and the page reads the
    * same file the Recruiting tracker reads (GitHub Pages) once on load and at most every five minutes after, so a new signing shows with no repin.
    * "Signed" is said only of rows whose status is Signed in that file. Nothing above the two lists changes size when the data changes: the
@@ -16,8 +17,9 @@
   function sdDate(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ''); return m && SD_MON[+m[2] - 1] ? SD_MON[+m[2] - 1] + ' ' + (+m[3]) : ''; }
   function sdTown(r) { var s = text(r.state, 4), c = text(r.city, 40); s = SD_ST[s] || s; return c ? c + (s ? ', ' + s : '') : s; }
   function sdRate(r) { return list(r.ratings, 8).map(obj).filter(function (a) { return a && a.service === '247Sports' && num(a.rating) !== null; })[0] || null; }
-  /* The class as the page shows it: the year's Signed and Committed rows, best 247Sports rating first, then by name. Returns null for data that cannot be this file. */
-  function sdModel(raw, year) {
+  /* The class as the page shows it: the year's Signed and Committed rows, best 247Sports rating first, then by name. Returns null for data that cannot be this file.
+   * notes (issue.rankNotes) are dated class ranks the desk read elsewhere: one replaces the file's rank for the same service only when its date is later (a tie goes to the file). */
+  function sdModel(raw, year, notes) {
     var R = obj(raw), M = R && obj(R.meta), rows = R ? list(R.recruits, 400).map(obj).filter(function (r) {
       return r && r.classYear === year && (r.status === 'Signed' || r.status === 'Committed') && text(r.name, 60) && !SD_BAN.test(text(r.name, 60) + ' ' + text(r.highSchool, 60));
     }) : [];
@@ -25,7 +27,13 @@
     rows = rows.map(function (r) { var a = sdRate(r); return { name: text(r.name, 60), pos: text(r.position, 6), school: text(r.highSchool, 60), town: sdTown(r), rating: a ? a.rating : null, read: a ? sdDate(a.readDate) : '', signed: r.status === 'Signed' }; });
     rows.sort(function (a, b) { return (b.rating || 0) - (a.rating || 0) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0); });
     var ranks = list(M.classRanks, 8).map(obj).filter(function (x) { return x && num(x.rank) !== null && x.classYear === year && text(x.service, 40) && sdDate(x.readDate) && !SD_BAN.test(x.service) && (!x.secondhand || (obj(x.secondhand) && text(x.secondhand.by, 30) && sdDate(x.secondhand.date))); })
-      .map(function (x) { return { service: text(x.service, 40), rank: x.rank, line: x.secondhand ? 'Reported by ' + text(x.secondhand.by, 30) + ', ' + sdDate(x.secondhand.date) : 'Read ' + sdDate(x.readDate) }; });
+      .map(function (x) { return { service: text(x.service, 40), rank: x.rank, at: text(x.readDate, 10), line: x.secondhand ? 'Reported by ' + text(x.secondhand.by, 30) + ', ' + sdDate(x.secondhand.date) : 'Read ' + sdDate(x.readDate) }; });
+    list(notes, 4).map(obj).forEach(function (x) {
+      var s = x && text(x.service, 40), at = x && text(x.readDate, 10), line = x && text(x.line, 80), j = -1;
+      if (!s || num(x.rank) === null || !sdDate(at) || !line || SD_BAN.test(s + line)) return;
+      ranks.forEach(function (r, i) { if (r.service === s) j = i; });
+      if (j < 0) ranks.push({ service: s, rank: x.rank, at: at, line: line }); else if (at > ranks[j].at) ranks[j] = { service: s, rank: x.rank, at: at, line: line };
+    });
     var signed = rows.filter(function (r) { return r.signed; }), m = { asOf: text(M.asOf, 10), rows: rows, signed: signed, pending: rows.filter(function (r) { return !r.signed; }), ranks: ranks, n: signed.length, total: rows.length };
     var k = m.asOf + '|' + rows.map(function (r) { return (r.signed ? '+' : '-') + r.name + '/' + r.pos + '/' + r.school + '/' + r.town + '/' + r.rating + '/' + r.read; }).join('|') + '|' + ranks.map(function (x) { return x.service + x.rank + x.line; }).join('|'), h = 5381;
     for (var i = 0; i < k.length; i++) h = ((h << 5) + h + k.charCodeAt(i)) >>> 0;
@@ -78,30 +86,24 @@
     return '<section class="sd-snap sd-sheet" id="sd-snap" aria-labelledby="sd-snap-t">' + pgHeadSec('sd-snap', text(S.label, 40), text(S.note, 200)) + '<h3>' + esc(text(S.groups, 60)) + '</h3><ul class="sd-tiles" data-sd="groups">' + sdGroups(m) + '</ul>' +
       '<h3>' + esc(text(S.ranks, 60)) + '</h3><ul class="sd-tiles sd-ranks" data-sd="ranks">' + sdRanks(m) + '</ul>' + pgSrc(S.source) + '</section>';
   }
-  /* A story with no photo of its own gets a type plate in the same 16:9 box the photo cards use. plate.count puts the live count on it. */
-  function sdPlate(P, m, big) {
-    return '<span class="mz-frame sd-plate' + (big ? ' sd-plate-b' : '') + '" style="aspect-ratio:16/9" aria-hidden="true"><span class="sd-pt">' + esc(text(P.top, 40)) + '</span><b>' + esc(text(P.big, 14)) + '</b><span class="sd-pb"' + (P.count ? ' data-sd="count"' : '') + '>' + esc(P.count ? sdCountText(m) : text(P.sub, 60)) + '</span></span>';
+  /* A story's photo is an exact 16:9 box, filled edge to edge. Wix cuts the 16:9 itself (fill), so the crop is chosen here and not left to CSS: image.fp = [x, y] (0 to 1) is the
+   * focal point the cut keeps in frame, picked by looking at the photo so that no face is cut; without one the cut is centred. Wix reads al_ only as c, t, b, l, r, tl, tr, bl or br
+   * (any other letter, such as n or s, is ignored and the cut is centred), so alignment letters are not used. */
+  function dkFrame(img, big) {
+    var file = media(img); if (!file) return '';
+    var W = num(img.width) || 1600, H = num(img.height) || 900, top = Math.min(W, Math.round(H * 16 / 9)), f = list(img.fp, 2).map(num);
+    var at = f.length === 2 && f.every(function (n) { return n !== null && n >= 0 && n <= 1; }) ? 'fp_' + f[0].toFixed(2) + '_' + f[1].toFixed(2) : 'al_c';
+    var ws = [480, 800, 1200, 1600].filter(function (x) { return x <= Math.max(top, 480); }), mid = big ? 1200 : 800, main = Math.min(mid, Math.max(top, 480));
+    var cutw = function (w) { return MEDIA + file + '/v1/fill/w_' + w + ',h_' + Math.round(w * 9 / 16) + ',' + at + ',q_80,enc_auto/gatorbait.jpg'; };
+    return '<span class="mz-frame" style="aspect-ratio:16/9"><img src="' + esc(cutw(main)) + '" srcset="' + esc(ws.map(function (w) { return cutw(w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="' + (big ? '(max-width: 999px) 100vw, 55vw' : '(max-width: 699px) 100vw, (max-width: 1099px) 50vw, 33vw') + '" alt="' + esc(text(img.alt, 200)) + '" width="1600" height="900" loading="lazy" decoding="async"></span>';
   }
-  /* A game photo kept in this repository (not yet in Wix media), served from a pinned commit: exact 16:9 file, the plate's score laid over it as a chip. */
-  var SD_PHOTO = /^https:\/\/(cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/[\w.\/-]+\.jpg$/;
-  function sdPhoto(F, P) {
-    var src = text(F.src, 300); if (!SD_PHOTO.test(src)) return '';
-    return '<span class="mz-frame sd-ph" style="aspect-ratio:16/9"><img src="' + esc(src) + '" alt="' + esc(text(F.alt, 200)) + '" width="' + (num(F.width) || 1600) + '" height="' + (num(F.height) || 900) + '" loading="lazy" decoding="async">' +
-      (P ? '<span class="sd-chip" aria-hidden="true"><i>' + esc(text(P.top, 40)) + '</i><b>' + esc(text(P.big, 14)) + '</b></span>' : '') + '</span>';
-  }
-  function sdCard(c, m, big) {
-    var P = obj(c.plate), F = obj(c.photo), ph = F ? sdPhoto(F, P) : ''; if (!P && !ph) return dkCard(c, big);
-    var u = safeUrl(c.url); if (!u || !text(c.title, 200)) return '';
-    var h = big ? 'h2' : 'h3';
-    return '<a class="pg-card' + (big ? ' dk-lead' : '') + '" ' + (big ? 'id="dk-lead" ' : '') + 'href="' + esc(u) + '">' + (ph || sdPlate(P, m, big)) + '<span class="dk-cb"><span class="pg-kick">' + esc(text(c.kicker, 80)) + (text(c.date, 20) ? ' · ' + esc(text(c.date, 20)) : '') + '</span><' + h + '>' + esc(text(c.title, 200)) + '</' + h + '><span class="dk-ex">' + esc(text(c.excerpt || c.dek, 340)) + '</span>' + (ph && text(F.credit, 160) ? '<small class="pg-cr">' + esc(text(F.credit, 160)) + '</small>' : '') + '<span class="pg-more">' + esc(text(c.cta, 40) || 'Read') + '</span></span></a>';
-  }
-  function sdCards(X, id, m, at) {
+  function sdCards(X, id, at) {
     X = obj(X); var items = X ? list(X.items, 6).map(obj).filter(Boolean) : []; if (!items.length) return '';
-    return '<section class="pg-cards dk-cards sd-cards sd-sheet sd-n' + items.length + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40)) + '<div class="pg-cgrid">' + items.map(function (c, i) { return sdCard(c, m, 0).replace(/^<a /, '<a id="sd-s' + (at + i) + '" '); }).join('') + '</div></section>';
+    return '<section class="pg-cards dk-cards sd-cards sd-sheet sd-n' + items.length + '" id="' + id + '" aria-labelledby="' + id + '-t">' + pgHeadSec(id, text(X.label, 40)) + '<div class="pg-cgrid">' + items.map(function (c, i) { return dkCard(c, 0).replace(/^<a /, '<a id="sd-s' + (at + i) + '" '); }).join('') + '</div></section>';
   }
-  function sdLead(D, m) {
+  function sdLead(D) {
     var L = obj(D.lead); if (!L) return '';
-    return '<section class="dk-leadsec sd-stories sd-sheet" id="sd-stories" aria-labelledby="sd-stories-t">' + pgHeadSec('sd-stories', text(L.label, 40)) + sdCard(L, m, 1) + '</section>';
+    return '<section class="dk-leadsec sd-stories sd-sheet" id="sd-stories" aria-labelledby="sd-stories-t">' + pgHeadSec('sd-stories', text(L.label, 40)) + dkCard(L, 1) + '</section>';
   }
   /* Departments: the closing band. Each item a small kicker, a bold headline (a link when it has a site URL) and one line. */
   function sdNext(D) {
@@ -118,9 +120,9 @@
   }
   function sdYear(D) { return num((obj(D.feed) || {}).year) || 2027; }
   function renderSigning(D) {
-    var m = sdModel(D.data, sdYear(D)); if (!m) throw new Error('signing edition: no class data');
+    var m = sdModel(D.data, sdYear(D), D.rankNotes); if (!m) throw new Error('signing edition: no class data');
     if (sdSeen.model && sdSeen.model.asOf >= m.asOf) m = sdSeen.model;
-    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + sdMast(D) + '<div class="sd-spread">' + sdCover(D, m) + sdIndex(D) + '</div>' + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D, m) + sdCards(D.cards, 'sd-more1', m, 1) + sdCards(D.more, 'sd-more2', m, 1 + list((obj(D.cards) || {}).items, 6).map(obj).filter(Boolean).length) + sdNext(D) + pgFoot(D) + '</div>';
+    return '<i id="pg-cover"></i><div class="pg-wrap dk sd" data-sd-key="' + esc(m.key) + '">' + sdTop(D, m) + sdMast(D) + '<div class="sd-spread">' + sdCover(D, m) + sdIndex(D) + '</div>' + sdTable(D, m, 'signed') + sdTable(D, m, 'pending') + sdSnap(D, m) + sdLead(D) + sdCards(D.cards, 'sd-more1', 1) + sdCards(D.more, 'sd-more2', 1 + list((obj(D.cards) || {}).items, 6).map(obj).filter(Boolean).length) + sdNext(D) + pgFoot(D) + '</div>';
   }
   /* Put fresher data on the page. Text nodes and list bodies only: no box above the lists is rebuilt, and nothing is touched when the data is the same. */
   function sdApply(root, D, m) {
@@ -137,7 +139,7 @@
   }
   function sdStart(root) {
     if (root.__sd || typeof fetch !== 'function') return;
-    var D = issue(), F = obj(D.feed) || {}, base = sdModel(D.data, sdYear(D)), S = root.__sd = { busy: false, timer: 0 };
+    var D = issue(), F = obj(D.feed) || {}, base = sdModel(D.data, sdYear(D), D.rankNotes), S = root.__sd = { busy: false, timer: 0 };
     if (!base || F.live === false) return;
     function stop() { clearInterval(S.timer); document.removeEventListener('visibilitychange', S.vis); }
     function cycle() {
@@ -147,7 +149,7 @@
       var p = window.__GBM_SIGNING_FEED__ || fetch((text(F.url, 200) || SD_FEED) + '?b=' + Math.floor(Date.now() / SD_EVERY), { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; });
       window.__GBM_SIGNING_FEED__ = null;
       Promise.resolve(p).then(function (raw) {
-        var m = sdModel(raw, sdYear(D));
+        var m = sdModel(raw, sdYear(D), D.rankNotes);
         /* Pages can trail the bundle by a deploy: data older than the built-in list is ignored. */
         if (m && m.asOf >= base.asOf) { sdSeen.model = m; if (root.isConnected) sdApply(root, D, m); }
         if (!root.hasAttribute('data-sd-live')) root.setAttribute('data-sd-live', m && m.asOf >= base.asOf ? m.asOf : 'baked');

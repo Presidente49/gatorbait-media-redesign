@@ -4,8 +4,10 @@
 // the real network. At 320, 390, 430, 1366 and 1920 px it checks: no horizontal overflow, one h1, every image loads, Barlow and Barlow Condensed only, each article URL once,
 // no navy-black panel (#060b1c, #0d1222 or any fill darker than CIE L* 8), the owner's background image present and loaded, WCAG AA contrast on the lists, snapshot, contents,
 // story and departments text, no empty band taller than 80 px, card photos exact 16:9 fills, the count equals the number of Signed rows, and the page is exactly as tall after the live
-// data arrives as before it when the data is the same. At 390 and 1366 it then feeds changed data (one more signing), older data and a failed request, and checks that nothing
-// above the lists moves. With --game-center FILE it loads the built Duke Game Center with its clock inside the game window and checks #gbgc does not appear, with a control run
+// data arrives as before it when the data is the same. Every story card must be a real photo (no type plate, no flat card) and the very photo, alt text and credit the live post carries
+// (covers.json, read from Wix Blog), cropped on the focal point the issue names; no stale count or ESPN wording may appear. At 390 and 1366 it then feeds changed data (one signing
+// more, or, once all 27 have signed, one fewer), older data and a failed request, and checks that nothing above the lists moves; the ESPN note must give way to a feed reading that is
+// as new as it is. It also writes the stories (lead and all seven cards) at 390 and 1366 as JPEGs. With --game-center FILE it loads the built Duke Game Center with its clock inside the game window and checks #gbgc does not appear, with a control run
 // on the Duke edition showing the same script does mount there.
 // Usage: node deploy/signing-day-magazine-20261202/qa.mjs [outdir] [--game-center deploy/gameday-20261201-basketball/game-center.built.js]
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -17,15 +19,23 @@ const out = args.find((a, i) => !a.startsWith('--') && (gcAt < 0 || i !== gcAt +
 const read = (p) => readFileSync(p, 'utf8');
 const bundle = read('sports-live/magazine-signing.js'), frame = read('sports-live/magazine-signing-frame.html'), issue = JSON.parse(read('sports-live/magazine-issue-signing.json'));
 const feed = JSON.parse(read('recruiting/recruits.json'));
+const covers = JSON.parse(read('deploy/signing-day-magazine-20261202/covers.json'));
 const gc = gcFile ? read(gcFile) : '';
 const YEAR = issue.feed.year, FEED_HOST = 'presidente49.github.io', BG_ID = 'd3cfa5_df82139702ce4150b59790b0f4489030';
 const classRows = (d) => d.recruits.filter((r) => r.classYear === YEAR && (r.status === 'Signed' || r.status === 'Committed'));
 const signedOf = (d) => classRows(d).filter((r) => r.status === 'Signed').length;
 const EXPECT = { signed: signedOf(feed), total: classRows(feed).length };
 if (JSON.stringify(classRows(issue.data).map((r) => [r.name, r.status])) !== JSON.stringify(classRows(feed).map((r) => [r.name, r.status]))) { console.error('The built-in list is not recruits.json: run build_issue.py and rebuild first.'); process.exit(1); }
-// One more signing: the best-rated player still committed signs. Same date, so the page must accept it.
-const plusOne = JSON.parse(JSON.stringify(feed)); const mover = classRows(plusOne).find((r) => r.status === 'Committed'); mover.status = 'Signed'; mover.signedDate = feed.meta.asOf;
+// One change on the feed, same date, so the page must accept it. While anyone is still committed, the best-rated one signs (+1). Once all 27 have signed (Dec. 2, 4:20 p.m. ET) no
+// committed row is left, so the same test runs the other way: the lowest-rated signed player is committed again (-1). Either way one row moves from one list to the other.
+const rating = (r) => ((r.ratings || []).find((x) => x.service === '247Sports') || {}).rating || 0;
+const DELTA = classRows(feed).some((r) => r.status === 'Committed') ? 1 : -1;
+const plusOne = JSON.parse(JSON.stringify(feed));
+const mover = DELTA > 0 ? classRows(plusOne).find((r) => r.status === 'Committed') : classRows(plusOne).filter((r) => r.status === 'Signed').sort((a, b) => rating(a) - rating(b))[0];
+if (DELTA > 0) { mover.status = 'Signed'; mover.signedDate = feed.meta.asOf; } else { mover.status = 'Committed'; delete mover.signedDate; }
 const older = JSON.parse(JSON.stringify(plusOne)); older.meta.asOf = '2026-12-01';
+// The same class with an ESPN reading as new as the ESPN note (a tie) and with a newer one: the file must win over the note.
+const espnAs = (rank, readDate) => { const d = JSON.parse(JSON.stringify(feed)); const e = d.meta.classRanks.find((x) => x.service === 'ESPN'); e.rank = rank; e.readDate = readDate; delete e.secondhand; return d; };
 const NOW_GAME = Date.UTC(2026, 11, 1, 23, 0); // 6 p.m. ET Dec. 1: inside the Game Center's window (5 p.m. ET to 11 a.m. ET the next day)
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 const browser = await chromium.launch();
@@ -96,18 +106,21 @@ const audit = (page) => page.evaluate(() => {
   });
   const bgImg = getComputedStyle(root).backgroundImage, bgUrls = [...new Set([...bgImg.matchAll(/url\("?([^")]+)"?\)/g)].map((m) => m[1]))];
   // Empty bands: stretches of the page with no text, picture, plate or meter in them.
-  const marks = all.filter((e) => e.tagName === 'IMG' || e.classList.contains('sd-plate') || e.classList.contains('sd-meter') || [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())).map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.height > 0).map((r) => [r.top + scrollY, r.bottom + scrollY]).sort((a, b) => a[0] - b[0]);
+  const marks = all.filter((e) => e.tagName === 'IMG' || e.classList.contains('sd-meter') || [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())).map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.height > 0).map((r) => [r.top + scrollY, r.bottom + scrollY]).sort((a, b) => a[0] - b[0]);
   const rr = root.getBoundingClientRect(); let edge = rr.top + scrollY; const gaps = [];
   for (const [t, b] of marks) { if (t - edge > 80) gaps.push([Math.round(edge), Math.round(t)]); if (b > edge) edge = b; }
   // Wide screens: the same, column by column inside each row of boxes (a short box beside a tall one).
   const uneven = [];
   [...root.querySelectorAll('.pg-cgrid,.sd-tiles,.sd-next ul,.sd-cover')].forEach((g) => { const kids = [...g.children].map((k) => k.getBoundingClientRect()); const rows = new Map(); kids.forEach((r) => { const k = Math.round(r.top); rows.set(k, (rows.get(k) || []).concat([r])); }); rows.forEach((rs) => { const hs = rs.map((r) => Math.round(r.height)); if (g.className.includes('sd-cover')) return; if (Math.max(...hs) - Math.min(...hs) > 2) uneven.push(g.className + ' ' + hs.join('/')); const right = Math.max(...rs.map((r) => r.right)), gr = g.getBoundingClientRect(); if (gr.right - right > 24) uneven.push(g.className + ' row leaves ' + Math.round(gr.right - right) + 'px empty'); }); });
   const hrefs = [...root.querySelectorAll('a[href]')].map((a) => a.getAttribute('href'));
-  const cardBox = [...root.querySelectorAll('.pg-card .mz-frame')].map((f) => { const r = f.getBoundingClientRect(), i = f.querySelector('img'); if (!i) return { plate: true, ratio: +(r.width / r.height).toFixed(3), fills: true, natRatio: 16 / 9, fit: 'cover' }; const ir = i.getBoundingClientRect(); return { ratio: +(r.width / r.height).toFixed(3), fills: Math.abs(ir.width - r.width) < 1 && Math.abs(ir.height - r.height) < 1, natRatio: +(i.naturalWidth / i.naturalHeight).toFixed(3), fit: getComputedStyle(i).objectFit }; });
+  const cardBox = [...root.querySelectorAll('.pg-card .mz-frame')].map((f) => { const r = f.getBoundingClientRect(), i = f.querySelector('img'); if (!i) return { noImage: true, ratio: 0, fills: false, natRatio: 0, fit: '' }; const ir = i.getBoundingClientRect(); return { ratio: +(r.width / r.height).toFixed(3), fills: Math.abs(ir.width - r.width) < 1 && Math.abs(ir.height - r.height) < 1, natRatio: +(i.naturalWidth / i.naturalHeight).toFixed(3), fit: getComputedStyle(i).objectFit }; });
   const small = [...root.querySelectorAll('a,button')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height < 44 && getComputedStyle(e).display !== 'inline'; }).map((e) => (e.textContent || '').trim().slice(0, 30) + ' ' + Math.round(e.getBoundingClientRect().height));
-  const clipped = [...root.querySelectorAll('.sd-plate b,.sd-plate span,.sd-big b,.sd-big span,.sd-cover h1,.sd-tiles li,.sd-tr>*')].filter((e) => { if (hid(e)) return false; const p = e.closest('.sd-plate,.sd-count,.sd-ct,.sd-tiles li,.sd-tr') || e.parentElement, r = e.getBoundingClientRect(), q = p.getBoundingClientRect(); return r.width > 0 && (r.left < q.left - 1 || r.right > q.right + 1 || e.scrollWidth > e.clientWidth + 1); }).slice(0, 6).map((e) => (e.className || e.tagName) + ':' + e.textContent.trim().slice(0, 20));
+  const clipped = [...root.querySelectorAll('.sd-big b,.sd-big span,.sd-cover h1,.sd-tiles li,.sd-tr>*')].filter((e) => { if (hid(e)) return false; const p = e.closest('.sd-count,.sd-ct,.sd-tiles li,.sd-tr') || e.parentElement, r = e.getBoundingClientRect(), q = p.getBoundingClientRect(); return r.width > 0 && (r.left < q.left - 1 || r.right > q.right + 1 || e.scrollWidth > e.clientWidth + 1); }).slice(0, 6).map((e) => (e.className || e.tagName) + ':' + e.textContent.trim().slice(0, 20));
   const textAll = root.textContent;
-  return { scrollW: doc.scrollWidth, clientW: vw, over, h1: root.querySelectorAll('h1').length, h1Text: (root.querySelector('h1') || {}).textContent, imgsTotal: imgs.length, imgsBad: imgs.filter((i) => !i.ok).map((i) => i.src.slice(0, 120)), noAlt: imgs.filter((i) => !i.alt).length,
+  const staleHits = textAll.match(/twenty[- ]five|25 of 27|had not appeared|reported by si|oct\. 16/gi) || [];
+  const plates = root.querySelectorAll('.sd-plate, .sd-chip, .sd-ph, .sd-pt, .sd-pb').length;
+  const cards = [...root.querySelectorAll('.pg-card')].map((c) => { const i = c.querySelector('.mz-frame img'); return { href: c.getAttribute('href'), src: i ? (i.currentSrc || i.src) : '', alt: i ? i.alt : '', credit: (c.querySelector('.pg-cr') || {}).textContent || '' }; });
+  return { staleHits, plates, cards, scrollW: doc.scrollWidth, clientW: vw, over, h1: root.querySelectorAll('h1').length, h1Text: (root.querySelector('h1') || {}).textContent, imgsTotal: imgs.length, imgsBad: imgs.filter((i) => !i.ok).map((i) => i.src.slice(0, 120)), noAlt: imgs.filter((i) => !i.alt).length,
     fam: Object.fromEntries(fam), badFont: [...fam.keys()].filter((f) => !/^Barlow( Condensed)?$/.test(f)), dark: [...new Set(dark)].slice(0, 8), lowContrast: [...new Set(lowContrast)].slice(0, 8), measured, bgUrls, gaps, uneven, hrefs, cardBox, small, clipped,
     badAnchor: hrefs.filter((h) => h.startsWith('#') && h.length > 1 && !document.querySelector(h)), issue: root.getAttribute('data-issue'), title: document.title,
     marks: { pmCover: !!document.querySelector('#pm-cover'), pmCapb: !!document.querySelector('.pm-capb'), pmWrap: !!document.querySelector('.pm-wrap') }, gbgc: !!document.getElementById('gbgc'), gbgcBar: !!document.getElementById('gbgc-bar'),
@@ -116,7 +129,8 @@ const audit = (page) => page.evaluate(() => {
     wrapW: Math.round(root.querySelector('.pg-wrap').getBoundingClientRect().width), nativeHidden: getComputedStyle(document.getElementById('SITE_PAGES')).display === 'none' };
 });
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const posts = [issue.lead, ...issue.cards.items, ...issue.more.items].map((c) => c.url);
+const stories = [issue.lead, ...issue.cards.items, ...issue.more.items];
+const posts = stories.map((c) => c.url);
 
 // ---- 1. Every width, same data on the feed as in the bundle ----
 for (const [name, width, height] of widths) {
@@ -126,6 +140,10 @@ for (const [name, width, height] of widths) {
   await s.page.waitForTimeout(300);
   const after = await measure(s.page), info = await audit(s.page), bgSeen = { ...s.bgBytes }; // background bytes as a reader loads them (a full-page screenshot can fetch other cuts)
   if (['320', '390', '1366', '1920'].includes(name)) { await s.page.evaluate(() => Promise.all([...document.images].map((i) => i.decode ? i.decode().catch(() => 0) : 0))); await s.page.screenshot({ path: `${out}/signing-${name}-top.png`, animations: 'disabled' }); await s.page.screenshot({ path: `${out}/signing-${name}-full.png`, fullPage: true, animations: 'disabled' }); }
+  if (['390', '1366'].includes(name)) { // the stories: the lead and all seven cards, as a reader sees them
+    const box = await s.page.evaluate(() => { const a = document.getElementById('sd-stories').getBoundingClientRect(), b = document.getElementById('sd-more2').getBoundingClientRect(); return { y: Math.round(a.top + scrollY), h: Math.round(b.bottom - a.top) }; });
+    await s.page.screenshot({ path: `${out}/signing-${name}-stories.jpg`, type: 'jpeg', quality: 72, fullPage: true, clip: { x: 0, y: box.y, width, height: box.h }, animations: 'disabled' });
+  }
   const t = name;
   if (first.live !== null) fails.push(`${t}: the feed answered before the first paint was measured`);
   if (after.live !== feed.meta.asOf) fails.push(`${t}: live data not applied (data-sd-live=${after.live})`);
@@ -135,7 +153,7 @@ for (const [name, width, height] of widths) {
   if (s.feedCalls.length !== 1 || !/\?b=\d+$/.test(s.feedCalls[0])) fails.push(`${t}: expected one cache-busted feed request, saw ${JSON.stringify(s.feedCalls)}`);
   const want = `${EXPECT.signed} of ${EXPECT.total} signed`;
   if (after.signedRows.length !== EXPECT.signed || after.pendingRows.length !== EXPECT.total - EXPECT.signed) fails.push(`${t}: rows ${after.signedRows.length}/${after.pendingRows.length}, want ${EXPECT.signed}/${EXPECT.total - EXPECT.signed}`);
-  if (after.counts.length < 2 || after.counts.some((c) => c !== want) || after.n[0] !== String(after.signedRows.length) || after.total[0] !== String(EXPECT.total) || after.left[0] !== String(after.pendingRows.length) || after.meterOn !== after.signedRows.length || after.meterAll !== EXPECT.total) fails.push(`${t}: count does not match the Signed rows: ${JSON.stringify([after.counts, after.n, after.total, after.left, after.meterOn, after.meterAll])}`);
+  if (after.counts.length < 1 || after.counts.some((c) => c !== want) || after.n[0] !== String(after.signedRows.length) || after.total[0] !== String(EXPECT.total) || after.left[0] !== String(after.pendingRows.length) || after.meterOn !== after.signedRows.length || after.meterAll !== EXPECT.total) fails.push(`${t}: count does not match the Signed rows: ${JSON.stringify([after.counts, after.n, after.total, after.left, after.meterOn, after.meterAll])}`);
   if (info.scrollW > info.clientW + 1) fails.push(`${t}: horizontal scroll ${info.scrollW}>${info.clientW}`);
   if (info.over.length) fails.push(`${t}: overflowing ${info.over.join(', ')}`);
   if (info.h1 !== 1) fails.push(`${t}: ${info.h1} h1`);
@@ -148,8 +166,24 @@ for (const [name, width, height] of widths) {
   if (!info.bgUrls.length || !info.bgUrls.every((u) => u.includes(BG_ID))) fails.push(`${t}: the owner's background image is not the page background ${JSON.stringify(info.bgUrls)}`);
   const bgOk = await s.page.evaluate((us) => Promise.all(us.map((u) => new Promise((r) => { const i = new Image(); i.onload = () => r(i.naturalWidth > 0); i.onerror = () => r(false); i.src = u; }))), info.bgUrls);
   if (!bgOk.every(Boolean)) fails.push(`${t}: a background image did not load`);
-  const plateBg = await s.page.evaluate(() => [...document.querySelectorAll('#gbm-magazine-page .sd-plate')].map((p) => getComputedStyle(p).backgroundImage.includes('df82139702ce4150b59790b0f4489030')));
-  if (!plateBg.length || !plateBg.every(Boolean)) fails.push(`${t}: a Signing Day plate is not set on the owner's background`);
+  // No type plate or flat card anywhere: every story is a real photo, the very photo the live post carries, cut on the focal point the issue names.
+  if (info.plates) fails.push(`${t}: ${info.plates} type plate or chip element(s) on the page`);
+  if (info.cards.length !== posts.length || info.cards.some((c) => !c.src)) fails.push(`${t}: ${info.cards.length} story cards, ${info.cards.filter((c) => !c.src).length} without a photo (want ${posts.length}, all with one)`);
+  for (const c of info.cards) {
+    const live = (covers.posts[(c.href || '').replace('/post/', '')] || {}).cover, st = stories.find((x) => x.url === c.href);
+    if (!live || !st) { fails.push(`${t}: ${c.href} is not in covers.json`); continue; }
+    const tok = st.image.fp ? `fp_${st.image.fp[0].toFixed(2)}_${st.image.fp[1].toFixed(2)}` : 'al_c';
+    if (!c.src.includes(`/media/${live.id}~mv2.${live.ext}/`)) fails.push(`${t}: ${c.href} shows ${c.src.replace(/^.*\/media\//, '')}, not the live cover ${live.id}`);
+    if (!c.src.includes(`,${tok},`)) fails.push(`${t}: ${c.href} is not cut on ${tok}: ${c.src.replace(/^.*\/fill\//, '')}`);
+    if (c.alt !== live.alt || c.credit !== live.credit) fails.push(`${t}: ${c.href} alt text or credit differs from the live post`);
+    if (/58efa2e815034435/.test(c.src)) fails.push(`${t}: ${c.href} still shows the flat Recruiting Notebook card`);
+  }
+  if (new Set(info.cards.map((c) => c.src.replace(/^.*\/media\/([^/]+)\/.*$/, '$1'))).size !== info.cards.length) fails.push(`${t}: one photo is on two cards`);
+  if (info.staleHits.length) fails.push(`${t}: stale wording on the page: ${[...new Set(info.staleHits)].join(', ')}`);
+  for (const [label, ranks] of [['built-in', first.ranks], ['after the feed', after.ranks]]) {
+    const espn = ranks.filter((x) => /ESPN/.test(x));
+    if (espn.length !== 1 || !/No\. 5\b/.test(espn[0]) || !(espn[0].includes('Per Florida\u2019s release, Dec. 2') || espn[0].includes('Reported by Florida Athletics, Dec. 2'))) fails.push(`${t}: ESPN class rank ${label} reads ${JSON.stringify(espn)}, want No. 5 with the Dec. 2 Florida release note (copy.json wording, or the recruits.json wording once the data carries ESPN No. 5)`);
+  }
   if (info.gaps.length) fails.push(`${t}: empty band over 80px at ${JSON.stringify(info.gaps)}`);
   if (info.uneven.length) fails.push(`${t}: uneven boxes ${info.uneven.join(' | ')}`);
   if (info.clipped.length) fails.push(`${t}: text runs out of its box ${info.clipped.join(' | ')}`);
@@ -169,15 +203,22 @@ for (const [name, width, height] of widths) {
 for (const [name, width, height] of widths.filter((w) => ['390', '1366'].includes(w[0]))) {
   let s = await open(name + '+1', width, height, plusOne); const a = await measure(s.page); s.release();
   await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 }); await s.page.waitForTimeout(300);
-  const b = await measure(s.page), t = name + ' one more signing';
-  if (b.counts.some((c) => c !== `${EXPECT.signed + 1} of ${EXPECT.total} signed`) || b.signedRows.length !== EXPECT.signed + 1 || b.pendingRows.length !== EXPECT.total - EXPECT.signed - 1 || !b.signedRows.includes(mover.name) || b.pendingRows.includes(mover.name) || b.meterOn !== EXPECT.signed + 1 || b.n[0] !== String(EXPECT.signed + 1) || b.left[0] !== String(EXPECT.total - EXPECT.signed - 1)) fails.push(`${t}: the new signing was not shown everywhere ${JSON.stringify([b.counts, b.n, b.left, b.meterOn])}`);
+  const b = await measure(s.page), t = name + (DELTA > 0 ? ' one more signing' : ' one fewer signing'), nowSigned = EXPECT.signed + DELTA;
+  const inSigned = DELTA > 0 ? b.signedRows.includes(mover.name) && !b.pendingRows.includes(mover.name) : b.pendingRows.includes(mover.name) && !b.signedRows.includes(mover.name);
+  if (b.counts.some((c) => c !== `${nowSigned} of ${EXPECT.total} signed`) || b.signedRows.length !== nowSigned || b.pendingRows.length !== EXPECT.total - nowSigned || !inSigned || b.meterOn !== nowSigned || b.n[0] !== String(nowSigned) || b.left[0] !== String(EXPECT.total - nowSigned)) fails.push(`${t}: the change was not shown everywhere ${JSON.stringify([b.counts, b.n, b.left, b.meterOn])}`);
   if (!same(a.above, b.above)) fails.push(`${t}: a block above the lists changed size or place ${JSON.stringify([a.above, b.above])}`);
-  if (a.pageH !== b.pageH || !same(a.below, b.below) || a.lists[0][0] !== b.lists[0][0]) fails.push(`${t}: the page below the lists moved: ${a.pageH} -> ${b.pageH}`);
+  // Below the lists nothing may move while both lists have rows (ceil(n/2) + ceil((27-n)/2) is the same for every n under 27). The step to or from 27 of 27 swaps the "every commitment has signed" line for a row, so the page may differ there.
+  const edge = EXPECT.signed === EXPECT.total || nowSigned === EXPECT.total;
+  if ((!edge && (a.pageH !== b.pageH || !same(a.below, b.below))) || a.lists[0][0] !== b.lists[0][0]) fails.push(`${t}: the page below the lists moved: ${a.pageH} -> ${b.pageH}`);
   if (same(a.groups, b.groups)) fails.push(`${t}: position groups did not update`);
   await s.page.screenshot({ path: `${out}/signing-${name}-plus-one-top.png`, animations: 'disabled' });
-  results.push({ tag: t, pageH: [a.pageH, b.pageH], count: b.counts[0], moved: mover.name }); await s.ctx.close();
+  results.push({ tag: t, pageH: [a.pageH, b.pageH], count: b.counts[0], moved: mover.name, delta: DELTA }); await s.ctx.close();
   s = await open(name + ' older', width, height, older); s.release(); await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 });
   const c = await measure(s.page); if (c.live !== 'baked' || c.counts[0] !== `${EXPECT.signed} of ${EXPECT.total} signed` || c.key !== a.key) fails.push(`${name} older feed: stale data was applied ${c.live} ${c.counts[0]}`); await s.ctx.close();
+  if (name === '390') for (const [label, d, line, rank] of [['tie', espnAs(6, '2026-12-02'), 'Read Dec. 2', 6], ['newer', espnAs(6, '2026-12-03'), 'Read Dec. 3', 6]]) {
+    s = await open(name + ' espn ' + label, width, height, d); s.release(); await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 });
+    const e = (await measure(s.page)).ranks.filter((x) => /ESPN/.test(x)); if (e.length !== 1 || !new RegExp('No\\. ' + rank + '\\b').test(e[0]) || !e[0].includes(line) || e[0].includes('Per Florida')) fails.push(`${name} ESPN feed reading dated ${label}: the note did not give way ${JSON.stringify(e)}`); await s.ctx.close();
+  }
   s = await open(name + ' failed', width, height, feed, { status: 500 }); s.release(); await s.page.waitForFunction(() => document.getElementById('gbm-magazine-page').hasAttribute('data-sd-live'), null, { timeout: 8000 });
   const d = await measure(s.page); if (d.live !== 'baked' || d.counts[0] !== `${EXPECT.signed} of ${EXPECT.total} signed` || d.pageH !== a.pageH) fails.push(`${name} failed feed: the built-in list did not hold ${d.live} ${d.counts[0]}`); await s.ctx.close();
 }

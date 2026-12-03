@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 3 at 7:55 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 3 at 8:05 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -48,7 +48,6 @@ Checked Dec. 3 at 7:55 a.m. ET. The watch runs about every 20 minutes and rewrit
 - **8:14 a.m.** Dec. 2 · SIGNED · **Elias Pearl** (2027) · one outlet: ESPN lists Elias Pearl (WR, Port Charlotte, Port Charlotte, FL) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [ESPN](https://www.espn.com/college-sports/football/recruiting/player/_/id/271318)
 - **8:14 a.m.** Dec. 2 · SIGNED · **Kamauri Whitfield** (2027) · two outlets: ESPN lists Kamauri Whitfield (CB, First Academy, Windermere, FL) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [ESPN](https://www.espn.com/college-sports/football/recruiting/player/_/id/265084)
 - **8:14 a.m.** Dec. 2 · SIGNED · **De'Voun Kendrick** (2027) · two outlets: ESPN lists De'Voun Kendrick (DT, Carrollwood Day School, Tampa, FL) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [ESPN](https://www.espn.com/college-sports/football/recruiting/player/_/id/271829)
-- **8:04 a.m.** Dec. 2 · SIGNED · **De'Voun Kendrick** (2027) · one outlet: 247Sports lists De'Voun Kendrick (DL, Carrollwood Day, Tampa, FL) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [247Sports](https://247sports.com/Player/devoun-kendrick-46158317/)
 
 ## Transfer portal: football, men's and women's basketball
 
@@ -64,6 +63,10 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
+- **8:05 a.m.** · NEW HEADLINE · **De'Voun Kendrick** (2027) · tip: 247Sports (via Google News): "De'Voun Kendrick, Carrollwood Day , Defensive Lineman" (5:42 a.m. Dec. 3). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wNlFXRGVqcWpzSnprR1B3OXFjSGNla3RERlh3MDJGVWhBcVRjT1BSWGZxSGtRaWVCcDNzdlBNbUk3cmhVMGRDMkJUYU0xaEwzOV9BcEJaTDNsY2RUY1Q1Q19lOXk?oc=5)
+- **8:05 a.m.** · NEW HEADLINE · **Terrance Grant Jr.** (2027) · tip: 247Sports (via Google News): "Terrance Grant Jr., DeMatha Catholic , Running Back" (5:26 a.m. Dec. 3). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45RVNKblRKc2xPMGRkLU9TbFBoUEhuX0FBeFh4ZkNaMjhCRml4WU41eDFra0c2Nko0NGVZLUp4MHlwSFViRXZMRER0NGltZllaMWJxZG1zMWRPNXJ1Mm16RWhXZy1zTms?oc=5)
+- **8:05 a.m.** · NEW HEADLINE · **Kamarion Johnson** (2027) · tip: 247Sports (via Google News): "Kamarion Johnson, Clinch County , Wide Receiver" (5:04 a.m. Dec. 3). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90OG5YSHo2OXJHWS1CTE5RWnpEQ2NyanphaFhNMWRDTUw4enpsbUtSdVJXNlhvTk11M1UtcGo2VTJsVFd6UHlQbEFVczRyak91QXJ0anZxMzVsVzNXTnNmYnhNM1ZyUQ?oc=5)
+- **8:05 a.m.** · NEW HEADLINE · **Davin Davidson** (2027) · tip: On3 (via Google News): "Davin Davidson - Cardinal Mooney - Quarterback" (9:06 p.m. Dec. 2). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MRUJxajRuY1ZyMG1WS2pCaXRXODdQSU5DUHllaTBiR0tXR0lCaUNDVlAyN3Y5V2JFd1gxUEJKdTlSdUJuc0Uya241bVROTXdKbVdfQTRMN0lwUHVQTGc?oc=5)
 - **7:38 a.m.** · NEW HEADLINE · tip: WRUF 98.1 FM (via Google News): "Florida Football’s 2027 Recruiting Class Puts Emphasis on the Trenches" (8:17 p.m. Dec. 2). A tip: read the story and confirm with a named source. [WRUF 98.1 FM (via Google News)](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2lXLTAwRDlpYUNFclpVT0xzbEo4WFMxakVWLUJGbUZYbF9fS09LQnR4RFkwZVVFVHpQN2ZVRVR3dGNKUWxKZlNvWW9jWTR6YVItQm5ra3ZDdlB5MEdiMXFhRkY4bEpETGRnakN4UUxNeDdyNHZNUlVEQnFNc1FFQnZ0UDBTUkhTTDNiS1FvenBKOFFKMkowd0hTVWRuSFpUanVlYjF3bzdYblNoRFJkblZB?oc=5)
 - **7:38 a.m.** · NEW HEADLINE · tip: AOL.com (via Google News): "Florida signs 5-Star-Plus recruit who originally committed to Texas" (7:05 p.m. Dec. 2). A tip: read the story and confirm with a named source. [AOL.com (via Google News)](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HcVE5UnlkNnhrYnR1a1dwY1p3T3B3OGIzUGpnUjY4MTd6VzEwZlFrc2lOLXVaSGh4bUVrV29KYnh0M3EwSnkycDFNN2U0VlcyZ0RJSThqZVZHSldzMFJMNHR0ckF6dGJKM05PR1djalB4Nkc3dlI5Wg?oc=5)
 - **7:38 a.m.** · NEW HEADLINE · **Moreno Fisher** (2027) · tip: 247Sports (via Google News): "Three-star OT Moreno Fisher signs with Florida" (9:08 a.m. Dec. 2). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWgwTFVNWDVadkpwcDlvWXYtaTR2bFVtS19PZ1JxV0JGTDRoS1ZjWmw1ZVA3VWFYRU1jbVd6VF9ibVEwSV9oN0VNMWVmX0tHNWd6aW1jN0hHc3VEMk5qazVnejFacWs1cjRGdDRFekNCRVRyY0lDMElSZ1NPcm93OGJJbW1SQm1vN0w3cVRRUzFMMFUzbzN2ck40SDRwMzVSdEFCNUx0MTJac1Etd0RrTTZaU1J6cXhZVzZiSXJCZDlRSXc?oc=5)
@@ -146,8 +149,8 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 7:55 a.m.) | 27 commits at the last good read, Dec. 3 7:03 a.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 7:55 a.m.) | 3 commits at the last good read, Dec. 2 11:49 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 8:05 a.m.) | 27 commits (read 8:05 a.m.) |
+| 2028 | 3 committed | 3 commits (read 8:05 a.m.) | 3 commits at the last good read, Dec. 2 11:49 p.m.; not loading now |
 
 - 247Sports Composite class rank (2027): No. 6 at the last good read.
 - 247Sports class rank (2027): No. 11 at the last good read.
@@ -156,24 +159,24 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 7:55 a.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 7:55 a.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 8:05 a.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 8:05 a.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 3 4:32 a.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 3 4:32 a.m. |
-| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 3 7:03 a.m. |
-| 247Sports Florida 2028 commits | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 2 11:49 p.m. |
-| 247Sports Composite 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 3 7:03 a.m. |
+| 247Sports Florida 2027 commits | loaded | 27 | Dec. 3 8:05 a.m. |
+| 247Sports Florida 2028 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 2 11:49 p.m. |
+| 247Sports Composite 2027 team rankings | not loaded: HTTP 406 |  | Dec. 3 7:03 a.m. |
 | 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 1:46 a.m. |
 | 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 2 11:32 p.m. |
-| 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 7:55 a.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 7:55 a.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 7:55 a.m. |
+| 247Sports Florida 2027 football transfer portal | not loaded: layout unrecognized (no portal rows with a direction) |  | never |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 8:05 a.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 8:05 a.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 8:05 a.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 38 | Dec. 3 7:55 a.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Dec. 3 7:55 a.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 36 | Dec. 3 8:05 a.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Dec. 3 8:05 a.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

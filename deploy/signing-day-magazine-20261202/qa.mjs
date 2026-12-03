@@ -182,7 +182,7 @@ for (const [name, width, height] of widths) {
   if (info.staleHits.length) fails.push(`${t}: stale wording on the page: ${[...new Set(info.staleHits)].join(', ')}`);
   for (const [label, ranks] of [['built-in', first.ranks], ['after the feed', after.ranks]]) {
     const espn = ranks.filter((x) => /ESPN/.test(x));
-    if (espn.length !== 1 || !/No\. 5\b/.test(espn[0]) || !espn[0].includes('Per Florida\u2019s release, Dec. 2')) fails.push(`${t}: ESPN class rank ${label} reads ${JSON.stringify(espn)}, want No. 5, Per Florida\u2019s release, Dec. 2`);
+    if (espn.length !== 1 || !/No\. 5\b/.test(espn[0]) || !(espn[0].includes('Per Florida\u2019s release, Dec. 2') || espn[0].includes('Reported by Florida Athletics, Dec. 2'))) fails.push(`${t}: ESPN class rank ${label} reads ${JSON.stringify(espn)}, want No. 5 with the Dec. 2 Florida release note (copy.json wording, or the recruits.json wording once the data carries ESPN No. 5)`);
   }
   if (info.gaps.length) fails.push(`${t}: empty band over 80px at ${JSON.stringify(info.gaps)}`);
   if (info.uneven.length) fails.push(`${t}: uneven boxes ${info.uneven.join(' | ')}`);

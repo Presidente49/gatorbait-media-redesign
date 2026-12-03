@@ -51,18 +51,18 @@
     h.className = 'rb-h';
     h.textContent = live
       ? 'Signing Day watch: We\u2019re tracking every Gators commitment and portal move.'
-      : 'Track every Gators commitment and portal move.';
+      : 'Track every Gators commitment and portal move, and talk about it on the GatorBait Board.';
     copy.appendChild(tag);
     copy.appendChild(h);
     if (live) {
       var sub = document.createElement('p');
       sub.className = 'rb-sub';
-      sub.textContent = 'Our Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.';
+      sub.textContent = 'Our Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2. Talk about it on the new GatorBait Board.';
       copy.appendChild(sub);
     }
     var links = document.createElement('div');
     links.className = 'rb-links';
-    [['/recruiting', 'Recruiting Desk', 'rb-a rb-p'], ['/transfer-portal', 'Transfer Portal', 'rb-a']].forEach(function (l) {
+    [['/recruiting', 'Recruiting Desk', 'rb-a rb-p'], ['/transfer-portal', 'Transfer Portal', 'rb-a'], ['/group/the-gatorbait-board/discussion', 'Message Board', 'rb-a']].forEach(function (l) {
       var a = document.createElement('a');
       a.href = l[0] + SRC;
       a.className = l[2];

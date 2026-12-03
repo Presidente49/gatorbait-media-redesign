@@ -93,6 +93,12 @@ Required presentation: navy/orange masthead, story image, headline, excerpt, ora
 
 Pre-activation rule: validate before status changes. Before scheduling, inspect the actual live message and preview with the intended post payload. Preserve the established audience. Never substitute a generic message.
 
+### 2A. Current automatic story email and its Magazine block (Dec. 3, 2026)
+
+The automation above (`5006baf5...`) was retired. The live one is `e4ff0da9-65bb-440f-b5a5-5ed94ac3fb31`, "Notify when a blog post is published" (email action `923601ea-11e6-975b-c01e-42db2a0af372`, then the Spaces push). Its template, write log and Nov. 21 rollback are in `deploy/story-alert-template-20261129/README.md`.
+
+The email carries a "This week's GatorBait Magazine" block (regions `...1a05` heading, `...1a06` cover card, `...1a07` headline and "Open the Magazine"). **Swap the card and headline each time the Magazine edition on `/magazine` changes**, in the same release, together with the `/magazine` page's own title, description, share image and JSON-LD (Item SEO Tags, static page `nh0hy`; no full-site publish afterwards, LESSONS #47). The steps, the card source and the two-region rollback are in `deploy/story-alert-magazine-card-20261203/README.md`. Content-only Set Email Content, hash-gated, then read back, preview, and test-send to the owner only; never toggle the automation and never test-send to subscribers.
+
 ## 3. Prevent duplicate sends and stale routing reversions
 
 - Automation `824714d4-7e31-4b1d-95b2-ccec04d788af`, revision 21, is INACTIVE (fresh live read September 24).

@@ -1,0 +1,48 @@
+{
+ "image": {
+  "type": "image",
+  "regionId": "5b0f3c1e-8d2a-4c6e-9a41-2f7d6e0b1a06",
+  "data": {
+   "url": "https://static.wixstatic.com/media/d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg",
+   "relativeUri": "d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg",
+   "imageLink": "https://www.gatorbaitmedia.com/magazine?utm_source=email&utm_medium=story_alert&utm_campaign=magazine",
+   "role": "",
+   "thumbnailUrl": "",
+   "width": 1600,
+   "height": 900,
+   "styles": {
+    "region": {
+     "paddingTop": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px"
+    }
+   },
+   "altText": "GatorBait Magazine cover, Flowers in Flight: J'Vari Flowers leaps for an interception against Florida State. Photo illustration; photo by Chris Spears, GatorBait Media."
+  },
+  "fixed": false
+ },
+ "text": {
+  "type": "text",
+  "regionId": "5b0f3c1e-8d2a-4c6e-9a41-2f7d6e0b1a07",
+  "data": {
+   "html": "<div style=\"background-color:#08143a;text-align:left\"><p style=\"margin:0;font-family:&#39;barlow&#39; , &#39;arial&#39; , &#39;helvetica&#39; , sans-serif;font-size:20px;line-height:1.35;font-weight:bold;color:#f3ecdd;text-align:left\"><a href=\"https://www.gatorbaitmedia.com/magazine?utm_source&#61;email&amp;utm_medium&#61;story_alert&amp;utm_campaign&#61;magazine\" style=\"color:#f3ecdd;text-decoration:none\">Flowers in Flight: the Florida State postgame edition</a></p><p style=\"margin:10px 0 0;font-family:&#39;barlow&#39; , &#39;arial&#39; , &#39;helvetica&#39; , sans-serif;font-size:15px;line-height:1.5;font-weight:bold;letter-spacing:1.5px;text-align:left;text-transform:uppercase\"><a href=\"https://www.gatorbaitmedia.com/magazine?utm_source&#61;email&amp;utm_medium&#61;story_alert&amp;utm_campaign&#61;magazine\" style=\"padding:14px 0;color:#fa4616;text-decoration:none\">Open the Magazine →</a></p></div>",
+   "fonts": [],
+   "systemFontsOnly": true,
+   "styles": {
+    "region": {
+     "backgroundColor": "#08143A",
+     "marginTop": "0px",
+     "marginLeft": "0px",
+     "paddingRight": "32px",
+     "paddingTop": "20px",
+     "marginBottom": "0px",
+     "paddingBottom": "26px",
+     "marginRight": "0px",
+     "paddingLeft": "32px"
+    }
+   }
+  },
+  "fixed": false
+ }
+}

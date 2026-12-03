@@ -1,0 +1,120 @@
+{
+ "_note": "Saved SEO tags of static page nh0hy (/magazine) as read Dec. 3, 2026 before the Signing Day share-card change (the Nov. 28 postgame edition's tags). Restore: PATCH https://www.wixapis.com/promote/seo/v1/item-seo-tags/STATIC_PAGE/nh0hy with {itemSeoTags:{tags:<this list>},fieldMask:'tags',publish:true}. Never run a full-site publish afterwards (LESSONS #47).",
+ "tags": [
+  {
+   "type": "title",
+   "custom": false,
+   "disabled": false,
+   "children": "GatorBait Magazine | Flowers in Flight | Florida 26, Florida State 10"
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "description",
+    "content": "The Florida State postgame edition: J'Vari Flowers' two interceptions, Buddy Martin, Franz Beard, Two Halves, the road story, the box score and every scoring play from Florida's 26-10 win."
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:title",
+    "content": "GatorBait Magazine | Flowers in Flight | Florida 26, Florida State 10"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:description",
+    "content": "The Florida State postgame edition: J'Vari Flowers' two interceptions, Buddy Martin, Franz Beard, Two Halves, the road story, the box score and every scoring play from Florida's 26-10 win."
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:title",
+    "content": "GatorBait Magazine | Flowers in Flight | Florida 26, Florida State 10"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:description",
+    "content": "The Florida State postgame edition: J'Vari Flowers' two interceptions, Buddy Martin, Franz Beard, Two Halves, the road story, the box score and every scoring play from Florida's 26-10 win."
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "script",
+   "props": {
+    "type": "application/ld+json"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://www.gatorbaitmedia.com/magazine#webpage\",\"url\":\"https://www.gatorbaitmedia.com/magazine\",\"name\":\"GatorBait Magazine | Flowers in Flight | Florida 26, Florida State 10\",\"description\":\"Postgame edition for Nov. 27, 2026: No. 20 Florida beats Florida State 26-10. The box score, every scoring play, the win-probability chart and GatorBait’s full game coverage.\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@id\":\"https://www.gatorbaitmedia.com/#website\"},\"about\":{\"@id\":\"https://www.gatorbaitmedia.com/magazine#periodical\"},\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg\",\"caption\":\"Flowers in Flight: GatorBait Magazine, Florida at Florida State postgame edition, Nov. 27, 2026. Florida 26, Florida State 10. Photo illustration; photo by Chris Spears, GatorBait Media.\"},\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"GatorBait Media\",\"item\":\"https://www.gatorbaitmedia.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Magazine\",\"item\":\"https://www.gatorbaitmedia.com/magazine\"}]}},{\"@type\":\"Periodical\",\"@id\":\"https://www.gatorbaitmedia.com/magazine#periodical\",\"name\":\"GatorBait Magazine\",\"url\":\"https://www.gatorbaitmedia.com/magazine\",\"about\":\"Florida Gators football and athletics\",\"inLanguage\":\"en-US\",\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.gatorbaitmedia.com/#website\",\"url\":\"https://www.gatorbaitmedia.com/\",\"name\":\"GatorBait Media\",\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"}}]}"
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image",
+    "content": "https://static.wixstatic.com/media/d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:image",
+    "content": "https://static.wixstatic.com/media/d3cfa5_ec319961e6e744c2ac5b43d79446faf4~mv2.jpg"
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image:alt",
+    "content": "Flowers in Flight: GatorBait Magazine postgame edition, Florida at Florida State, Nov. 27, 2026. Photo illustration; photo by Chris Spears, GatorBait Media."
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:image:alt",
+    "content": "Flowers in Flight: GatorBait Magazine postgame edition, Florida at Florida State, Nov. 27, 2026. Photo illustration; photo by Chris Spears, GatorBait Media."
+   },
+   "custom": false,
+   "disabled": false,
+   "children": ""
+  }
+ ]
+}

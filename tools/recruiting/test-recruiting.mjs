@@ -101,9 +101,9 @@ test('the Wix loader fits the 15,000-character embed limit and pins one commit',
 test('basketball sits in its own block under the same desk rules, and football is unchanged', () => {
   const d = load(), bb = d.basketball;
   assert.deepEqual(bb.teams.map((t) => t.sport), ['mens-basketball', 'womens-basketball']);
-  assert.equal(d.recruits.length, 43, 'no basketball row was added to the football list');
+  assert.equal(d.recruits.length, 40, 'no basketball row was added to the football list (43 rows until Dec. 3, when three targets who signed elsewhere came off)');
   assert.ok(!d.recruits.some((r) => bb.teams.some((t) => t.recruits.some((x) => x.name === r.name))));
-  assert.equal(d.meta.asOf, '2026-12-02', 'the football "as of" date is the last football read (Dec. 2 signings), not moved by a basketball read');
+  assert.equal(d.meta.asOf, '2026-12-03', 'the football "as of" date is the last football read (Dec. 3, targets who signed elsewhere), not moved by a basketball read');
   for (const t of bb.teams) for (const r of t.recruits) {
     assert.ok(r.sourceLog.length >= 2 && new Set(r.sources.map((u) => new URL(u).hostname)).size >= 2, `${r.name}: two or more sources`);
     assert.ok(r.status !== 'Signed' || (r.sources.some((u) => /floridagators\.com/.test(u)) && r.sources.filter((u) => !/floridagators\.com/.test(u)).length >= 2), `${r.name}: Signed stands on the school and two outlets`);
@@ -117,8 +117,8 @@ test('basketball sits in its own block under the same desk rules, and football i
   fails((x) => { x.basketball.teams[1].classRanks[0].readDate = null; }, /ranking lacks the date it was read/);
   fails((x) => { x.basketball.teams[1].recruits[2].gpa = 3.8; }, /private detail/);
   fails((x) => { x.basketball.teams[1].recruits[1].publicNote = 'Per Gator Country.'; }, /Gator Country/);
-  fails((x) => { x.basketball.teams[0].recruits[1].sourceLog[0].readDate = '2099-01-01'; }, /after (its|meta\.)asOf/);
-  fails((x) => { x.basketball.asOf = '2026-11-01'; }, /before meta\.asOf/);
+  fails((x) => { x.basketball.teams[0].recruits[1].sourceLog[0].readDate = '2099-01-01'; }, /after (its |meta\.)asOf/);
+  { const x = load(); x.meta.asOf = '2099-01-01'; assert.ok(!validate(x).some((e) => /basketball\.asOf/.test(e)), 'a football-only read may move meta.asOf past basketball.asOf: basketball keeps the date its own rows were read'); }
   const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
   assert.ok(src.includes("fold('rt-g-basketball'"), 'Basketball is a closed fold');
   const at = src.indexOf('more += bball(D, P)');

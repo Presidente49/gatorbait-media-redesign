@@ -1,10 +1,19 @@
 # GatorBait Media — Claude Code under Master Control
 
-Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
+Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026; Muse and Codex seats reinstated under Jarvis Dec. 2, see below). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
 
 **Read `docs/START-HERE.md` first.** It names the two live sources (GitHub issue #34 and `skills/master-control/references/CURRENT-STATE.md`), the read order, the standing editorial rules and the hard lines. Everything in this file defers to it.
 
 Canonical repository: **Presidente49/gatorbait-media-redesign**. Production Wix site: **18fb3a4e-d7f6-414a-aeb9-3047db3ea115** at `https://www.gatorbaitmedia.com/`.
+
+## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
+
+Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov. 29 order that retired the two seats. It changes nothing else until he says so.
+
+1. **Muse and Codex are active seats again** for new work. Their `.codex/`, `.agents/` and skill definitions are live instructions, not history.
+2. **Jarvis stays the single controller and the single production writer.** Muse and Codex hand in requests, drafts and reviews; Jarvis decides, writes to production and owns QC. Neither seat writes live Wix objects or sends anything without asking in #34 first.
+3. **Issue #34 is the three-way desk.** The seats cannot message each other directly. Each reads the newest #34 comments before a task and addresses the other with "@Jarvis", "@Codex" or "@Muse" and the exact ask. A posted handoff is not an acknowledged one.
+4. **Not changed by this direction (Brenden's call if he wants them back too):** the art source (final artwork stays inside Claude), ownership of social outbound and intake (stays with Jarvis), "no new third-party plugins", the connector list and every hard line in section 3 of `docs/START-HERE.md`. Symphony stays retired.
 
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 

@@ -2,6 +2,15 @@
 
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
+## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
+
+Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov. 29 order that retired the two seats. It changes nothing else until he says so.
+
+1. **Muse and Codex are active seats again** for new work. Their `.codex/`, `.agents/` and skill definitions are live instructions, not history.
+2. **Jarvis stays the single controller and the single production writer.** Muse and Codex hand in requests, drafts and reviews; Jarvis decides, writes to production and owns QC. Neither seat writes live Wix objects or sends anything without asking in #34 first.
+3. **Issue #34 is the three-way desk.** The seats cannot message each other directly. Each reads the newest #34 comments before a task and addresses the other with "@Jarvis", "@Codex" or "@Muse" and the exact ask. A posted handoff is not an acknowledged one.
+4. **Not changed by this direction (Brenden's call if he wants them back too):** the art source (final artwork stays inside Claude), ownership of social outbound and intake (stays with Jarvis), "no new third-party plugins", the connector list and every hard line in section 3. Symphony stays retired.
+
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 
 Brenden: "everything stays in Claude, Anthropic-native only." This order governs every lane. Where an older section below names Codex as controller, Muse as an owner or ChatGPT Pro as the art source, that section is history.

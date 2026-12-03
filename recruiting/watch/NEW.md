@@ -1,13 +1,12 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 3 at 3:46 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 3 at 4:03 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
 ## Recruiting: football, 2027 and 2028 classes
 
-- **4:02 p.m.** Dec. 2 · SIGNED · **Maxwell Hiller** (2027) · two outlets: ESPN lists Maxwell Hiller (OT, Coatesville, Coatesville, PA) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [ESPN](https://www.espn.com/college-sports/football/recruiting/player/_/id/260457)
-- **4:02 p.m.** Dec. 2 · SIGNED · **Maxwell Hiller** (2027) · two outlets: 247Sports lists Maxwell Hiller (OT, Coatesville, Coatesville, PA) as signed with Florida (2027 class). The desk calls it a signing only with FloridaGators.com. [247Sports](https://247sports.com/Player/maxwell-hiller-46148811/)
+_No commitment, flip, decommitment, signing or class-rank change in the last 24 hours._
 
 ## Transfer portal: football, men's and women's basketball
 
@@ -20,6 +19,7 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
+- **4:03 p.m.** · NEW HEADLINE · tip: Sports Talk Florida (via Google News): "Florida keeps going strong on recruiting" (7:50 a.m. Dec. 3). A tip: read the story and confirm with a named source. [Sports Talk Florida (via Google News)](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXhJUWp0YW5sLUlrWExKTml4RjQzeHBDZzlkc1kyVXBocXlEbnFGSGcyTE1RSkJqcDVoSng3SjNmcUhVMF9tNEwtVXFsSlhWS0xuYVVuNGN1elFaMTFqZm4zaTVmeW9aZWNXY0E5d1hhZ3NVMWQ0eExpN1c5b0RxcXdVa18xWUZrRzJhZHZoWXAxYmU4NEMxcGJhWmJQQ2hCdXN0SDRLZw?oc=5)
 - **2:02 p.m.** · NEW HEADLINE · tip: A to Z Sports (via Google News): "'Inject everything he said into my veins' -- National recruiting analyst is all-in on Jon Sumrall and the Florida Gators" (3:23 p.m. Dec. 2). A tip: read the story and confirm with a named source. [A to Z Sports (via Google News)](https://news.google.com/rss/articles/CBMihwJBVV95cUxQcXduMmNaaDhHNlRQdUpMRUhXYndTTEFFM2NvQU9hNVdmalc4Z0paMl9FRVktaEc3dTdGMnlPeHFMRHJvQlRNX184TWpIbF9iTmZ5S2dVcHI2U1VDb2xQV2pac0lSTF9aVm9hUlRVZVJDSzBWa2JMbHBHVzl1QVJDNzhrUE1ac3MyckNYWFFRVy1IS2tYbHFvZExPLTlUajRFcmtkbWpKVTB0dGJIZ3BhOEVvVFNYdFFyY1NZdUdQdmdWdF9XWTlnSTE1bDZTLURQYXRxdW1WSEJtbDZUQzNrZFVkTzJVU1ZBdDhLNVZ3LTMtU0p4ck5kWTE3Z0huWnZyTGtHRVo5TQ?oc=5)
 - **1:49 p.m.** · NEW HEADLINE · **Dallas Wilson Photo** · tip: Heavy.com (via Google News): "Florida WR Dallas Wilson Photo Surfaces Amid Transfer Portal Buzz" (1:38 p.m. Dec. 3). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUVuVzhUbzNWNlhvRHo0eVg1TVhQUi1QalpjWThtOXN4c3owRW9OdVJJOE05dzRqMUFuakI5WjVLRkNzdExxMGgtblpEMHZYQzhoclM0ckpYSTgtdDBUbVdqSHkzcGw2ZEhIX1JhdXNxa0M4Mm4yRVR5T3Z5NmdORDc5aW00RWNNY0U4SnZDWFR0eWR3TkFfeVAxZTJqX3JoaHBtRw?oc=5)
 - **12:28 p.m.** · NEW HEADLINE · tip: Sports Illustrated (via Google News): "Gators GM Dave Caldwell Reveals 80-20 Roster-Building Plan, Transfer Portal Strategy" (12:25 p.m. Dec. 3). A tip: read the story and confirm with a named source. [Sports Illustrated (via Google News)](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlNKTUhfV3FsLWd5aTdQdk9MSW5ZSjA0QVJQRVdvVUdRbXV6aFZPbTBReXJ1VEszTlo4WGNyRTNGQXVMdHdoMDVEbVNKaXZRVEl6Q1EteWFEZXVZeUZoY0I0WlpzdjE0VmVOeVBFQVVCMjVMSmR1Y1J5LUlQbEtTS1Y5WUZYN0lSWjQzazk4OXJJZ0pjYWNGV1lGc1BWRmJvcUI0MFNwNGJjZFVGSjF5RWgyTjA3VE91ekE?oc=5)
@@ -76,46 +76,39 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 - **4:29 p.m.** Dec. 2 · NEW HEADLINE · **Maxwell Hiller** (2027) · tip: Yahoo Sports (via Google News): "Top-four recruit, 5-star OL Maxwell Hiller signs with Florida" (4:12 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Yahoo Sports (via Google News)](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUd0UlRrUGdKWHdVRWl4Q3h5Q3FrN2JrR1Nfb09uczlzZDRIMlVkLWFjRW42dEtudHFERHJXWlVZWGxTX3RUTzNaUzBxUjNWTUlQRUw4ZWp6a3l5cDNsMUZVdm1xU2FtY2RTelpyS1VhbDhpVnJDUFRqM1BhT19Wa25UUVhvUUZnQ1pvcEpxVHpVNE0?oc=5)
 - **4:29 p.m.** Dec. 2 · NEW HEADLINE · **De'Voun Kendrick** (2027) · tip: 247Sports (via Google News): "Three-star DL De'Voun Kendrick signs with Florida" (11:45 a.m. Dec. 2). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0l3U3JIYTNLTkE5QjBWSUhFRE1fdVJDODVfaUlOUExQR3gwOG9zTXJxNjFNc1AxbkdTNmYyN2NJaE5sVklValpBNTYtcEQwa1VZczZ3THNranJ6RTdPSWM4b3RSWUoxT2Q3TF80ckZBSzhqNjlKYkp4UkFkOVM2ZkZCOEdHOC0zdXpRSjBKYzZhSWNhdWhqYjhwZnlLcm9pMGJuUmRjaXFJaTNBSFRhbnBENjExTW8?oc=5)
 - **4:29 p.m.** Dec. 2 · NEW HEADLINE · **Kailib Dillard** (2027) · tip: 247Sports (via Google News): "Three-star S Kailib Dillard signs with Florida" (9:25 a.m. Dec. 2). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlJ5blE0X1Y2czRoYkV5TkdkMm1EY2JLOC1vX0NoYjhtdVZldjh6aXVVSjVhak5XOWpGdXNYYm1wWUU1UzFFelBISHhHbkhXSVdadzlMZ3htX2l2Y1VlampMZ0ZQd1RKcUVkcWlkUjFHRHNvNy1Qam5PZTZiR2ZILWRVOHlQUERRSkxFakxCeC1MLTNyVjBRb0VkV3JucTJZLUotaXp0Nzd3OG15TFk5Q2FhYTV6UQ?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · tip: Florida Gators (via Google News): "Florida Signs 27 Student Athletes on National Signing Day" (4:01 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Florida Gators (via Google News)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2NJa1VPLWhSSFd4VHJyX1dyOVBKUmM1RFhHOEktX3N0cTJpcVlETkgtLWdfMm83eVRrdkJJQzdRNmptcTFRbE5sYzNjb0VZcWxMY3MxUzRuMHhiMUE3SlNwOVZRZ3hPU0c4WEZuc2ltT2hudkRoaEZIeWgwOE9NRFAycmRZRXpSOGdzSHM3WGFZRTQ0bUVvUzRVZUpEN0JMeG03Ukxpa1FqVWc?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · **Maxwell Hiller** (2027) · tip: On3 (via Google News): "5-star OL Maxwell Hiller signs with Florida Gators" (3:49 p.m. Dec. 2). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQTE2VjRnMlJsQUhOeW1kRzNVRVRqY1QyNXdndUNDc3RoaGg0ODQ2UGx5MXFYTU1ZRFpUNm5sTWJTWVlLMGs3NHNJVXJtQlhQWEFwM0ZRS0tNT2RDYlVEQmUyV0NTVnVuMHhzVGtsT0JZUnRuaUtXakZNUWhUNXQyczVlVXB0bDBTVHZ0SGlYNzY?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · **Easton Royal** (2027) · tip: Gators Wire (via Google News): "Record-setting 5-star WR Easton Royal signs with Florida" (3:48 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Gators Wire (via Google News)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnFxWEhCazJnQUFYM3BKM0xSMWxvNkxJQUFwOXQ5dldJU20zNi1QaG5UaXVFLThpM0V1YTgybTEwV1NvQUk1SXlEQkM5dzlkcGNjdzFKOXhfYzRDanFvYWNxSVdwRzdQaXE5SmhYc0NoOEl5MUYyZXFaRWZGNkVCenpfd296TGFRSF9scXRxWkZmRFQyUm16Wl9SeVpLV1FwbHptNWN1NW1fSXcyT0hTZ2NhbFhEUnVOMzNKREItX2J0a0UyQTZSM3cxZDVwdy0yRnNCWA?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · **Easton Royal** (2027) · tip: On3 (via Google News): "5-star WR Easton Royal signs with Florida Gators" (3:35 p.m. Dec. 2). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDczOUVKQklRNzRhWU9kRmRqVVBlc1dtSU1wYkJxc3NVTlF5Ym9DVkN3aUg1VmJQdFc2aVllcDVpSjhHekxhSnNUTGtsTFJLZkdkdHFqMnh6N1Y2bkRJdmZuVVhEQy16YzBKWG5BUU1HMDdvLUJQVGY2a2hWRVRfejh1ZUp1RE1QTWFyaFZybEFfd0lXLV8zMl9Zaw?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · **Raheem Floyd** (2027) · tip: Yahoo Sports (via Google News): "Florida signs four-star DB Raheem Floyd after standout senior season" (3:25 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Yahoo Sports (via Google News)](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEN3RDgwZ1FzazQyMG93QjVwUXptdzBlcWZZZVp0b2Y0eG5NVTVSaVE5c1lTZ1Z1Vm14SUVnQjZNYXdYNUtNN3ByeGRXXzkxYXh2U0dROU03dFR6SUs4a2VrSE5zWmJHb2NKQl9JV0xIWV9UV3F2SlJyaGtCTS1od1Y4RzVaUWk5Z0hwX3Nfa2FYbkZZeFVITV9R?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · **Elijah Hutcheson** (2027) · tip: Yahoo Sports (via Google News): "Florida adds four-star OT Elijah Hutcheson to 2027 recruiting class" (3:11 p.m. Dec. 2). A tip: read the story and confirm with a named source. [Yahoo Sports (via Google News)](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk40aHV6c2NSWjFWT0w0eUdWamxQSVRvWk1wVFNrdUd3TWswVVBtZlJvd1IzdnM2cnpOT1U1RXdaakE1c0FxSE1ROEpKaDMyN2xraDhWakZfS185cUU2Uk1HUmxvTDdSS081WVVLcWFpNUxTSkxkQnlEeEE0QUFoZmZQS3Z2S200SkVmSXlVb3VfaTdmRnc?oc=5)
-- **4:02 p.m.** Dec. 2 · NEW HEADLINE · tip: 247Sports (via Google News): "Florida Gators Breakdown: 2026 National Signing Day" (2:44 p.m. Dec. 2). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMm9zM3RkM2N5d2RleVI4VHhvSlR4MktiUEh1LTJISzV4dm9LZmt4dlV2RFIwblY2OXdRMzZCSkFBcGlsNmRNVjc1aGYzOF9kVUhnUDJucW1MdHVTblVDUHQ1aGhMQmR5UVF0NFhFUzFlWENqV2J6Wl9xS3h3ZUp6TnFQLW1CcUpNRi1NODE2aXZfanhRZEhsTjg2aUdoSnRQdVRZLXF0TzZaQ0R5ZkVV?oc=5)
 
 ## Desk check: the services against recruits.json
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 3:46 p.m.) | 27 commits at the last good read, Dec. 3 3:28 p.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 3:46 p.m.) | 3 commits at the last good read, Dec. 3 3:28 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 4:03 p.m.) | 27 commits at the last good read, Dec. 3 3:28 p.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 4:03 p.m.) | 3 commits at the last good read, Dec. 3 3:28 p.m.; not loading now |
 
-- 247Sports Composite class rank (2027): No. 6.
+- 247Sports Composite class rank (2027): No. 6 at the last good read.
 - 247Sports class rank (2027): No. 11 at the last good read.
 
 ## Sources this run
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 3:46 p.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 3:46 p.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 3 4:03 p.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 3 4:03 p.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 3 1:33 p.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 3 1:33 p.m. |
-| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 3 3:28 p.m. |
+| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 3 3:28 p.m. |
 | 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | Dec. 3 3:28 p.m. |
-| 247Sports Composite 2027 team rankings | loaded | 50 | Dec. 3 3:46 p.m. |
-| 247Sports 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 3 3:28 p.m. |
+| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 3:46 p.m. |
+| 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 3 3:28 p.m. |
 | 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 2 11:32 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 3:46 p.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 3:46 p.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 3:46 p.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 3 4:03 p.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 3 4:03 p.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 3 4:03 p.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 22 | Dec. 3 3:46 p.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 100 | Dec. 3 3:46 p.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 21 | Dec. 3 4:03 p.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 89 | Dec. 3 4:03 p.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

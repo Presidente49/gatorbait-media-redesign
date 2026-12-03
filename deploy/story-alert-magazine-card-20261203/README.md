@@ -38,6 +38,17 @@ The image carries the edition's date ("Wednesday, Dec. 2, 2026") and the Dec. 2 
 - **Test email:** Send Test Email to brenden@gatorbaitmedia.com only, 11:22 a.m. ET. Gmail shows one message from Wix's test sender (`no-reply@usrmailtest.com`). Its HTML carries the new card in both image sizes, the new alt text and headline, "Open the Magazine →", the Recruiting Desk button and no unresolved placeholder; it has no Flowers in Flight text and no old card id. Rendered at 390 and 640 px, the block shows no horizontal overflow and the card decodes at full width (`screenshots/`). This is Chromium rendering the delivered HTML, not a phone mail app.
 - **Not verified:** how Apple Mail, Gmail's phone app or Outlook draw the card. The image has a static alt, and the headline sits under it as live text.
 
+## Also changed: the /magazine page's own SEO and share card (Dec. 3, about 2:05 p.m. ET)
+
+The page body had been the Signing Day edition since Dec. 2, but the page's saved SEO tags still read "Flowers in Flight | Florida 26, Florida State 10" (a social share of /magazine showed the old cover). Static page `nh0hy`, Item SEO Tags, one PATCH with `fieldMask: tags` and `publish: true` (the Nov. 28 and LESSONS #47 shape), gated on the 12 recorded tags, read back (16 of 16 checks) and rendered-head checked on the live page:
+
+- Title and og/twitter title: "GatorBait Magazine | National Signing Day | Florida's 2027 Class Signs".
+- Description (and og/twitter): "The National Signing Day edition: every Florida signee with position, hometown and rating, plus the class snapshot, GatorBait's stories and what's next." No counts that can go stale.
+- og:image and twitter:image: the new 1600 x 900 card, with alt "GatorBait Magazine, National Signing Day edition: Florida's 2027 class signs. Graphic: GatorBait Media."
+- JSON-LD CollectionPage: name, description, primary image URL and caption. The Periodical, WebSite and breadcrumb nodes are unchanged.
+- **No full-site publish.** LESSONS #47: a site publish re-renders pages from the Editor's copy and can roll API-set page SEO back. After any site publish, re-check this page's head; the durable fix is to paste the same title and description into the page's SEO panel in the Editor.
+- Rollback: `rollback/magazine-page-seo-before.json` (the 12 prior tags, cross-checked to the page source) with the PATCH noted in the file.
+
 ## Rollback
 
 1. Paste `rollback/restore-regions.js` as the `code` of ExecuteWixAPI (siteId `18fb3a4e-d7f6-414a-aeb9-3047db3ea115`, `hasMutations: true`). It puts the two regions in `rollback/regions-before.json` back, only if the live card is the Signing Day card, then reads back, previews and restores what it found on any failed check.
@@ -48,7 +59,7 @@ The image carries the edition's date ("Wednesday, Dec. 2, 2026") and the Dec. 2 
 The story email shows "This week's GatorBait Magazine", so each time a new edition goes live on `/magazine`:
 1. Edit the text in `cover.html` (kicker, headline, date line, numeral or leave the count out), then `node deploy/story-alert-magazine-card-20261203/build-card.mjs <out.jpg>`; look at the result at full size and at 390 px wide.
 2. Commit the JPEG, upload it from `raw.githubusercontent.com` at the commit SHA with the Wix upload tool, and compare bytes on `static.wixstatic.com`.
-3. Post the scope in issue #34, then run a hash-gated Set Email Content that changes only regions `...1a06` (image, size, alt text) and `...1a07` (headline), as `rollback/restore-regions.js` does in reverse. Read back, preview with a real post payload, test-send to the owner only.
+3. Post the scope in issue #34, update the `/magazine` page's own SEO tags (title, description, share image, JSON-LD; see above), then run a hash-gated Set Email Content that changes only regions `...1a06` (image, size, alt text) and `...1a07` (headline), as `rollback/restore-regions.js` does in reverse. Read back, preview with a real post payload, test-send to the owner only.
 4. Never toggle the automation and never send to subscribers to test.
 
 Related: `deploy/story-alert-template-20261129/README.md` (the template, its write log and the Nov. 21 rollback, in PR #645).

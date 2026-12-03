@@ -2,7 +2,7 @@
 
 Brenden, Nov. 29: "add that to the landing page so people know it's there as a new thing... let people know that we are tracking this all the time till December 2." This is one slim promo band on the homepage that points to the Recruiting Desk and the Transfer Portal tracker. Nothing on Wix was created or changed to build it.
 
-- `embed.html`: the whole embed (6,339 characters, ASCII only, limit 15,000). Barlow only, navy `#08143A`, orange `#FA4616`.
+- `embed.html`: the whole embed (6,491 characters, ASCII only, limit 15,000). Live rev 2 is 6,485: same code, with the curly apostrophe typed literally and one blank line fewer. Barlow only, navy `#08143A`, orange `#FA4616`.
 - `qa.mjs`: live browser check. It loads the real homepage and adds the embed inside the test browser only (route interception at `</body>`, the same place as BODY_END).
 - `band-final-*.png`: band alone and in page context at 320, 390, 430, 1366 and 1920 px, plus the evergreen copy at 390.
 - `qa-final.json`: the numbers from the final run.

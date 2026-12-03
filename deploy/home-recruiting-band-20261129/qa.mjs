@@ -125,7 +125,7 @@ try {
     // CLS counts only on-screen movement. Inserted below the screen, the band adds none; the site's own
     // startup shifts vary run to run, so both numbers are recorded and any shift sourced from the band fails.
     check(!r.shifts.some((x) => x.src.some((n) => /rb-|gbm-rband/.test(n))), `${w}: a layout shift came from the band`);
-    check(r.links.length === 2 && r.links.every((l) => l.h >= 44 && l.clip <= 0), `${w}: link under 44px or label clipped ${JSON.stringify(r.links)}`);
+    check(r.links.length === 3 && r.links.every((l) => l.h >= 44 && l.clip <= 0), `${w}: link under 44px or label clipped ${JSON.stringify(r.links)}`);
 
     // Screenshots: band in page context, and the band alone.
     const band = page.locator('#gbm-rband');
@@ -192,7 +192,7 @@ try {
     results.expiry[label] = e;
     check(e && e.mode === (label === 'before' ? 'signing-day' : 'evergreen'), `expiry ${label}: ${JSON.stringify(e)}`);
     if (label === 'after') {
-      check(/Track every Gators commitment and portal move\./.test(e.text) && !/Signing Day/.test(e.text), 'evergreen copy');
+      check(/Track every Gators commitment and portal move, and talk about it on the GatorBait Board\./.test(e.text) && !/Signing Day/.test(e.text), 'evergreen copy');
       await page.locator('#gbm-rband').screenshot({ path: join(OUT, `band-${TAG}-390-evergreen.png`) });
     }
     await ctx.close();

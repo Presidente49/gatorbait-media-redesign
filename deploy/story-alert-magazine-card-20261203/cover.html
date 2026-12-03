@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GatorBait Magazine email card, National Signing Day edition</title>
+<style>
+/* Email cover card for the National Signing Day Magazine edition (Dec. 2, 2026), 1600 x 900.
+   It redraws the live Magazine cover (sports-live/src/magazine-signing.css) at email size: the owner's gator-scale background,
+   the brushed-chrome and hot-orange display fills, the blue extrusion, the kicker tag and the 27-step meter.
+   Barlow and Barlow Condensed only. No recruit photos and no star counts, as on the live cover.
+   Build: node build-card.mjs  (renders this file with Chromium and writes the JPEG). */
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(../../sports-live/gameday/fonts/BarlowCondensed-800.ttf) format("truetype")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../../sports-live/gameday/fonts/BarlowCondensed-700.ttf) format("truetype")}
+@font-face{font-family:"Barlow";font-weight:700;src:url(../../assets/weather/Barlow-700.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:800;src:url(../../assets/weather/Barlow-800.woff2) format("woff2")}
+:root{
+  --or:#fa4616;--glow:#ff7a3d;--ground:#061e4d;
+  --chrome:repeating-linear-gradient(90deg,#ffffff00 0 3px,#5d6b8524 3px 4px),linear-gradient(180deg,#ffffff 0%,#f1f4f9 36%,#b4bfcf 49%,#76839b 52%,#c9d2df 68%,#f6f8fb 88%,#dfe5ee 100%);
+  --hot:linear-gradient(180deg,#ffe3cc 0%,#ffa56b 20%,#ff6a2b 42%,#fa4616 62%,#ea3c0d 100%);
+  --ext:drop-shadow(0 2px 0 #1a3a8c) drop-shadow(0 4px 0 #13306f) drop-shadow(0 6px 0 #0f2a63) drop-shadow(0 14px 18px #00103caa);
+  --exthot:drop-shadow(0 2px 0 #13306f) drop-shadow(0 4px 0 #0f2a63) drop-shadow(0 0 30px #fa461690);
+  --cond:"Barlow Condensed","Barlow",Arial,sans-serif;--sans:"Barlow",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--ground)}
+.card{position:relative;width:1600px;height:900px;overflow:hidden;background:var(--ground) url(../../assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover no-repeat;color:#eef3ff;font-family:var(--sans)}
+.chrome{color:#eef2f7;background:var(--chrome);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:var(--ext)}
+.hot{color:var(--or);background:var(--hot);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:var(--exthot)}
+
+/* ticker */
+.tick{position:absolute;left:0;right:0;top:0;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;
+  background:linear-gradient(180deg,#ff7a3d,#fa4616 60%,#f43f0c);box-shadow:0 0 36px #fa4616aa;
+  font:800 30px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:#fff;text-shadow:0 1px 2px #0006}
+.tick i{display:inline-block;width:14px;height:14px;border-radius:50%;background:#fff;margin-right:16px;vertical-align:middle;position:relative;top:-2px}
+
+/* masthead glass bar */
+.mast{position:absolute;left:40px;right:40px;top:80px;height:236px;border-radius:20px;padding:22px 40px;
+  background:linear-gradient(180deg,#0a2a6ecc,#082460b3);border:2px solid #ffffff22;box-shadow:0 18px 44px #00103c66,inset 0 2px 0 #ffffff2a}
+.mast .over{font:700 22px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#d5def3}
+.mast .wm{display:block;margin-top:6px;font:800 126px/.86 var(--cond);letter-spacing:.015em;text-transform:uppercase;white-space:nowrap}
+.mast .wm span{display:inline-block;padding-bottom:.04em}
+.mast .wm .b{margin-left:.03em}
+.mast .mz{position:absolute;left:44px;bottom:22px;width:500px;display:flex;align-items:center;gap:20px;font:700 30px/1 var(--cond);letter-spacing:.34em;color:#dfe5ee}
+.mast .mz:before,.mast .mz:after{content:"";flex:1;height:3px;background:linear-gradient(90deg,#fa461600,#fa4616 40%,#ff8a57)}
+.mast .mz:after{background:linear-gradient(90deg,#ff8a57,#fa4616 60%,#fa461600)}
+.mast .date{position:absolute;right:44px;top:62px;padding-left:28px;border-left:4px solid var(--or);text-align:right;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.mast .date b{font:800 54px/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:#fff}
+.mast .date span{font:700 26px/1.2 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#d5def3}
+
+/* cover panel */
+.cover{position:absolute;left:40px;right:40px;top:336px;bottom:36px;border-radius:22px;overflow:hidden;isolation:isolate;border:2px solid #ffffff33;
+  background:linear-gradient(160deg,#0b318ae6 0%,#08286ed9 46%,#061e4df2 100%);box-shadow:0 26px 60px #00103c99,inset 0 2px 0 #ffffff40}
+.cover:before{content:"";position:absolute;z-index:-1;left:42%;right:-20%;top:14px;height:12px;background:linear-gradient(100deg,#8a96a8 0%,#eef2f7 34%,#ffffff 46%,#a9b4c3 62%,#e4e9f0 100%);opacity:.5;transform:rotate(-5deg);box-shadow:0 0 26px #9fb6ff55,0 13px 0 -7px #fa461699}
+.cover:after{content:"";position:absolute;z-index:-1;right:-6%;bottom:-70px;width:56%;height:200px;background:radial-gradient(ellipse at 70% 60%,#fa461688,#fa461600 65%)}
+.kick{position:absolute;left:48px;top:28px;display:flex;align-items:baseline;gap:20px;font:800 32px/1.2 var(--cond);letter-spacing:.18em;text-transform:uppercase}
+.kick b{color:#fff;padding:6px 16px 4px;background:linear-gradient(180deg,#ff7a3d,#fa4616);box-shadow:0 0 22px #fa461677}
+.kick span{color:#dfe7fb}
+h1{position:absolute;left:48px;top:90px;margin:0;font:800 154px/.88 var(--cond);letter-spacing:-.012em;text-transform:uppercase}
+h1 span{display:block}
+
+/* the count, as on the live cover: numeral, lockup and the 27-step meter */
+.count{position:absolute;right:48px;top:30px;width:480px;height:330px}
+.count .n{position:absolute;left:0;top:0;font:800 292px/.78 var(--cond);letter-spacing:-.035em;font-variant-numeric:tabular-nums;padding-top:.04em}
+.count .lock{position:absolute;left:300px;top:58px;display:flex;flex-direction:column;font:800 66px/.92 var(--cond);letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
+.meter{position:absolute;left:48px;right:48px;bottom:82px;display:flex;gap:6px;height:26px}
+.meter i{flex:1 1 0;min-width:0;border-radius:4px;background:linear-gradient(180deg,#ffa56b,#fa4616);box-shadow:0 0 14px #fa4616aa,inset 0 1px 0 #ffffff55}
+.left{position:absolute;left:48px;bottom:30px;font:800 34px/1.2 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.src{position:absolute;right:48px;bottom:30px;font:700 24px/1.2 var(--sans);letter-spacing:.04em;color:#d5def3}
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <div class="tick"><span><i></i>National Signing Day</span><span>Florida&rsquo;s 2027 class signs</span><span>27 of 27 signed</span></div>
+
+  <div class="mast">
+    <div class="over">Independent Florida Gators coverage</div>
+    <div class="wm"><span class="chrome">GATOR</span><span class="hot b">BAIT</span></div>
+    <div class="mz">MAGAZINE</div>
+    <div class="date"><b>Wednesday, Dec. 2, 2026</b><span>Early signing period &middot; Florida football</span></div>
+  </div>
+
+  <div class="cover">
+    <div class="kick"><b>National Signing Day</b></div>
+    <h1 class="chrome"><span>Florida&rsquo;s 2027</span><span>class signs</span></h1>
+    <div class="count">
+      <div class="n hot">27</div>
+      <div class="lock"><span class="chrome">OF</span><span class="chrome">27</span><span class="hot">SIGNED</span></div>
+    </div>
+    <div class="meter" id="meter"></div>
+    <div class="left">0 still to sign</div>
+    <div class="src">Source: Florida&rsquo;s signing-day page, nsd.floridagators.com</div>
+  </div>
+</div>
+<script>
+// 27 lit steps, one per signee, the same meter the live cover draws.
+var m=document.getElementById('meter');for(var i=0;i<27;i++){m.appendChild(document.createElement('i'))}
+</script>
+</body>
+</html>

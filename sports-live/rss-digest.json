@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T06:33:15.955Z",
+ "generatedAt": "2026-12-03T07:25:12.686Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-03T06:33:15.955Z",
+  "checkedAt": "2026-12-03T07:25:12.686Z",
   "ok": false,
   "checks": {
    "wellFormed": true,
@@ -27,17 +27,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 6
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -49,118 +51,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "SEC postpones vote on whether or not to expel LSU until Monday",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Colorado State fires AD Weber, saying he failed to address Mora's conduct",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50670454/colorado-state-fires-athletic-director-weber-mora",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Cincinnati targeting Michigan DC Hill to be next coach, sources say",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50670756/sources-cincinnati-targeting-michigan-jay-hill-coach",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Miami lands No. 1 recruiting class in first for Hurricanes since 2008",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50669667/miami-top-ranked-recruiting-class-first-2008",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Washington flips WR Gayles from Bama as Tide recruiting streak ends",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'Want to be just like you': Ngata's son joins dad's Ducks days after his death",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50666537/sam-ngata-son-late-haloti-ngata-signs-dad-ducks",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Cal hires former Washington State coach Rolovich as OC",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50666539/cal-hires-nick-rolovich-offensive-coordinator",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Alabama plummets out of 12-team CFP field, Indiana jumps back in at No. 11",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50657985/alabama-12-team-cfp-field-indiana-no-11-latest-rankings",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🏈 Race for the Heisman is going down to the wire",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
-   "publishedAt": "2026-12-03T04:31:33.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Signing day takeaways: Big finishers, overachievers, teams with something to prove",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
-   "publishedAt": "2026-12-03T03:47:23.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "How early signing day unfolded: Fakatou, Wright end signing drama",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50649149/early-signing-day-live",
-   "publishedAt": "2026-12-03T03:47:23.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Reid's 2027 NFL draft prospect rankings: Reports on the top 50 players in the class",
-   "source": "ESPN",
-   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
-   "publishedAt": "2026-12-03T00:14:13.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "A final indignity for Alabama and the rest of the Bottom 10",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50659774/final-2027-bottom-10-alabama-utep",
-   "publishedAt": "2026-12-02T22:14:21.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Wetzel: Governor is part of what irks SEC about 'outlaw' LSU",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50658005/governor-part-irks-sec-outlaw-lsu",
-   "publishedAt": "2026-12-02T17:36:56.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Alabama drops to No. 13, so who's on the CFP bubble?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-   "publishedAt": "2026-12-02T15:39:04.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "2027 recruiting class rankings: Miami holds top spot; Notre Dame, Georgia on rise",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/recruiting/story/_/id/48503376/2027-college-football-recruiting-class-rankings-top-teams-schools",
-   "publishedAt": "2026-12-01T14:16:03.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

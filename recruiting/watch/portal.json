@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-04T18:42:09.364Z",
+ "generatedAt": "2026-12-04T19:02:20.409Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Caden Jones",
+   "title": "Florida OT Caden Jones plans to enter NCAA transfer portal",
+   "outlet": "247Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3dNREUzUEx1UTBKRDc1ODZxWDRFZDFsWC1GSG5RRk1qWXZOY3k2bWVLTGQ3SWpydF9mekx4ZVZBOWVQNE4yd1J3UmtMRnEza2pkeWVWTWI1NjExRmdoWmFxYUd3WUJCbGZ3MlVkVW1hWldBU0Jnc0pxckRNeFpjelBIVDl4VjdrN1h4OUdnaGZmdk9yaE43MzNlLUIyUU1UQzM3aVFJaFJmVWJjVUVvV0piQmFzajlrZzdLRlVISEdrVDltazY4?oc=5",
+   "publishedAt": "2026-12-04T18:43:43.000Z",
+   "firstSeenAt": "2026-12-04T19:02:20.409Z",
+   "confirmation": "tip",
+   "summary": "247Sports (via Google News): \"Florida OT Caden Jones plans to enter NCAA transfer portal\" (1:43 p.m. Dec. 4). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -426,6 +438,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida OT Caden Jones plans to enter NCAA transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3dNREUzUEx1UTBKRDc1ODZxWDRFZDFsWC1GSG5RRk1qWXZOY3k2bWVLTGQ3SWpydF9mekx4ZVZBOWVQNE4yd1J3UmtMRnEza2pkeWVWTWI1NjExRmdoWmFxYUd3WUJCbGZ3MlVkVW1hWldBU0Jnc0pxckRNeFpjelBIVDl4VjdrN1h4OUdnaGZmdk9yaE43MzNlLUIyUU1UQzM3aVFJaFJmVWJjVUVvV0piQmFzajlrZzdLRlVISEdrVDltazY4?oc=5",
+   "publishedAt": "2026-12-04T18:43:43.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Caden Jones",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators offensive tackle Caden Jones entering transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -570,7 +595,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 32,
+  "portal_entry_out": 33,
   "portal_commit_in": 1,
   "portal_target": 1
  }

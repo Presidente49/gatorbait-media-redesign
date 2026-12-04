@@ -1,0 +1,28 @@
+{
+ "phone /post/florida-won-both-halves-at-florida-state": {
+  "n": 3,
+  "lcp": 5796,
+  "cls": 0.020036819586075484,
+  "tbt": 4444,
+  "fcp": 1776,
+  "kb": 5239,
+  "jsKb": 2168,
+  "docKb": 2297,
+  "req": 222,
+  "lt": 90,
+  "lcpEl": "div#gbm-hero > img https://static.wixstatic.com/media/16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg/v1/fill/w_960,h_540,al_c,q_"
+ },
+ "desktop /post/florida-won-both-halves-at-florida-state": {
+  "n": 3,
+  "lcp": 916,
+  "cls": 0,
+  "tbt": 173,
+  "fcp": 676,
+  "kb": 5017,
+  "jsKb": 1978,
+  "docKb": 2311,
+  "req": 198,
+  "lt": 2,
+  "lcpEl": "div.apmiGT > h1.H3vOVf Two Halves, Finally: Florida won both at Florida State, a fi"
+ }
+}

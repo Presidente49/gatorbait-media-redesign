@@ -1,0 +1,656 @@
+{
+  "job": "GatorBait YouTube art, ordered by Brenden Dec. 3, 2026; built Dec. 4, 2026",
+  "made_with": "HTML/CSS/inline SVG rendered in Playwright Chromium (render.mjs), exported with Pillow (export.py). No AI image generators or third-party design tools.",
+  "fonts": "Barlow Condensed 800/900 and Barlow 500/600 from Google Fonts; document.fonts.check and loaded-face checks pass before every screenshot.",
+  "palette": [
+    "#0A1633",
+    "#0021A5",
+    "#FA4616",
+    "#FFFFFF"
+  ],
+  "pieces": [
+    {
+      "piece": "tbms_full-episodes",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "THE BUDDY MARTIN SHOW / FULL EPISODES",
+      "line_breaks": [
+        "THE BUDDY",
+        "MARTIN SHOW",
+        "FULL EPISODES"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture + The Buddy Martin Show logo (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "tbms_full-episodes_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 4354077,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_full-episodes_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 157011,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_lowdown",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "FLORIDA GATOR LOWDOWN",
+      "line_breaks": [
+        "FLORIDA GATOR",
+        "LOWDOWN"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (53 of 88)\", Wix media 16b519_402a8f329dc147d4b9c5386802988fc0~mv2.jpg; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": "16b519_402a8f329dc147d4b9c5386802988fc0~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "tbms_lowdown_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 5573785,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_lowdown_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 273587,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_interviews",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "GATOR INTERVIEWS",
+      "line_breaks": [
+        "GATOR",
+        "INTERVIEWS"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (72 of 88)\", Wix media 16b519_bfb5c70a69744033a59714d0e6efea4a~mv2.jpg; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": "16b519_bfb5c70a69744033a59714d0e6efea4a~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "tbms_interviews_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 5733400,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_interviews_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 296151,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_postgame-pressers",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "POSTGAME PRESSERS / 2026",
+      "line_breaks": [
+        "POSTGAME",
+        "PRESSERS",
+        "2026"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (69 of 88)\", Wix media 16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": "16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "tbms_postgame-pressers_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 5158638,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_postgame-pressers_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 249248,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_traditions",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "GATOR TRADITIONS",
+      "line_breaks": [
+        "GATOR",
+        "TRADITIONS"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "tbms_traditions_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 4739877,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_traditions_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 219320,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_hype-anthems",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "HYPE & ANTHEMS",
+      "line_breaks": [
+        "HYPE &",
+        "ANTHEMS"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (57 of 88)\", Wix media 16b519_e811496799b347839e282cb8f16c662d~mv2.jpg; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": "16b519_e811496799b347839e282cb8f16c662d~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "tbms_hype-anthems_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 5967559,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_hype-anthems_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 320640,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_highlights",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "cover",
+      "words": "SHOW HIGHLIGHTS",
+      "line_breaks": [
+        "SHOW",
+        "HIGHLIGHTS"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (62 of 88)\", Wix media 16b519_6c199b309bd44832aa5f690f66f3b1c1~mv2.jpg; show logo plate (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": "16b519_6c199b309bd44832aa5f690f66f3b1c1~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "tbms_highlights_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 5737582,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_highlights_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 277659,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "tbms_podcast",
+      "channel": "tbms",
+      "channel_name": "The Buddy Martin Show",
+      "kind": "podcast",
+      "words": "THE BUDDY MARTIN SHOW / FULL EPISODES",
+      "line_breaks": [
+        "THE BUDDY",
+        "MARTIN SHOW",
+        "FULL EPISODES"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture + The Buddy Martin Show logo (Wix media d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg)",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "tbms_podcast_master.png",
+        "size": [
+          2000,
+          2000
+        ],
+        "bytes": 4224148,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "tbms_podcast_1080x1080.jpg",
+        "size": [
+          1080,
+          1080
+        ],
+        "bytes": 178617,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gbmtv_banner",
+      "channel": "gbmtv",
+      "channel_name": "GatorBait Media TV",
+      "kind": "banner",
+      "words": "GATORBAIT MEDIA + The Week in Gator Football",
+      "line_breaks": [
+        "GATORBAIT MEDIA"
+      ],
+      "small_line": "The Week in Gator Football",
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (15 of 88)\", Wix media 16b519_3757045b5d1f4de7bd6ff6cec02d007c~mv2.jpg",
+      "photo_id": "16b519_3757045b5d1f4de7bd6ff6cec02d007c~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "gbmtv_banner_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3902580,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gbmtv_banner_2560x1440.jpg",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 474552,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gbmtv_icon",
+      "channel": "gbmtv",
+      "channel_name": "GatorBait Media TV",
+      "kind": "icon",
+      "words": "GB",
+      "line_breaks": null,
+      "small_line": null,
+      "imagery": "typography + texture (original GB monogram mark)",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gbmtv_icon_master.png",
+        "size": [
+          1600,
+          1600
+        ],
+        "bytes": 1216090,
+        "committed": true,
+        "location": "out/gbmtv_icon_master.png"
+      },
+      "export": {
+        "file": "gbmtv_icon_800x800.png",
+        "size": [
+          800,
+          800
+        ],
+        "bytes": 276622,
+        "format": "PNG"
+      }
+    },
+    {
+      "piece": "gbmtv_best-of-the-week",
+      "channel": "gbmtv",
+      "channel_name": "GatorBait Media TV",
+      "kind": "cover",
+      "words": "BEST OF THE WEEK",
+      "line_breaks": [
+        "BEST OF",
+        "THE WEEK"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (64 of 88)\", Wix media 16b519_68a9d7451f9444b3ab2d3e5f879cd23d~mv2.jpg",
+      "photo_id": "16b519_68a9d7451f9444b3ab2d3e5f879cd23d~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "gbmtv_best-of-the-week_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 4328191,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gbmtv_best-of-the-week_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 279381,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gbmtv_presser-room",
+      "channel": "gbmtv",
+      "channel_name": "GatorBait Media TV",
+      "kind": "cover",
+      "words": "THE PRESSER ROOM",
+      "line_breaks": [
+        "THE PRESSER",
+        "ROOM"
+      ],
+      "small_line": null,
+      "imagery": "Chris Spears photo, \"11.27.26 Florida football vs FSU (csp5) (87 of 88)\", Wix media 16b519_298a31c04884451e966111c13e3fa28a~mv2.jpg",
+      "photo_id": "16b519_298a31c04884451e966111c13e3fa28a~mv2.jpg",
+      "photo_credit": "Chris Spears",
+      "master": {
+        "file": "gbmtv_presser-room_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3860418,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gbmtv_presser-room_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 243136,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gbmtv_buddy-franz",
+      "channel": "gbmtv",
+      "channel_name": "GatorBait Media TV",
+      "kind": "cover",
+      "words": "BUDDY & FRANZ",
+      "line_breaks": [
+        "BUDDY &",
+        "FRANZ"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gbmtv_buddy-franz_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 2089394,
+        "committed": true,
+        "location": "out/gbmtv_buddy-franz_master.png"
+      },
+      "export": {
+        "file": "gbmtv_buddy-franz_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 258375,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gatorarchives_banner",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "banner",
+      "words": "FLORIDA GATORS HISTORY + Gator Archives",
+      "line_breaks": [
+        "FLORIDA GATORS",
+        "HISTORY"
+      ],
+      "small_line": "Gator Archives",
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_banner_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3759734,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gatorarchives_banner_2560x1440.jpg",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 830854,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gatorarchives_icon",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "icon",
+      "words": "A (mark)",
+      "line_breaks": null,
+      "small_line": null,
+      "imagery": "typography + texture (original archive \"A\" seal mark)",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_icon_master.png",
+        "size": [
+          1600,
+          1600
+        ],
+        "bytes": 875565,
+        "committed": true,
+        "location": "out/gatorarchives_icon_master.png"
+      },
+      "export": {
+        "file": "gatorarchives_icon_800x800.png",
+        "size": [
+          800,
+          800
+        ],
+        "bytes": 237763,
+        "format": "PNG"
+      }
+    },
+    {
+      "piece": "gatorarchives_buddy-stories",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "cover",
+      "words": "BUDDY MARTIN TELLS THE STORIES",
+      "line_breaks": [
+        "BUDDY MARTIN",
+        "TELLS THE",
+        "STORIES"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_buddy-stories_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3149385,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gatorarchives_buddy-stories_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 277197,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gatorarchives_old-florida",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "cover",
+      "words": "THE BOYS FROM OLD FLORIDA",
+      "line_breaks": [
+        "THE BOYS FROM",
+        "OLD FLORIDA"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_old-florida_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3104643,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gatorarchives_old-florida_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 269439,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gatorarchives_legends",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "cover",
+      "words": "LEGENDS IN THEIR OWN WORDS",
+      "line_breaks": [
+        "LEGENDS IN",
+        "THEIR OWN WORDS"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_legends_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3090968,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gatorarchives_legends_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 262350,
+        "format": "JPEG q92"
+      }
+    },
+    {
+      "piece": "gatorarchives_by-the-decade",
+      "channel": "gatorarchives",
+      "channel_name": "Florida Gators History | Gator Archives",
+      "kind": "cover",
+      "words": "GATORS BY THE DECADE",
+      "line_breaks": [
+        "GATORS BY",
+        "THE DECADE"
+      ],
+      "small_line": null,
+      "imagery": "typography + texture",
+      "photo_id": null,
+      "photo_credit": null,
+      "master": {
+        "file": "gatorarchives_by-the-decade_master.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "bytes": 3150701,
+        "committed": false,
+        "location": "not committed (over 3,000,000 bytes); rebuild with render.mjs"
+      },
+      "export": {
+        "file": "gatorarchives_by-the-decade_1280x720.jpg",
+        "size": [
+          1280,
+          720
+        ],
+        "bytes": 269405,
+        "format": "JPEG q92"
+      }
+    }
+  ]
+}

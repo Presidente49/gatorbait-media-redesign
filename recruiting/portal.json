@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-04",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
+    "note": "Updated Dec. 4, 2026: Leaving now lists six Gators (Johnson, McCoy, Guervil, Luckas, Groce, Jones), each on two named outlets read Dec. 4. Plans only; none has entered. Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
     "windows": [
       {
         "sport": "football",
@@ -49,21 +49,10 @@
         "group": "leaving",
         "sport": "football",
         "empty": false,
-        "text": "Per reports, four Gators plan to enter the transfer portal: cornerback Dijon Johnson, defensive lineman JaReylan McCoy, offensive lineman Javarii Luckas and wide receiver Davian Groce. GatorBait Media reported it Dec. 1. None has entered yet: the NCAA football window opens Jan. 4.",
-        "source": "GatorBait Media",
-        "sourceUrl": "https://www.gatorbaitmedia.com/post/portal-watch-four-gators-plan-to-enter-transfer-portal-dec-1",
-        "readDate": "2026-12-02",
-        "note": "GatorBait Media post, Dec. 1, 2026 (title and excerpt read from the repo's newsroom feed on Dec. 2; the post page itself returned a bot check): 'Dijon Johnson, JaReylan McCoy, Javarii Luckas and Davian Groce plan to enter the transfer portal, according to reports on the eve of signing day.' Positions from the repo's Florida roster file (sports-live/florida-roster.json). Reported, not announced by the players or confirmed by the school; the Recruiting Watch lists the same names in single-outlet reports from Dec. 1 (Gainesville Sun, Yahoo Sports, On3, 247Sports via Google News). Not a row until the player, the school or two named outlets confirm."
-      },
-      {
-        "group": "leaving",
-        "sport": "football",
-        "empty": true,
-        "text": "247Sports lists no Florida football player leaving through the portal for this cycle.",
-        "source": "247Sports",
-        "sourceUrl": "https://247sports.com/college/florida/season/2027-football/transferportal/",
-        "readDate": "2026-11-29",
-        "note": "Page showed 'Outgoing Transfers (0)'; latest update 11/29/2026 5:07:18 PM CST, read 8:35 p.m. ET with WebFetch (scripts get a bot check)."
+        "text": "Six Gators have reported plans to enter the transfer portal: Dijon Johnson, JaReylan McCoy, Kendall Guervil, Javarii Luckas, Davian Groce and Caden Jones. None has entered yet; the NCAA football window opens Jan. 4. SI reported Jones on Dec. 4 as the sixth.",
+        "source": "SI",
+        "sourceUrl": "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn",
+        "readDate": "2026-12-04"
       },
       {
         "group": "coming",
@@ -100,7 +89,7 @@
       }
     ],
     "counts": {
-      "leaving": 0,
+      "leaving": 6,
       "coming": 0,
       "targets": 0
     },
@@ -216,10 +205,121 @@
         "readDate": "2026-11-29",
         "ok": false,
         "result": "HTTP 403"
+      },
+      {
+        "label": "SI, 247Sports and Saturday Down South stories on the six Gators' reported plans",
+        "url": "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn",
+        "readDate": "2026-12-04",
+        "ok": true,
+        "result": "All six moves are plans reported Dec. 1-4; none has entered or named a destination. On3 pages returned 403 and were not read; On3 is named only as the outlet those reports credit."
+      },
+      {
+        "label": "FloridaGators.com",
+        "url": "https://floridagators.com/sports/football",
+        "readDate": "2026-12-04",
+        "ok": false,
+        "result": "No school statement on any of the six was found."
       }
     ]
   },
-  "leaving": [],
+  "leaving": [
+    {
+      "sport": "football",
+      "name": "Caden Jones",
+      "position": "OT",
+      "eligibility": "Senior, one season left",
+      "status": "Announced",
+      "statusDate": "2026-12-04",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://247sports.com/college/florida/article/florida-gators-football-caden-jones-plans-to-enter-ncaa-transfer-portal-293880712/",
+        "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens Jan. 4. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Kendall Guervil",
+      "position": "DL",
+      "eligibility": "Freshman, four years left",
+      "status": "Announced",
+      "statusDate": "2026-12-02",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.si.com/college/florida/football/gators-lose-heralded-freshman-dl-to-transfer-portal",
+        "https://247sports.com/college/florida/article/florida-football-gators-kendall-guervil-plans-enter-transfer-portal-293785264/"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens. SI reports his representative confirmed the decision to On3. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Dijon Johnson",
+      "position": "CB",
+      "eligibility": "Senior, one season left",
+      "status": "Announced",
+      "statusDate": "2026-12-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.si.com/college/florida/football/florida-gators-lose-first-player-to-transfer-portal",
+        "https://www.saturdaydownsouth.com/news/college-football/florida-set-to-lose-veteran-db-to-transfer-portal/"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens Jan. 4. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "JaReylan McCoy",
+      "position": "DL",
+      "eligibility": "Freshman, four years left",
+      "status": "Announced",
+      "statusDate": "2026-12-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.si.com/college/florida/football/pair-of-gators-freshmen-linemen-set-to-enter-transfer-portal",
+        "https://247sports.com/college/florida/article/florida-football-gators-recruiting-jareylan-mccoy-plans-enter-transfer-portal-293697276/"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Javarii Luckas",
+      "position": "OT",
+      "eligibility": "Freshman, four years left",
+      "status": "Announced",
+      "statusDate": "2026-12-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.si.com/college/florida/football/pair-of-gators-freshmen-linemen-set-to-enter-transfer-portal",
+        "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Davian Groce",
+      "position": "WR",
+      "eligibility": "Freshman, four years left",
+      "status": "Announced",
+      "statusDate": "2026-12-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.si.com/college/florida/football/gators-wide-receiver-plans-to-enter-transfer-portal-after-freshman-season",
+        "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
+      ],
+      "readDate": "2026-12-04",
+      "publicNote": "Plans to enter when the portal opens. No destination."
+    }
+  ],
   "coming": [],
   "targets": []
 }

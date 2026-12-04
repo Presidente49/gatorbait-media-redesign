@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2026-12-04T16:02:26.884Z",
- "writtenAt": "2026-12-04T16:02:26.884Z",
- "runMs": 1395,
+ "generatedAt": "2026-12-04T16:25:14.039Z",
+ "writtenAt": "2026-12-04T16:25:14.039Z",
+ "runMs": 1302,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2026-12-03",
@@ -26,10 +26,11 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-04T16:02:26.884Z",
+     "readAt": "2026-12-04T16:25:14.039Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
-      "api"
+      "api",
+      "page"
      ],
      "count": 27,
      "commits": [
@@ -988,8 +989,8 @@
    },
    "classRanks": {
     "247Sports Composite": {
-     "ok": true,
-     "stale": false,
+     "ok": false,
+     "stale": true,
      "baseline": true,
      "rank": 6,
      "points": 287.7,
@@ -997,8 +998,8 @@
      "url": "https://247sports.com/season/2027-football/compositeteamrankings/"
     },
     "247Sports": {
-     "ok": true,
-     "stale": false,
+     "ok": false,
+     "stale": true,
      "baseline": true,
      "rank": 11,
      "points": 261.24,
@@ -1908,7 +1909,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-04T16:02:26.884Z",
+     "asOf": "2026-12-04T16:25:14.039Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1928,10 +1929,11 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-04T16:02:26.884Z",
+     "readAt": "2026-12-04T16:25:14.039Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
-      "api"
+      "api",
+      "page"
      ],
      "count": 3,
      "commits": [
@@ -2060,7 +2062,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-04T16:02:26.884Z",
+     "asOf": "2026-12-04T16:25:14.039Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -3447,11 +3449,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 256,
+   "ms": 96,
    "items": 27,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -3459,106 +3461,106 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 39,
+   "ms": 12,
    "items": 3,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202 with no content (bot manager)",
-   "ms": 39,
-   "items": null,
+   "ok": true,
+   "status": 200,
+   "reason": null,
+   "ms": 52,
+   "items": 27,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T15:23:55.404Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "espn-page-2028": {
    "label": "ESPN Florida 2028 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
-   "ok": false,
-   "status": 0,
-   "reason": "not requested: www.espn.com answered \"HTTP 202 with no content (bot manager)\" earlier this run",
-   "ms": 0,
-   "items": null,
+   "ok": true,
+   "status": 200,
+   "reason": null,
+   "ms": 434,
+   "items": 3,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T15:23:55.404Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "247-commits-2027": {
    "label": "247Sports Florida 2027 commits",
    "url": "https://247sports.com/college/florida/season/2027-football/commits/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 104,
+   "status": 200,
+   "reason": "bot check (JavaScript \"Client Challenge\" page)",
+   "ms": 138,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": "2026-12-04T15:41:43.147Z"
   },
   "247-commits-2028": {
    "label": "247Sports Florida 2028 commits",
    "url": "https://247sports.com/college/florida/season/2028-football/commits/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 100,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": "2026-12-04T13:23:48.108Z"
   },
   "247-composite-2027": {
    "label": "247Sports Composite 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 90,
-   "items": 50,
+   "ok": false,
+   "status": 406,
+   "reason": "HTTP 406",
+   "ms": 163,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": "2026-12-04T16:02:26.884Z"
   },
   "247-rank-2027": {
    "label": "247Sports 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/teamrankings/",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 8,
-   "items": 50,
+   "ok": false,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": "2026-12-04T16:02:26.884Z"
   },
   "247-targets-2027": {
    "label": "247Sports Florida 2027 targets",
    "url": "https://247sports.com/college/florida/season/2027-football/targets/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 57,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": "2026-12-04T13:02:16.007Z"
   },
   "247-portal-2027": {
    "label": "247Sports Florida 2027 football transfer portal",
    "url": "https://247sports.com/college/florida/season/2027-football/transferportal/",
    "ok": false,
-   "status": 200,
-   "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 100,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -3567,11 +3569,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 135,
+   "ms": 169,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -3579,11 +3581,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 124,
+   "ms": 181,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -3591,11 +3593,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 142,
+   "ms": 120,
    "items": 29,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -3603,10 +3605,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 217,
+   "ms": 358,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -3618,7 +3620,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -3630,7 +3632,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": null
   },
   "google-news-portal": {
@@ -3639,11 +3641,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 339,
-   "items": 36,
+   "ms": 324,
+   "items": 37,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
@@ -3651,11 +3653,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 604,
+   "ms": 365,
    "items": 77,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
-   "lastOkAt": "2026-12-04T16:02:26.884Z"
+   "checkedAt": "2026-12-04T16:25:14.039Z",
+   "lastOkAt": "2026-12-04T16:25:14.039Z"
   },
   "x": {
    "label": "X recent search (leads only; Claude cloud session with the X key)",
@@ -3666,7 +3668,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-04T16:02:26.884Z",
+   "checkedAt": "2026-12-04T16:25:14.039Z",
    "lastOkAt": null
   }
  }

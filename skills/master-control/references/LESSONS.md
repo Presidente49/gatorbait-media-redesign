@@ -990,3 +990,18 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **What happened:** Brenden asked "Can you confirm that the email automation is on too" and then invoked the Claude in Chrome skill. No `mcp__claude-in-chrome__*` tools ever appeared, `list_computer_folders` listed his Mac folder as `not_available`, `ListAgents` showed no Mac session, and the Automations API shows status, revision, origin, trigger and actions but no run history.
 
 **The rule:** answer what the API can prove (`e4ff0da9`, "Notify when a blog post is published", PREINSTALLED, revision 14, ACTIVE, email then Spaces push, last changed Nov. 19, 9:56 p.m. ET) and say in one line what it cannot (whether a given post's email went out). Ask Brenden for the run-log line (Wix, Automations, the workflow, View run log), or for a Claude session on his Mac with Chrome connected, and give that session a paste-ready brief. Never write "delivered" without the run log or a received message, and never route around the missing browser by driving his logged-in Chrome from Desktop Commander.
+
+## Lesson 131: a routine that fires into a session without the connector it needs fails silently (Dec. 3, 2026)
+
+**What happened:** The Buddy Martin Show live-post routine (`trig_019v2uZFb6WBfzvgY3sRRoZp`, Mon-Thu at 8:58 p.m. ET) did not fire into the Jarvis session, as TOOLS-AND-CONNECTORS said. It fired into its own session, `session_01QMQxgRzEF4hLqPfoWq74wW`, whose tool list shows no Wix or Gmail connector.
+- Every run read `SUCCEEDED`, because the wake was delivered. The session then went idle within a minute.
+- No show post ran from Nov. 23 to Dec. 3. The routine reported only failures, and nothing reported this one.
+- On Dec. 3 Brenden sent that night's episode art at 8:59 p.m. Jarvis found no post or draft and published the post at 9:06 with his art as the cover.
+- On Brenden's yes, Jarvis then moved the routine to the Jarvis session (`trig_01PGWoVDft2ok2FCXeCCUJab`) and disabled the old one.
+
+**The rule:** treat `last_run: SUCCEEDED` as proof of delivery only.
+- For every routine, check two things: that its target session holds the connectors its prompt needs (`get_session` lists the session's tools), and that the work it should produce actually exists (the post and its #34 receipt).
+- A routine that writes production content fires into the Jarvis session, which holds Wix, Gmail and GitHub.
+- Have it post a #34 line on success, so a missing receipt shows.
+- When a show post finds Brenden's episode art, use the art as the cover. Import it from `deploy/show-art/` at a pinned commit, and record its provenance in that folder's README.
+

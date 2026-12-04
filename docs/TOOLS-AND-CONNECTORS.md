@@ -27,14 +27,23 @@ Read-only assessment by Jarvis. Update this file when a connection changes. Do n
 | Desktop Commander (`Remote_Desktop_Commander`) | Reaches Brenden's MacBook only while it is Online. Run `list_devices` first; if Offline, ask him to paste the file's top entry (Lesson 124). |
 | Facebook Pages | No connector. A native Page draft or post cannot be seen or changed from here, and the Wix Social Publisher only lists items made in Wix (Lesson 125). |
 
-## Routines (enabled, all fire into the Jarvis session)
-- Newsroom desk (Stack v2), about every two hours 6 a.m. to 10 p.m. ET.
-- Fact desk, hourly 7:40 a.m. to 10:40 p.m. ET.
-- SEC and trending desk, daily 7:17 a.m. ET.
-- Storyline scout, daily 3:47 p.m. ET.
-- Buddy Martin Show live post, Mon-Thu 8:58 p.m. ET.
-- Lisa Lancaster lifetime-comp reminder, one shot in Oct. 2027.
-Names now match their schedules. Prompts carry the Nov. 8 facts, the photo rules and the no-Firecrawl line; refresh the "known as of" facts after every game.
+## Routines (enabled; read from the live list Dec. 3, 2026, 9:15 p.m. ET; all fire into the Jarvis session)
+- Recruiting Desk: the 7:51 a.m. story, plus breaking sweeps at 1:51 and 7:51 p.m. ET (`trig_01GQxry3oVfQQVjN3pHnkNYJ`).
+- Writers portal auto-publish, every three hours from 8:07 a.m. to 11:07 p.m. ET (`trig_01Eco5w2Nzjb3BeUrGbucR1N`).
+- Daily social package for Muse, 8:37 a.m. ET (`trig_018gjR5BmKm6fmTxiJssxxkf`).
+- Homepage recruiting band check, daily at 10:41 a.m. ET through Dec. 6, then weekly (`trig_0141tEiT94KBLnXKxrTa7H4B`).
+- GatorBait Board moderation, 9:23 a.m. and 9:23 p.m. ET (`trig_014hSyC1xHwv59gSUCf8QS5M`).
+- Buddy Martin Show live post, Mon-Thu at 8:58 p.m. ET (`trig_01PGWoVDft2ok2FCXeCCUJab`).
+  - Brenden moved it here from its own session on Dec. 3.
+  - The old routine, `trig_019v2uZFb6WBfzvgY3sRRoZp`, is disabled, not deleted (Lesson 131).
+- Signing-week desks: Signing Day, hourly on Dec. 2 (`trig_018qrqCBcF8Nw33bPMnQnD87`), and follow-ups every three hours on Dec. 3-4 (`trig_01NAdhjR7n8FmvSHtqMScBjT`). Both crons repeat every December, so both fire again in 2027 unless someone disables them after this week.
+- One-shots:
+  - join funnel day-7 review, Dec. 6 (`trig_01UtdaXrZFUT5m5JZWp26cnE`);
+  - Lisa Lancaster lifetime-comp check, Oct. 25, 2027 (`trig_01MnK2NmCGi634PQUJ2q5rRn`).
+
+The Newsroom desk, Fact desk, SEC and trending desk and Storyline scout that this list used to name are no longer enabled.
+
+A routine's `last_run: SUCCEEDED` means only that the wake was delivered. Check that the work itself exists (Lesson 131).
 
 ## Skills
 Reusable newsroom skills live in `skills/` (writer, editorial, intake, publication QC, muse handoff, master control, wix master). A football-analyst skill is being built; see the season-feature work.

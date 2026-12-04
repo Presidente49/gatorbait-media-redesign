@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-04T19:02:20.409Z",
+ "generatedAt": "2026-12-04T19:23:04.665Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators to Lose Veteran OL to NCAA Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmlNeV82LVVSTTQxMTBPYWxvd250TVhGaDhlOW92Y2QxaDJMQ3p6ci14aFFKcU1Hd1NmQ3FnaFJLMmVuNnNzZ1hVTWNWZUczd2VRVEt3Zm41VG5rUnNmZ2RHMDAxUFc0THBtTGl5THd4Z0JaYmhoYWtDUC1MX2ZtTjhCblhtWWljRHdPVnJqOHZuUk5yUHczTTduQXd6Tk1qcWsxMmlrTkdRdw?oc=5",
+   "publishedAt": "2026-12-04T19:03:33.000Z",
+   "firstSeenAt": "2026-12-04T19:23:04.665Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Gators to Lose Veteran OL to NCAA Transfer Portal\" (2:03 p.m. Dec. 4). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -438,13 +450,39 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators 6-Foot-8 Starter Leaving for Transfer Portal",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjJVZW4teWFSUkoza19SbzNON0Y5Z3Yzb3l4OExSa25kdVM0d085LXVRV3U2bE5maDdPOE1SbkVhUWM0NXpwYWs0aE95cUwzNUU3M1BnWXptc25RNXhTZGFOc2hkTG1vUmpZN1IyeTZ3VjZESWRzS2g2MDF5clpoYi1fWVlmTmxmQ0Jra242OUxicjJuNVBZTkJMRXhMeXoyeG0zYVAzZDU2SUxlbkhn?oc=5",
+   "publishedAt": "2026-12-04T19:07:50.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Gators to Lose Veteran OL to NCAA Transfer Portal",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmlNeV82LVVSTTQxMTBPYWxvd250TVhGaDhlOW92Y2QxaDJMQ3p6ci14aFFKcU1Hd1NmQ3FnaFJLMmVuNnNzZ1hVTWNWZUczd2VRVEt3Zm41VG5rUnNmZ2RHMDAxUFc0THBtTGl5THd4Z0JaYmhoYWtDUC1MX2ZtTjhCblhtWWljRHdPVnJqOHZuUk5yUHczTTduQXd6Tk1qcWsxMmlrTkdRdw?oc=5",
+   "publishedAt": "2026-12-04T19:03:33.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida OT Caden Jones plans to enter NCAA transfer portal",
    "outlet": "247Sports",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3dNREUzUEx1UTBKRDc1ODZxWDRFZDFsWC1GSG5RRk1qWXZOY3k2bWVLTGQ3SWpydF9mekx4ZVZBOWVQNE4yd1J3UmtMRnEza2pkeWVWTWI1NjExRmdoWmFxYUd3WUJCbGZ3MlVkVW1hWldBU0Jnc0pxckRNeFpjelBIVDl4VjdrN1h4OUdnaGZmdk9yaE43MzNlLUIyUU1UQzM3aVFJaFJmVWJjVUVvV0piQmFzajlrZzdLRlVISEdrVDltazY4?oc=5",
-   "publishedAt": "2026-12-04T18:43:43.000Z",
+   "publishedAt": "2026-12-04T18:42:16.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Caden Jones",
@@ -574,7 +612,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmJXeGZpOFFxMXdiZGNHZGRyVHhVYnJXR2w0aVJnX2FMS0JjOFl2TmxvS1BQTTM2Y3JtZzUzandtTVY1LUdRYWtCUEZMR0tLSC1admJHbHI5ZkxLbVA0VFhMLWI3Tk5fUDhoVWNkWTl6YTg0cWhLTHBkRmx3Q2hvbzZMNTQyVnNNN0E2cEc1d21OaTJETFVrQ2tlaHRMSVVQRld2SmZrZnplS2g4YmhFM1VsX1NpbFhOa2c?oc=5",
    "publishedAt": "2026-12-02T21:06:59.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kendall Guervil",
@@ -595,7 +633,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 33,
+  "portal_entry_out": 34,
   "portal_commit_in": 1,
   "portal_target": 1
  }

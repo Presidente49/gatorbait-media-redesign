@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>GatorBait Media TV — YouTube art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@500;600;700&display=swap">
+<style>
+/* GBM TV family (the media brand): broadcast look. Photo feathers in from the right over a halftone ghost and a
+   giant outlined GB; headline sits bottom-left as chyron slabs (blue, then orange); GB monogram badge top-left;
+   blue/orange broadcast bar along the bottom. Palette: #0A1633, #0021A5, #FA4616, white. Rendered at 2x. */
+:root{--navy:#0A1633;--blue:#0021A5;--orange:#FA4616}
+html,body{margin:0;background:var(--navy)}
+.art{position:relative;width:1280px;height:720px;overflow:hidden;background:var(--navy);color:#fff;font-family:"Barlow",sans-serif}
+.k-icon .art{width:800px;height:800px}
+.ab{position:absolute}
+.halftone{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.9) 1.3px,transparent 1.9px);background-size:11px 11px;opacity:.09;
+  -webkit-mask-image:radial-gradient(80% 90% at 10% 60%,#000,transparent 75%);mask-image:radial-gradient(80% 90% at 10% 60%,#000,transparent 75%)}
+.ghostGB{position:absolute;left:-60px;top:-150px;font:900 760px/1 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:4px rgba(0,33,165,.75);letter-spacing:-.02em;opacity:.55}
+.glow{position:absolute;left:-300px;top:-200px;width:1100px;height:900px;background:radial-gradient(closest-side,rgba(0,33,165,.7),rgba(0,33,165,0));}
+.glowO{position:absolute;right:-200px;bottom:-300px;width:900px;height:600px;background:radial-gradient(closest-side,rgba(250,70,22,.28),rgba(250,70,22,0));}
+.gphoto{position:absolute;inset:0;background-size:cover;background-position:50% 45%;filter:grayscale(1) contrast(1.2);opacity:.2}
+.photo{position:absolute;inset:0;background-repeat:no-repeat;filter:saturate(1.05) contrast(1.05);
+  -webkit-mask-image:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 38%,#000 55%);mask-image:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 38%,#000 55%)}
+.pshade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,22,51,.92) 0,rgba(10,22,51,.35) 34%,rgba(10,22,51,0) 55%)}
+.amp{position:absolute;right:40px;top:-120px;font:900 900px/1 "Barlow Condensed",sans-serif;color:var(--orange);opacity:.95;text-shadow:0 40px 80px rgba(0,0,0,.45)}
+.ampTone{position:absolute;inset:0;background-image:radial-gradient(rgba(10,22,51,.85) 1.6px,transparent 2.3px);background-size:10px 10px;mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(200deg,#000 10%,transparent 60%);mask-image:linear-gradient(200deg,#000 10%,transparent 60%)}
+.ampOut{position:absolute;right:250px;top:-60px;font:900 760px/1 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:5px rgba(255,255,255,.18)}
+/* type */
+.hl{position:absolute;left:56px;bottom:84px}
+.ln{width:max-content;font:900 150px/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;white-space:nowrap;padding:.06em .16em .02em;background:var(--blue);box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.ln + .ln{margin-top:10px}
+.ln.o{background:var(--orange)}
+.badge{position:absolute;left:56px;top:44px;width:86px;height:86px}
+.bar{position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(90deg,var(--blue) 0 62%,var(--orange) 62% 100%)}
+.credit{position:absolute;right:22px;top:18px;font:600 13px/1 "Barlow",sans-serif;letter-spacing:.14em;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.grain{position:absolute;inset:0;opacity:.45;mix-blend-mode:overlay;pointer-events:none}
+.vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(5,10,28,.7);pointer-events:none}
+/* banner */
+.k-banner .lockup{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:22px}
+.k-banner .name{width:max-content;font:900 86px/.86 "Barlow Condensed",sans-serif;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.k-banner .name i{font-style:normal;color:var(--orange)}
+.k-banner .small{margin-top:12px;display:inline-block;font:600 26px/1 "Barlow",sans-serif;letter-spacing:.06em;background:var(--blue);padding:7px 12px 6px}
+.k-banner .bannerBadge{width:122px;height:122px;flex:none}
+.rays{position:absolute;inset:0;background:repeating-linear-gradient(105deg,rgba(255,255,255,0) 0 60px,rgba(255,255,255,.035) 60px 64px)}
+</style></head><body>
+<div class="art" id="art"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="gb" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="96" fill="#0A1633"/><circle cx="100" cy="100" r="96" fill="none" stroke="#0021A5" stroke-width="10"/>
+    <circle cx="100" cy="100" r="84" fill="none" stroke="#FA4616" stroke-width="4"/>
+    <text x="100" y="134" text-anchor="middle" font-family="Barlow Condensed" font-weight="900" font-size="104" fill="#fff" letter-spacing="-2">G<tspan fill="#FA4616">B</tspan></text>
+  </symbol></defs></svg>
+<script src="pieces.js"></script><script src="lib.js"></script>
+<script>
+(function () {
+  var p = window.PIECE; if (!p) return;
+  var art = document.getElementById('art'), h = '';
+  var grain = '<div class="grain" style="background-image:' + grainURL(.85, .55).replace(/"/g, "'") + '"></div><div class="vig"></div>';
+  if (p.kind === 'icon') {
+    h = '<div class="ab" style="inset:0;background:radial-gradient(60% 60% at 50% 42%,#13308f,#0A1633 70%)"></div>' +
+      '<div class="ab" style="inset:0;background-image:radial-gradient(rgba(255,255,255,.9) 1.4px,transparent 2px);background-size:12px 12px;opacity:.08"></div>' +
+      '<div class="ab" style="left:-40px;top:420px;width:900px;height:150px;transform:rotate(-18deg);background:linear-gradient(90deg,rgba(250,70,22,0),rgba(250,70,22,.35),rgba(250,70,22,0));filter:blur(30px)"></div>' +
+      '<svg class="ab" viewBox="0 0 800 800" style="inset:0"><circle cx="400" cy="400" r="352" fill="none" stroke="#0021A5" stroke-width="34"/><circle cx="400" cy="400" r="318" fill="none" stroke="#FA4616" stroke-width="12"/></svg>' +
+      '<div class="ab mono" style="left:0;right:0;top:146px;text-align:center;font:900 470px/1 \'Barlow Condensed\',sans-serif;letter-spacing:-.02em;text-shadow:0 18px 40px rgba(0,0,0,.5)">G<span style="color:#FA4616">B</span></div>' +
+      '<div class="ab" style="left:250px;right:250px;top:612px;height:22px;background:#fff"></div>' + grain;
+    art.innerHTML = h;
+  } else if (p.kind === 'banner') {
+    h = '<div class="gphoto" id="gphoto" style="opacity:.26"></div><div class="ab" style="inset:0;background:linear-gradient(180deg,rgba(10,22,51,.55),rgba(0,33,165,.35) 50%,rgba(10,22,51,.75))"></div>' +
+      '<div class="rays"></div><div class="halftone" style="-webkit-mask-image:none;mask-image:none;opacity:.07"></div>' +
+      '<div class="ab" style="left:-100px;top:250px;width:1500px;height:90px;transform:rotate(-6deg);background:linear-gradient(90deg,rgba(250,70,22,0),rgba(250,70,22,.55) 50%,rgba(250,70,22,0));filter:blur(36px)"></div>' +
+      '<div class="ab" style="left:0;right:0;top:268px;height:4px;background:linear-gradient(90deg,rgba(0,33,165,0),#0021A5 30%,#0021A5 70%,rgba(0,33,165,0))"></div>' +
+      '<div class="ab" style="left:0;right:0;top:448px;height:4px;background:linear-gradient(90deg,rgba(250,70,22,0),#FA4616 30%,#FA4616 70%,rgba(250,70,22,0))"></div>' +
+      '<div class="lockup"><svg class="bannerBadge critical"><use href="#gb"/></svg><div><div class="name critical" id="name">GATOR<i>BAIT</i> MEDIA</div><div class="small critical">' + p.small + '</div></div></div>' + grain;
+    art.innerHTML = h; setPhoto(document.getElementById('gphoto'), { id: p.photo.id, size: 'cover', pos: p.photo.pos });
+  } else {
+    h = '<div class="glow"></div><div class="glowO"></div><div class="halftone"></div><div class="ghostGB">GB</div>';
+    if (p.photo) h += '<div class="photo" id="ph"></div><div class="pshade"></div><div class="credit">PHOTO: CHRIS SPEARS</div>';
+    if (p.subject === 'amp') h += '<div class="ampOut">&amp;</div><div class="amp">&amp;</div><div class="ampTone"></div><div class="pshade" style="background:linear-gradient(0deg,rgba(10,22,51,.85),rgba(10,22,51,0) 45%)"></div>';
+    h += '<svg class="badge"><use href="#gb"/></svg><div class="hl" id="hl"></div><div class="bar"></div>' + grain;
+    art.innerHTML = h;
+    if (p.photo) { var ph = document.getElementById('ph'); setPhoto(ph, p.photo); if (p.photo.mask) { ph.style.webkitMaskImage = p.photo.mask; ph.style.maskImage = p.photo.mask; } }
+    buildLines(document.getElementById('hl'), p.lines, p.lines.length - 1);
+  }
+  whenReady(function () {
+    document.querySelectorAll('#hl .ln').forEach(function (ln) { fitLine(ln, 760); });
+    var nm = document.getElementById('name'); if (nm) fitLine(nm, 470);
+  });
+})();
+</script></body></html>

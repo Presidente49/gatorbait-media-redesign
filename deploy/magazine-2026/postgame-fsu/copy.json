@@ -1,22 +1,45 @@
 {
   "cover": {
     "kicker": "Postgame · Doak Campbell Stadium · Nov. 27",
-    "coverTitle": "Flower Power",
+    "coverTitle": "Flowers in Flight",
     "headline": "Flower Power: Florida beats FSU 26-10",
     "dek": "No. 20 Florida beat Florida State with six sacks, two J'Vari Flowers interceptions and four Patrick Durkin field goals. Jadan Baugh topped 1,000 rushing yards.",
     "byline": "By Brenden Martin · GatorBait Media",
     "cta": "Read the game story",
     "url": "/post/flower-power-no-20-florida-beats-florida-state-26-10",
     "image": {
-      "id": "d3cfa5_e7a566090a024ca2b5b9ae135a960607",
+      "id": "d3cfa5_9583fc2df10d4c5892a600ad5958c8d1",
       "ext": "jpg",
       "width": 1024,
-      "height": 646,
-      "alt": "A Florida ball carrier in a white No. 3 jersey runs past Florida State defenders at Doak Campbell Stadium.",
-      "credit": "Photo by Chris Spears, GatorBait Media.",
-      "uaa": false
+      "height": 846,
+      "alt": "A Florida quarterback in a white No. 12 jersey throws a pass against Florida State, with Florida State players in garnet jerseys on the sideline behind him.",
+      "credit": ""
     },
-    "tip": "Flower Power: No. 20 Florida beats Florida State 26-10"
+    "tip": "Flower Power: No. 20 Florida beats Florida State 26-10",
+    "art": {
+      "id": "d3cfa5_949970b32bdc464eaae6921057c8f89d~mv2.jpg",
+      "width": 1536,
+      "height": 2048,
+      "title": "Flowers in Flight: Florida beats Florida State 26-10",
+      "alt": "GatorBait Magazine postgame cover, Nov. 27, 2026: J'Vari Flowers (No. 6) leaps for an interception over a Florida State defender under the headline Flowers in Flight. Photo illustration; photo by Chris Spears, GatorBait Media.",
+      "credit": "Photo illustration; photo by Chris Spears, GatorBait Media.",
+      "wallpapers": [
+        {
+          "label": "Phone",
+          "id": "d3cfa5_1119ace1da0e43c3add46fd08f5a1615~mv2.jpg",
+          "width": 1170,
+          "height": 2532,
+          "file": "gatorbait-flowers-in-flight-phone-wallpaper.jpg"
+        },
+        {
+          "label": "Desktop",
+          "id": "d3cfa5_4dbdca40fd3f4c4fb03e9e77e9c0436c~mv2.jpg",
+          "width": 2560,
+          "height": 1440,
+          "file": "gatorbait-flowers-in-flight-desktop-wallpaper.jpg"
+        }
+      ]
+    }
   },
   "columns": {
     "kicker": "Editorial lead",
@@ -30,10 +53,11 @@
         "url": "/post/fsu-florida-finding-the-beauty-on-a-white-knuckle-night",
         "image": {
           "id": "d3cfa5_4eee8856ec8645bb97540cfd278d4af4",
+          "ext": "jpg",
           "width": 1024,
           "height": 642,
           "alt": "Florida blockers drive a ball carrier through a Florida State tackler in the first half at Doak Campbell Stadium.",
-          "credit": "Photo by Chris Spears, GatorBait Media."
+          "credit": ""
         },
         "cta": "Read Buddy's column",
         "tip": "FSU-Florida: Finding the Beauty on a White-Knuckle Night"
@@ -47,10 +71,11 @@
         "cta": "Read the column",
         "image": {
           "id": "d3cfa5_c01d2947fc9f46dc85593b39190ff49e",
+          "ext": "jpg",
           "width": 960,
           "height": 544,
           "alt": "Florida players in white jerseys pose on the field with the Albert mascot and fans after the win at Doak Campbell Stadium.",
-          "credit": "Photo by Chris Spears, GatorBait Media."
+          "credit": ""
         }
       },
       {
@@ -65,7 +90,7 @@
           "ext": "jpg",
           "width": 3000,
           "height": 2240,
-          "alt": "A Florida coach in an orange Gators hoodie and a headset stands on the field at Doak Campbell Stadium, with the Florida State sideline behind him.",
+          "alt": "Florida coach Jon Sumrall, in an orange hoodie and headset, stands on the field at Doak Campbell Stadium.",
           "credit": "Photo by Chris Spears, GatorBait Media."
         },
         "tip": "Two Halves, Finally: Florida won both at Florida State, a first since Sept. 26"
@@ -80,13 +105,29 @@
         "rubric": "Stats",
         "title": "Box score, stats and key takeaways",
         "url": "/post/florida-vs-florida-state-box-score-stats-and-key-takeaways",
-        "tip": "Florida vs. Florida State: Box Score, Stats and Key Takeaways"
+        "tip": "Florida vs. Florida State: Box Score, Stats and Key Takeaways",
+        "image": {
+          "id": "d3cfa5_63596a38e2d94b099933910e9d070b6e",
+          "ext": "jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Box score graphic: Florida 26, Florida State 10, Nov. 27 at Doak Campbell Stadium in Tallahassee.",
+          "credit": ""
+        }
       },
       {
         "rubric": "Live",
         "title": "Live updates from the game",
         "url": "/post/live-updates-no-20-florida-at-florida-state",
-        "tip": "Live updates: No. 20 Florida at Florida State (final: Florida 26, Florida State 10)"
+        "tip": "Live updates: No. 20 Florida at Florida State (final: Florida 26, Florida State 10)",
+        "image": {
+          "id": "d3cfa5_b9f46e74f9b940e9affc080bf4fac029",
+          "ext": "jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A man in a white Gators hoodie and a blue Gators cap speaks at a podium in front of a Florida Gators backdrop.",
+          "credit": ""
+        }
       }
     ]
   },
@@ -102,7 +143,9 @@
   "reference": "[OPTIONAL]",
   "credits": "[OPTIONAL]",
   "asOf": "Checked Nov. 29, 2026.",
-  "issue": "[OPTIONAL]",
+  "issue": {
+    "pageTitle": "GatorBait Magazine | Flowers in Flight: Florida 26, Florida State 10"
+  },
   "final": "[OPTIONAL]",
   "sections": "[OPTIONAL]",
   "teamNames": "[OPTIONAL]",
@@ -120,13 +163,31 @@
         "url": "/post/for-sumrall-the-reward-of-beating-fsu-is-one-day-off",
         "image": {
           "id": "d3cfa5_2a61983b075444e09cef9d31fa6080d0",
+          "ext": "jpg",
           "width": 800,
           "height": 618,
-          "alt": "Florida players pose on the field with the Albert and Alberta mascots and fans after the Gators’ 26-10 win at Florida State.",
-          "credit": "Photo by Chris Spears, GatorBait Media."
+          "alt": "Florida players pose on the field with the Albert and Alberta mascots and fans after the Gators' 26-10 win at Florida State.",
+          "credit": ""
         },
         "cta": "Read the column",
         "tip": "For Sumrall, the reward of beating FSU is one day off"
+      },
+      {
+        "rubric": "Feature",
+        "author": "GatorBait Staff",
+        "title": "Road Warriors",
+        "dek": "Florida went 4-1 away from The Swamp in Jon Sumrall's first season.",
+        "url": "/post/have-gators-will-travel-florida-4-1-road-sumrall",
+        "tip": "Have Gators, Will Travel: Florida went 4-1 on the road in Sumrall's first season",
+        "cta": "Read the story",
+        "image": {
+          "id": "16b519_e811496799b347839e282cb8f16c662d",
+          "ext": "jpg",
+          "width": 3000,
+          "height": 1980,
+          "alt": "Florida players in white jerseys and orange helmets celebrate around a teammate holding the football near the end zone, with fans in the stands behind them.",
+          "credit": "Photo by Chris Spears, GatorBait Media."
+        }
       },
       {
         "rubric": "Video",
@@ -138,6 +199,7 @@
         "url": "/post/jeramiah-mccloud-wore-the-seminole-headdress-at-doak",
         "image": {
           "id": "16b519_d428681ca96846bc9ef0a7dd158d664e",
+          "ext": "jpg",
           "width": 3000,
           "height": 1963,
           "alt": "Florida defensive tackle Jeramiah McCloud wears a Seminole headdress after the win at Doak Campbell Stadium while a fan films him on a phone.",

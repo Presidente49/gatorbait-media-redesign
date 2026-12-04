@@ -1,0 +1,69 @@
+/* GatorBait final mockup (Dec. 4, 2026): the live look Brenden approved (Signing Day Magazine +
+   current homepage) as the base, plus the pieces he liked from the first Studio mockups.
+   Barlow + Barlow Condensed only. */
+:root{
+  --ground:#061e4d; --deep:#00103c; --blue:#0021a5; --blue-2:#1d4fd8;
+  --or:#fa4616; --or-hi:#ff7a3d; --ink:#0b1f4d; --sub:#33456f; --mute:#56668a;
+  --rule:#dbe2ee; --tint:#f2f5fb; --sheet:#fff;
+  --bg:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030~mv2.png/v1/fill/w_1920,h_1080,q_70,enc_jpg/bg.jpg);
+  --cond:"Barlow Condensed",Barlow,system-ui,sans-serif; --sans:Barlow,system-ui,sans-serif;
+  --gut:16px; --r:12px;
+}
+@media(min-width:1000px){:root{--gut:clamp(24px,4vw,64px)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:400 16px/1.5 var(--sans);overflow-x:hidden;
+  background:var(--ground) var(--bg) center top/100% auto no-repeat}
+@media(max-width:999px){body{background-size:auto 900px;background-position:70% top}}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{padding:0 var(--gut)}
+
+/* live header: white bar, GATORBAIT wordmark */
+.hdr{background:#fff;border-bottom:3px solid var(--or);display:flex;align-items:center;gap:20px;padding:12px var(--gut)}
+.wm{font:800 30px/.9 var(--cond);letter-spacing:-.005em;white-space:nowrap}
+.wm b{color:var(--ink)} .wm i{font-style:normal;color:var(--or)} .wm small{font:700 9px/1 var(--cond);letter-spacing:.2em;color:var(--mute);margin-left:4px}
+.nav{display:none;gap:20px;font:700 13px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.nav a.on{color:var(--blue);box-shadow:0 3px 0 var(--or)}
+.join{margin-left:auto;font:800 14px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--or);padding:12px 16px;border-radius:4px;white-space:nowrap}
+@media(min-width:1000px){.nav{display:flex}.join{margin-left:0}.nav{margin-left:auto}}
+
+/* orange ticker */
+.tick{display:flex;gap:14px;align-items:center;padding:8px var(--gut);background:linear-gradient(180deg,#ff7a3d,#fa4616 60%,#f43f0c);color:#fff;font:700 12px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;box-shadow:0 0 22px #fa461688;text-shadow:0 1px 1px #0005}
+.tick span{overflow:hidden;text-overflow:ellipsis}
+.tick b{background:var(--deep);padding:3px 7px;border-radius:3px}
+
+/* magazine panel: blue header bar with orange slash, white body */
+.panel{background:var(--sheet);border-radius:var(--r);overflow:hidden;box-shadow:0 26px 60px #00103c66}
+.ph{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:12px 16px;background:linear-gradient(180deg,#123a9e,#0a2a7a);border-bottom:3px solid var(--or);color:#fff}
+.ph h2{margin:0;font:800 clamp(24px,2.6vw,34px)/1 var(--cond);text-transform:uppercase;text-shadow:0 2px 0 var(--deep)}
+.ph h2::before{content:"/";color:var(--or);margin-right:6px;font-style:italic}
+.ph p{margin:0;font-size:13px;color:#dbe5ff}
+.ph a{margin-left:auto;font:800 12px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.pb{padding:16px}
+
+/* kicker / display */
+.kick{font:800 11px/1 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+.tag{display:inline-block;font:800 11px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--or);padding:5px 8px;border-radius:3px}
+.by{font:700 13px/1.3 var(--sans)} .by small{font-weight:500;color:var(--mute)}
+
+/* photo card (from the Studio mockups): photo carries the headline */
+.pc{position:relative;display:block;border-radius:10px;overflow:hidden;background:var(--deep);isolation:isolate}
+.pc img{width:100%;height:100%;object-fit:cover}
+.pc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#00103c00 35%,#00103cd9 75%,#00103cf5)}
+.pc .tx{position:absolute;left:0;right:0;bottom:0;padding:14px;z-index:1;color:#fff}
+.pc h3{margin:6px 0 4px;font:800 20px/1.02 var(--cond);text-transform:uppercase;text-shadow:0 2px 0 var(--deep)}
+.pc .kick{color:var(--or-hi)} .pc .by small{color:#c3cfea}
+.pc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--or);box-shadow:0 0 12px #fa4616aa;z-index:2}
+
+.btn{display:inline-block;font:800 14px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:4px;background:var(--or);color:#fff}
+.btn.ghost{background:transparent;border:2px solid #fff}
+.btn.line{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+
+.ftr{margin-top:28px;background:var(--deep);border-top:3px solid var(--or);color:#c3cfea;padding:28px var(--gut);font-size:14px}
+.ftr .cols{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+.ftr h4{margin:0 0 8px;font:800 13px/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.ftr a{display:block;padding:3px 0}
+.ftr .wm b{color:#fff}
+@media(min-width:1000px){.ftr .cols{grid-template-columns:2fr 1fr 1fr 1fr}}
+.note{text-align:center;font:600 11px/1.3 var(--sans);color:#9fb0d4;padding:10px var(--gut) 20px;background:var(--deep)}

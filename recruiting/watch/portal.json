@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-04T22:41:58.089Z",
+ "generatedAt": "2026-12-04T23:02:07.135Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,30 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Tackle Caden Jones Enters Transfer Portal",
+   "outlet": "Wisevoter (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEhjSjFQbktzYmJBbkNEbXlNV3A4UDhJeUJQUlFheWFlbUFzTTBxUm90QmZkMVZxYUxGT0VJZWs3RWNteS1kQWMxalJwQnBnUEtvbDNyMV9DWXVTaGNvOXpUVFRmVU5WM3VtbHVpLURxX1o5SUh2NkFmS2ptaDdrUmUwa3FNU25KdkotWkFpY1o1STBrZHNoUDhrTG1KaGNT?oc=5",
+   "publishedAt": "2026-12-04T21:32:08.000Z",
+   "firstSeenAt": "2026-12-04T23:02:07.135Z",
+   "confirmation": "tip",
+   "summary": "Wisevoter (via Google News): \"Florida Tackle Caden Jones Enters Transfer Portal\" (4:32 p.m. Dec. 4). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Video - Florida Gators To Lose Veteran Offensive Player in Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZnF4VHowTVpwTzl4UWlfNmdubGF0QUliSnhvLWRtSWV2a09ZTzRMaW1aMm1zN2dNNklielBsOTN1TGJsbFBIcjE1ZUlVdWtoWkhkREVFZmRYMC11dExMSFNMbmY2anNwUU1rc1BFOHNOc0hOaXUxRThtSWowcTd4UXhpRVBRM1Jzd0ppMGpQY1ZtdkJMRnBLcDR0MGwwdlJDelRKYVFXRzBwTll6ZnBmR0RRMmg?oc=5",
+   "publishedAt": "2026-12-04T21:35:09.000Z",
+   "firstSeenAt": "2026-12-04T23:02:07.135Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Video - Florida Gators To Lose Veteran Offensive Player in Transfer Portal\" (4:35 p.m. Dec. 4). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -474,11 +498,50 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators’ 6-Foot-8 Starter Leaving for Transfer Portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXlLeVV5dU5jam4yTXEyNTFuZ2llSEdBMkM3RzBmNXJfT25HekN4S1JnR3RkS2NLUWlhd2otV0hHUTZQR2VOXzdEWjNQcHhnX1JZSHJvMWtodGhST1RISUhxcGRNa29LVGVkMGFIM0pVVWp3emozaVBZNU5sUlJ4d2xLaGF4NzVZVzZJd0t3YmRLVHc?oc=5",
+   "publishedAt": "2026-12-04T22:07:50.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators To Lose Veteran Offensive Player in Transfer Portal",
    "outlet": "roundtable.io",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnJGM252dm5oWk9rdWVMejJnc0dSS3BfSkw1U01QOWx5OHNnSVZuV2tVZUZNbU9rY2dUbDNBdF81VGhncDFZZUhhN25oWkJwX3BQYnBGWDJPY2dPS2pMaHVDajlQaV9qVkRiNEZ6QlZHOFV4ZzloQzZPYm1rRDloSDd4UUZDQkM5TWtUTVQ0VTVkUHpPaHFtUFM3SGZxcUFmVUNDbG1yRWhFQk1zdDdnbzVnZDNwMzV1?oc=5",
    "publishedAt": "2026-12-04T21:36:02.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Video - Florida Gators To Lose Veteran Offensive Player in Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZnF4VHowTVpwTzl4UWlfNmdubGF0QUliSnhvLWRtSWV2a09ZTzRMaW1aMm1zN2dNNklielBsOTN1TGJsbFBIcjE1ZUlVdWtoWkhkREVFZmRYMC11dExMSFNMbmY2anNwUU1rc1BFOHNOc0hOaXUxRThtSWowcTd4UXhpRVBRM1Jzd0ppMGpQY1ZtdkJMRnBLcDR0MGwwdlJDelRKYVFXRzBwTll6ZnBmR0RRMmg?oc=5",
+   "publishedAt": "2026-12-04T21:35:09.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Tackle Caden Jones Enters Transfer Portal",
+   "outlet": "Wisevoter",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEhjSjFQbktzYmJBbkNEbXlNV3A4UDhJeUJQUlFheWFlbUFzTTBxUm90QmZkMVZxYUxGT0VJZWs3RWNteS1kQWMxalJwQnBnUEtvbDNyMV9DWXVTaGNvOXpUVFRmVU5WM3VtbHVpLURxX1o5SUh2NkFmS2ptaDdrUmUwa3FNU25KdkotWkFpY1o1STBrZHNoUDhrTG1KaGNT?oc=5",
+   "publishedAt": "2026-12-04T21:32:08.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -505,19 +568,6 @@
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObzZCb3JtT1k0NWNIa0FNbGtFd09laHF1c0QzZ0NQVGNJNWlIcWp0U3BYdThIOGVESnlSRHJ4WFpEVTMza25YdENXVE9xRjVqRGw2ZlVfTE1UNkVlUUJiM3duX3Y4SXF4NlAwVF9hRTFHSFN1UHBmdGM2N1BWdGVQdDdtMmx2ZTBkbm9XTm5pY01SQm85VHI0SW1VbVJ3RWF0SVFpaXFEb2JuYjRoU1FmVjdRZDlPa0dBWGZ6Z04xdVNpQ0JvVkwtamdxN3hWS2lXVzFoaFpZZDNzUy1DcFZ4NmsyWnBqdw?oc=5",
    "publishedAt": "2026-12-04T20:33:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators’ 6-Foot-8 Starter Leaving for Transfer Portal",
-   "outlet": "Heavy.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjJVZW4teWFSUkoza19SbzNON0Y5Z3Yzb3l4OExSa25kdVM0d085LXVRV3U2bE5maDdPOE1SbkVhUWM0NXpwYWs0aE95cUwzNUU3M1BnWXptc25RNXhTZGFOc2hkTG1vUmpZN1IyeTZ3VjZESWRzS2g2MDF5clpoYi1fWVlmTmxmQ0Jra242OUxicjJuNVBZTkJMRXhMeXoyeG0zYVAzZDU2SUxlbkhn?oc=5",
-   "publishedAt": "2026-12-04T19:13:30.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -670,7 +720,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 36,
+  "portal_entry_out": 38,
   "portal_commit_in": 1,
   "portal_target": 1
  }

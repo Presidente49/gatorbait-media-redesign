@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "Why More Is Better",
+      "excerpt": "Eddie Gilley backs the announced move to a 24-team College Football Playoff: fuller rosters with no opt-outs, more on-campus home playoff games, and a regular season that still matters.",
+      "url": "https://www.gatorbaitmedia.com/post/why-more-is-better",
+      "author": "Eddie Gilley",
+      "firstPublishedDate": "2026-12-04T19:44:19Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/ae876a_a9638d097e8b4a9f88d9cb9ec01da299~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for Why More Is Better"
+      }
+    },
+    {
       "title": "The Lewis Grizzard SEC Championship Plan: Go Not So Gently Into That Sweet Night",
       "excerpt": "Buddy Martin on the SEC killing its championship game: Spurrier, Kirby Smart and a 35-year run that ends Saturday in Atlanta.",
       "url": "https://www.gatorbaitmedia.com/post/grizzard-sec-championship-plan",
@@ -153,20 +167,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Tough choice, tough result for Golden, Gators vs. Duke"
-      }
-    },
-    {
-      "title": "Signing Day Tracker: Follow Every Gators Signing All Day",
-      "excerpt": "All 27 of Florida's commitments signed Wednesday. Track every Gators signing on the GatorBait Recruiting page.",
-      "url": "https://www.gatorbaitmedia.com/post/signing-day-tracker-follow-every-gators-signing-all-day",
-      "author": "GatorBait Staff",
-      "firstPublishedDate": "2026-12-02T13:23:03Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/d3cfa5_58efa2e815034435a4f11f4cb838469b~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for Signing Day Tracker: Follow Every Gators Signing All Day"
       }
     }
   ]

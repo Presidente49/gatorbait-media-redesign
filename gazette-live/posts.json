@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "Why More Is Better",
+      "excerpt": "Eddie Gilley backs the announced move to a 24-team College Football Playoff: fuller rosters with no opt-outs, more on-campus home playoff games, and a regular season that still matters.",
+      "url": "https://www.gatorbaitmedia.com/post/why-more-is-better",
+      "author": "Eddie Gilley",
+      "firstPublishedDate": "2026-12-04T19:44:19Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/ae876a_a9638d097e8b4a9f88d9cb9ec01da299~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for Why More Is Better"
+      }
+    },
+    {
       "title": "The Lewis Grizzard SEC Championship Plan: Go Not So Gently Into That Sweet Night",
       "excerpt": "Buddy Martin on the SEC killing its championship game: Spurrier, Kirby Smart and a 35-year run that ends Saturday in Atlanta.",
       "url": "https://www.gatorbaitmedia.com/post/grizzard-sec-championship-plan",
@@ -265,20 +279,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Portal watch: Four Gators plan to enter the transfer portal, per reports"
-      }
-    },
-    {
-      "title": "Seven seniors, six freshmen: Florida and Duke, roster by roster",
-      "excerpt": "Duke lists three 7-footers and six freshmen. Florida lists seven seniors and no one taller than 6-11. A roster-by-roster look at tonight's No. 3 vs. No. 13 matchup.",
-      "url": "https://www.gatorbaitmedia.com/post/florida-goes-deep-duke-goes-tall-the-two-rosters-compared",
-      "author": "GatorBait Staff",
-      "firstPublishedDate": "2026-12-01T11:30:00Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/16b519_42ed85d3056d4115bc41187e34fc1fc0~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for Seven seniors, six freshmen: Florida and Duke, roster by roster"
       }
     }
   ]

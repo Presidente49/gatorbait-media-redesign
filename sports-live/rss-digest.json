@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T07:15:42.524Z",
+ "generatedAt": "2026-12-04T10:14:51.501Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-04T07:15:42.524Z",
+  "checkedAt": "2026-12-04T10:14:51.501Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 5
   },
   {
    "id": "floridagators",
@@ -49,5 +47,104 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50678635/acc-penalizes-clemson-virginia-va-tech-suspends-5-players",
+   "publishedAt": "2026-12-04T03:19:24.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: UTSA expected to hire Florida Atlantic's Kittley as head coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50678389/sources-utsa-expected-hire-fau-zach-kittley-coach",
+   "publishedAt": "2026-12-04T03:19:24.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bethune-Cookman hires ex-NFL star DeSean Jackson as head coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50675574/bethune-cookman-hires-ex-nfl-star-desean-jackson-head-coach",
+   "publishedAt": "2026-12-04T03:19:24.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "LSU to remain in SEC as school, conference reach resolution",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Michigan picks Kerr as interim AD to determine Whittingham's future",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sarkisian: Conference title game losers shouldn't be penalized for extra game",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Hill finalizes deal to coach Cincinnati after stint as Michigan DC",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50678651/sources-cincinnati-targeting-michigan-jay-hill-coach",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Alabama AD on DeBoer returning as coach in 2027: 'Of course he is'",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50675385/alabama-ad-course-deboer-return-coach-27",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "🏈 Race for the Heisman is going down to the wire",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
+   "publishedAt": "2026-12-04T03:19:23.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "An ode to conference title games and the 35 best",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50665071/35-best-conference-championship-games",
+   "publishedAt": "2026-12-04T03:19:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Game Day Kickoff: Wake Forest is a true Cinderella",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
+   "publishedAt": "2026-12-04T03:19:21.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Alabama drops to No. 13, so who's on the CFP bubble?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+   "publishedAt": "2026-12-03T22:28:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Wetzel: Governor is part of what irks SEC about 'outlaw' LSU",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-sports/story/_/id/50658005/governor-part-irks-sec-outlaw-lsu",
+   "publishedAt": "2026-12-03T22:01:53.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "A final indignity for Alabama and the rest of the Bottom 10",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50659774/final-2027-bottom-10-alabama-utep",
+   "publishedAt": "2026-12-02T22:14:21.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

@@ -7,7 +7,7 @@ const cards = JSON.parse(fs.readFileSync(path.join(dir, 'cards.json'), 'utf8'));
 const b = await chromium.launch();
 const p = await (await b.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 })).newPage();
 for (const c of cards) {
-  const qs = new URLSearchParams({ kicker: c.kicker, title: c.title, sub: c.sub, img: c.img, w: c.w, x: c.x, y: c.y, blur: c.blur || 0, credit: c.credit || '' });
+  const qs = new URLSearchParams({ kicker: c.kicker, title: c.title, sub: c.sub, img: c.img, fx: c.fx, fy: c.fy, z: c.z || 1, blur: c.blur || 0, credit: c.credit || '' });
   await p.goto('file://' + path.join(dir, 'card.html') + '?' + qs, { waitUntil: 'networkidle' });
   await p.waitForSelector('body[data-ready="1"]');
   await p.waitForTimeout(400);

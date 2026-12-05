@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Category card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1600px;height:900px;background:#07122e}
+#card{position:relative;width:1600px;height:900px;overflow:hidden;color:#fff;font-family:'Barlow',sans-serif;
+ background:radial-gradient(1200px 700px at 78% 30%,#12307f 0%,#0b1d55 45%,#07122e 100%)}
+#card:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 160px)}
+.bar{position:absolute;left:0;top:0;bottom:0;width:24px;background:#fa4616}
+.mark{position:absolute;left:100px;top:84px;font:800 62px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px}.mark b{color:#fa4616;font-weight:800}
+.kick{position:absolute;left:100px;top:262px;font:700 38px/1 'Barlow Condensed',sans-serif;letter-spacing:9px;text-transform:uppercase;color:#fa4616}
+.title{position:absolute;left:100px;top:322px;width:1300px;font:800 190px/.94 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:-1px}
+.title.long{font-size:160px}.title.xl{font-size:132px}.title.xxl{font-size:116px}
+.sub{position:absolute;left:100px;bottom:236px;font:500 50px/1.1 'Barlow',sans-serif;color:#e8eefc}
+.url{position:absolute;left:100px;bottom:96px;font:600 46px/1 'Barlow',sans-serif;padding-bottom:12px;border-bottom:5px solid #fa4616}
+.fg{position:absolute;right:100px;bottom:100px;font:600 30px/1 'Barlow',sans-serif;letter-spacing:7px;color:#b7c4ef}
+</style></head><body><div id="card"><div class="bar"></div><div class="mark">GATOR<b>BAIT</b></div>
+<div class="kick" id="k"></div><div class="title" id="t"></div><div class="sub" id="s"></div><div class="url">gatorbaitmedia.com</div><div class="fg">FLORIDA GATORS</div></div>
+<script>
+const q=new URLSearchParams(location.search);k.textContent=q.get('kicker');t.textContent=q.get('title');s.textContent=q.get('sub');
+const n=q.get('title').length;if(n>20)t.className='title xxl';else if(n>16)t.className='title xl';else if(n>12)t.className='title long';
+document.fonts.ready.then(()=>document.body.setAttribute('data-ready','1'));
+</script></body></html>

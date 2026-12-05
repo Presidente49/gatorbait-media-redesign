@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Category card v3</title>
+<style>
+/* Category share card, 1600 x 900: the brand's gator-scale background, chrome and hot-orange display type, glass photo panel (as the Magazine cards).
+   Barlow and Barlow Condensed only. Params: kicker, title, sub, img (Wix media id), fx, fy (photo focus %), z (zoom), blur, credit. */
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(../../sports-live/gameday/fonts/BarlowCondensed-800.ttf) format("truetype")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../../sports-live/gameday/fonts/BarlowCondensed-700.ttf) format("truetype")}
+@font-face{font-family:"Barlow";font-weight:700;src:url(../../assets/weather/Barlow-700.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:800;src:url(../../assets/weather/Barlow-800.woff2) format("woff2")}
+:root{--or:#fa4616;--ground:#061e4d;
+ --chrome:repeating-linear-gradient(90deg,#ffffff00 0 3px,#5d6b8524 3px 4px),linear-gradient(180deg,#ffffff 0%,#f1f4f9 36%,#b4bfcf 49%,#76839b 52%,#c9d2df 68%,#f6f8fb 88%,#dfe5ee 100%);
+ --hot:linear-gradient(180deg,#ffe3cc 0%,#ffa56b 20%,#ff6a2b 42%,#fa4616 62%,#ea3c0d 100%);
+ --ext:drop-shadow(0 2px 0 #1a3a8c) drop-shadow(0 4px 0 #13306f) drop-shadow(0 6px 0 #0f2a63) drop-shadow(0 14px 18px #00103caa);
+ --exthot:drop-shadow(0 2px 0 #13306f) drop-shadow(0 4px 0 #0f2a63) drop-shadow(0 0 30px #fa461690);
+ --cond:"Barlow Condensed","Barlow",Arial,sans-serif;--sans:"Barlow",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}html,body{width:1600px;height:900px;background:var(--ground)}
+#card{position:relative;width:1600px;height:900px;overflow:hidden;color:#eef3ff;font-family:var(--sans);
+ background:var(--ground) url(../../assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover no-repeat}
+.chrome{color:#eef2f7;background:var(--chrome);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:var(--ext)}
+.hot{color:var(--or);background:var(--hot);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:var(--exthot)}
+.mark{position:absolute;left:72px;top:60px;font:800 64px/1 var(--cond);letter-spacing:.02em}
+.txt{position:absolute;left:72px;bottom:166px;width:720px;display:flex;flex-direction:column;align-items:flex-start}
+.kick{font:800 34px/1.2 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:#fff;padding:7px 18px 5px;background:linear-gradient(180deg,#ff7a3d,#fa4616);box-shadow:0 0 22px #fa461677}
+.title{margin-top:26px;width:720px;font:800 138px/.9 var(--cond);letter-spacing:-.01em;text-transform:uppercase}
+.sub{margin-top:26px;width:700px;font:700 40px/1.2 var(--sans);color:#dfe7fb;text-shadow:0 2px 8px #00103c99}
+.url{position:absolute;left:72px;bottom:70px;font:700 40px/1 var(--sans);color:#fff;padding-bottom:12px;border-bottom:5px solid var(--or)}
+.panel{position:absolute;left:840px;right:56px;top:70px;bottom:70px;border-radius:22px;overflow:hidden;isolation:isolate;border:2px solid #ffffff44;box-shadow:0 26px 60px #00103c99,0 0 0 6px #0a2a6e66,inset 0 2px 0 #ffffff40;background:#0b1f55}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#061e4d66,#061e4d00 28%),linear-gradient(0deg,#061e4daa,#061e4d00 30%);pointer-events:none}
+.cr{position:absolute;right:76px;bottom:84px;font:600 22px/1 var(--sans);color:#ffffffcc;letter-spacing:1px;text-shadow:0 1px 4px #000a;z-index:3}
+</style></head><body><div id="card">
+<div class="mark"><span class="chrome">GATOR</span><span class="hot">BAIT</span></div>
+<div class="txt"><div class="kick" id="k"></div><div class="title chrome" id="t"></div><div class="sub" id="s"></div></div><div class="url">gatorbaitmedia.com</div>
+<div class="panel"><img id="ph" alt=""></div><div class="cr" id="c"></div></div>
+<script>
+const q=new URLSearchParams(location.search);
+k.textContent=q.get('kicker');t.textContent=q.get('title');s.textContent=q.get('sub');c.textContent=q.get('credit')||'';
+const n=q.get('title').length;t.style.fontSize=(n>20?104:n>15?120:138)+'px';
+const p=document.getElementById('ph');p.style.objectPosition=q.get('fx')+'% '+q.get('fy')+'%';
+if(+q.get('z')>1){p.style.transform='scale('+q.get('z')+')';p.style.transformOrigin=q.get('fx')+'% '+q.get('fy')+'%';}
+if(+q.get('blur'))p.style.filter='blur('+q.get('blur')+'px)';
+p.onload=()=>document.fonts.ready.then(()=>document.body.setAttribute('data-ready','1'));
+p.src='https://static.wixstatic.com/media/'+q.get('img');
+</script></body></html>

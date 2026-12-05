@@ -27,13 +27,13 @@
   }
   var CSS = '#' + ID + '{--or:#fa4616;box-sizing:border-box;margin:32px auto 0;padding:0 16px 8px;max-width:1100px;font-family:"Barlow",Arial,sans-serif;color:#eef3ff}' +
     '#' + ID + ' *{box-sizing:border-box}' +
-    '#' + ID + ' .ml-panel{border-radius:20px;padding:20px 16px 16px;background:linear-gradient(180deg,rgba(16,52,128,.82),rgba(6,30,77,.92)),url(https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@6a4eb6a66281eccc5e8b1e5e37088fa53e651024/assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover;border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 34px rgba(0,16,60,.5),inset 0 1px 0 rgba(255,255,255,.14)}' +
+    '#' + ID + ' .ml-panel{border-radius:20px;padding:20px 16px 16px;background:linear-gradient(180deg,rgba(16,52,128,.82),rgba(6,30,77,.92)),url(https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@6a4eb6a66281eccc5e8b1e5e37088fa53e651024/assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover;border:2px solid #fa4616;box-shadow:0 0 22px rgba(250,70,22,.35),0 14px 34px rgba(0,16,60,.5),inset 0 1px 0 rgba(255,255,255,.14)}' +
     '#' + ID + ' h2{margin:0 0 4px;font:800 34px/1 "Barlow Condensed","Barlow",Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff}' +
     '#' + ID + ' h2 b{color:var(--or)}' +
     '#' + ID + ' .ml-sub{margin:0 0 14px;font:600 16px/1.3 "Barlow",Arial,sans-serif;color:#c9d6f5}' +
     '#' + ID + ' ol{list-style:none;margin:0;padding:0}' +
     '#' + ID + ' li{margin:0 0 10px}' +
-    '#' + ID + ' a.ml-row{display:flex;gap:12px;align-items:center;min-height:64px;padding:10px;border-radius:14px;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}' +
+    '#' + ID + ' a.ml-row{display:flex;gap:12px;align-items:center;min-height:64px;padding:10px;border-radius:14px;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(250,70,22,.75)}' +
     '#' + ID + ' a.ml-row:focus-visible,#' + ID + ' a.ml-more:focus-visible{outline:3px solid var(--or);outline-offset:2px}' +
     '#' + ID + ' img{flex:0 0 88px;width:88px;height:66px;object-fit:cover;border-radius:8px;background:#0a2a6e}' +
     '#' + ID + ' .ml-t{display:block;font:700 18px/1.2 "Barlow",Arial,sans-serif;color:#fff}' +

@@ -7,6 +7,10 @@ description: GatorBait's senior sports graphic-design and art-direction skill fo
 
 Use this skill whenever GatorBait needs a visual asset or visual system: magazine cover, show thumbnail, broadcast graphic, social card, email hero, print/PDF page, promotional poster, scoreboard/data graphic, or campaign creative.
 
+## Brand look: gator scales on everything — owner standing order, Dec. 5, 2026
+
+Brenden: "I like the scales on everything that we do." Every new graphic uses the brand gator-scale background (`assets/brand/gatorbait-background-gator-scales-1920x1080.jpg`) with chrome and hot-orange display type and, when there is a photo, a glass photo panel. Never flat navy or clip art. Full rule: `docs/START-HERE.md` (Brand look). Models: `deploy/story-alert-magazine-card-20261203/cover.html`, `deploy/category-cards-20261205/card.html`.
+
 ## Art source update — owner standing order, Nov. 29, 2026
 
 Brenden: "everything stays in Claude, Anthropic-native only." Final artwork for new work is made inside Claude with Anthropic-native tools, under Jarvis, the single controller and production writer. ChatGPT Pro and AP Mode are retired for new work, and so are the Codex and Muse seats. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. For new art, retain the Claude session, tool, prompt and reference inputs and the original master. No new third-party plugins. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone readability. Where the sections below send new creative to regular ChatGPT Pro or name AP Mode as the route, read "Claude, under Jarvis"; they remain as history and as the provenance record for existing masters.

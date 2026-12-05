@@ -28,6 +28,15 @@ Token discipline is reaffirmed the same day; see [STACK-V2](STACK-V2.md#token-di
 
 Brenden removed daily/weekly list-send caps and the extra approval boundary for exceeding them. Apply the [dated policy and exact owner quote](EMAIL-VOLUME-POLICY-2026-11-27.md); older one-per-day/seven-per-week assertions are historical. Keep current send authorization, consent, suppression, account, sender, list-health and deduplication gates. No automation or account settings change follows from this override.
 
+## Mobile first, always — owner direction, Dec. 5, 2026
+
+Brenden, Dec. 5, 2026: "Just make sure we're always optimized for the best mobile experience." Most readers are on phones and Brenden reads on his iPhone. For every lane (Muse, Codex, Jarvis, routines and workers):
+
+1. **Design and test phone first.** Every page, embed, card, email and graphic is built for 390 px first, then checked at 320, 430 and desktop. No sideways scroll, text readable without zoom (body text 16 px or larger, tap targets 44 px or larger), no dark-on-dark or light-on-light text, nothing cut off by the cookie bar.
+2. **Check what changed, all the way down the page,** not only above the fold. The Dec. 3 scales background looked right at the top and left the story rows unreadable below it (fixed Dec. 5, embed `0195e3af` rev 2).
+3. **Share previews are mobile too:** every shared link needs a real branded `og:image` that reads at thumbnail size.
+4. **A change is not done until the phone check is in the #34 receipt** (screenshot or measured result at 390 px).
+
 ## Brand look: gator scales on everything — owner direction, Dec. 5, 2026
 
 Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the scales on everything that we do," after plain navy share cards drew "super basic ... not very sexy and professional." For every lane (Muse, Codex, Jarvis, routines and workers):

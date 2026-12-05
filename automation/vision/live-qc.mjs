@@ -23,7 +23,9 @@ const TARGETS=[
     name:'magazine',
     url:'https://www.gatorbaitmedia.com/magazine',
     root:'#gbm-magazine-page',
-    expectedText:"The Cowboy Doesn’t Talk Very Often But His Actions Speak Even Louder"
+    // The Magazine page shows the current edition (rotates), not the Oct. story the homepage still carries. Dec. 5: the National Signing Day edition
+    // (embed 1dd74333) is live and its lead headline reads "Florida’s 2027 class signs". Update this line when the edition changes.
+    expectedText:"Florida’s 2027 class signs"
   },
   {
     name:'article',

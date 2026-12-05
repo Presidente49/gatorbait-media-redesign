@@ -1,15 +1,149 @@
 [
- {"slug":"gator-football","kicker":"Florida football","title":"Gator Football","sub":"Game stories · Analysis · Columns"},
- {"slug":"gator-basketball","kicker":"Florida basketball","title":"Gator Basketball","sub":"Recaps · Recruiting · Analysis"},
- {"slug":"gator-breaking-news","kicker":"News desk","title":"Breaking News","sub":"Florida Gators, as it happens"},
- {"slug":"gatorbait-magazine","kicker":"The Magazine","title":"GatorBait Magazine","sub":"Every issue, game by game"},
- {"slug":"the-buddy-martin-show","kicker":"The show","title":"The Buddy Martin Show","sub":"Florida Gators talk · Watch and listen"},
- {"slug":"gator-baseball","kicker":"Florida baseball","title":"Gator Baseball","sub":"Game stories · Analysis"},
- {"slug":"gator-softball","kicker":"Florida softball","title":"Gator Softball","sub":"Game stories · Analysis"},
- {"slug":"gator-gymnastics","kicker":"Florida gymnastics","title":"Gator Gymnastics","sub":"Meets · Results · Analysis"},
- {"slug":"gator-womens-basketball","kicker":"Florida women's basketball","title":"Gator Women's Basketball","sub":"Recaps · Recruiting · Analysis"},
- {"slug":"gator-spring-football","kicker":"Florida football","title":"Gator Spring Football","sub":"Practice reports · Position battles"},
- {"slug":"gators-in-the-nfl","kicker":"Gators at the next level","title":"Gators in the NFL","sub":"Former Gators on Sundays"},
- {"slug":"buddy-s-blog","kicker":"Column","title":"Buddy Martin","sub":"Columns and commentary"},
- {"slug":"franz-beard-blog","kicker":"Column","title":"Franz Beard","sub":"Columns and Thoughts of the Day"}
+ {
+  "slug": "gator-recruiting",
+  "kicker": "Recruiting desk",
+  "title": "Gator Recruiting",
+  "sub": "Commitments \u00b7 Targets \u00b7 Transfer portal",
+  "img": "16b519_68a9d7451f9444b3ab2d3e5f879cd23d~mv2.jpg",
+  "w": 1850,
+  "x": 420,
+  "y": -120,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "gator-football",
+  "kicker": "Florida football",
+  "title": "Gator Football",
+  "sub": "Game stories \u00b7 Analysis \u00b7 Columns",
+  "img": "16b519_d10e830fe06f40a4bfb121e4f01f3fe3~mv2.jpg",
+  "w": 1800,
+  "x": 380,
+  "y": -140,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "gator-basketball",
+  "kicker": "Florida basketball",
+  "title": "Gator Basketball",
+  "sub": "Recaps \u00b7 Recruiting \u00b7 Analysis",
+  "img": "16b519_b1b09a42b6be4ce5a1e0525d56d75f60~mv2.jpg",
+  "w": 1250,
+  "x": 520,
+  "y": -60
+ },
+ {
+  "slug": "gator-womens-basketball",
+  "kicker": "Florida women's basketball",
+  "title": "Gator Women's Basketball",
+  "sub": "Recaps \u00b7 Recruiting \u00b7 Analysis",
+  "img": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251~mv2.jpg",
+  "w": 1650,
+  "x": 420,
+  "y": -100
+ },
+ {
+  "slug": "gator-breaking-news",
+  "kicker": "News desk",
+  "title": "Breaking News",
+  "sub": "Florida Gators, as it happens",
+  "img": "16b519_c39f0066989748f4932442a823596654~mv2.jpg",
+  "w": 1800,
+  "x": 300,
+  "y": -160,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "gatorbait-magazine",
+  "kicker": "The magazine",
+  "title": "GatorBait Magazine",
+  "sub": "Every issue, game by game",
+  "img": "16b519_e811496799b347839e282cb8f16c662d~mv2.jpg",
+  "w": 1800,
+  "x": 380,
+  "y": -170,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "the-buddy-martin-show",
+  "kicker": "The show",
+  "title": "The Buddy Martin Show",
+  "sub": "Florida Gators talk \u00b7 Watch and listen",
+  "img": "16b519_09c51935b58047338ab53b785d66eebd~mv2.jpg",
+  "w": 1800,
+  "x": 300,
+  "y": -170,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "gator-baseball",
+  "kicker": "Florida baseball",
+  "title": "Gator Baseball",
+  "sub": "Game stories \u00b7 Analysis",
+  "img": "d3cfa5_fcf4f982ab4940f28dd1177e0e2dbe2f~mv2.jpg",
+  "w": 1550,
+  "x": 520,
+  "y": -30
+ },
+ {
+  "slug": "gator-softball",
+  "kicker": "Florida softball",
+  "title": "Gator Softball",
+  "sub": "Game stories \u00b7 Analysis",
+  "img": "d3cfa5_dbffcbe630374f48806dd4567c46c5cf~mv2.jpg",
+  "w": 1500,
+  "x": 560,
+  "y": -20,
+  "blur": 3
+ },
+ {
+  "slug": "gator-gymnastics",
+  "kicker": "Florida gymnastics",
+  "title": "Gator Gymnastics",
+  "sub": "Meets \u00b7 Results \u00b7 Analysis",
+  "img": "ae876a_f94958cd1566497f882dc3534fbf164e~mv2.jpeg",
+  "w": 1700,
+  "x": 420,
+  "y": -60
+ },
+ {
+  "slug": "gator-spring-football",
+  "kicker": "Florida football",
+  "title": "Gator Spring Football",
+  "sub": "Practice reports \u00b7 Position battles",
+  "img": "ae876a_62924f4ce91d48d2a2f7abd9b5f49fd7~mv2.jpg",
+  "w": 1700,
+  "x": 420,
+  "y": -30
+ },
+ {
+  "slug": "gators-in-the-nfl",
+  "kicker": "Gators at the next level",
+  "title": "Gators in the NFL",
+  "sub": "Former Gators on Sundays",
+  "img": "16b519_c9b4204134f347a0a59dfe2926e8761a~mv2.jpg",
+  "w": 1800,
+  "x": 380,
+  "y": -150,
+  "credit": "Photo: Chris Spears"
+ },
+ {
+  "slug": "buddy-s-blog",
+  "kicker": "Column",
+  "title": "Buddy Martin",
+  "sub": "Columns and commentary",
+  "img": "d3cfa5_519a87d38b244ca2ae567bb2553928ad~mv2.jpg",
+  "w": 1750,
+  "x": 470,
+  "y": -90
+ },
+ {
+  "slug": "franz-beard-blog",
+  "kicker": "Column",
+  "title": "Franz Beard",
+  "sub": "Columns and Thoughts of the Day",
+  "img": "16b519_6ae19f7c44c049c799afd23871bb9fea~mv2.jpg",
+  "w": 1750,
+  "x": 620,
+  "y": -50
+ }
 ]

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T04:15:31.770Z",
+ "generatedAt": "2026-12-05T05:13:44.738Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-05T04:15:31.770Z",
+  "checkedAt": "2026-12-05T05:13:44.738Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 4
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,97 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "The next Indiana might be across the field at the Big Ten title game",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50677037/next-indiana-ucla-big-ten-championship",
-   "publishedAt": "2026-12-05T04:07:14.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Game Day Kickoff: Wake Forest is a true Cinderella",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
-   "publishedAt": "2026-12-05T04:07:14.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Mora sues CSU, alleges school used false claims to fire him, avoid $8M buyout",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Kelly headed back to Oregon as offensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "4-star WR Davis rejoins Cal's 2027 class in early recruiting win for Rivera",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50689055/wr-charles-davis-recommits-cal-golden-bears-2027-recruiting-class",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Georgia DE Harris arrested, charged with DUI, speeding",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Chesney, UCLA pick up Cal QB decommit Weber for '27 recruiting class",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50687481/ucla-adds-four-star-qb-dane-weber-2027-recruiting-class",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "LSU to remain in SEC as school, conference reach resolution",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🏈 Race for the Heisman is going down to the wire",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
-   "publishedAt": "2026-12-05T03:17:29.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Can Sark solve his Georgia problem? Will Wake get revenge on Miami?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-   "publishedAt": "2026-12-05T02:56:41.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Wetzel: Governor is part of what irks SEC about 'outlaw' LSU",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50658005/governor-part-irks-sec-outlaw-lsu",
-   "publishedAt": "2026-12-03T22:01:53.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

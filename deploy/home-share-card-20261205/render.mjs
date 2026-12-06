@@ -1,0 +1,13 @@
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+import path from 'node:path';
+const dir = path.dirname(new URL(import.meta.url).pathname);
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 2 })).newPage();
+const qs = new URLSearchParams({ img: '16b519_d10e830fe06f40a4bfb121e4f01f3fe3~mv2.jpg', fx: 55, fy: 50, credit: 'Photo: Chris Spears' });
+await p.goto('file://' + path.join(dir, 'card.html') + '?' + qs, { waitUntil: 'networkidle' });
+await p.waitForSelector('body[data-ready="1"]');
+await p.waitForTimeout(500);
+if (!(await p.evaluate(() => document.fonts.check('800 100px "Barlow Condensed"')))) throw new Error('Barlow not loaded');
+await p.locator('#card').screenshot({ path: path.join(dir, 'out', 'home-share-2400x1260.jpg'), type: 'jpeg', quality: 90 });
+await b.close(); console.log('ok');

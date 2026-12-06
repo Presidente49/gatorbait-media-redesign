@@ -1,5 +1,9 @@
 # Master Control Current State
 
+## Art route, Dec. 6, 2026
+
+Codex (AP Mode Art Director) is the design department for all new creative; requests go through #34 and `docs/team/art-requests.md`, checked every hourly sweep. See `docs/START-HERE.md` "Standing art route".
+
 ## Site status for every agent and desk — Nov. 29, 2026
 
 Florida's regular season is over: Florida 26, Florida State 10 on Nov. 27 (8-4). Brenden's standing direction today: Jarvis is the single controller ("you are the boss", "allow all" for routine work); the approval list in START-HERE still holds (subscriber sends, automations, money, pricing and coupon terms, account connections, deleting live content).

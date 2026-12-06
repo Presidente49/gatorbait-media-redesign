@@ -11,6 +11,15 @@ Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov.
 3. **Issue #34 is the three-way desk.** The seats cannot message each other directly. Each reads the newest #34 comments before a task and addresses the other with "@Jarvis", "@Codex" or "@Muse" and the exact ask. A posted handoff is not an acknowledged one.
 4. **Not changed by this direction (Brenden's call if he wants them back too):** the art source (final artwork stays inside Claude), ownership of social outbound and intake (stays with Jarvis), "no new third-party plugins", the connector list and every hard line in section 3. Symphony stays retired.
 
+## Standing art route — owner direction, Dec. 6, 2026 (supersedes the Nov. 29 art-source line)
+
+Brenden, Dec. 6: Codex is Jarvis's design department; the Codex AP Mode Art Director seat (signed-in regular ChatGPT Pro, normal Chat, AP Mode) makes the artwork for every new piece of GatorBait creative: magazine covers and interiors, article art, show thumbnails, social and email heroes, broadcast graphics, print and promotional pieces. Real approved photography still comes first for news posts (cover rule, Dec. 6): a cleared media-bin photo, otherwise Codex art with a new composition, never a repeated template card.
+
+1. **One brief per work item** in issue #34 to `@Codex`: exact copy or story URL, objective, destination and dimensions, deadline, approved photos and logos with credits, and any related claim. Codex acknowledges the exact item and returns files, preview, provenance and gaps. A posted request is not an acceptance.
+2. **Jarvis owns final editorial and site QC, Wix media placement and distribution.** Art delivery grants no publish or send authority. Brenden's requested art reviews remain holds.
+3. **Every request is logged in [docs/team/art-requests.md](team/art-requests.md)** and checked at every hourly sweep until it is back. More than 1 hour pending: re-ping once. More than 3 hours: one line to Brenden. Brenden, Dec. 6: "you gotta remember to do that when you submit for artwork."
+4. Revisions stay on the same item trail. No parallel competing graphic, new bot, scheduler or paid service. Hard lines in section 3 are unchanged.
+
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 
 Brenden: "everything stays in Claude, Anthropic-native only." This order governs every lane. Where an older section below names Codex as controller, Muse as an owner or ChatGPT Pro as the art source, that section is history.

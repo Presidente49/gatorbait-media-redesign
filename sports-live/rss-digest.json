@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T15:12:33.153Z",
+ "generatedAt": "2026-12-06T16:13:21.334Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-06T15:12:33.153Z",
+  "checkedAt": "2026-12-06T16:13:21.334Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 2
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,90 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Michigan fires Whittingham after 6-6 season, blowout loss to OSU",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50702118/sources-michigan-fires-kyle-whittingham-one-season",
-   "publishedAt": "2026-12-06T15:07:16.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Michigan fires Kyle Whittingham: Top candidates and roster priorities",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50553106/michigan-whittingham-candidates-roster",
-   "publishedAt": "2026-12-06T15:07:16.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Updated SP+ rankings for all 138 FBS teams",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/49868647/2026-college-football-sp+-rankings-all-138-fbs-teams",
-   "publishedAt": "2026-12-06T14:32:32.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sarkisian urges Texas to 'flush' frustrating SEC title loss, look ahead to CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
-   "publishedAt": "2026-12-06T12:35:36.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Indiana's Cignetti eyes 'sold-out' CFP home game after winning Big Ten",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50699816/indiana-clinches-cfp-berth-big-ten-title-win-ucla",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Chesney: UCLA laid foundation for title run despite Big Ten championship loss",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50700502/bob-chesney-bullish-ucla-future-loss-indiana",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzo-Diribe as DCs",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "😈 Wake Forest trolls Miami after ACC championship win",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50688440/wake-forest-miami-acc-championship-troll",
-   "publishedAt": "2026-12-06T06:39:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'Get this man to New York': Stockton leads top-ranked UGA to 3rd straight SEC title",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
-   "publishedAt": "2026-12-06T06:39:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'Felt we had it': Cristobal defends fake field goal try after Miami falls to Wake",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50696252/mario-cristobal-defends-fake-field-goal-try-miami-loss",
-   "publishedAt": "2026-12-06T06:39:01.000Z",
-   "feed": "espn-ncf"
-  }
- ]
+ "headlines": []
 }

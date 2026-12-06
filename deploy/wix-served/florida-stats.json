@@ -134,6 +134,15 @@
    "r": "W",
    "rec": "8-4",
    "s": "26-10"
+  },
+  {
+   "d": "Thu., Dec. 31",
+   "id": "401874429",
+   "k": "2026-12-31T17:00Z",
+   "n": true,
+   "o": "vs. Nebraska",
+   "t": "Noon",
+   "tv": "ESPN"
   }
  ],
  "lead": {
@@ -184,7 +193,7 @@
     "2",
     "0.5",
     "0",
-    "6"
+    "7"
    ]
   ],
   "defBest": {
@@ -371,7 +380,7 @@
     "name": "Bailey Stockton"
    },
    {
-    "PD": 6,
+    "PD": 7,
     "SACKS": 0.5,
     "SOLO": 29,
     "TFL": 2.0,
@@ -446,11 +455,11 @@
    },
    {
     "PD": 0,
-    "SACKS": 2.5,
-    "SOLO": 3,
-    "TFL": 3.5,
-    "TOT": 9,
-    "g": 8,
+    "SACKS": 1.5,
+    "SOLO": 2,
+    "TFL": 2.5,
+    "TOT": 8,
+    "g": 7,
     "name": "DK Kalu"
    },
    {
@@ -483,10 +492,10 @@
    },
    {
     "PD": 3,
-    "SACKS": 5.0,
-    "SOLO": 12,
-    "TFL": 8.5,
-    "TOT": 24,
+    "SACKS": 6.0,
+    "SOLO": 13,
+    "TFL": 9.5,
+    "TOT": 25,
     "g": 11,
     "name": "Emmanuel Oyebadejo"
    },
@@ -1076,7 +1085,7 @@
    "12 games"
   ]
  ],
- "updated": "2026-11-28T00:30:59Z",
- "updatedLabel": "Nov. 27, 2026, 7:30 p.m. ET",
+ "updated": "2026-12-06T20:08:15Z",
+ "updatedLabel": "Dec. 6, 2026, 3:08 p.m. ET",
  "v": 1
 }

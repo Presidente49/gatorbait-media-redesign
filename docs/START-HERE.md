@@ -37,6 +37,15 @@ Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the
 3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
 4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
 
+## Cover images: media bin first, then vary the graphic — owner standing order, Dec. 6, 2026
+
+Brenden: "Remember the rule on posting from our media bin: if we can, if not, make a graphic that doesn't look the same as all the other graphics. We've gotta start changing it up. We can have some recurring graphics that make sense and others just make the site look the same."
+
+1. **Photo first.** Cover every post with a real, cleared photo from the Wix media bin (Chris Spears, Florida Athletics or UAA frames, credited) when one fits the story.
+2. **Graphic only when no photo fits** — and make it different from the last several graphics: change the layout, crop, type treatment, color weighting and focal element, not just the words. The scales background and Barlow stay (see Brand look), but the composition must not be a re-skin of the previous card.
+3. **Recurring graphics only for real series** (for example Recruiting Notebook, the daily GatorBait News roundup, show episode art). One-off stories get their own look.
+4. Before making a graphic, look at the newest 8 post covers and the last cards in `deploy/` and pick a different composition. Record the choice in the #34 receipt.
+
 ## Standing orders — owner direction, Nov. 28, 2026
 
 Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):

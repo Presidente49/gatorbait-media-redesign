@@ -28,6 +28,15 @@ Token discipline is reaffirmed the same day; see [STACK-V2](STACK-V2.md#token-di
 
 Brenden removed daily/weekly list-send caps and the extra approval boundary for exceeding them. Apply the [dated policy and exact owner quote](EMAIL-VOLUME-POLICY-2026-11-27.md); older one-per-day/seven-per-week assertions are historical. Keep current send authorization, consent, suppression, account, sender, list-health and deduplication gates. No automation or account settings change follows from this override.
 
+## Mobile first, always — owner direction, Dec. 5, 2026
+
+Brenden, Dec. 5, 2026: "Just make sure we're always optimized for the best mobile experience." Most readers are on phones and Brenden reads on his iPhone. For every lane (Muse, Codex, Jarvis, routines and workers):
+
+1. **Design and test phone first.** Every page, embed, card, email and graphic is built for 390 px first, then checked at 320, 430 and desktop. No sideways scroll, text readable without zoom (body text 16 px or larger, tap targets 44 px or larger), no dark-on-dark or light-on-light text, nothing cut off by the cookie bar.
+2. **Check what changed, all the way down the page,** not only above the fold. The Dec. 3 scales background looked right at the top and left the story rows unreadable below it (fixed Dec. 5, embed `0195e3af` rev 2).
+3. **Share previews are mobile too:** every shared link needs a real branded `og:image` that reads at thumbnail size.
+4. **A change is not done until the phone check is in the #34 receipt** (screenshot or measured result at 390 px).
+
 ## Brand look: gator scales on everything — owner direction, Dec. 5, 2026
 
 Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the scales on everything that we do," after plain navy share cards drew "super basic ... not very sexy and professional." For every lane (Muse, Codex, Jarvis, routines and workers):
@@ -36,6 +45,15 @@ Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the
 2. **House look:** the scale background, chrome and hot-orange display type with the blue extrusion, an orange kicker tag, and a glass photo panel when a photo is used. Barlow and Barlow Condensed only. Model: `deploy/story-alert-magazine-card-20261203/cover.html` and `deploy/category-cards-20261205/card.html`.
 3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
 4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
+
+## Cover images: media bin first, then vary the graphic — owner standing order, Dec. 6, 2026
+
+Brenden: "Remember the rule on posting from our media bin: if we can, if not, make a graphic that doesn't look the same as all the other graphics. We've gotta start changing it up. We can have some recurring graphics that make sense and others just make the site look the same."
+
+1. **Photo first.** Cover every post with a real, cleared photo from the Wix media bin (Chris Spears, Florida Athletics or UAA frames, credited) when one fits the story.
+2. **Graphic only when no photo fits** — and make it different from the last several graphics: change the layout, crop, type treatment, color weighting and focal element, not just the words. The scales background and Barlow stay (see Brand look), but the composition must not be a re-skin of the previous card.
+3. **Recurring graphics only for real series** (for example Recruiting Notebook, the daily GatorBait News roundup, show episode art). One-off stories get their own look.
+4. Before making a graphic, look at the newest 8 post covers and the last cards in `deploy/` and pick a different composition. Record the choice in the #34 receipt.
 
 ## Standing orders — owner direction, Nov. 28, 2026
 

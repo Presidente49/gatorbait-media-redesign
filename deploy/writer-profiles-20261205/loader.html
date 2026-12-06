@@ -1,0 +1,10 @@
+<!-- GBM_WRITER_PROFILE_V1 src=e853525b653120a034461a5b252d0be7bedf6d5e immutable=1 bundle=sports-live/writer-profile.js routes=/profile/buddymartinshow/profile,/profile/franz/profile -->
+<script id="gbm-wp-loader">(function(){
+if(window.__GBMWP_LOADER__)return;window.__GBMWP_LOADER__=1;
+var loaded=false,R=/^\/profile\/(buddymartinshow|franz)\/profile\/?$/;
+function on(){return R.test(location.pathname||'')}
+function sync(){if(!on())return;if(window.__GBM_WP__){window.__GBM_WP__.run();return}
+if(loaded)return;loaded=true;
+var s=document.createElement('script');s.id='gbm-wp-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@e853525b653120a034461a5b252d0be7bedf6d5e/sports-live/writer-profile.js';s.onerror=function(){loaded=false};document.head.appendChild(s)}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

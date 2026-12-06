@@ -1,0 +1,125 @@
+{
+ "_note": "Saved tags of the homepage (static page eabx0) as read Dec. 5, 2026 before the scales share card. Restore: PATCH https://www.wixapis.com/promote/seo/v1/item-seo-tags/STATIC_PAGE/eabx0 with {itemSeoTags:{tags:<this list>},fieldMask:'tags',publish:true}. Never run a full-site publish afterwards (LESSONS #47).",
+ "tags": [
+  {
+   "type": "title",
+   "children": "GatorBait Media | Florida Gators News, Recruiting & Analysis",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "description",
+    "content": "Independent Florida Gators news, football, recruiting, analysis, original photography and The Buddy Martin Show from GatorBait Media."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:title",
+    "content": "GatorBait Media | Florida Gators News, Recruiting & Analysis"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:description",
+    "content": "Independent Florida Gators news, football, recruiting, analysis, original photography and The Buddy Martin Show from GatorBait Media."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "fb:pages",
+    "content": "192930054063033"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "facebook-domain-verification",
+    "content": "fkgafdssxqd18f6vl634g8tskiyxds"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:title",
+    "content": "GatorBait Media | Florida Gators News, Recruiting & Analysis"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:description",
+    "content": "Independent Florida Gators news, recruiting, analysis, original photography and The Buddy Martin Show."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image",
+    "content": "https://static.wixstatic.com/media/d3cfa5_c10f152e80fd4bb89f533b8dc8c36c1e~mv2.jpg"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false,
+   "meta": {
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image:alt",
+    "content": "GatorBait Media: Florida Gators news, analysis and original photography"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:image",
+    "content": "https://static.wixstatic.com/media/d3cfa5_c10f152e80fd4bb89f533b8dc8c36c1e~mv2.jpg"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  }
+ ]
+}

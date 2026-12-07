@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T06:32:32.981Z",
+ "generatedAt": "2026-12-07T12:20:48.386Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-07T06:32:32.981Z",
+  "checkedAt": "2026-12-07T12:20:48.386Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Intense Gators find a consistent groove against Vermont",
-   "link": "https://www.gatorbaitmedia.com/post/intense-gators-find-a-consistent-groove-against-vermont",
-   "publishedAt": "2026-12-07T06:28:54.000Z"
+   "title": "Dysfunction at Michigan makes LSU seem rather normal",
+   "link": "https://www.gatorbaitmedia.com/post/dysfunction-at-michigan-makes-lsu-seem-rather-normal",
+   "publishedAt": "2026-12-07T12:12:06.000Z"
   },
   "problems": []
  },

@@ -1,0 +1,96 @@
+{
+  "status": "Complete art delivery; internal visual QA passed; Jarvis final editorial/site QC pending",
+  "conversation_url": "https://chatgpt.com/c/6b15e7ad-a170-83e9-8ce2-fdc3b5fc0517",
+  "verified_account": "Regular ChatGPT Pro, normal Chat, Brenden account; verified 2026-12-06",
+  "model_ui": "6 Pro",
+  "prompt_file": "prompt.txt",
+  "submitted_wrapper": "Activate AP Mode and execute the attached brief.txt now. Create the finished Tampa Bound / Florida\u2013Nebraska ReliaQuest Bowl art, using the supplied real photograph pixels, gator scales, masthead and exact Barlow fonts. One premium layered 16:9 composition; downloadable 1600\u00d7900 JPG and original PNG master. Keep all creative work here in regular ChatGPT Pro normal Chat. Read the complete brief and preserve authentic photo/logo pixels.",
+  "initial_inputs": [
+    "brief.txt",
+    "Barlow-fonts.zip",
+    "gatorbait-masthead.png",
+    "live-bowl-cover.jpg",
+    "gator-scales.jpg"
+  ],
+  "source_files": [
+    {
+      "file": "references/gator-scales.jpg",
+      "bytes": 290144,
+      "sha256": "bd23e4228b37d9988c9114ec0b732f4c9f62e986de06d12a8bda6f65a2ebf251"
+    },
+    {
+      "file": "references/gatorbait-masthead.png",
+      "bytes": 1443534,
+      "sha256": "609f77773a37e7fa536dc2df9a65b4d2920c6cd4dd2598b6b35c53ae66e2b974"
+    },
+    {
+      "file": "references/live-bowl-cover.jpg",
+      "bytes": 234746,
+      "sha256": "f9f707005429186f3c727c0fdc5ef4382ec5fae56b546246ba355b473cf637c8"
+    },
+    {
+      "file": "references/reliaquest-bowl-logo-original.png",
+      "bytes": 13264,
+      "sha256": "2f7abd184baa0b5a24a023ed4b8c9aec3efe8aff6140dd8ccc51e766c35b3acc"
+    },
+    {
+      "file": "references/spears-florida-fsu-frame22-original.jpg",
+      "bytes": 3715547,
+      "sha256": "38c4cedcaaaf52c2d684b59e289138baca9fb2b059dc8bc0e7301f633ebcdf22"
+    },
+    {
+      "file": "references/spears-todd-golden-duke-file-original.jpg",
+      "bytes": 276048,
+      "sha256": "95a2734d36362acc2168f5c12c06679580bd7fde17c89bc8fde8bda69df7aa65"
+    }
+  ],
+  "source_urls": {
+    "original_photo": "https://static.wixstatic.com/media/16b519_3497992b88af4435a97c38c9ae9a8eee~mv2.jpg",
+    "official_bowl_logo": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@e7b7ee2d866a0f276d1e5fc54f2404e784c881b0/deploy/bowl-reliaquest-20261206/reliaquest-bowl-logo-255x328.png",
+    "golden_duke_file_photo": "https://static.wixstatic.com/media/d3cfa5_e2a5ab89f0ae46b8b44d8892945731e6~mv2.jpg",
+    "canonical_article": "https://www.gatorbaitmedia.com/post/florida-to-face-nebraska-in-reliaquest-bowl"
+  },
+  "photo_credit": "Chris Spears; Florida at Florida State, Nov. 27, 2026; frame 22 of 88",
+  "standing_route_ack": "https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7466585994",
+  "publication": "No publication or email by art seat; Jarvis final QC and release",
+  "outputs": [
+    {
+      "file": "exports/tampa-bound-v2-1600x900.jpg",
+      "bytes": 542208,
+      "sha256": "c2910d1610af6bcdeef4e2cdb735e0044e1266431831be69f76197466aeb3d9e"
+    },
+    {
+      "file": "masters/tampa-bound-v2-master.png",
+      "bytes": 5100913,
+      "sha256": "a40506ad160a89dc6aa1004cb6e6bc93b984448f16b60d3be8cc322b48208f10"
+    },
+    {
+      "file": "masters/tampa-bound-v2-editable-source.zip",
+      "bytes": 13593903,
+      "sha256": "247ba4a4ecac1cc54d85c7d0ac5f3bcc9638537b6e87af46b8ff9009884c15e7"
+    }
+  ],
+  "photo_source_used": "Cleared original 3000x1831 Chris Spears frame22; original inside source ZIP is byte-identical to Jarvis handoff file",
+  "logo_source_used": "Official supplied transparent 255x328 PNG; source ZIP copy is byte-identical to Jarvis handoff file",
+  "version": "v2 final source-resolution upgrade of one composition",
+  "followup_prompt_files": [
+    "source-upgrade-prompt.txt"
+  ],
+  "source_upgrade_inputs": [
+    "spears-florida-fsu-frame22-original.jpg",
+    "reliaquest-bowl-logo-original.png"
+  ],
+  "local_processing": "File copy, hashing, archive inspection and sips review-size derivatives only; no local creative edits or source execution",
+  "visual_qa_widths": [
+    240,
+    320,
+    390,
+    430,
+    1366,
+    1600
+  ],
+  "archive_export_matches": {
+    "exports/tampa-bound-v2-1600x900.jpg": "tampa-bound-v2-editable-source/approved/tampa-bound-v2.jpg",
+    "masters/tampa-bound-v2-master.png": "tampa-bound-v2-editable-source/approved/tampa-bound-v2-master.png"
+  }
+}

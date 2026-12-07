@@ -1,0 +1,1 @@
+Cover for Buddy Martin's Dec. 6, 2026 column ("The Committee Stumbled Into Getting It Right In The Final Rankings. Miraculously."). Source: filed by Wally for Buddy in the Writers Portal (Drive id 16HDMsKAYQ91J8vQSWtWPiuJfezk8UdgW), credited "UAA graphic" in the filing. Published credit: Graphic: Florida Athletics (UAA).

@@ -19,6 +19,10 @@ Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov.
 
 Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
 
+## Team and pipeline (Dec. 6, 2026)
+
+Roster, post pipeline v2, peer approval and peer learning loops: [docs/team/TEAM.md](docs/team/TEAM.md), [PIPELINE.md](docs/team/PIPELINE.md), [AUTONOMY.md](docs/team/AUTONOMY.md), [PEER-LOOPS.md](docs/team/PEER-LOOPS.md). `docs/START-HERE.md` still wins.
+
 ## Reusable newsroom skills and agents — owner direction, Oct. 29, 2026
 
 Symphony is retired for GatorBait. Do not call it, dispatch through Maestro or resume its paused work. Use supported direct provider tools and actual authorized browser access; if a required connection or asset is unavailable, finish independent work and name that precise dependency. Do not reconnect accounts, spend, add a watcher or change a permission gate to work around it.

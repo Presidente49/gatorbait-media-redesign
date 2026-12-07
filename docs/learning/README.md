@@ -7,3 +7,5 @@ Every initiative gets one file here, started the day it ships. A loop has five p
 Data sources: Google Analytics 4 through Windsor (property "Gator Bait Media", connected Dec. 6), Wix Analytics, ESPN for facts, the live QC scripts. Never guess a number; write "not read" and why.
 
 Index: `home-recruiting-band.md`, `join-funnel.md`, `homepage-magazine-block.md`, `magazine-latest-strip.md`, `facebook-group-packages.md`, `cover-variety.md`, `merch-store.md`. The weekly sweep (Sundays) reads every Log, closes loops that passed twice, and opens a loop for anything new that shipped.
+
+Peer loops (desks reviewing each other, depth two, five-sample cycle): [docs/team/PEER-LOOPS.md](../team/PEER-LOOPS.md). Desk logs for them (`copy-desk.md`, `design.md`, `newsroom.md`, `recruiting.md`, `game-day.md`, `approvals.md`) are created by the first loop cycle.

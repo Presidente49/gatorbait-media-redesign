@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-08T07:24:23.367Z",
+ "generatedAt": "2026-12-08T07:42:02.130Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": "News Prior",
+   "title": "Gators Get Amazing QB News Prior to the Portal Opening",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVWTEd1OEV5ekg4eWdTM0VkdUotNGEycTFQbFZIQTFNbVRNaXllNzgtVERKV1NFQ3FkN05tcm1SX1FfM2RtUlh4ak5JTFdKT3F2MHAybmZXOGFBazZyNEdkTmN4a0FjWlBHQlF1dTh2Y1JMLUtFbWl6US1Kclp5amZYZS1uc0ZubHpGQUtGZFNid2tsZVZsd2c0VUNCNlhsNjdpdE1NYzQ?oc=5",
+   "publishedAt": "2026-12-08T04:06:57.000Z",
+   "firstSeenAt": "2026-12-08T07:42:02.130Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Gators Get Amazing QB News Prior to the Portal Opening\" (11:06 p.m. Dec. 7). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -595,6 +607,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Gators Get Amazing QB News Prior to the Portal Opening",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVWTEd1OEV5ekg4eWdTM0VkdUotNGEycTFQbFZIQTFNbVRNaXllNzgtVERKV1NFQ3FkN05tcm1SX1FfM2RtUlh4ak5JTFdKT3F2MHAybmZXOGFBazZyNEdkTmN4a0FjWlBHQlF1dTh2Y1JMLUtFbWl6US1Kclp5amZYZS1uc0ZubHpGQUtGZFNid2tsZVZsd2c0VUNCNlhsNjdpdE1NYzQ?oc=5",
+   "publishedAt": "2026-12-08T04:06:57.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": "News Prior",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators Make Unexpected QB Decision as Transfer Portal Plans Shift",
    "outlet": "Heavy.com",
    "via": "Google News",
@@ -679,7 +704,7 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZGxMdXZGRDJEQnRkOWZ3NV9DWTBWVV8xUUdGNkk4QjFUYWR4TVd4Y01RaC1kcWpPU1oyT3UyN2lFWUxIOXVBMVh3SEVPYWU5S1I5dUJPTUVWekZyWEpHUzdVQkcyU29IN0VFX1dscFo5TFduT2VHenZDdzJPbzlRWEpFQ3R3cUdsZWtxT0VlQ0Jla19kQndZd0NMaDdfS1dPSE1OSE5JMWJSUW83Si0wRGVvQldRMjJWdE5uWGxieW5Ta3hNMExMOUlCQUtjRDMxaVpZRTZlY0toWk1rOGx5Yk16eF9uT2Vo?oc=5",
    "publishedAt": "2026-12-07T19:49:00.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_commit_in",
    "player": null,
@@ -727,7 +752,7 @@
  ],
  "counts": {
   "portal_entry_out": 44,
-  "portal_commit_in": 2,
+  "portal_commit_in": 3,
   "portal_target": 1
  }
 }

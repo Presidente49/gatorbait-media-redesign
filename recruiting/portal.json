@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "cycle": "2026-27",
     "sports": [
       "football",
@@ -89,7 +89,7 @@
       }
     ],
     "counts": {
-      "leaving": 6,
+      "leaving": 7,
       "coming": 0,
       "targets": 0
     },
@@ -318,6 +318,21 @@
       ],
       "readDate": "2026-12-04",
       "publicNote": "Plans to enter when the portal opens. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Kaiden Hall",
+      "position": "S",
+      "eligibility": "Freshman, four years left",
+      "status": "Announced",
+      "statusDate": "2026-12-07",
+      "basis": "one-outlet",
+      "verified": false,
+      "sources": [
+        "https://www.on3.com/news/florida-safety-kaiden-hall-plans-to-enter-ncaa-transfer-portal/"
+      ],
+      "readDate": "2026-12-07",
+      "publicNote": "Plans to enter when the portal opens Jan. 4, per On3. Not yet confirmed by a second outlet, the player or Florida. No destination."
     }
   ],
   "coming": [],

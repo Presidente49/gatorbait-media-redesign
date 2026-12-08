@@ -55,6 +55,10 @@ Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the
 3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
 4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
 
+## Merge small PRs without asking — owner standing order, Dec. 8, 2026
+
+Brenden, Dec. 8: "I want you to give yourself permission to do all those things whenever you need to do them." Jarvis merges its own docs-only and recruiting-data PRs (for example `recruiting/portal.json` and `recruiting/recruits.json` rows) once the repo's validators and tests pass, with no "merge it" needed, and posts the receipt in #34. This does not cover code, embeds, anything with a failing check, or any hard line in section 3. Two more standing rules from the same day: a Franz Beard or Buddy Martin story is always the homepage lead (set a staff post's `firstPublishedDate` behind the newest Franz or Buddy post and check the live lead after each publish), and the Codex art trail is never published until Brenden approves it.
+
 ## Cover images: media bin first, then vary the graphic — owner standing order, Dec. 6, 2026
 
 Brenden: "Remember the rule on posting from our media bin: if we can, if not, make a graphic that doesn't look the same as all the other graphics. We've gotta start changing it up. We can have some recurring graphics that make sense and others just make the site look the same."

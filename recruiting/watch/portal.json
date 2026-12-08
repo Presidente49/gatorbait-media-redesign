@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-08T00:03:46.209Z",
+ "generatedAt": "2026-12-08T00:41:23.666Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Kaiden Hall",
+   "title": "Florida safety Kaiden Hall entering the transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVg1SzBVdFEwZUtMMjJYc3Z0aVNxZDU5c3lnMEdFbmpPTGRhTUJYUXNPNG42M0s1MHoyUDd4UmtCRHhJcGFTWk9iR3R2ajg2VENaU01zZUM2RFpCVENfd2ItRU1IaW96U29tTXFEYnN4UllCN0VIX29TeUIyREl3amliekZDUEh6LU5LT1g3aEVRWndJU01tMDFQVElxV01aYXIwbXhjMm15SkVZVXc?oc=5",
+   "publishedAt": "2026-12-07T23:18:59.000Z",
+   "firstSeenAt": "2026-12-08T00:41:23.666Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Florida safety Kaiden Hall entering the transfer portal\" (6:18 p.m. Dec. 7). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -559,13 +571,26 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida safety Kaiden Hall plans to enter NCAA Transfer Portal",
-   "outlet": "Yahoo Sports",
+   "title": "Florida safety Kaiden Hall entering the transfer portal",
+   "outlet": "On3",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOEhyWUVKbE04TDh2bzZWSXBQN1ctaW9iODNFQWZHLUo0VEl6VGczT3BrM3ZXOV92TzhiU1E2cnB6UVlSbWVuOVZ0dzRfTFhsTnhEaTVocy0wMjFzekFFTVVJSG9FVGxuSVFnMjNqTFRBMEZJVEhEUGdsbzhMZ3RiVWhhejZab3Zvb1VEQmJtbmVncGpIcEg5MTQwdjBHcEE?oc=5",
-   "publishedAt": "2026-12-07T23:15:29.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVg1SzBVdFEwZUtMMjJYc3Z0aVNxZDU5c3lnMEdFbmpPTGRhTUJYUXNPNG42M0s1MHoyUDd4UmtCRHhJcGFTWk9iR3R2ajg2VENaU01zZUM2RFpCVENfd2ItRU1IaW96U29tTXFEYnN4UllCN0VIX29TeUIyREl3amliekZDUEh6LU5LT1g3aEVRWndJU01tMDFQVElxV01aYXIwbXhjMm15SkVZVXc?oc=5",
+   "publishedAt": "2026-12-07T23:18:59.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Kaiden Hall",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida safety Kaiden Hall plans to enter NCAA Transfer Portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGc3WU5XZTdVQ19od0wwTkJmdE1hWVIzeEpwU19XUElLWWVhTldJTmwzNFZDelZudUJsaVZWeE1NWDY3WHo0U1p2V0czcGUxNGc0V25DSUl2RjJlcUJRNklvTVE1TEV3cnhkOWsxXzhEdzZXcXdLc29OVWlvY3VYcE9uM3JtckI5cnhSNmVrOUFoRFEza2JIYTJxRGpobUtBV1Buem9XMFRCa0NJVVE?oc=5",
+   "publishedAt": "2026-12-07T23:17:13.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kaiden Hall",
@@ -586,10 +611,10 @@
   },
   {
    "title": "Florida football transfer tracker: Who UF has added, lost following 2026 season",
-   "outlet": "The Florida Times-Union",
+   "outlet": "Gainesville Sun",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOb3IxWHBuWm15RzNGVm9NcmNHUmpkR3Bjakd4azloVDZQQUtLR2Q1c1VNd1BScUd4OUZ5dEhiRWNjb2lPdlM0aFhDT2RVMWNqbGd4WkFVMGNYcWkzdGo5TUp0ejFhajZxVXJkY2phWXRpSHFubXBKN0FDaWNCbDFPVjlLTmVVNkdpZi1LRDhrTm1JWmhESGQxVnRtdExwM1MwNUFxZlFOUG9vTmpDczA1a0g2ajFIUTlxWjdtVDI0cHRvYzlQNXpOUkl3aW02dHhPMXdIeGR2M2c3c3BTV1VXNGFHWTdZejB3eGc?oc=5",
-   "publishedAt": "2026-12-07T19:37:31.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZGxMdXZGRDJEQnRkOWZ3NV9DWTBWVV8xUUdGNkk4QjFUYWR4TVd4Y01RaC1kcWpPU1oyT3UyN2lFWUxIOXVBMVh3SEVPYWU5S1I5dUJPTUVWekZyWEpHUzdVQkcyU29IN0VFX1dscFo5TFduT2VHenZDdzJPbzlRWEpFQ3R3cUdsZWtxT0VlQ0Jla19kQndZd0NMaDdfS1dPSE1OSE5JMWJSUW83Si0wRGVvQldRMjJWdE5uWGxieW5Ta3hNMExMOUlCQUtjRDMxaVpZRTZlY0toWk1rOGx5Yk16eF9uT2Vo?oc=5",
+   "publishedAt": "2026-12-07T19:35:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -625,7 +650,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 41,
+  "portal_entry_out": 42,
   "portal_commit_in": 2,
   "portal_target": 1
  }

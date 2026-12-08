@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-08T17:02:16.041Z",
+ "generatedAt": "2026-12-08T17:23:22.732Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Kaiden Hall",
+   "title": "Florida first-year safety Kaiden Hall plans to enter transfer portal",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbExlaVZFeFRjMmNsdS1iZWt0b19jQVl5d3d6djhBV1VkTDJUMGxJV1BsX01qTUpJSFJqeGxXV0ZhOUhObEdwN1p3YjhPTzJpYXVBakh6NzE4RFoxLTBLV1VSOXdIcDZzbEhlTlIzcHVFQWhObFdERndRTHJ1RjEwSWYxWW8xamU1VzJtTVYwbmZtRF9UOGY1SFhHbWNiMU0?oc=5",
+   "publishedAt": "2026-12-08T16:47:25.000Z",
+   "firstSeenAt": "2026-12-08T17:23:22.732Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Florida first-year safety Kaiden Hall plans to enter transfer portal\" (11:47 a.m. Dec. 8). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_commit_in",
    "sport": "football",
@@ -598,12 +610,25 @@
    "outlet": "247Sports",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
-   "publishedAt": "2026-12-08T13:57:02.000Z",
+   "publishedAt": "2026-12-08T16:59:35.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida first-year safety Kaiden Hall plans to enter transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbExlaVZFeFRjMmNsdS1iZWt0b19jQVl5d3d6djhBV1VkTDJUMGxJV1BsX01qTUpJSFJqeGxXV0ZhOUhObEdwN1p3YjhPTzJpYXVBakh6NzE4RFoxLTBLV1VSOXdIcDZzbEhlTlIzcHVFQWhObFdERndRTHJ1RjEwSWYxWW8xamU1VzJtTVYwbmZtRF9UOGY1SFhHbWNiMU0?oc=5",
+   "publishedAt": "2026-12-08T16:47:25.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Kaiden Hall",
    "confirmation": "tip"
   },
   {
@@ -751,7 +776,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 44,
+  "portal_entry_out": 45,
   "portal_commit_in": 3,
   "portal_target": 1
  }

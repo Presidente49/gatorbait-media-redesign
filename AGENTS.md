@@ -1,6 +1,10 @@
-# GatorBait Media — Master Control Entry (Codex, ChatGPT and other tools; those seats retired for new work Nov. 29, 2026)
+# GatorBait Media — Master Control Entry (Codex, ChatGPT and other tools; Codex and Muse seats reinstated Dec. 2, 2026)
 
 This repository uses **Master Control**, a single-controller operating model. The filename stays `AGENTS.md` for compatibility. Models, sub-agents, plugins, review lanes, scripts and automations are workers: they inspect, research, draft, test and return bounded recommendations. They do not become peer controllers or race production writes.
+
+**Codex, read this:** the Dec. 2 reinstatement in `docs/START-HERE.md` makes Codex and Muse active seats again; the Nov. 29 retirement is archived at the end of this file.
+
+**One front door (Dec. 8):** Brenden talks to one place, his Claude Duet main chat; Jarvis stays the single controller; Codex, Muse and ChatGPT are workers reached through #34. See `docs/START-HERE.md`.
 
 **Read `docs/START-HERE.md` first.** It names the two live sources (GitHub issue #34 and `skills/master-control/references/CURRENT-STATE.md`), the read order, the standing editorial rules and the hard lines. This file defers to it. `CLAUDE.md` is the same signpost for Claude Code.
 
@@ -8,7 +12,7 @@ Canonical repository: **Presidente49/gatorbait-media-redesign**. Production Wix 
 
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 
-Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are reinstated (Dec. 2); the Nov. 29 retirement is archived below. The Nov. 29 art-source line is archived below (Dec. 6: Codex AP Mode art route); existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
 
 ## Reusable newsroom skills and agents — owner direction, Oct. 29, 2026
 
@@ -44,6 +48,15 @@ Scheduled monitors (Revenue Watch, Editorial Route, Trend Sweep, Design Review) 
 When Brenden says **Master Control**, **Controller**, **Chris**, **the Copy Desk** or legacy **God Mode for Chris**, use the canonical Master Control skill and complete authorized reversible work end to end with concise updates and independent verification. Invocation does not lift the scheduled-task read-only boundary.
 
 @RTK.md
+
+## Superseded rules (archived Dec. 8, 2026)
+
+Archived, not deleted, at Brenden's direction (Dec. 8). Original Nov. 29 wording:
+
+1. "The Codex and Muse seats are retired for new work; keep their history and delete no files." Replaced by the Dec. 2 seat reinstatement in `docs/START-HERE.md`.
+2. "Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance." Replaced by the Dec. 6 Codex AP Mode art route in `docs/START-HERE.md` (existing masters stay valid).
+
+3. Title text "those seats retired for new work Nov. 29, 2026" was removed from the heading. Replaced by the Dec. 2 reinstatement: Codex and Muse are active seats under Jarvis (see `docs/START-HERE.md`).
 
 <!-- BEGIN shared-agent-memory-project -->
 ## Project shared memory

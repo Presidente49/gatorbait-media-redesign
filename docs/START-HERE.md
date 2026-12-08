@@ -2,6 +2,10 @@
 
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
+## One front door — owner direction, Dec. 8, 2026
+
+Brenden talks to one place: his Claude Duet main chat (Claude app, web or voice). His instructions reach Jarvis from there with his own words attached. Jarvis stays the single controller and the single production writer; Codex, Muse and ChatGPT are workers reached through issue #34. No hard line, seat or approval rule changes.
+
 ## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
 
 Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov. 29 order that retired the two seats. It changes nothing else until he says so.
@@ -25,8 +29,8 @@ Brenden, Dec. 6: Codex is Jarvis's design department; the Codex AP Mode Art Dire
 Brenden: "everything stays in Claude, Anthropic-native only." This order governs every lane. Where an older section below names Codex as controller, Muse as an owner or ChatGPT Pro as the art source, that section is history.
 
 1. **Jarvis is the single controller and the single production writer.** Other Claude sessions, routines and helpers work under Jarvis. No second controller, and no "handoff" switch to one.
-2. **The Codex and Muse seats are retired for new work.** Do not route to them, wait on them or ask for their acceptance. Keep their history: delete no file, receipt, skill or `.codex/` and `.agents/` definition.
-3. **Final artwork is made inside Claude with Anthropic-native tools, under Jarvis.** ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. New art records its own provenance: the Claude session, the tool, the prompt and reference inputs and the original master. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone-readable design. Rights, credit, media-permanence and publication gates still apply.
+2. Archived Dec. 8, 2026: superseded by the Dec. 2 reinstatement of the Muse and Codex seats (see Superseded rules at the end of this file).
+3. Archived Dec. 8, 2026: superseded by the Dec. 6 standing art route (Codex AP Mode Art Director). Existing ChatGPT-origin masters stay valid with their recorded provenance (see Superseded rules at the end of this file).
 4. **Jarvis owns the social outbound and the intake that Muse held.** This changes the owner, not the authorization: the hard lines in section 3, the one social claim registry and the no-duplicate-send rule stay in force.
 5. **No new third-party plugins.**
 6. **Connectors only where the work lives:** Wix, GitHub, Gmail, Drive and Calendar.
@@ -82,7 +86,7 @@ Receipts are in #34: comments 7244539613, 7244650915 and 7244680216 (the Sumrall
 
 ## Current routing — owner directive, Oct. 29, 2026
 
-> Nov. 29 update: the Muse and Codex seats named in this section are retired for new work, and final artwork is now made inside Claude. Jarvis is the controller, the production writer and the owner of intake and social outbound. See the Nov. 29 standing order above. Symphony stays retired; issue #34 stays the log.
+> Archived Dec. 8, 2026: the Nov. 29 note here is superseded by the Dec. 2 seat reinstatement and the Dec. 6 art route (see Superseded rules at the end of this file). Symphony stays retired; issue #34 stays the log.
 
 **Symphony is retired for GatorBait work.** Do not call, wake, restart or route a handoff through it. Retain its dated receipts as historical evidence; an unfinished task or credit-limit pause is not completed work.
 
@@ -107,7 +111,7 @@ Do not use **Firecrawl** (Brenden: "I'm not paying"), and keep avoiding TinyFish
 
 ## Regular browser and AP Mode — owner direction, Oct. 29, 2026
 
-> Nov. 29 update: ChatGPT Pro and AP Mode are retired for new work. This section is history and explains the provenance of existing ChatGPT-origin masters, which stay valid. TinyFish stays off.
+> Archived Dec. 8, 2026: the Nov. 29 note here is superseded by the Dec. 6 Codex AP Mode art route (see Superseded rules at the end of this file). TinyFish stays off.
 
 Do not use **TinyFish** for this GatorBait workflow. Brenden has authorized regular **ChatGPT Pro in the regular browser** whenever needed for the requested work, and wants its existing **AP Mode skill set** activated for article artwork and thumbnails across all shows. Use the current show profile, verified copy, authentic approved assets and phone-readable design; do not turn every show's thumbnail into the same Florida template. See [Broadcast Graphics](../skills/gatorbait-broadcast-graphics/SKILL.md) and [Muse Handoff](../skills/gatorbait-muse-handoff/SKILL.md).
 
@@ -247,5 +251,18 @@ Truth when sources disagree: live provider state, then the current object and re
 
 Git: branches and PRs; never force-push someone else's branch; no secrets in the repo.
 
+## Superseded rules (archived Dec. 8, 2026)
 
+Archived, not deleted, at Brenden's direction (relayed from his main chat, Dec. 8). Each item was replaced by the dated section named after it. Original wording is kept verbatim.
 
+1. **Nov. 29 item 2 (Anthropic-native only section).** Replaced by the Dec. 2 "Muse and Codex seats reinstated" section. Original:
+   > **The Codex and Muse seats are retired for new work.** Do not route to them, wait on them or ask for their acceptance. Keep their history: delete no file, receipt, skill or `.codex/` and `.agents/` definition.
+
+2. **Nov. 29 item 3 (same section).** Replaced by the Dec. 6 "Standing art route" section. Original:
+   > **Final artwork is made inside Claude with Anthropic-native tools, under Jarvis.** ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. New art records its own provenance: the Claude session, the tool, the prompt and reference inputs and the original master. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone-readable design. Rights, credit, media-permanence and publication gates still apply.
+
+3. **Nov. 29 note under "Current routing".** Replaced by the Dec. 2 reinstatement and the Dec. 6 art route. Original:
+   > Nov. 29 update: the Muse and Codex seats named in this section are retired for new work, and final artwork is now made inside Claude. Jarvis is the controller, the production writer and the owner of intake and social outbound. See the Nov. 29 standing order above. Symphony stays retired; issue #34 stays the log.
+
+4. **Nov. 29 note under "Regular browser and AP Mode".** Replaced by the Dec. 6 art route (Codex AP Mode Art Director). Original:
+   > Nov. 29 update: ChatGPT Pro and AP Mode are retired for new work. This section is history and explains the provenance of existing ChatGPT-origin masters, which stay valid. TinyFish stays off.

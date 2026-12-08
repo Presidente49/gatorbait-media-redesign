@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-08T02:27:30.831Z",
+ "generatedAt": "2026-12-08T02:41:56.532Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "How 1st-year transfers from the Gators performed during the regular season at non-SEC schools",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3hyWUJOVzUtTDR3UVIwS3NFU3R3dktvX25wZW5CdjRlNDg0TjViYlpTMmZ3RDRhX1NzMEVibXBKUmtpWWFPOXVNVHdFbXR5dEZET2F1blpqbl9NUlVvajNZVlFnTkJ0SkRfdV9wNE9mbWwxX2Q5blJXaWpHTHlfRkM2UlNxUmxfRlhqbHhFSmVCLUUzeEJ0dEh3RGRrWDd1T21BQkt4X3praUphOEVBVEN2T2RNNWIzU29xM2dsd0REajNScTVMSjN4dmJBaWx3OGNsQlZ2cw?oc=5",
+   "publishedAt": "2026-12-07T14:36:21.000Z",
+   "firstSeenAt": "2026-12-08T02:41:56.532Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"How 1st-year transfers from the Gators performed during the regular season at non-SEC schools\" (9:36 a.m. Dec. 7). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -603,7 +615,7 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGc3WU5XZTdVQ19od0wwTkJmdE1hWVIzeEpwU19XUElLWWVhTldJTmwzNFZDelZudUJsaVZWeE1NWDY3WHo0U1p2V0czcGUxNGc0V25DSUl2RjJlcUJRNklvTVE1TEV3cnhkOWsxXzhEdzZXcXdLc29OVWlvY3VYcE9uM3JtckI5cnhSNmVrOUFoRFEza2JIYTJxRGpobUtBV1Buem9XMFRCa0NJVVE?oc=5",
    "publishedAt": "2026-12-07T23:17:13.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kaiden Hall",
@@ -628,6 +640,19 @@
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlNFZHNpbjFueEszUUM4dHc2SnRYUUwtZzZvT01TMjRUTy1IN3hxNFRfUmFwWFJ2TEtmS1JaXzZaMmZVNFNfUUs5Z1JmVHhZWEhmNTVBNGxuZVFsWGh4S3NuaDRGUW5ieDdRWFBQWVVBQlpnM241UTBiaGQ5cEVMbzVnRDBtaDJSR1ZZbDZPeXFsMFNOX1loakd6QQ?oc=5",
    "publishedAt": "2026-12-07T19:47:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "How 1st-year transfers from the Gators performed during the regular season at non-SEC schools",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3hyWUJOVzUtTDR3UVIwS3NFU3R3dktvX25wZW5CdjRlNDg0TjViYlpTMmZ3RDRhX1NzMEVibXBKUmtpWWFPOXVNVHdFbXR5dEZET2F1blpqbl9NUlVvajNZVlFnTkJ0SkRfdV9wNE9mbWwxX2Q5blJXaWpHTHlfRkM2UlNxUmxfRlhqbHhFSmVCLUUzeEJ0dEh3RGRrWDd1T21BQkt4X3praUphOEVBVEN2T2RNNWIzU29xM2dsd0REajNScTVMSjN4dmJBaWx3OGNsQlZ2cw?oc=5",
+   "publishedAt": "2026-12-07T14:36:21.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -663,7 +688,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 42,
+  "portal_entry_out": 43,
   "portal_commit_in": 2,
   "portal_target": 1
  }

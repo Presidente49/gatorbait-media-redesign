@@ -4,7 +4,7 @@ This is the project rulebook. Every session reads it first (Claude only for new 
 
 ## One front door — owner direction, Dec. 8, 2026
 
-Brenden talks to one place: his Claude Duet main chat (Claude app, web or voice). His instructions reach Jarvis from there with his own words attached. Jarvis stays the single controller and the single production writer; Codex, Muse and ChatGPT are workers reached through issue #34. No hard line, seat or approval rule changes.
+Brenden talks to one place: his Claude Duet main chat (Claude app, web or voice). His instructions reach Jarvis from there with his own words attached. Jarvis stays the single controller and the single production writer; Codex, Muse and ChatGPT are workers reached through issue #34. No hard line, seat or approval rule changes. Brenden, Dec. 8: publishing stories and public posts stays in Jarvis's lane and runs without his tap, as it does today. No new check is added there.
 
 ## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
 

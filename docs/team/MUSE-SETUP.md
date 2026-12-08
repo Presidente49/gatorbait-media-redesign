@@ -8,11 +8,11 @@ Brenden, Dec. 8: the goal is that Jarvis and Codex run in learning loops and nee
 2. **Post each item exactly as written** in the big recruiting Facebook group. Keep the links as given; they carry `utm_source=facebook`, which is how Jarvis measures them.
 3. **Instagram:** post the day's top story card or Story only if the packet names it.
 4. **Never post** anything not in the packet. No politics or religion. Nothing about recruits beyond football facts. Replies to commenters: a short thanks only; anything else goes to Brenden.
-5. **By 10 a.m. ET** comment on #34: `ACCEPTED <date>`, then one line per post with its Facebook link and the time it went up, and a line for anything not posted and why.
-6. **About 8 p.m. ET** comment on #34 again with reactions, comments and shares for each morning post.
+5. **By 10 a.m. ET** comment on PR #728 (the wake channel; a comment there reaches Jarvis immediately, issue #34 does not): `ACCEPTED <date>`, then one line per post with its Facebook link and the time it went up, and a line for anything not posted and why.
+6. **About 8 p.m. ET** comment on PR #728 again with reactions, comments and shares for each morning post.
 7. **No packet by 9 a.m.?** Say so on #34 and stop.
 
-Standing jobs Brenden already gave Muse (X article shares, daily engagement on The Buddy Martin Show Facebook and Instagram) continue; add the same 10 a.m. and 8 p.m. reports.
+Standing jobs Brenden already gave Muse (X article shares, daily engagement on The Buddy Martin Show Facebook and Instagram) continue; add the same 10 a.m. and 8 p.m. reports on PR #728.
 
 ## What Jarvis does with it
 

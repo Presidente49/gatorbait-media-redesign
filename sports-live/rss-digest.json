@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T09:16:25.506Z",
+ "generatedAt": "2026-12-08T10:14:58.290Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-08T09:16:25.506Z",
+  "checkedAt": "2026-12-08T10:14:58.290Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 5
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,90 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Florida QB Philo to return to Gators for 2027",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50719687/florida-quarterback-aaron-philo-return-gators-2027",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Ohio State WR Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50717795/heisman-finalists-jeremiah-smith-dampier-lopez-mensah",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "DeBoer staying at Alabama, has 'no interest' in leaving for 'any other job'",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Alabama fires offensive coordinator Grubb",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Missouri QB Simmons, Dart's backup at Ole Miss, declares for NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Cignetti doesn't follow up on 'rigged' comment, says focus is on BYU",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50717150/cignetti-expound-cfp-critique-says-focus-byu",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Nebraska to hire Colorado State's Tracy as OC",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50717266/sources-nebraska-hire-colorado-state-pryce-tracy-oc",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Arkansas to hire Sanders as DC, fires OC Cramsey",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50715641/sources-arkansas-hire-sanders-dc-fires-oc-cramsey",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🍫 Pop-Tarts Bowl edible mascot flavors unveiled with a twist",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50716562/pop-tarts-bowl-mascot-flavors-snackrifice",
-   "publishedAt": "2026-12-08T04:51:10.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Stubborn facts to fake news: Indiana's CFP push as told by Curt Cignetti's posts",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50696329/indiana-curt-cignetti-posts-playoff-push",
-   "publishedAt": "2026-12-08T04:34:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Michigan fires Kyle Whittingham: Top candidates and roster priorities",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50553106/michigan-whittingham-candidates-roster",
-   "publishedAt": "2026-12-08T01:03:57.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "publishedAt": "2026-12-08T00:00:47.000Z",
-   "feed": "espn-ncf"
-  }
- ]
+ "headlines": []
 }

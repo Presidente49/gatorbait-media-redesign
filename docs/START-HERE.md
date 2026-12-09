@@ -59,6 +59,10 @@ Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the
 3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
 4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
 
+## Homepage lead: Franz or Buddy, except breaking news — owner direction, Dec. 9, 2026
+
+Brenden, Dec. 9: breaking news may hold the homepage lead. Franz or Buddy still lead otherwise, so staff pieces, notebooks and show posts are backdated behind the newest Franz or Buddy post. A breaking story (confirmed staff, roster, portal or bowl news) is not backdated while it is fresh; once Franz or Buddy publishes, move it behind them.
+
 ## Social promos without asking — owner standing order, Dec. 9, 2026
 
 Brenden, Dec. 9: "Yes approve social promos without asking." Routine promos of GatorBait articles and clips on Facebook and Instagram go out through the packet-and-Muse route (docs/team/MUSE-SETUP.md) with no per-post approval card. Facts, utm tags and the Muse-only-posts-what-the-packet-says rule are unchanged. Still needs Brenden's explicit yes: deleting any post, anything sensitivity-flagged, paid promotion or spend, new account connections, and anything not an article or clip promo. Jarvis checks the weekly Facebook group read in GA4 and logs it in docs/learning/.

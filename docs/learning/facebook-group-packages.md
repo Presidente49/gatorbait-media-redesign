@@ -9,3 +9,4 @@
 - Dec. 6: GA4 connected; zero tagged visits; Muse asked in #34.
 - Dec. 9: Brenden approved routine promos without per-post cards; packet 1 (Notebook + show reminder) sent, Marlowe asked to report on PR #728. First read: GA4 facebook/group by utm_campaign (notebook-d9) on Dec. 10.
 - Dec. 9: Brenden approved routine promos without per-post cards; packet sent (Notebook + show reminder), Marlowe asked to report on PR #728. First read: GA4 facebook/group by utm_campaign (notebook-d9) on Dec. 10.
+- Dec. 9 check (Dec. 8 results): no ACCEPTED or results report from Marlowe for the Dec. 8 packet; GA4 shows 0 tagged facebook/group sessions, about 73 untagged facebook.com referrals (lower of two duplicate Windsor views). Change tomorrow: ask Marlowe for post links so tagged URLs can be confirmed (handoff problem first, not copy).

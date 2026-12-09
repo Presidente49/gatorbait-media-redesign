@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "LIVE NOW: The Buddy Martin Show",
+      "excerpt": "The Buddy Martin Show is live tonight at 9 p.m. ET. Watch on YouTube.",
+      "url": "https://www.gatorbaitmedia.com/post/live-now-the-buddy-martin-show",
+      "author": "GatorBait Staff",
+      "firstPublishedDate": "2026-12-09T02:00:49Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg/v1/fit/w_1000,h_480,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for LIVE NOW: The Buddy Martin Show"
+      }
+    },
+    {
       "title": "Thoughts of the Day: December 8, 2026",
       "excerpt": "Franz Beard: Philo and Stockton re-sign with Florida, SEC portal entries, Florida hoops in the top 10, and the Michigan coaching search after DeBoer says no.",
       "url": "https://www.gatorbaitmedia.com/post/thoughts-of-the-day-december-8-2026",
@@ -153,20 +167,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Georgia beats Texas 34-17 in final SEC title game"
-      }
-    },
-    {
-      "title": "Devon Dampier Made Me Wait, and I'm Glad He Did",
-      "excerpt": "Buddy Martin waited to fill out his Heisman ballot — and Utah quarterback Devon Dampier's 495-yard, five-touchdown comeback against Texas Tech in the Big 12 title game told him why.",
-      "url": "https://www.gatorbaitmedia.com/post/devon-dampier-made-me-wait-and-i-m-glad-he-did",
-      "author": "Buddy Martin",
-      "firstPublishedDate": "2026-12-05T14:15:07Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/ae876a_184344db5f684fac847bd33a4155fc15~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for Devon Dampier Made Me Wait, and I'm Glad He Did"
       }
     }
   ]

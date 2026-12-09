@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "LIVE NOW: The Buddy Martin Show",
+      "excerpt": "The Buddy Martin Show is live tonight at 9 p.m. ET. Watch on YouTube.",
+      "url": "https://www.gatorbaitmedia.com/post/live-now-the-buddy-martin-show",
+      "author": "GatorBait Staff",
+      "firstPublishedDate": "2026-12-09T02:00:49Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg/v1/fit/w_1000,h_480,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for LIVE NOW: The Buddy Martin Show"
+      }
+    },
+    {
       "title": "Thoughts of the Day: December 8, 2026",
       "excerpt": "Franz Beard: Philo and Stockton re-sign with Florida, SEC portal entries, Florida hoops in the top 10, and the Michigan coaching search after DeBoer says no.",
       "url": "https://www.gatorbaitmedia.com/post/thoughts-of-the-day-december-8-2026",
@@ -265,20 +279,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for LSU to remain in SEC after reaching agreement with conference"
-      }
-    },
-    {
-      "title": "The Stars Are In, and Florida Maybe Just Landed the Brightest of Them All",
-      "excerpt": "Buddy Martin on five-star receiver Easton Royal, Florida's 27-player signing class and what the stars really mean.",
-      "url": "https://www.gatorbaitmedia.com/post/the-stars-are-in-and-florida-maybe-just-landed-the-brightest-of-them-all",
-      "author": "Buddy Martin",
-      "firstPublishedDate": "2026-12-03T17:25:55Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/d3cfa5_bb51b5cf24ba4affbeb04aaa38003f66~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for The Stars Are In, and Florida Maybe Just Landed the Brightest of Them All"
       }
     }
   ]

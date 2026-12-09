@@ -120,3 +120,21 @@ test('loader: no data and no cache throws (the Worker then fails closed)', async
   const loader = new GroundingLoader(cfg, async () => new Response('x', { status: 500 }), () => NOW);
   await assert.rejects(loader.load());
 });
+
+test('portal: the real leaving/coming/targets schema renders; one-outlet and unverified rows are unconfirmed reports', () => {
+  const g = buildGrounding(recruitsFixture(), {
+    meta: { asOf: '2026-12-08' },
+    leaving: [
+      { sport: 'football', name: 'Two Outlets', position: 'OT', eligibility: 'Senior', status: 'Announced', statusDate: '2026-12-04', basis: 'two-outlets', verified: true, sources: ['https://247sports.com/a', 'https://www.si.com/b'], readDate: '2026-12-04', publicNote: 'Plans to enter when the portal opens.' },
+      { sport: 'football', name: 'One Outlet', position: 'WR', status: 'Announced', statusDate: '2026-12-04', basis: 'one-outlet', verified: false, sources: ['https://www.on3.com/c', 'https://www.gatorcountry.com/blocked'] },
+    ],
+    coming: [], targets: [],
+  }, []);
+  assert.equal(g.counts.portal, 2);
+  assert.match(g.text, /Florida player leaving \(transfer portal\) \| name: Two Outlets .*Confirmed by the tracker \(two named outlets\)/);
+  const one = g.text.split('\n').find((l) => l.includes('One Outlet'))!;
+  assert.match(one, /UNCONFIRMED: a report from one outlet only/);
+  assert.doesNotMatch(one, /Confirmed by the tracker/);
+  assert.doesNotMatch(g.text, /gatorcountry/i);
+  assert.equal(g.registry.all().filter((s) => /gatorcountry/i.test(s.url)).length, 0);
+});

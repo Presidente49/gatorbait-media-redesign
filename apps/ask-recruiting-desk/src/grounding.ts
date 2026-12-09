@@ -151,33 +151,62 @@ function renderRecruit(r: Recruit, reg: SourceRegistry, titles: Map<string, stri
   return `- ${parts.join(' | ')} | Row sources:${cite(rowIds) || ' none'}`;
 }
 
+const PORTAL_SECTIONS: Array<[string, string]> = [
+  ['leaving', 'Florida player leaving (transfer portal)'],
+  ['coming', 'Transfer coming to Florida'],
+  ['targets', 'Florida portal target (not committed to Florida)'],
+];
+
+// How much the tracker trusts a portal row. One-outlet and unverified rows are reports, never facts.
+function portalTrust(row: Record<string, unknown>): string {
+  const basis = String(row.basis ?? '');
+  if (row.verified === true && basis !== 'one-outlet') {
+    return basis === 'two-outlets' ? 'Confirmed by the tracker (two named outlets)' : `Confirmed by the tracker${basis ? ` (${basis})` : ''}`;
+  }
+  if (basis === 'one-outlet') return 'UNCONFIRMED: a report from one outlet only, not confirmed by the tracker; describe it as an unconfirmed report, never as fact';
+  return 'UNCONFIRMED: not fully confirmed by the tracker; describe it as an unconfirmed report, never as fact';
+}
+
 function renderPortal(portal: unknown, reg: SourceRegistry, titles: Map<string, string>): { lines: string[]; n: number } {
   if (!portal || typeof portal !== 'object') return { lines: [], n: 0 };
   const p = portal as Record<string, unknown>;
-  const list = (Array.isArray(portal) ? portal : (p.players || p.entries || p.portal || p.transfers || [])) as unknown[];
-  if (!Array.isArray(list)) return { lines: [], n: 0 };
+  const groups: Array<{ label: string | null; rows: unknown[] }> = [];
+  for (const [key, label] of PORTAL_SECTIONS) if (Array.isArray(p[key])) groups.push({ label, rows: p[key] as unknown[] });
+  if (!groups.length) {
+    const legacy = (Array.isArray(portal) ? portal : (p.players || p.entries || p.portal || p.transfers || [])) as unknown[];
+    if (Array.isArray(legacy)) groups.push({ label: null, rows: legacy });
+  }
   const PRIVATE = /address|phone|email|parent|family|gpa|grade|medical|health|injur|note$/i;
+  const SKIP = new Set(['publicNote', 'verified', 'basis', 'readDate', 'statusDate', 'sport']);
   const lines: string[] = [];
-  for (const row of list.slice(0, 80)) {
-    if (!row || typeof row !== 'object') continue;
-    const urls: string[] = [];
-    const fields: string[] = [];
-    for (const [k, v] of Object.entries(row as Record<string, unknown>)) {
-      if (v == null || v === '' || PRIVATE.test(k) || k === 'publicNote') continue;
-      if (typeof v === 'string' && /^https?:\/\//.test(v)) { urls.push(v); continue; }
-      if (Array.isArray(v) && v.every((x) => typeof x === 'string' && /^https?:\/\//.test(x))) { urls.push(...(v as string[])); continue; }
-      if (typeof v === 'object') continue;
-      fields.push(`${k}: ${String(v)}`);
+  for (const g of groups) {
+    for (const row of g.rows.slice(0, 80)) {
+      if (!row || typeof row !== 'object') continue;
+      const r = row as Record<string, unknown>;
+      const urls: string[] = [];
+      const fields: string[] = [];
+      for (const [k, v] of Object.entries(r)) {
+        if (v == null || v === '' || PRIVATE.test(k) || SKIP.has(k)) continue;
+        if (typeof v === 'string' && /^https?:\/\//.test(v)) { urls.push(v); continue; }
+        if (Array.isArray(v) && v.every((x) => typeof x === 'string' && /^https?:\/\//.test(x))) { urls.push(...(v as string[])); continue; }
+        if (typeof v === 'object') continue;
+        fields.push(k === 'status' && r.statusDate ? `status: ${String(v)} (${String(r.statusDate)})` : `${k}: ${String(v)}`);
+      }
+      if (!fields.length) continue;
+      if (g.label) fields.unshift(g.label);
+      if (r.sport) fields.push(`sport: ${String(r.sport)}`);
+      if (g.label || 'basis' in r || 'verified' in r) fields.push(portalTrust(r));
+      if (r.readDate) fields.push(`sources read ${String(r.readDate)}`);
+      const note = r.publicNote;
+      if (typeof note === 'string' && note) fields.push(`Note: ${note}`);
+      const ids = urls.filter((u) => !isBlocked(u)).map((u) => reg.add(u, titles.get(u)));
+      lines.push(`- ${fields.join(' | ')} | Row sources:${cite(ids) || ' none'}`);
     }
-    const note = (row as Record<string, unknown>).publicNote;
-    if (typeof note === 'string' && note) fields.push(`Note: ${note}`);
-    if (!fields.length) continue;
-    const ids = urls.map((u) => reg.add(u, titles.get(u)));
-    lines.push(`- ${fields.join(' | ')} | Row sources:${cite(ids) || ' none'}`);
   }
   const asOf = typeof p.meta === 'object' && p.meta && (p.meta as Record<string, unknown>).asOf;
-  if (asOf && lines.length) lines.unshift(`Portal data as of ${String(asOf)}.`);
-  return { lines, n: lines.length - (asOf && lines.length ? 1 : 0) };
+  const n = lines.length;
+  if (asOf && n) lines.unshift(`Portal data as of ${String(asOf)}. A portal entry listed as a plan means the player has not entered yet unless the row says he has.`);
+  return { lines, n };
 }
 
 export function buildGrounding(file: RecruitsFile, portal: unknown, rssStories: Story[]): Grounding {

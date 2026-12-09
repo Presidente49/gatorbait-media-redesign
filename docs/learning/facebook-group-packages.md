@@ -7,3 +7,5 @@
 **Guardrails.** No rumors, no Gator Country, sourced numbers only; Muse posts, Jarvis writes.
 ## Log
 - Dec. 6: GA4 connected; zero tagged visits; Muse asked in #34.
+- Dec. 9: Brenden approved routine promos without per-post cards; packet 1 (Notebook + show reminder) sent, Marlowe asked to report on PR #728. First read: GA4 facebook/group by utm_campaign (notebook-d9) on Dec. 10.
+- Dec. 9: Brenden approved routine promos without per-post cards; packet sent (Notebook + show reminder), Marlowe asked to report on PR #728. First read: GA4 facebook/group by utm_campaign (notebook-d9) on Dec. 10.

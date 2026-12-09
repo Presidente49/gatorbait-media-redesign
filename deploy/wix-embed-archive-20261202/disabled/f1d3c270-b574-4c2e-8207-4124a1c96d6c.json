@@ -1,0 +1,12 @@
+{
+  "id": "f1d3c270-b574-4c2e-8207-4124a1c96d6c",
+  "revision": "3",
+  "name": "GBM - Live Player (Restream) v1",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<script>(function(){if(location.pathname!==\"/\"&&location.pathname!==\"\")return;var CSS=\"#gbm-live{margin:0 0 22px}#gbm-live .lbl{font:800 12px/1 Helvetica,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#FA4616;margin:0 0 10px;display:flex;align-items:center;gap:8px}#gbm-live .dot{width:8px;height:8px;border-radius:50%;background:#FA4616;display:inline-block;animation:gbmpulse 1.6s infinite}@keyframes gbmpulse{0%,100%{opacity:1}50%{opacity:.25}}#gbm-live .wrap{padding:56.25% 0 0 0;position:relative;border-radius:4px;overflow:hidden;background:#000}#gbm-live iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}#gbm-live .cap{font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#6B7CA8;margin:8px 0 0}\";var st=document.createElement(\"style\");st.textContent=CSS;document.head.appendChild(st);function build(){if(document.getElementById(\"gbm-live\"))return;var fp=document.getElementById(\"gbm-fp\");if(!fp)return;var anchor=document.getElementById(\"gbm-strip\")||fp.querySelector(\".ft\");if(!anchor)return;var d=document.createElement(\"div\");d.id=\"gbm-live\";d.innerHTML=\"<p class=\\\"lbl\\\"><span class=\\\"dot\\\"></span>Watch live</p>\"+\"<div class=\\\"wrap\\\"><iframe src=\\\"https://player.restream.io/?token=f72f9f648d01457a87f36fc1ccc3eed8&vwrs=1&offlineText=OFFLINE\\\" allow=\\\"autoplay\\\" allowfullscreen title=\\\"GatorBait Media live stream\\\"></iframe></div>\"+\"<p class=\\\"cap\\\">Live shows stream here. When it reads OFFLINE, the replays are on the Buddy Martin Show channel below.</p>\";anchor.parentNode.insertBefore(d,anchor.nextSibling);}var n=0;var iv=setInterval(function(){n++;build();if(n>90)clearInterval(iv);},700);build();})();</script>"
+  }
+}

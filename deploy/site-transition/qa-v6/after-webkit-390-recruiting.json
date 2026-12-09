@@ -1,0 +1,267 @@
+{
+ "summary": {
+  "label": "after-webkit-390-recruiting",
+  "engine": "webkit",
+  "videoClickOffsetS": 8.66,
+  "width": 390,
+  "kind": "recruiting",
+  "startUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs",
+  "href": "/gatorbait-media-blogs/categories/gator-recruiting",
+  "endUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "bz39k",
+   "t": 1796004449385,
+   "path": "/gatorbait-media-blogs"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/gatorbait-media-blogs/categories/gator-recruiting"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 63,
+  "newDocFirstSampleMs": 845,
+  "firstInMs": 1124,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-go",
+   "gbm-vt-in"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 2691,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs ResizeObserver loop completed with undelivered notifications.",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs Fetch API cannot load https: /www.gatorbaitmedia.com/gatorbait-media-blogs/page/4?gbmnp=1796004449800 due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://static.parastorage.com/services/editor-elements-library/dist/corvid/rb_wixui.corvid~core.748e8783.bundle.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/9846.06c6a8ca.chunk.min.js due to access control checks.",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/feature-elementory-support-wix-code-sdk.9b00f631.chunk.min.js due to access control checks.",
+   "console TypeError: Load failed",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://static.parastorage.com/services/auto-frontend-modules/dist/webworker/auto-frontend-modules.68dbdc1c.umd.min.js due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console TypeError: Load failed",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting ResizeObserver loop completed with undelivered notifications."
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "old",
+   "vt": "-",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2000,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.516,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

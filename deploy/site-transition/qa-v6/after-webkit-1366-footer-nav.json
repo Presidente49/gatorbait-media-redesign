@@ -1,0 +1,269 @@
+{
+ "summary": {
+  "label": "after-webkit-1366-footer-nav",
+  "engine": "webkit",
+  "videoClickOffsetS": 9.07,
+  "width": 1366,
+  "kind": "footer-nav",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "/",
+  "endUrl": "https://www.gatorbaitmedia.com/",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "aw79d",
+   "t": 1796004794021,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 16,
+  "newDocFirstSampleMs": 1226,
+  "firstInMs": 1434,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 2807,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/wix-code-app-registry-global/v1/public-code-config due to access control checks.",
+   "console There was an error in your script",
+   "console TypeError: Load failed",
+   "console There was an error in your script",
+   "console TypeError: Load failed",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://static.parastorage.com/services/ecom-platform-viewer-script/1.203.0/webworker/ecom-platform-viewer-script.umd.min.js due to access control checks.",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/blog-settings-service/v2/blog-settings due to access control checks.",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/communities-blog-node-api/v3/categories?paging.limit=100&paging.offset=0&fieldsets=TRANSLATIONS&fieldsets=SEO due to access control check",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/blog-frontend-adapter-public/v2/post-page/the-weekend-review?postId=the-weekend-review&translationsName=main&languageCode=en due to acces",
+   "console Fetch API cannot load https://static.parastorage.com/services/ecom-platform-viewer-script/1.203.0/webworker/ecom-platform-viewer-script.umd.min.js due to access control checks.",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/communities-blog-node-api/v3/posts/undefined/view due to access control checks.",
+   "console TypeError: Error running platform app 1380b703-ce81-ff05-f115-39571d94dfcd : Load failed",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/communities-blog-node-api/v3/posts/query due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/806/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=76e577208263430cb7ab8e220bd84349 due to access control checks.",
+   "console Fetch API cannot load https://o37417.ingest.us.sentry.io/api/4511022130003968/store/?sentry_key=2cf803a671eff5b274f8651fec71d0b9&sentry_version=7 due to access control checks.",
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA due to access control checks.",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.778,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.339,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 750,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2000,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "summary": {
+  "label": "before-webkit-1366-footer-nav",
+  "engine": "webkit",
+  "videoClickOffsetS": 9.36,
+  "width": 1366,
+  "kind": "footer-nav",
+  "startUrl": "https://www.gatorbaitmedia.com/post/the-weekend-review",
+  "href": "/",
+  "endUrl": "https://www.gatorbaitmedia.com/",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "ure7i",
+   "t": 1796004775307,
+   "path": "/post/the-weekend-review"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 26,
+  "newDocFirstSampleMs": 2056,
+  "firstInMs": 2374,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 3485,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console Beacon API cannot load https://wce-frog.wix.com/wce. Unacceptable TLS certificate",
+   "console Failed to load resource: Unacceptable TLS certificate",
+   "console Cannot load https://static.parastorage.com/services/communities-blog-ooi/05803cd510fd89318cf2fdcbc0693a98981742456908232fbc697581/web-worker/wix-comments-controller.chunk.min.js due to access control ",
+   "console Error: Load failed",
+   "console Unhandled Promise Rejection: NetworkError: Load failed",
+   "console Fetch API cannot load https://sentry-next.wixpress.com/api/68/store/?sentry_key=605a7baede844d278b89dc95ae0a9123&sentry_version=7 due to access control checks.",
+   "console XMLHttpRequest cannot load https://www.gatorbaitmedia.com/_api/wix-code-telemetry-collector/v1/telemetry-messages due to access control checks.",
+   "console Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200",
+   "pageerror https://www.gatorbaitmedia.com/ Fetch API cannot load https: /www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA due to access control checks.",
+   "console Failed to load resource: Origin https://www.gatorbaitmedia.com is not allowed by Access-Control-Allow-Origin. Status code: 200"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 700,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 800,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 850,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 900,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 950,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1000,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1050,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 1750,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 3596
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2150,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2250,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2350,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

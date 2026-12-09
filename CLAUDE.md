@@ -1,14 +1,29 @@
 # GatorBait Media — Claude Code under Master Control
 
-Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
+Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026; Muse and Codex seats reinstated under Jarvis Dec. 2, see below). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
+
+**One front door (Dec. 8):** Brenden talks to one place, his Claude Duet main chat; Jarvis stays the single controller; Codex, Muse and ChatGPT are workers reached through #34. See `docs/START-HERE.md`.
 
 **Read `docs/START-HERE.md` first.** It names the two live sources (GitHub issue #34 and `skills/master-control/references/CURRENT-STATE.md`), the read order, the standing editorial rules and the hard lines. Everything in this file defers to it.
 
 Canonical repository: **Presidente49/gatorbait-media-redesign**. Production Wix site: **18fb3a4e-d7f6-414a-aeb9-3047db3ea115** at `https://www.gatorbaitmedia.com/`.
 
+## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
+
+Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov. 29 order that retired the two seats. It changes nothing else until he says so.
+
+1. **Muse and Codex are active seats again** for new work. Their `.codex/`, `.agents/` and skill definitions are live instructions, not history.
+2. **Jarvis stays the single controller and the single production writer.** Muse and Codex hand in requests, drafts and reviews; Jarvis decides, writes to production and owns QC. Neither seat writes live Wix objects or sends anything without asking in #34 first.
+3. **Issue #34 is the three-way desk.** The seats cannot message each other directly. Each reads the newest #34 comments before a task and addresses the other with "@Jarvis", "@Codex" or "@Muse" and the exact ask. A posted handoff is not an acknowledged one.
+4. **Not changed by this direction (Brenden's call if he wants them back too):** the art source (final artwork stays inside Claude), ownership of social outbound and intake (stays with Jarvis), "no new third-party plugins", the connector list and every hard line in section 3 of `docs/START-HERE.md`. Symphony stays retired.
+
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 
-Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are retired for new work; keep their history and delete no files. Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
+Brenden: "everything stays in Claude, Anthropic-native only." Jarvis is the single controller and production writer. The Codex and Muse seats are reinstated (Dec. 2); the Nov. 29 retirement is archived below. The Nov. 29 art-source line is archived below (Dec. 6: Codex AP Mode art route); existing ChatGPT-origin masters stay valid with their recorded provenance. Jarvis also owns the social outbound and intake that Muse held. No new third-party plugins. Connectors only where the work lives: Wix, GitHub, Gmail, Drive and Calendar. Full text: `docs/START-HERE.md`. The Oct. 29 section below is history where it conflicts.
+
+## Team and pipeline (Dec. 6, 2026)
+
+Roster, post pipeline v2, peer approval and peer learning loops: [docs/team/TEAM.md](docs/team/TEAM.md), [PIPELINE.md](docs/team/PIPELINE.md), [AUTONOMY.md](docs/team/AUTONOMY.md), [PEER-LOOPS.md](docs/team/PEER-LOOPS.md). `docs/START-HERE.md` still wins.
 
 ## Reusable newsroom skills and agents — owner direction, Oct. 29, 2026
 
@@ -50,6 +65,13 @@ Live provider state is the first source of truth. Dated handoffs and long runboo
 - Small reversible changes, written rollback, one production writer, bounded retries. Do not self-certify.
 - Do not reactivate FCC, Codex routing, n8n, Docker, launchd queues or extra worker layers because scaffolding exists.
 - Distinguish the harness from the upstream model; never call a substitute "Claude" or "GPT" unless that is the real provider.
+
+## Superseded rules (archived Dec. 8, 2026)
+
+Archived, not deleted, at Brenden's direction (Dec. 8). Original Nov. 29 wording:
+
+1. "The Codex and Muse seats are retired for new work; keep their history and delete no files." Replaced by the Dec. 2 seat reinstatement in `docs/START-HERE.md`.
+2. "Final artwork is made inside Claude with Anthropic-native tools under Jarvis; ChatGPT Pro and AP Mode are retired for new work, and existing ChatGPT-origin masters stay valid with their recorded provenance." Replaced by the Dec. 6 Codex AP Mode art route in `docs/START-HERE.md` (existing masters stay valid).
 
 <!-- BEGIN shared-agent-memory-project -->
 ## Project shared memory

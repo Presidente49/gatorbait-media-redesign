@@ -1,0 +1,139 @@
+{
+ "$comment": "The desk's words for the National Signing Day Magazine (Dec. 2, 2026). build_issue.py adds the class data from recruiting/recruits.json, the four reused story cards from sports-live/magazine-issue-duke.json and every story's cover photo from covers.json (the live post's own cover, found by slug), then writes sports-live/magazine-issue-signing.json. No number is typed here unless the brief listed it; the count, the lists, the position groups and the class ranks are computed from recruits.json. A story's \"fp\" is the focal point of its crop, [x, y] from 0 to 1, chosen by looking at the photo so that no face is cut; without one the cut is centred. No story carries a type plate: every card is its post's real cover photo.",
+ "id": "2026-12-02-signing-day",
+ "layout": "pregame",
+ "edition": "signing",
+ "liveFeed": false,
+ "issue": {
+  "number": "National Signing Day",
+  "name": "Florida’s 2027 class signs",
+  "date": "Wednesday, Dec. 2, 2026",
+  "week": "Early signing period · Florida football",
+  "tagline": "Independent Florida Gators coverage",
+  "pageTitle": "GatorBait Magazine | National Signing Day: Florida’s 2027 class signs | Dec. 2, 2026"
+ },
+ "asOf": "National Signing Day, Wednesday, Dec. 2, 2026. A player is listed as signed only when Florida’s signing-day page lists him. Ratings are from 247Sports, each with the date it was read. Articles link to the original posts.",
+ "feed": {
+  "url": "https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json",
+  "year": 2027
+ },
+ "cover": {
+  "kicker": "National Signing Day",
+  "date": "Wednesday, Dec. 2",
+  "h1": "Florida’s 2027 class signs",
+  "headline": "National Signing Day: Florida’s 2027 class signs",
+  "dek": "The count moves only when Florida’s own signing-day page lists a player as signed.",
+  "url": "/magazine",
+  "year": "2027",
+  "countLabel": "Signed so far",
+  "countSource": "Source: Florida’s signing-day page (nsd.floridagators.com). This page looks for updates every five minutes.",
+  "cta": "Follow Signing Day live",
+  "ctaUrl": "/post/signing-day-live-florida-s-2027-class-signs",
+  "cta2": "Track every Gators commit",
+  "cta2Url": "/recruiting"
+ },
+ "tables": {
+  "cols": ["Player", "Pos.", "High school", "Hometown", "247Sports rating"],
+  "signed": {
+   "label": "Signed",
+   "note": "Listed as signed on Florida’s signing-day page.",
+   "none": "No signings are listed yet."
+  },
+  "pending": {
+   "label": "Still to sign",
+   "note": "Verbal commitments. A player moves up when Florida lists him as signed.",
+   "none": "Every commitment in the class has signed."
+  },
+  "source": "Signings: FloridaGators.com signing-day page (nsd.floridagators.com). Ratings: 247Sports, each with its read date."
+ },
+ "snapshot": {
+  "label": "Class snapshot",
+  "note": "Signed and committed players together.",
+  "groups": "By position group",
+  "ranks": "Class rank",
+  "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
+ },
+ "rankNotes": [
+  {
+   "$comment": "Florida’s own Dec. 2 media release (Scott Burns) says ESPN ranks the class No. 5. That is newer than the ESPN reading in recruits.json (No. 4, reported by SI, Oct. 16), so the page shows this one. It stops using this note the moment recruits.json carries an ESPN reading dated Dec. 2 or later.",
+   "service": "ESPN", "rank": 5, "readDate": "2026-12-02", "line": "Per Florida’s release, Dec. 2"
+  }
+ ],
+ "index": { "label": "In this issue", "note": "Every story, numbered. Tap to jump to it." },
+ "lead": {
+  "label": "Stories",
+  "kicker": "GatorBait Staff · Live",
+  "date": "Dec. 2",
+  "title": "Signing Day Live: Florida’s 2027 class signs",
+  "excerpt": "Florida’s 2027 class signed Wednesday on the first day of the early signing period. All 27 are in, per Florida’s signing-day page.",
+  "url": "/post/signing-day-live-florida-s-2027-class-signs",
+  "cta": "Follow live"
+ },
+ "cards": {
+  "label": "More on Signing Day",
+  "items": [
+   {
+    "kicker": "GatorBait Staff · Recruiting",
+    "date": "Dec. 2",
+    "title": "Signing Day Tracker: Follow Every Gators Signing All Day",
+    "excerpt": "All 27 of Florida’s commitments signed Wednesday. Track every Gators signing on the GatorBait Recruiting page.",
+    "url": "/post/signing-day-tracker-follow-every-gators-signing-all-day",
+    "fp": [0.5, 0]
+   },
+   {
+    "from": "/post/signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013",
+    "excerpt": "Franz Beard’s Signing Day eve column on where Florida’s 2027 class stands and what it could mean for the program."
+   },
+   {
+    "from": "/post/florida-recruiting-notebook-early-enrollees-dead-period-nov-30",
+    "excerpt": "The road closes for recruiters, and Florida expects nearly all of its commitments to enroll in January, per Gators Wire.",
+    "fp": [0.5, 0.54]
+   }
+  ]
+ },
+ "more": {
+  "label": "More from GatorBait",
+  "items": [
+   {
+    "kicker": "GatorBait Staff · Basketball",
+    "date": "Dec. 1",
+    "title": "Turnovers Sink Gators: Duke Beats No. 3 Florida 74-63",
+    "excerpt": "The game story from Florida’s loss to Duke on Tuesday night.",
+    "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63"
+   },
+   {
+    "kicker": "GatorBait Staff · Basketball",
+    "date": "Dec. 1",
+    "title": "Gators Own the Glass, Lead Duke 32-30 at the Half",
+    "excerpt": "The halftime report from Tuesday night: Florida led at the break behind its rebounding.",
+    "url": "/post/gators-own-the-glass-lead-duke-32-30-at-the-half"
+   },
+   {
+    "from": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
+    "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped out for the Duke game, Buddy Martin writes."
+   },
+   {
+    "from": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller",
+    "fp": [0.5, 0.45]
+   }
+  ]
+ },
+ "next": {
+  "label": "What’s next",
+  "items": [
+   { "kick": "Basketball", "k": "Sunday, noon", "v": "Florida hosts Vermont at Tower Hill Arena on Sunday, Dec. 6, at noon ET (SEC Network)." },
+   { "kick": "Signing period", "k": "Through Friday", "v": "The early signing period runs through Friday, according to the Gainesville Sun and the Orlando Sentinel." },
+   { "kick": "Recruiting desk", "k": "Recruiting tracker", "v": "Every Gators commitment and signing on one page.", "url": "/recruiting" },
+   { "kick": "The Board", "k": "Talk it over", "v": "Signing Day talk with other Gators fans on the GatorBait Board.", "url": "/group/the-gatorbait-board/discussion" }
+  ],
+  "source": "Sources: FloridaGators.com signing-day page (nsd.floridagators.com), 247Sports. Read Dec. 2."
+ },
+ "reference": {
+  "label": "Reference desk",
+  "links": [
+   { "label": "Recruiting tracker", "url": "/recruiting" },
+   { "label": "All current stories", "url": "/gatorbait-media-blogs" },
+   { "label": "The GatorBait Board", "url": "/group/the-gatorbait-board/discussion" }
+  ]
+ }
+}

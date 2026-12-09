@@ -1,0 +1,352 @@
+{
+ "summary": {
+  "label": "before-webkit-1366-recruiting",
+  "engine": "webkit",
+  "videoClickOffsetS": 8.71,
+  "width": 1366,
+  "kind": "recruiting",
+  "startUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs",
+  "href": "/gatorbait-media-blogs/categories/gator-recruiting",
+  "endUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": false,
+   "doc": "88azz",
+   "t": 1796004736794,
+   "path": "/gatorbait-media-blogs"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/gatorbait-media-blogs/categories/gator-recruiting"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 154,
+  "newDocFirstSampleMs": 2205,
+  "firstInMs": 2464,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 1,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 3663,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "console HttpClientFetchError: Load failed",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/module-executor.c1e377cd.chunk.min.js due to access control checks.",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/715/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=e0ad700df5e446b5bfe61965b613e52d due to access control checks.",
+   "console HttpClientFetchError: Load failed",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/module-executor.c1e377cd.chunk.min.js due to access control checks.",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs Unhandled Promise Rejection: SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console HttpClientFetchError: Load failed",
+   "console Cannot load https://static.parastorage.com/services/wix-thunderbolt/dist/module-executor.c1e377cd.chunk.min.js due to access control checks.",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsLoadModuleExecutorError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console SiteAssetsFallbackError: SITE-ASSETS FAILED TO LOAD MODULE EXECUTOR",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/715/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=e0ad700df5e446b5bfe61965b613e52d due to access control checks.",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console Fetch API cannot load https://sentry.wixpress.com/api/715/store/?sentry_version=7&sentry_client=raven-js%2F3.27.2&sentry_key=e0ad700df5e446b5bfe61965b613e52d due to access control checks.",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://panorama.wixapps.net/api/v1/bulklog due to access control checks.",
+   "console TypeError: Load failed",
+   "console Fetch API cannot load https://frog.wix.com/bolt-performance due to access control checks."
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 800,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2300,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

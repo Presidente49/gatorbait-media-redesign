@@ -1,0 +1,51 @@
+{
+  "status": "Complete art delivery; internal visual QA passed; Jarvis final editorial/site QC pending",
+  "assignment": "Sunday GatorBait News roundup cover",
+  "source_request": "https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7466454474",
+  "source_clearance": "https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7466585994",
+  "photo_source": "https://static.wixstatic.com/media/d3cfa5_e2a5ab89f0ae46b8b44d8892945731e6~mv2.jpg",
+  "photo_credit": "Chris Spears; Duke-game file photo",
+  "fact_source": "https://floridagators.com/news/2026/12/6/mens-basketball-final-florida-vs-vermont-dec-6-2026",
+  "publication": "Jarvis final QC and release; no publication by art seat",
+  "conversation_url": "https://chatgpt.com/c/6b15e936-4c8c-83e9-8e59-52bb60a0a45b",
+  "model_ui": "6 Pro",
+  "mode": "regular ChatGPT Pro normal Chat",
+  "prompt_file": "prompt.txt",
+  "initial_inputs": [
+    "brief(1).txt",
+    "Barlow-fonts(1).zip",
+    "gator-scales(1).jpg",
+    "spears-todd-golden-duke-file-original.jpg"
+  ],
+  "submitted_wrapper": "Execute the attached brief.txt in AP Mode now. Jarvis has assigned this Sunday GatorBait News cover: Florida over Vermont, 87\u201347. Use the cleared real Chris Spears Todd Golden photo with its Duke-game file-photo label, supplied gator scales, and actual Barlow fonts. One distinct premium layered 1600\u00d7900 JPG plus original PNG and editable source. Preserve real photo pixels. Keep this in regular ChatGPT Pro normal Chat and deliver actual downloadable files after visual QA.",
+  "outputs": [
+    {
+      "file": "exports/GatorBait-Florida-Rolls.jpg",
+      "bytes": 497238,
+      "sha256": "7a5410aae92e05271155bfdaeb08c063f7820d45dfaf900aaa17ea8101e2ee5e"
+    },
+    {
+      "file": "masters/GatorBait-Florida-Rolls-Source.zip",
+      "bytes": 2636404,
+      "sha256": "0d26e59ca463762933779e6ad592a1e803c7ed01cc2919b543cd1ac1a116d3e6"
+    },
+    {
+      "file": "masters/GatorBait-Florida-Rolls.png",
+      "bytes": 1626625,
+      "sha256": "b2b225bb50520f72f25a698f3bc2349c248cf9cce69e2f0735448aa12d9e29ad"
+    }
+  ],
+  "visual_qa_widths": [
+    320,
+    390,
+    430,
+    1366,
+    1600
+  ],
+  "master_dimensions": [
+    1600,
+    900
+  ],
+  "source_photo_byte_match": true,
+  "local_processing": "File copy, hashing, archive inspection and sips review-size derivatives only; no local creative edits or source execution"
+}

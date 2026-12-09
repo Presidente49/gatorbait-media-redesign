@@ -1,0 +1,13 @@
+{
+  "id": "d3f091bc-8f0a-41e9-88f2-a669b5bfef49",
+  "revision": "2",
+  "name": "GBM - Mobile Header Unifier v1 (disabled - universal native header)",
+  "enabled": false,
+  "loadOnce": false,
+  "domain": "gatorbaitmedia.com",
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<style id=\"gbm-mobile-header-unifier-v1\">\n@media (max-width:820px){html.gbm-standalone-live #gbm-live>header.site-header{display:none!important}}\n</style>\n<script>(function(){\n'use strict';\nif(window.__GBM_HEADER_UNIFIER__)return;window.__GBM_HEADER_UNIFIER__=1;\nfunction fix(){\n var host=document.getElementById('gbm-mobile-shell-host'),live=document.getElementById('gbm-live');\n if(!host||!live||live.parentNode!==document.body||host.parentNode!==document.body)return;\n if(live.compareDocumentPosition(host)&4)document.body.insertBefore(host,live);\n}\nfunction start(){\n fix();\n try{var o=new MutationObserver(fix);o.observe(document.body,{childList:true});setTimeout(function(){o.disconnect()},15000)}catch(e){}\n}\nwindow.addEventListener('popstate',function(){setTimeout(fix,120)});\ndocument.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a[href]'))setTimeout(fix,300)});\nif(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();\n})();</script>\n"
+  }
+}

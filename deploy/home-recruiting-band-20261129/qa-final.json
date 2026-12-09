@@ -1,0 +1,488 @@
+{
+ "tag": "final",
+ "at": "2026-11-29T18:12:56.382Z",
+ "widths": {
+  "320": {
+   "count": 1,
+   "overflow": 0,
+   "outRight": 0,
+   "families": [
+    "Barlow, sans-serif",
+    "Barlow, Arial, Helvetica, sans-serif"
+   ],
+   "sync": {
+    "before": 599.6875,
+    "after": 599.6875,
+    "delta": 0
+   },
+   "cls": 0.048426585206980975,
+   "shifts": [
+    {
+     "v": 0.048426585206980975,
+     "t": 7159,
+     "src": [
+      "sh-lead",
+      "gbm-sale gbm-sale--home"
+     ]
+    }
+   ],
+   "insert": {
+    "top": 1212,
+    "vh": 844,
+    "sy": 0,
+    "t": 1558,
+    "leadBefore": 599.69,
+    "leadAfter": 599.69
+   },
+   "box": {
+    "top": 1168,
+    "h": 271,
+    "w": 288
+   },
+   "prev": "bc-nx",
+   "next": "gl-follow",
+   "links": [
+    {
+     "href": "/recruiting?src=home-band",
+     "text": "Recruiting Desk",
+     "h": 44,
+     "w": 256,
+     "clip": 0
+    },
+    {
+     "href": "/transfer-portal?src=home-band",
+     "text": "Transfer Portal",
+     "h": 44,
+     "w": 256,
+     "clip": 0
+    }
+   ],
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal",
+   "mode": "signing-day",
+   "platformFonts": [
+    "Barlow ExtraBold",
+    "Barlow",
+    "Barlow Medium"
+   ],
+   "leadMove": 63,
+   "baseLeadMove": 63,
+   "baseCls": 0.060084468263791595,
+   "leadFrames": 536,
+   "leadAtInsert": 0
+  },
+  "390": {
+   "count": 1,
+   "overflow": 0,
+   "outRight": 0,
+   "families": [
+    "Barlow, sans-serif",
+    "Barlow, Arial, Helvetica, sans-serif"
+   ],
+   "sync": {
+    "before": 639.0625,
+    "after": 639.0625,
+    "delta": 0
+   },
+   "cls": 0.0512868229606714,
+   "shifts": [
+    {
+     "v": 0.002860237753690422,
+     "t": 1352,
+     "src": [
+      "#text",
+      "gs-code"
+     ]
+    },
+    {
+     "v": 0.048426585206980975,
+     "t": 7213,
+     "src": [
+      "sh-lead",
+      "gbm-sale gbm-sale--home"
+     ]
+    }
+   ],
+   "insert": {
+    "top": 1199,
+    "vh": 844,
+    "sy": 0,
+    "t": 2214,
+    "leadBefore": 639.06,
+    "leadAfter": 639.06
+   },
+   "box": {
+    "top": 1155,
+    "h": 179,
+    "w": 358
+   },
+   "prev": "bc-nx",
+   "next": "gl-follow",
+   "links": [
+    {
+     "href": "/recruiting?src=home-band",
+     "text": "Recruiting Desk",
+     "h": 44,
+     "w": 159,
+     "clip": 0
+    },
+    {
+     "href": "/transfer-portal?src=home-band",
+     "text": "Transfer Portal",
+     "h": 44,
+     "w": 159,
+     "clip": 0
+    }
+   ],
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal",
+   "mode": "signing-day",
+   "platformFonts": [
+    "Barlow ExtraBold",
+    "Barlow",
+    "Barlow Medium"
+   ],
+   "leadMove": 45,
+   "baseLeadMove": 45,
+   "baseCls": 0.0512868229606714,
+   "leadFrames": 573,
+   "leadAtInsert": 0
+  },
+  "430": {
+   "count": 1,
+   "overflow": 0,
+   "outRight": 0,
+   "families": [
+    "Barlow, sans-serif",
+    "Barlow, Arial, Helvetica, sans-serif"
+   ],
+   "sync": {
+    "before": 636.375,
+    "after": 636.375,
+    "delta": 0
+   },
+   "cls": 0.048426585206980975,
+   "shifts": [
+    {
+     "v": 0.048426585206980975,
+     "t": 7287,
+     "src": [
+      "sh-lead",
+      "gbm-sale gbm-sale--home"
+     ]
+    }
+   ],
+   "insert": {
+    "top": 1186,
+    "vh": 844,
+    "sy": 0,
+    "t": 1836,
+    "leadBefore": 636.38,
+    "leadAfter": 636.38
+   },
+   "box": {
+    "top": 1142,
+    "h": 179,
+    "w": 398
+   },
+   "prev": "bc-nx",
+   "next": "gl-follow",
+   "links": [
+    {
+     "href": "/recruiting?src=home-band",
+     "text": "Recruiting Desk",
+     "h": 44,
+     "w": 179,
+     "clip": 0
+    },
+    {
+     "href": "/transfer-portal?src=home-band",
+     "text": "Transfer Portal",
+     "h": 44,
+     "w": 179,
+     "clip": 0
+    }
+   ],
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal",
+   "mode": "signing-day",
+   "platformFonts": [
+    "Barlow ExtraBold",
+    "Barlow",
+    "Barlow Medium"
+   ],
+   "leadMove": 45,
+   "baseLeadMove": 45,
+   "baseCls": 0.048426585206980975,
+   "leadFrames": 535,
+   "leadAtInsert": 0
+  },
+  "1366": {
+   "count": 1,
+   "overflow": 0,
+   "outRight": 0,
+   "families": [
+    "Barlow, sans-serif",
+    "Barlow, Arial, Helvetica, sans-serif"
+   ],
+   "sync": {
+    "before": 771.53125,
+    "after": 771.53125,
+    "delta": 0
+   },
+   "cls": 0.40392141560449146,
+   "shifts": [
+    {
+     "v": 0.0738187332361773,
+     "t": 1091,
+     "src": [
+      "gl-th",
+      "NAV",
+      "gl-fbtxt",
+      "gl-fbbtn",
+      "H3"
+     ]
+    },
+    {
+     "v": 0.1886282325104248,
+     "t": 1142,
+     "src": [
+      "sh-lead",
+      "gl-follow",
+      "gl-th"
+     ]
+    },
+    {
+     "v": 0.00575170007804757,
+     "t": 1181,
+     "src": [
+      "gl-follow",
+      "bc-ld",
+      "bc-tm",
+      "bc-ls",
+      "bc-tm bc-w"
+     ]
+    },
+    {
+     "v": 0.00017660792726504688,
+     "t": 1219,
+     "src": [
+      "#text",
+      "gs-code"
+     ]
+    },
+    {
+     "v": 0.10515964470759225,
+     "t": 1267,
+     "src": [
+      "sh-lead-copy",
+      "gl-follow"
+     ]
+    },
+    {
+     "v": 0.030386497144984485,
+     "t": 7065,
+     "src": [
+      "MAIN",
+      "sh-lead",
+      "bc-sc",
+      "gbm-sale gbm-sale--home",
+      "sh-header"
+     ]
+    }
+   ],
+   "insert": {
+    "top": 1120,
+    "vh": 900,
+    "sy": 0,
+    "t": 2549,
+    "leadBefore": 771.53,
+    "leadAfter": 771.53
+   },
+   "box": {
+    "top": 1076,
+    "h": 101,
+    "w": 1184
+   },
+   "prev": "bc-nx",
+   "next": "gl-follow",
+   "links": [
+    {
+     "href": "/recruiting?src=home-band",
+     "text": "Recruiting Desk",
+     "h": 44,
+     "w": 167,
+     "clip": 0
+    },
+    {
+     "href": "/transfer-portal?src=home-band",
+     "text": "Transfer Portal",
+     "h": 44,
+     "w": 161,
+     "clip": 0
+    }
+   ],
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal",
+   "mode": "signing-day",
+   "platformFonts": [
+    "Barlow ExtraBold",
+    "Barlow",
+    "Barlow Medium"
+   ],
+   "leadMove": 437.62,
+   "baseLeadMove": 456,
+   "baseCls": 0.6681036717070232,
+   "leadFrames": 600,
+   "leadAtInsert": 0
+  },
+  "1920": {
+   "count": 1,
+   "overflow": 0,
+   "outRight": 0,
+   "families": [
+    "Barlow, sans-serif",
+    "Barlow, Arial, Helvetica, sans-serif"
+   ],
+   "sync": {
+    "before": 777.90625,
+    "after": 777.90625,
+    "delta": 0
+   },
+   "cls": 0.09765320914861106,
+   "shifts": [
+    {
+     "v": 0.07827510127314816,
+     "t": 1445,
+     "src": [
+      "sh-lead-copy",
+      "gl-follow"
+     ]
+    },
+    {
+     "v": 0.0009487950360333477,
+     "t": 1517,
+     "src": [
+      "bc-ld",
+      "bc-tm",
+      "bc-ls",
+      "bc-tm bc-w",
+      "gs-cta"
+     ]
+    },
+    {
+     "v": 0.0000744951310962316,
+     "t": 1542,
+     "src": [
+      "#text",
+      "gs-code"
+     ]
+    },
+    {
+     "v": 0.018354817708333332,
+     "t": 7316,
+     "src": [
+      "MAIN",
+      "sh-lead",
+      "bc-sc",
+      "gbm-sale gbm-sale--home",
+      "sh-header"
+     ]
+    }
+   ],
+   "insert": {
+    "top": 2848,
+    "vh": 1080,
+    "sy": 0,
+    "t": 2836,
+    "leadBefore": 777.91,
+    "leadAfter": 777.91
+   },
+   "box": {
+    "top": 2804,
+    "h": 101,
+    "w": 1344
+   },
+   "prev": "gl-follow",
+   "next": "bc-body",
+   "links": [
+    {
+     "href": "/recruiting?src=home-band",
+     "text": "Recruiting Desk",
+     "h": 44,
+     "w": 167,
+     "clip": 0
+    },
+    {
+     "href": "/transfer-portal?src=home-band",
+     "text": "Transfer Portal",
+     "h": 44,
+     "w": 161,
+     "clip": 0
+    }
+   ],
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal",
+   "mode": "signing-day",
+   "platformFonts": [
+    "Barlow ExtraBold",
+    "Barlow",
+    "Barlow Medium"
+   ],
+   "leadMove": 450,
+   "baseLeadMove": 450,
+   "baseCls": 0.09835993968115912,
+   "leadFrames": 586,
+   "leadAtInsert": 0
+  }
+ },
+ "routes": {
+  "/post/bailey-stockton-plays-hurt-buddy-martin @390": {
+   "count": 0,
+   "loaded": true
+  },
+  "/post/bailey-stockton-plays-hurt-buddy-martin @1366": {
+   "count": 0,
+   "loaded": true
+  },
+  "/magazine @390": {
+   "count": 0,
+   "loaded": true
+  },
+  "/magazine @1366": {
+   "count": 0,
+   "loaded": true
+  }
+ },
+ "links": {
+  "/recruiting?src=home-band": {
+   "status": 200,
+   "url": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting?src=home-band"
+  },
+  "/transfer-portal?src=home-band": {
+   "status": 200,
+   "url": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting?src=home-band&portal="
+  }
+ },
+ "spa": {
+  "390": {
+   "homeEvents": 1,
+   "away": 0,
+   "back": 1,
+   "backAgain": 1
+  },
+  "1366": {
+   "homeEvents": 1,
+   "away": 0,
+   "back": 1,
+   "backAgain": 1
+  }
+ },
+ "expiry": {
+  "before": {
+   "mode": "signing-day",
+   "text": "NEW\n\nSigning Day watch: We’re tracking every Gators commitment and portal move.\n\nOur Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2.\n\nRecruiting Desk\nTransfer Portal"
+  },
+  "after": {
+   "mode": "evergreen",
+   "text": "RECRUITING\n\nTrack every Gators commitment and portal move.\n\nRecruiting Desk\nTransfer Portal"
+  }
+ },
+ "embedChars": 6339,
+ "fail": []
+}

@@ -1,0 +1,730 @@
+{
+ "id": "2026-12-02-signing-day",
+ "layout": "pregame",
+ "edition": "signing",
+ "liveFeed": false,
+ "issue": {
+  "number": "National Signing Day",
+  "name": "Florida\u2019s 2027 class signs",
+  "date": "Wednesday, Dec. 2, 2026",
+  "week": "Early signing period \u00b7 Florida football",
+  "tagline": "Independent Florida Gators coverage",
+  "pageTitle": "GatorBait Magazine | National Signing Day: Florida\u2019s 2027 class signs | Dec. 2, 2026"
+ },
+ "asOf": "National Signing Day, Wednesday, Dec. 2, 2026. A player is listed as signed only when Florida\u2019s signing-day page lists him. Ratings are from 247Sports, each with the date it was read. Articles link to the original posts.",
+ "feed": {
+  "url": "https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json",
+  "year": 2027
+ },
+ "cover": {
+  "kicker": "National Signing Day",
+  "date": "Wednesday, Dec. 2",
+  "h1": "Florida\u2019s 2027 class signs",
+  "headline": "National Signing Day: Florida\u2019s 2027 class signs",
+  "dek": "The count moves only when Florida\u2019s own signing-day page lists a player as signed.",
+  "url": "/magazine",
+  "year": "2027",
+  "countLabel": "Signed so far",
+  "countSource": "Source: Florida\u2019s signing-day page (nsd.floridagators.com). This page looks for updates every five minutes.",
+  "cta": "Follow Signing Day live",
+  "ctaUrl": "/post/signing-day-live-florida-s-2027-class-signs",
+  "cta2": "Track every Gators commit",
+  "cta2Url": "/recruiting"
+ },
+ "tables": {
+  "cols": [
+   "Player",
+   "Pos.",
+   "High school",
+   "Hometown",
+   "247Sports rating"
+  ],
+  "signed": {
+   "label": "Signed",
+   "note": "Listed as signed on Florida\u2019s signing-day page.",
+   "none": "No signings are listed yet."
+  },
+  "pending": {
+   "label": "Still to sign",
+   "note": "Verbal commitments. A player moves up when Florida lists him as signed.",
+   "none": "Every commitment in the class has signed."
+  },
+  "source": "Signings: FloridaGators.com signing-day page (nsd.floridagators.com). Ratings: 247Sports, each with its read date."
+ },
+ "snapshot": {
+  "label": "Class snapshot",
+  "note": "Signed and committed players together.",
+  "groups": "By position group",
+  "ranks": "Class rank",
+  "source": "A class rank is shown only where the ranking was read or a dated report exists. Each carries its date."
+ },
+ "rankNotes": [
+  {
+   "$comment": "Florida\u2019s own Dec. 2 media release (Scott Burns) says ESPN ranks the class No. 5. That is newer than the ESPN reading in recruits.json (No. 4, reported by SI, Oct. 16), so the page shows this one. It stops using this note the moment recruits.json carries an ESPN reading dated Dec. 2 or later.",
+   "service": "ESPN",
+   "rank": 5,
+   "readDate": "2026-12-02",
+   "line": "Per Florida\u2019s release, Dec. 2"
+  }
+ ],
+ "index": {
+  "label": "In this issue",
+  "note": "Every story, numbered. Tap to jump to it."
+ },
+ "lead": {
+  "label": "Stories",
+  "kicker": "GatorBait Staff \u00b7 Live",
+  "date": "Dec. 2",
+  "title": "Signing Day Live: Florida\u2019s 2027 class signs",
+  "excerpt": "Florida\u2019s 2027 class signed Wednesday on the first day of the early signing period. All 27 are in, per Florida\u2019s signing-day page.",
+  "url": "/post/signing-day-live-florida-s-2027-class-signs",
+  "cta": "Follow live",
+  "image": {
+   "id": "d3cfa5_2b4b17fe60ae4788b95aab3a243a4869",
+   "ext": "jpg",
+   "width": 1920,
+   "height": 1080,
+   "alt": "Six Florida football signees in official signing-day portraits. Photos: Florida Athletics.",
+   "credit": "Photos: Florida Athletics"
+  }
+ },
+ "cards": {
+  "label": "More on Signing Day",
+  "items": [
+   {
+    "kicker": "GatorBait Staff \u00b7 Recruiting",
+    "date": "Dec. 2",
+    "title": "Signing Day Tracker: Follow Every Gators Signing All Day",
+    "excerpt": "All 27 of Florida\u2019s commitments signed Wednesday. Track every Gators signing on the GatorBait Recruiting page.",
+    "url": "/post/signing-day-tracker-follow-every-gators-signing-all-day",
+    "image": {
+     "id": "16b519_def32a1436b9454a907cca7674a69058",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 2091,
+     "alt": "Florida players celebrate on the turf in front of Gators fans after the 26-10 win at Florida State on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.5,
+      0
+     ]
+    }
+   },
+   {
+    "kicker": "Franz Beard \u00b7 Recruiting",
+    "date": "Dec. 1",
+    "title": "Florida\u2019s 2027 class could be its best-ranked since 2013",
+    "excerpt": "Franz Beard\u2019s Signing Day eve column on where Florida\u2019s 2027 class stands and what it could mean for the program.",
+    "url": "/post/signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013",
+    "tip": "Signing Day eve: Florida poised for its highest-ranked class since 2013",
+    "image": {
+     "id": "ae876a_48c4d4e71cab4eda8053ef7d733d14bb",
+     "ext": "jpg",
+     "width": 1920,
+     "height": 1080,
+     "alt": "Florida head coach Jon Sumrall at the postgame press conference after Florida's 26-10 win at Florida State on Nov. 27, 2026. Frame from Florida Gators/UAA video.",
+     "credit": "Photo courtesy of the University of Florida (UAA)"
+    }
+   },
+   {
+    "kicker": "GatorBait Staff \u00b7 Recruiting",
+    "date": "Nov. 30",
+    "title": "The recruiting road closes, and Florida expects nearly its whole class in January",
+    "excerpt": "The road closes for recruiters, and Florida expects nearly all of its commitments to enroll in January, per Gators Wire.",
+    "url": "/post/florida-recruiting-notebook-early-enrollees-dead-period-nov-30",
+    "tip": "Recruiting Notebook: The road closes, and January fills up fast",
+    "image": {
+     "id": "16b519_c39f0066989748f4932442a823596654",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 2216,
+     "alt": "Florida's No. 13 sprints upfield past a Florida State defender in the Gators' 26-10 win on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.5,
+      0.54
+     ]
+    }
+   }
+  ]
+ },
+ "more": {
+  "label": "More from GatorBait",
+  "items": [
+   {
+    "kicker": "GatorBait Staff \u00b7 Basketball",
+    "date": "Dec. 1",
+    "title": "Turnovers Sink Gators: Duke Beats No. 3 Florida 74-63",
+    "excerpt": "The game story from Florida\u2019s loss to Duke on Tuesday night.",
+    "url": "/post/turnovers-sink-gators-duke-beats-no-3-florida-74-63",
+    "image": {
+     "id": "d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca",
+     "ext": "jpg",
+     "width": 1368,
+     "height": 770,
+     "alt": "Florida's Thomas Haugh (No. 10) goes up for a shot over Duke's No. 21 under the basket. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media"
+    }
+   },
+   {
+    "kicker": "GatorBait Staff \u00b7 Basketball",
+    "date": "Dec. 1",
+    "title": "Gators Own the Glass, Lead Duke 32-30 at the Half",
+    "excerpt": "The halftime report from Tuesday night: Florida led at the break behind its rebounding.",
+    "url": "/post/gators-own-the-glass-lead-duke-32-30-at-the-half",
+    "image": {
+     "id": "d3cfa5_b774edb9313b47378c9071de19c55def",
+     "ext": "jpg",
+     "width": 1280,
+     "height": 718,
+     "alt": "Fans and courtside guests watch from the baseline during the Florida-Duke game at the O'Connell Center on Dec. 1, 2026. Photo: Chris Spears, GatorBait Media.",
+     "credit": "Photo: Chris Spears, GatorBait Media"
+    }
+   },
+   {
+    "kicker": "Buddy Martin \u00b7 Column",
+    "date": "Dec. 1",
+    "title": "Free pizza for diligent camper-fans was like fishes and loaves",
+    "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped out for the Duke game, Buddy Martin writes.",
+    "url": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
+    "tip": "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves",
+    "image": {
+     "id": "d3cfa5_861c8a00159a4079b14bdac9a7348710",
+     "ext": "jpg",
+     "width": 960,
+     "height": 885,
+     "alt": "Students packed in line outside Gate 3 at the arena waiting for the Duke game. Photo by Chris Spears.",
+     "credit": "Photo: Chris Spears"
+    }
+   },
+   {
+    "kicker": "GatorBait Staff \u00b7 Basketball",
+    "date": "Dec. 1",
+    "title": "Florida dismisses three women\u2019s basketball players, including leading scorer Kiyomi McMiller",
+    "excerpt": "Kiyomi McMiller, Jade Weathersby and Jordan Jones are out, effective immediately, the program announced Tuesday.",
+    "url": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller",
+    "image": {
+     "id": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251",
+     "ext": "jpg",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Florida women's basketball guard Kiyomi McMiller drives to the basket. Photo: UAA Communications.",
+     "credit": "Photo: UAA Communications",
+     "fp": [
+      0.5,
+      0.45
+     ]
+    }
+   }
+  ]
+ },
+ "next": {
+  "label": "What\u2019s next",
+  "items": [
+   {
+    "kick": "Basketball",
+    "k": "Sunday, noon",
+    "v": "Florida hosts Vermont at Tower Hill Arena on Sunday, Dec. 6, at noon ET (SEC Network)."
+   },
+   {
+    "kick": "Signing period",
+    "k": "Through Friday",
+    "v": "The early signing period runs through Friday, according to the Gainesville Sun and the Orlando Sentinel."
+   },
+   {
+    "kick": "Recruiting desk",
+    "k": "Recruiting tracker",
+    "v": "Every Gators commitment and signing on one page.",
+    "url": "/recruiting"
+   },
+   {
+    "kick": "The Board",
+    "k": "Talk it over",
+    "v": "Signing Day talk with other Gators fans on the GatorBait Board.",
+    "url": "/group/the-gatorbait-board/discussion"
+   }
+  ],
+  "source": "Sources: FloridaGators.com signing-day page (nsd.floridagators.com), 247Sports. Read Dec. 2."
+ },
+ "reference": {
+  "label": "Reference desk",
+  "links": [
+   {
+    "label": "Recruiting tracker",
+    "url": "/recruiting"
+   },
+   {
+    "label": "All current stories",
+    "url": "/gatorbait-media-blogs"
+   },
+   {
+    "label": "The GatorBait Board",
+    "url": "/group/the-gatorbait-board/discussion"
+   }
+  ]
+ },
+ "$comment": "Written by deploy/signing-day-magazine-20261202/build_issue.py from copy.json, covers.json, recruiting/recruits.json and magazine-issue-duke.json. Edit those, not this file.",
+ "data": {
+  "meta": {
+   "asOf": "2026-12-03",
+   "classRanks": [
+    {
+     "service": "247Sports Composite",
+     "rank": 6,
+     "readDate": "2026-12-02",
+     "classYear": 2027
+    },
+    {
+     "service": "247Sports",
+     "rank": 11,
+     "readDate": "2026-12-02",
+     "classYear": 2027
+    },
+    {
+     "service": "ESPN",
+     "rank": 5,
+     "readDate": "2026-12-02",
+     "classYear": 2027,
+     "secondhand": {
+      "by": "Florida Athletics",
+      "date": "2026-12-02"
+     }
+    }
+   ]
+  },
+  "recruits": [
+   {
+    "name": "Maxwell Hiller",
+    "position": "OT",
+    "highSchool": "Coatesville",
+    "city": "Coatesville",
+    "state": "PA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 98,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Easton Royal",
+    "position": "WR",
+    "highSchool": "Brother Martin",
+    "city": "New Orleans",
+    "state": "LA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 98,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Raheem Floyd",
+    "position": "CB",
+    "highSchool": "East St. Louis",
+    "city": "East St. Louis",
+    "state": "IL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 94,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Elijah Hutcheson",
+    "position": "OT",
+    "highSchool": "Roanoke Catholic",
+    "city": "Roanoke",
+    "state": "VA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 93,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Peyton Miller",
+    "position": "IOL",
+    "highSchool": "Anna",
+    "city": "Anna",
+    "state": "TX",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 93,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Elias Pearl",
+    "position": "WR",
+    "highSchool": "Port Charlotte",
+    "city": "Port Charlotte",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 93,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Andrew Beard II",
+    "position": "RB",
+    "highSchool": "Prince Avenue Christian School",
+    "city": "Bogart",
+    "state": "GA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 91,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Kamarion Johnson",
+    "position": "S",
+    "highSchool": "Clinch County",
+    "city": "Homerville",
+    "state": "GA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 91,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Aamaury Fountain",
+    "position": "CB",
+    "highSchool": "Dodge County",
+    "city": "Eastman",
+    "state": "GA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 90,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Tramond Collins",
+    "position": "WR",
+    "highSchool": "Cottondale",
+    "city": "Cottondale",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 90,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Ja'Bios Smith",
+    "position": "LB",
+    "highSchool": "Swainsboro",
+    "city": "Swainsboro",
+    "state": "GA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 90,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Davin Davidson",
+    "position": "QB",
+    "highSchool": "Cardinal Mooney",
+    "city": "Sarasota",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 90,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Cahron Wheeler",
+    "position": "DL",
+    "highSchool": "St. Paul's School",
+    "city": "Baltimore",
+    "state": "MD",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Kamauri Whitfield",
+    "position": "CB",
+    "highSchool": "The First Academy",
+    "city": "Orlando",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Amare Nugent",
+    "position": "CB",
+    "highSchool": "American Heritage",
+    "city": "Plantation",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Tommy Douglas",
+    "position": "TE",
+    "highSchool": "Hun School",
+    "city": "Princeton",
+    "state": "NJ",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Jackson Ballinger",
+    "position": "TE",
+    "highSchool": "Centerburg",
+    "city": "Centerburg",
+    "state": "OH",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Zahmar Tookes",
+    "position": "DL",
+    "highSchool": "Brighton",
+    "city": "Rochester",
+    "state": "NY",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 89,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Anthony Jennings",
+    "position": "WR",
+    "highSchool": "Dillard",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 88,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "De'Voun Kendrick",
+    "position": "DL",
+    "highSchool": "Carrollwood Day",
+    "city": "Tampa",
+    "state": "FL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 88,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Kailib Dillard",
+    "position": "S",
+    "highSchool": "Jenks",
+    "city": "Jenks",
+    "state": "OK",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 88,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Ellis McGaskin",
+    "position": "LB",
+    "highSchool": "Williamson",
+    "city": "Mobile",
+    "state": "AL",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 88,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Robert Geathers III",
+    "position": "S",
+    "highSchool": "Providence Day School",
+    "city": "Charlotte",
+    "state": "NC",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 88,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Terrance Grant Jr.",
+    "position": "RB",
+    "highSchool": "DeMatha Catholic",
+    "city": "Hyattsville",
+    "state": "MD",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 87,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Moreno Fisher",
+    "position": "OT",
+    "highSchool": "Hough",
+    "city": "Cornelius",
+    "state": "NC",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 86,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Aaron McWilliams",
+    "position": "K",
+    "highSchool": "East Coweta",
+    "city": "Sharpsburg",
+    "state": "GA",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 81,
+      "readDate": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "name": "Jaydee Lane",
+    "position": "LS",
+    "highSchool": "Simpson County Academy",
+    "city": "Mendenhall",
+    "state": "MS",
+    "classYear": 2027,
+    "status": "Signed",
+    "ratings": [
+     {
+      "service": "247Sports",
+      "rating": 80,
+      "readDate": "2026-12-02"
+     }
+    ]
+   }
+  ]
+ }
+}

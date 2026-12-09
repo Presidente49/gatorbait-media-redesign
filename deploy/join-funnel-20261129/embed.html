@@ -1,0 +1,170 @@
+<!-- GBM - Join Funnel v1. Source and README: deploy/join-funnel-20261129/ -->
+<script>
+(function () {
+'use strict';
+if (window.__GBM_JOIN__) return;
+var L = location, Q = new URLSearchParams(L.search), PATH = String(L.pathname).replace(/\/+$/, '') || '/';
+if (!Q.has('join') && PATH !== '/join') return;
+window.__GBM_JOIN__ = 'join-2026.1';
+var API = 'https://www.wixapis.com', SITE = 'https://www.gatorbaitmedia.com';
+var CFG = { clientId: '1565816d-bbbc-45c1-b82a-31f10d3e2c71', formId: '6babfee8-147f-428a-9e14-6b72f6225835', email: 'email_gatorbait', consent: 'subscribe_gatorbait', source: 'signup_source' };
+var tag = String(Q.get('join') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 16);
+var SRC = 'join-' + (tag || 'direct');
+var DESK = SITE + '/recruiting?src=join';
+function get(s, k) { try { return window[s].getItem(k); } catch (_) { return null; } }
+function put(s, k, v) { try { window[s].setItem(k, v); } catch (_) {} }
+
+var F = '"Barlow",sans-serif', R = '#gbm-join';
+var CSS = [
+'html.gbm-join-open,html.gbm-join-open body{overflow:hidden!important}',
+R + '{outline:0;position:fixed;inset:0;z-index:2147483000;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#08143A;color:#fff;font:500 16px/1.4 ' + F + ';text-align:left;direction:ltr}',
+R + ' *{box-sizing:border-box;margin:0;padding:0;font-family:' + F + '}',
+R + ' .j-in{width:100%;max-width:1040px;min-height:100%;margin:0 auto;padding:12px 16px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column}',
+R + ' .j-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}',
+R + ' .j-wm{font:800 20px/1 ' + F + ';letter-spacing:.02em;color:#fff}' + R + ' .j-wm b{color:#FA4616;font-weight:800}',
+R + ' .j-x{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:22px;background:rgba(255,255,255,.1);color:#fff;font:600 28px/1 ' + F + ';cursor:pointer}',
+R + ' .j-x:hover,' + R + ' .j-x:focus-visible{background:rgba(255,255,255,.2);outline:2px solid #FA4616;outline-offset:2px}',
+R + ' .j-grid{display:grid;gap:18px;align-content:start;padding:10px 0 0}',
+R + ' .j-k{display:block;font:700 12px/1.2 ' + F + ';letter-spacing:.16em;text-transform:uppercase;color:#FFB08F;margin:0 0 8px}',
+R + ' h1.j-h{font:800 34px/1.02 ' + F + ';letter-spacing:-.01em;color:#fff;text-wrap:balance;overflow-wrap:break-word}',
+R + ' h1.j-h em{font-style:normal;color:#FA4616}',
+R + ' .j-b{list-style:none;display:grid;gap:12px;margin:16px 0 0}',
+R + ' .j-b li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}',
+R + ' .j-n{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:16px;background:#FA4616;color:#fff;font:800 17px/1 ' + F + '}',
+R + ' .j-b strong{display:block;font:700 17px/1.25 ' + F + ';color:#fff}' + R + ' .j-d{display:block;font:500 15px/1.35 ' + F + ';color:#C9D2EA}',
+R + ' .j-card{background:#fff;color:#08143A;border-radius:14px;padding:18px 16px 16px;box-shadow:0 18px 48px rgba(0,0,0,.35)}',
+R + ' .j-ct{font:800 22px/1.1 ' + F + ';color:#08143A;margin:0 0 4px}' + R + ' .j-cs{font:500 15px/1.35 ' + F + ';color:#46536E;margin:0 0 12px}',
+R + ' .j-l{display:block;font:700 14px/1.2 ' + F + ';color:#08143A;margin:0 0 6px}',
+R + ' .j-e{display:block;width:100%;height:52px;padding:0 14px;border:2px solid #B8C0D4;border-radius:10px;background:#fff;color:#08143A;font:500 18px/1 ' + F + ';-webkit-appearance:none;appearance:none}',
+R + ' .j-e:focus{outline:3px solid #FA4616;outline-offset:1px;border-color:#08143A}' + R + ' .j-e[aria-invalid=true]{border-color:#C0392B}',
+R + ' .j-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin:10px 0 0;padding:0 16px;border:0;border-radius:10px;background:#FA4616;color:#fff;font:800 20px/1 ' + F + ';letter-spacing:.01em;cursor:pointer}',
+R + ' .j-go:hover,' + R + ' .j-go:focus-visible{background:#D93A0E;outline:3px solid #08143A;outline-offset:2px}' + R + ' .j-go[disabled]{opacity:.75;cursor:progress}',
+R + ' .j-fine{font:500 13px/1.45 ' + F + ';color:#46536E;margin:10px 0 0}',
+R + ' .j-card a{color:#08143A;font-weight:700;text-decoration:underline;text-decoration-color:#FA4616;text-underline-offset:2px}',
+R + ' .j-m{font:700 15px/1.35 ' + F + ';color:#A8321A;margin:8px 0 0}' + R + ' .j-m:empty{display:none}',
+R + ' .j-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}',
+R + ' .j-done{display:none}' + R + '[data-state=done] .j-form{display:none}' + R + '[data-state=done] .j-done{display:block}',
+R + ' .j-done h2{font:800 30px/1.05 ' + F + ';color:#08143A;margin:0 0 6px}' + R + ' .j-done p{font:500 16px/1.4 ' + F + ';color:#2A3650;margin:0 0 14px}',
+R + ' .j-card a.j-desk{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:10px;background:#08143A;color:#fff;text-decoration:none;font:800 18px/1 ' + F + '}',
+R + ' .j-card a.j-desk:hover,' + R + ' .j-card a.j-desk:focus-visible{background:#FA4616;outline:3px solid #08143A;outline-offset:2px}',
+R + ' .j-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px;margin:14px 0 0;font:600 13px/1.4 ' + F + ';color:#AEB9D6;text-align:center}',
+R + ' .j-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}',
+'@media(max-height:700px) and (max-width:819px){' + R + ' .j-k,' + R + ' .j-d,' + R + ' .j-cs{display:none}' + R + ' .j-grid{gap:14px;padding-top:4px}' + R + ' .j-b{gap:8px;margin-top:12px}' + R + ' .j-b li{align-items:center;grid-template-columns:28px 1fr}' + R + ' .j-n{width:28px;height:28px;font-size:15px}}',
+'@media(max-width:359px){' + R + ' h1.j-h{font-size:29px}' + R + ' .j-b{gap:10px;margin-top:14px}' + R + ' .j-d{font-size:14px}' + R + ' .j-card{padding:16px 14px 14px}' + R + ' .j-go{font-size:18px}}',
+'@media(min-width:820px){' + R + ' .j-in{padding:24px 32px 28px}' + R + ' .j-grid{flex:1;align-content:center;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}' + R + ' h1.j-h{font-size:56px}' + R + ' .j-b{gap:18px;margin-top:28px}' + R + ' .j-b strong{font-size:20px}' + R + ' .j-d{font-size:16px}' + R + ' .j-card{padding:28px 26px 24px}' + R + ' .j-ct{font-size:26px}' + R + ' .j-wm{font-size:24px}' + R + ' .j-trust{margin-top:18px}}',
+'@media(min-width:820px) and (min-height:700px){' + R + ' .j-in{justify-content:center}}'
+].join('');
+
+var HTML = '<div class="j-in">' +
+'<div class="j-top"><span class="j-wm" aria-label="GatorBait Media">Gator<b>Bait</b> Media</span><button type="button" class="j-x" aria-label="Close">&times;</button></div>' +
+'<div class="j-grid"><div class="j-copy"><span class="j-k">Free Gators email</span>' +
+'<h1 class="j-h" id="gbm-join-h">Florida Gators news, <em>free</em> in your inbox.</h1>' +
+'<ol class="j-b">' +
+'<li><span class="j-n" aria-hidden="true">1</span><div><strong>Buddy Martin\'s columns</strong><span class="j-d">New columns from GatorBait\'s lead columnist.</span></div></li>' +
+'<li><span class="j-n" aria-hidden="true">2</span><div><strong>The Recruiting Desk</strong><span class="j-d">Every Gators commitment and transfer portal move.</span></div></li>' +
+'<li><span class="j-n" aria-hidden="true">3</span><div><strong>Game-day alerts and GatorBait Magazine</strong><span class="j-d">Know what to watch for, then get the full issue.</span></div></li>' +
+'</ol></div>' +
+'<div class="j-side"><div class="j-card"><form class="j-form" novalidate><h2 class="j-ct">Join free</h2><p class="j-cs">Just your email. No password, no payment.</p>' +
+'<label class="j-l" for="gbm-join-e">Email address</label><input class="j-e" id="gbm-join-e" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required>' +
+'<div class="j-hp" aria-hidden="true"><label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>' +
+'<button class="j-go" type="submit">Get GatorBait free</button><p class="j-m" role="status" aria-live="polite"></p>' +
+'<p class="j-fine">By tapping Get GatorBait free, you agree to receive GatorBait Media email updates about the Florida Gators. We\'ll send a link to confirm. Unsubscribe anytime. <a href="' + SITE + '/policies">Privacy policy</a></p></form>' +
+'<div class="j-done" tabindex="-1"><h2>You\'re in.</h2><p>One last step: open the email from GatorBait Media and tap the link to confirm your signup.</p><a class="j-desk" href="' + DESK + '">Go to the Recruiting Desk</a></div></div>' +
+'<p class="j-trust"><span>From GatorBait Media</span><span>Home of Buddy Martin\'s columns</span></p></div></div></div>';
+
+var root, lastFocus;
+function homeUrl() {
+var keep = new URLSearchParams();
+Q.forEach(function (v, k) { if (/^(utm_[a-z_]+|fbclid|gclid)$/i.test(k)) keep.append(k, v); });
+var qs = keep.toString();
+return '/' + (qs ? '?' + qs : '') + L.hash;
+}
+function close() {
+var to = homeUrl();
+if (PATH !== '/') { L.replace(to); return; }
+try { history.replaceState(history.state, '', to); } catch (_) {}
+document.documentElement.classList.remove('gbm-join-open');
+document.removeEventListener('keydown', onKey, true); document.removeEventListener('focusin', onFocus, true);
+if (root) root.remove();
+root = null;
+if (lastFocus && lastFocus.focus) try { lastFocus.focus(); } catch (_) {}
+}
+function say(t) { var m = root && root.querySelector('.j-m'); if (m) m.textContent = t; }
+
+// Same path as the live signup block (capture-2026.2): visitor token, then Wix Forms Create Submission.
+function token() {
+try { var c = JSON.parse(get('sessionStorage', 'gbm-capture-token') || 'null'); if (c && c.t && c.x > Date.now() + 60000) return Promise.resolve(c.t); } catch (_) {}
+return fetch(API + '/oauth2/token', { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CFG.clientId, grantType: 'anonymous' }) })
+.then(function (r) { if (!r.ok) throw new Error('token ' + r.status); return r.json(); })
+.then(function (j) { if (!j || !j.access_token) throw new Error('token'); put('sessionStorage', 'gbm-capture-token', JSON.stringify({ t: j.access_token, x: Date.now() + (Number(j.expires_in) || 14400) * 1000 })); return j.access_token; });
+}
+function send(tok, email, tagged) {
+var v = {}; v[CFG.email] = email; v[CFG.consent] = true; if (tagged) v[CFG.source] = SRC;
+return fetch(API + '/form-submission-service/v4/submissions', { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json', Authorization: tok }, body: JSON.stringify({ submission: { formId: CFG.formId, submissions: v } }) })
+.then(function (r) { return r.text().then(function (t) { return { ok: r.ok, status: r.status, text: t }; }); });
+}
+function submit(email) {
+return token().then(function (tok) {
+return send(tok, email, true).then(function (r) {
+if (!r.ok && r.status < 500 && /UNKNOWN_VALUE_ERROR|signup_source/.test(r.text)) return send(tok, email, false);
+if (!r.ok && r.status === 401) put('sessionStorage', 'gbm-capture-token', '');
+return r;
+});
+});
+}
+var SPAM = /viagra|casino|crypto|pharmacy|cialis|poker|betting|loans?|pills?|xyz|xxx|forex|seo|backlink|lens|cheap|discount|generic|adult|dating|escort|hemp|cbd|bitcoin|ethereum|nft|dropship|affiliate|mlm|weight.?loss|diet.?pills?|(\.\w+){3,}|\d{5,}|[_+-]{2,}/i;
+function report(outcome) {
+var d = { source: SRC, outcome: outcome, version: window.__GBM_JOIN__ };
+try { document.dispatchEvent(new CustomEvent('gbm:join', { detail: d })); } catch (_) {}
+try { if (Array.isArray(window.dataLayer)) window.dataLayer.push({ event: 'gbm_join', gbm_join_source: SRC, gbm_join_outcome: outcome }); } catch (_) {}
+}
+var busy = false;
+function onSubmit(ev) {
+ev.preventDefault();
+if (busy || root.getAttribute('data-state') === 'done') return;
+var f = ev.target, inp = f.email, email = String(inp.value || '').trim();
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254 || SPAM.test(email)) { inp.setAttribute('aria-invalid', 'true'); say('Enter a valid email address.'); inp.focus(); return; }
+inp.removeAttribute('aria-invalid');
+var btn = f.querySelector('.j-go');
+if (f.company && f.company.value) { done(); return; } // bot fill
+busy = true; btn.disabled = true; btn.textContent = 'Signing you up...'; say('');
+submit(email).then(function (r) {
+if (!r.ok) throw new Error('submission ' + r.status);
+put('localStorage', 'gbm-capture-pending', String(Date.now())); // quiets the site's other prompts
+done();
+report('submitted');
+try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'GatorBait free email', content_category: SRC }); } catch (_) {}
+}).catch(function () {
+busy = false; btn.disabled = false; btn.textContent = 'Get GatorBait free';
+say("That didn't go through. Try again in a minute.");
+report('failed');
+});
+}
+function done() {
+root.setAttribute('data-state', 'done');
+var d = root.querySelector('.j-done'); if (d) try { d.focus({ preventScroll: true }); } catch (_) {}
+}
+function onKey(e) { if (root && e.key === 'Escape') { e.stopPropagation(); close(); } }
+function onFocus(e) { if (root && !root.contains(e.target)) try { root.focus({ preventScroll: true }); } catch (_) {} }
+function keep() { if (root && !root.isConnected) document.body.appendChild(root); }
+function mount() {
+if (root || !document.body) return;
+var s = document.createElement('style'); s.id = 'gbm-join-css'; s.textContent = CSS; document.head.appendChild(s);
+root = document.createElement('div');
+// No role=dialog/aria-modal: the brand script adds a close button to (and may auto-close) such nodes that say "subscribe".
+root.id = 'gbm-join'; root.setAttribute('role', 'region'); root.setAttribute('aria-labelledby', 'gbm-join-h');
+root.setAttribute('data-state', 'ready'); root.tabIndex = -1; root.innerHTML = HTML;
+lastFocus = document.activeElement;
+document.body.appendChild(root);
+document.documentElement.classList.add('gbm-join-open');
+root.querySelector('.j-x').addEventListener('click', close);
+root.querySelector('.j-form').addEventListener('submit', onSubmit);
+document.addEventListener('keydown', onKey, true);
+document.addEventListener('focusin', onFocus, true);
+if (matchMedia('(min-width:820px)').matches) try { root.querySelector('.j-e').focus({ preventScroll: true }); } catch (_) {}
+[400, 1500, 4000, 9000].forEach(function (t) { setTimeout(keep, t); }); // Wix hydration may drop it
+report('shown');
+}
+if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount, { once: true });
+})();
+</script>

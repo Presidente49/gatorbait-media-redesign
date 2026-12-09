@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Buddy Martin Show — YouTube art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@500;600;700&display=swap">
+<style>
+/* TBMS family: navy base, slanted photo window on the right with an orange seam, headline stacked left
+   (white, last line orange), ghost layer = duotone photo + oversized glasses line art, show logo plate as the mark.
+   Palette: #0A1633 navy, #0021A5 blue, #FA4616 orange, white. Rendered at 2x device scale. */
+:root{--navy:#0A1633;--blue:#0021A5;--orange:#FA4616}
+html,body{margin:0;background:var(--navy)}
+.art{position:relative;width:1280px;height:720px;overflow:hidden;background:var(--navy);color:#fff;font-family:"Barlow",sans-serif}
+.k-podcast .art{width:1000px;height:1000px}
+.layer{position:absolute;inset:0}
+/* ghost */
+.gphoto{position:absolute;inset:0;background-size:cover;background-position:50% 40%;filter:grayscale(1) contrast(1.15) brightness(.9);opacity:.16}
+.gtint{position:absolute;inset:0;background:linear-gradient(115deg,rgba(0,33,165,.55),rgba(10,22,51,.2) 55%,rgba(10,22,51,.6));mix-blend-mode:multiply}
+.gglasses{position:absolute;left:-40px;top:300px;width:820px;opacity:.09;transform:rotate(-8deg)}
+.streak{position:absolute;left:-200px;top:-140px;width:1100px;height:260px;transform:rotate(-14deg);background:linear-gradient(90deg,rgba(0,33,165,0),rgba(0,33,165,.75) 45%,rgba(0,33,165,0));filter:blur(40px)}
+.streak2{position:absolute;right:-260px;bottom:-60px;width:900px;height:120px;transform:rotate(-14deg);background:linear-gradient(90deg,rgba(250,70,22,0),rgba(250,70,22,.35) 50%,rgba(250,70,22,0));filter:blur(46px)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1.1px,transparent 1.6px);background-size:10px 10px;opacity:.07;
+  -webkit-mask-image:linear-gradient(90deg,#000,transparent 55%);mask-image:linear-gradient(90deg,#000,transparent 55%)}
+/* subject */
+.subject{position:absolute;top:0;right:0;bottom:0;left:600px;clip-path:polygon(120px 0,100% 0,100% 100%,0 100%)}
+.ph{position:absolute;inset:0;background-repeat:no-repeat;filter:saturate(1.06) contrast(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,22,51,.75) 0,rgba(10,22,51,0) 26%),linear-gradient(0deg,rgba(10,22,51,.55) 0,rgba(10,22,51,0) 28%)}
+.seam{position:absolute;top:-10px;bottom:-10px;left:600px;width:132px;pointer-events:none}
+.seam i{position:absolute;inset:0;background:var(--orange);clip-path:polygon(120px 0,132px 0,12px 100%,0 100%)}
+.seam b{position:absolute;inset:0;background:var(--blue);clip-path:polygon(100px 0,108px 0,-12px 100%,-20px 100%);opacity:.9}
+/* typographic subjects */
+.stripes{position:absolute;inset:0;background:linear-gradient(160deg,#0b1d4f,var(--navy) 70%)}
+.stripes .band{position:absolute;left:-200px;right:-200px;height:64px;transform:rotate(-22deg)}
+.bigout{position:absolute;font:900 360px/.8 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.22);white-space:nowrap;letter-spacing:.01em}
+.logoSubj{position:absolute;inset:0;background:radial-gradient(70% 70% at 62% 50%,rgba(0,33,165,.9),rgba(0,33,165,.35) 55%,rgba(10,22,51,0) 80%)}
+.bigplate{position:absolute;background:#fff;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 8px rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bigplate img{width:100%;height:auto;display:block}
+/* type */
+.hl{position:absolute;left:64px;top:50%;transform:translateY(-54%);width:600px}
+.ln{width:max-content;font:900 168px/.86 "Barlow Condensed",sans-serif;text-transform:uppercase;white-space:nowrap;letter-spacing:.004em;text-shadow:0 6px 34px rgba(0,0,0,.5)}
+.ln.o{color:var(--orange)}
+.ln + .ln{margin-top:6px}
+.rule{width:120px;height:10px;background:var(--orange);margin:0 0 22px 4px}
+.plate{position:absolute;left:64px;bottom:40px;height:64px;width:154px;background:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.plate img{width:150px;height:auto}
+.credit{position:absolute;right:22px;top:18px;font:600 13px/1 "Barlow",sans-serif;letter-spacing:.14em;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;pointer-events:none}
+.vig{position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(5,10,28,.75);pointer-events:none}
+/* full episodes / podcast */
+.p-tbms_full-episodes .hl,.p-tbms_podcast .hl{width:640px}
+.p-tbms_full-episodes .ln0 .w0,.p-tbms_podcast .ln0 .w0{font-size:.34em;vertical-align:top;display:inline-block;margin:.12em .1em 0 0;line-height:1;letter-spacing:.06em}
+.p-tbms_full-episodes .ln2,.p-tbms_podcast .ln2{display:inline-block;color:#fff;background:var(--orange);padding:.06em .14em .02em;margin-top:18px;font-size:96px;text-shadow:none}
+.k-podcast .hl{left:70px;top:110px;transform:none;width:860px}
+.k-podcast .ln{font-size:212px}
+.p-tbms_podcast .ln2{font-size:118px!important}
+.k-podcast .plate{display:none}
+</style></head><body>
+<div class="art" id="art">
+  <div class="layer" id="ghost">
+    <div class="gphoto" id="gphoto"></div><div class="gtint"></div><div class="streak"></div><div class="streak2"></div><div class="dots"></div>
+    <svg class="gglasses" viewBox="0 0 600 220" fill="none" stroke="#fff" stroke-width="22" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 40 H270 L250 170 Q244 196 214 196 H86 Q58 196 50 170 Z"/><path d="M330 40 H580 L560 170 Q554 196 524 196 H396 Q368 196 360 170 Z"/>
+      <path d="M270 52 Q300 30 330 52"/></svg>
+  </div>
+  <div id="subjectWrap"></div>
+  <div class="hl" id="hl"></div>
+  <div class="plate" id="plate"><img id="logo" alt=""></div>
+  <div class="credit" id="credit" hidden>PHOTO: CHRIS SPEARS</div>
+  <div class="grain" id="grain"></div><div class="vig"></div>
+</div>
+<script src="pieces.js"></script><script src="lib.js"></script>
+<script>
+(function () {
+  var p = window.PIECE; if (!p) return;
+  var LOGO = 'https://static.wixstatic.com/media/d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg';
+  document.getElementById('logo').src = LOGO;
+  document.getElementById('grain').style.backgroundImage = grainURL(.85, .55);
+  var sw = document.getElementById('subjectWrap'), sq = p.kind === 'podcast';
+  if (p.photo) {
+    setPhoto(document.getElementById('gphoto'), { id: p.photo.id, size: 'cover', pos: '50% 50%' });
+    sw.innerHTML = '<div class="subject"><div class="ph" id="ph"></div><div class="shade"></div></div><div class="seam"><b></b><i></i></div>';
+    setPhoto(document.getElementById('ph'), p.photo);
+    document.getElementById('credit').hidden = false;
+  } else if (p.subject === 'stripes') {
+    sw.innerHTML = '<div class="subject"><div class="stripes">' +
+      '<div class="band" style="top:120px;background:var(--blue)"></div><div class="band" style="top:196px;height:22px;background:#fff;opacity:.9"></div>' +
+      '<div class="band" style="top:230px;background:var(--orange)"></div><div class="band" style="top:306px;height:22px;background:#fff;opacity:.9"></div>' +
+      '<div class="band" style="top:340px;background:var(--blue)"></div>' +
+      '<div class="bigout" style="left:150px;top:420px">GATOR</div><div class="bigout" style="left:70px;top:-40px;-webkit-text-stroke-color:rgba(255,255,255,.12)">TRADITIONS</div>' +
+      '<div style="position:absolute;inset:0;background-image:radial-gradient(rgba(10,22,51,.9) 1.4px,transparent 2px);background-size:9px 9px;opacity:.55"></div>' +
+      '</div><div class="shade"></div></div><div class="seam"><b></b><i></i></div>';
+  } else if (p.subject === 'logo') {
+    if (sq) {
+      sw.innerHTML = '<div class="logoSubj" style="background:radial-gradient(60% 50% at 60% 78%,rgba(0,33,165,.95),rgba(0,33,165,.3) 60%,rgba(10,22,51,0) 85%)"></div>' +
+        '<div class="bigplate" style="right:70px;bottom:78px;width:470px;height:196px;transform:rotate(-3deg)"><img src="' + LOGO + '" alt=""></div>';
+    } else {
+      sw.innerHTML = '<div class="logoSubj"></div><div class="subject" style="clip-path:none;left:560px"><div class="bigout" style="left:40px;top:430px;font-size:300px;-webkit-text-stroke-color:rgba(255,255,255,.14)">BUDDY</div></div>' +
+        '<div class="bigplate" style="left:744px;top:214px;width:468px;height:194px;transform:rotate(-3deg)"><img src="' + LOGO + '" alt=""></div>';
+    }
+    document.getElementById('plate').style.display = 'none';
+  }
+  var hl = document.getElementById('hl');
+  buildLines(hl, p.lines, p.lines.length - 1);
+  var r = document.createElement('div'); r.className = 'rule'; hl.insertBefore(r, hl.firstChild);
+  whenReady(function () {
+    var maxW = sq ? 860 : (p.photo || p.subject === 'stripes' ? 520 : 640);
+    hl.querySelectorAll('.ln').forEach(function (ln) { fitLine(ln, maxW); });
+  });
+})();
+</script></body></html>

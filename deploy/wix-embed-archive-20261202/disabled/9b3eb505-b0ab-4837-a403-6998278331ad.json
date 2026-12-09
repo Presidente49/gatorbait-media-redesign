@@ -1,0 +1,12 @@
+{
+  "id": "9b3eb505-b0ab-4837-a403-6998278331ad",
+  "revision": "4",
+  "name": "GBM - Unified Mobile Shell v2 [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": true,
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<link rel=\"stylesheet\" href=\"https://presidente49.github.io/gatorbait-media-redesign/newsroom-preview/mobile-shell.css?v=e6483f79024740e1918b6e9e37b72c46fae444bf\"><script defer src=\"https://presidente49.github.io/gatorbait-media-redesign/newsroom-preview/mobile-shell.js?v=0dbb0f13f76c7333f63f642eb2d987f1ba9a8530\"></script>"
+  }
+}

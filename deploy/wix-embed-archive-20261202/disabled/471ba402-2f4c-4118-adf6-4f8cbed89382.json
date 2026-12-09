@@ -1,0 +1,13 @@
+{
+  "id": "471ba402-2f4c-4118-adf6-4f8cbed89382",
+  "revision": "2",
+  "name": "GBM - Homepage Ad Presentation v1 [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": false,
+  "domain": "gatorbaitmedia.com",
+  "position": "HEAD",
+  "embedData": {
+    "category": "ADVERTISING",
+    "html": "<style id=\"gbm-home-ad-presentation-v1\">\nhtml.gbm-home-ad-polish ins.adsbygoogle.gbm-inline-ad{\n  display:block!important;\n  width:100%!important;\n  max-width:970px!important;\n  margin:26px auto 30px!important;\n  overflow:hidden!important;\n  clear:both!important;\n  box-sizing:border-box!important;\n}\nhtml.gbm-home-ad-polish ins.adsbygoogle.gbm-inline-ad iframe{\n  max-width:100%!important;\n}\n@media(max-width:750px){\n  html.gbm-home-ad-polish ins.adsbygoogle.gbm-inline-ad{\n    width:calc(100% - 24px)!important;\n    max-width:calc(100vw - 24px)!important;\n    margin:18px 12px 22px!important;\n  }\n}\n</style>\n<script>(function(){\n  function mark(){\n    var p=(location.pathname||\"/\").replace(/\\/+$/,\"\")||\"/\";\n    if(p!==\"/\") return;\n    document.documentElement.classList.add(\"gbm-home-ad-polish\");\n    var ads=document.querySelectorAll(\"ins.adsbygoogle\");\n    for(var i=0;i<ads.length;i++){\n      var ad=ads[i], n=ad, fixed=false, depth=0;\n      while(n && depth<5){\n        try{\n          if(getComputedStyle(n).position===\"fixed\"){fixed=true;break;}\n        }catch(e){}\n        n=n.parentElement; depth++;\n      }\n      if(!fixed) ad.classList.add(\"gbm-inline-ad\");\n    }\n  }\n  function boot(){\n    mark();\n    try{\n      var o=new MutationObserver(mark);\n      o.observe(document.documentElement,{childList:true,subtree:true});\n      setTimeout(function(){o.disconnect()},15000);\n    }catch(e){}\n  }\n  if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",boot,{once:true});\n  else boot();\n  [500,1200,2500,5000].forEach(function(ms){setTimeout(mark,ms)});\n})();</script>"
+  }
+}

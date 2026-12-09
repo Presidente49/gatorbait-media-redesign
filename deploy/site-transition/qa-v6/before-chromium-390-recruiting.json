@@ -1,0 +1,333 @@
+{
+ "summary": {
+  "label": "before-chromium-390-recruiting",
+  "engine": "chromium",
+  "videoClickOffsetS": 7.09,
+  "width": 390,
+  "kind": "recruiting",
+  "startUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs",
+  "href": "/gatorbait-media-blogs/categories/gator-recruiting",
+  "endUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "c958n",
+   "t": 1796004451756,
+   "path": "/gatorbait-media-blogs"
+  },
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/gatorbait-media-blogs/categories/gator-recruiting"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 47,
+  "newDocFirstSampleMs": 201,
+  "firstInMs": 275,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 704,
+  "clsNewPage": 0.7072,
+  "shiftsNewPage": [
+   {
+    "ms": 1120,
+    "v": 0.7044,
+    "src": [
+     "PAGES_CONTAINER"
+    ]
+   },
+   {
+    "ms": 1222,
+    "v": 0.0014,
+    "src": [
+     "gbm-ms-shop",
+     "gbm-mobile-menu-toggle",
+     "?"
+    ]
+   },
+   {
+    "ms": 1304,
+    "v": 0.0014,
+    "src": [
+     "gbm-ms-shop",
+     "gbm-mobile-menu-toggle",
+     "?"
+    ]
+   }
+  ],
+  "errors": [
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": -50,
+   "doc": "old",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.823,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.261,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 400,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.135,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.26,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.844,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 750,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 900,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 950,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7057,
+   "y": 0
+  },
+  {
+   "ms": 1300,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1400,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1500,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1600,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1750,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 1800,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2000,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2100,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2200,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2300,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2400,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0.7071,
+   "y": 0
+  }
+ ]
+}

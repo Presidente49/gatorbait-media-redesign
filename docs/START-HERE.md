@@ -2,13 +2,35 @@
 
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
+## One front door — owner direction, Dec. 8, 2026
+
+Brenden talks to one place: his Claude Duet main chat (Claude app, web or voice). His instructions reach Jarvis from there with his own words attached. Jarvis stays the single controller and the single production writer; Codex, Muse and ChatGPT are workers reached through issue #34. No hard line, seat or approval rule changes. Brenden, Dec. 8: publishing stories and public posts stays in Jarvis's lane and runs without his tap, as it does today. No new check is added there.
+
+## Muse and Codex seats reinstated — owner direction, Dec. 2, 2026
+
+Brenden, Dec. 2: "bring Muse and Codex back." This reverses the part of the Nov. 29 order that retired the two seats. It changes nothing else until he says so.
+
+1. **Muse and Codex are active seats again** for new work. Their `.codex/`, `.agents/` and skill definitions are live instructions, not history.
+2. **Jarvis stays the single controller and the single production writer.** Muse and Codex hand in requests, drafts and reviews; Jarvis decides, writes to production and owns QC. Neither seat writes live Wix objects or sends anything without asking in #34 first.
+3. **Issue #34 is the three-way desk.** The seats cannot message each other directly. Each reads the newest #34 comments before a task and addresses the other with "@Jarvis", "@Codex" or "@Muse" and the exact ask. A posted handoff is not an acknowledged one.
+4. **Not changed by this direction (Brenden's call if he wants them back too):** the art source (final artwork stays inside Claude), ownership of social outbound and intake (stays with Jarvis), "no new third-party plugins", the connector list and every hard line in section 3. Symphony stays retired.
+
+## Standing art route — owner direction, Dec. 6, 2026 (supersedes the Nov. 29 art-source line)
+
+Brenden, Dec. 6: Codex is Jarvis's design department; the Codex AP Mode Art Director seat (signed-in regular ChatGPT Pro, normal Chat, AP Mode) makes the artwork for every new piece of GatorBait creative: magazine covers and interiors, article art, show thumbnails, social and email heroes, broadcast graphics, print and promotional pieces. Real approved photography still comes first for news posts (cover rule, Dec. 6): a cleared media-bin photo, otherwise Codex art with a new composition, never a repeated template card.
+
+1. **One brief per work item** in issue #34 to `@Codex`: exact copy or story URL, objective, destination and dimensions, deadline, approved photos and logos with credits, and any related claim. Codex acknowledges the exact item and returns files, preview, provenance and gaps. A posted request is not an acceptance.
+2. **Jarvis owns final editorial and site QC, Wix media placement and distribution.** Art delivery grants no publish or send authority. Brenden's requested art reviews remain holds.
+3. **Every request is logged in [docs/team/art-requests.md](team/art-requests.md)** and checked at every hourly sweep until it is back. More than 1 hour pending: re-ping once. More than 3 hours: one line to Brenden. Brenden, Dec. 6: "you gotta remember to do that when you submit for artwork."
+4. Revisions stay on the same item trail. No parallel competing graphic, new bot, scheduler or paid service. Hard lines in section 3 are unchanged.
+
 ## Anthropic-native only — owner standing order, Nov. 29, 2026
 
 Brenden: "everything stays in Claude, Anthropic-native only." This order governs every lane. Where an older section below names Codex as controller, Muse as an owner or ChatGPT Pro as the art source, that section is history.
 
 1. **Jarvis is the single controller and the single production writer.** Other Claude sessions, routines and helpers work under Jarvis. No second controller, and no "handoff" switch to one.
-2. **The Codex and Muse seats are retired for new work.** Do not route to them, wait on them or ask for their acceptance. Keep their history: delete no file, receipt, skill or `.codex/` and `.agents/` definition.
-3. **Final artwork is made inside Claude with Anthropic-native tools, under Jarvis.** ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. New art records its own provenance: the Claude session, the tool, the prompt and reference inputs and the original master. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone-readable design. Rights, credit, media-permanence and publication gates still apply.
+2. Archived Dec. 8, 2026: superseded by the Dec. 2 reinstatement of the Muse and Codex seats (see Superseded rules at the end of this file).
+3. Archived Dec. 8, 2026: superseded by the Dec. 6 standing art route (Codex AP Mode Art Director). Existing ChatGPT-origin masters stay valid with their recorded provenance (see Superseded rules at the end of this file).
 4. **Jarvis owns the social outbound and the intake that Muse held.** This changes the owner, not the authorization: the hard lines in section 3, the one social claim registry and the no-duplicate-send rule stay in force.
 5. **No new third-party plugins.**
 6. **Connectors only where the work lives:** Wix, GitHub, Gmail, Drive and Calendar.
@@ -18,6 +40,49 @@ Token discipline is reaffirmed the same day; see [STACK-V2](STACK-V2.md#token-di
 ## Email volume override — owner direction, Nov. 27, 2026
 
 Brenden removed daily/weekly list-send caps and the extra approval boundary for exceeding them. Apply the [dated policy and exact owner quote](EMAIL-VOLUME-POLICY-2026-11-27.md); older one-per-day/seven-per-week assertions are historical. Keep current send authorization, consent, suppression, account, sender, list-health and deduplication gates. No automation or account settings change follows from this override.
+
+## Mobile first, always — owner direction, Dec. 5, 2026
+
+Brenden, Dec. 5, 2026: "Just make sure we're always optimized for the best mobile experience." Most readers are on phones and Brenden reads on his iPhone. For every lane (Muse, Codex, Jarvis, routines and workers):
+
+1. **Design and test phone first.** Every page, embed, card, email and graphic is built for 390 px first, then checked at 320, 430 and desktop. No sideways scroll, text readable without zoom (body text 16 px or larger, tap targets 44 px or larger), no dark-on-dark or light-on-light text, nothing cut off by the cookie bar.
+2. **Check what changed, all the way down the page,** not only above the fold. The Dec. 3 scales background looked right at the top and left the story rows unreadable below it (fixed Dec. 5, embed `0195e3af` rev 2).
+3. **Share previews are mobile too:** every shared link needs a real branded `og:image` that reads at thumbnail size.
+4. **A change is not done until the phone check is in the #34 receipt** (screenshot or measured result at 390 px).
+
+## Brand look: gator scales on everything — owner direction, Dec. 5, 2026
+
+Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the scales on everything that we do," after plain navy share cards drew "super basic ... not very sexy and professional." For every lane (Muse, Codex, Jarvis, routines and workers):
+
+1. **New graphics use the brand gator-scale background** (`assets/brand/gatorbait-background-gator-scales-1920x1080.jpg`, the one on the Magazine cards): share and category cards, covers, social, email heroes, thumbnails, broadcast and print pieces. Flat navy or clip art is not acceptable.
+2. **House look:** the scale background, chrome and hot-orange display type with the blue extrusion, an orange kicker tag, and a glass photo panel when a photo is used. Barlow and Barlow Condensed only. Model: `deploy/story-alert-magazine-card-20261203/cover.html` and `deploy/category-cards-20261205/card.html`.
+3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
+4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
+
+## Think like a magazine — owner direction, Dec. 9, 2026
+
+Brenden, Dec. 9: "We gotta think like a magazine, so we have to have lots of variety and great graphics, things with several layers on them, things that look extremely clean and professional and sized correctly." Every cover and graphic: real variety across any run of covers (no repeated image, no one look on five stories in a row), layered compositions (photo, type, brand elements), clean and professional, sized to the destination (16:9 at 1600x900 or larger, checked at 390 and 1366), and contextual with the article (Brenden, Dec. 9: "they need to be contextual with the article"): the cover shows or names what the story is about, never a generic photo that could sit on any story. The Codex AP Mode route in "Standing art route" makes the art; Jarvis audits the newest 15 covers for repeats before and after each swap (deploy/cover-audit-20261209/ is the template).
+
+## Homepage lead: Franz or Buddy, except breaking news — owner direction, Dec. 9, 2026
+
+Brenden, Dec. 9: breaking news may hold the homepage lead. Franz or Buddy still lead otherwise, so staff pieces, notebooks and show posts are backdated behind the newest Franz or Buddy post. A breaking story (confirmed staff, roster, portal or bowl news) is not backdated while it is fresh; once Franz or Buddy publishes, move it behind them.
+
+## Social promos without asking — owner standing order, Dec. 9, 2026
+
+Brenden, Dec. 9: "Yes approve social promos without asking." Routine promos of GatorBait articles and clips on Facebook and Instagram go out through the packet-and-Muse route (docs/team/MUSE-SETUP.md) with no per-post approval card. Facts, utm tags and the Muse-only-posts-what-the-packet-says rule are unchanged. Still needs Brenden's explicit yes: deleting any post, anything sensitivity-flagged, paid promotion or spend, new account connections, and anything not an article or clip promo. Jarvis checks the weekly Facebook group read in GA4 and logs it in docs/learning/.
+
+## Merge small PRs without asking — owner standing order, Dec. 8, 2026
+
+Brenden, Dec. 8: "I want you to give yourself permission to do all those things whenever you need to do them." Jarvis merges its own docs-only and recruiting-data PRs (for example `recruiting/portal.json` and `recruiting/recruits.json` rows) once the repo's validators and tests pass, with no "merge it" needed, and posts the receipt in #34. This does not cover code, embeds, anything with a failing check, or any hard line in section 3. Two more standing rules from the same day: a Franz Beard or Buddy Martin story is always the homepage lead (set a staff post's `firstPublishedDate` behind the newest Franz or Buddy post and check the live lead after each publish), and the Codex art trail is never published until Brenden approves it.
+
+## Cover images: media bin first, then vary the graphic — owner standing order, Dec. 6, 2026
+
+Brenden: "Remember the rule on posting from our media bin: if we can, if not, make a graphic that doesn't look the same as all the other graphics. We've gotta start changing it up. We can have some recurring graphics that make sense and others just make the site look the same."
+
+1. **Photo first.** Cover every post with a real, cleared photo from the Wix media bin (Chris Spears, Florida Athletics or UAA frames, credited) when one fits the story.
+2. **Graphic only when no photo fits** — and make it different from the last several graphics: change the layout, crop, type treatment, color weighting and focal element, not just the words. The scales background and Barlow stay (see Brand look), but the composition must not be a re-skin of the previous card.
+3. **Recurring graphics only for real series** (for example Recruiting Notebook, the daily GatorBait News roundup, show episode art). One-off stories get their own look.
+4. Before making a graphic, look at the newest 8 post covers and the last cards in `deploy/` and pick a different composition. Record the choice in the #34 receipt.
 
 ## Standing orders — owner direction, Nov. 28, 2026
 
@@ -33,7 +98,7 @@ Receipts are in #34: comments 7244539613, 7244650915 and 7244680216 (the Sumrall
 
 ## Current routing — owner directive, Oct. 29, 2026
 
-> Nov. 29 update: the Muse and Codex seats named in this section are retired for new work, and final artwork is now made inside Claude. Jarvis is the controller, the production writer and the owner of intake and social outbound. See the Nov. 29 standing order above. Symphony stays retired; issue #34 stays the log.
+> Archived Dec. 8, 2026: the Nov. 29 note here is superseded by the Dec. 2 seat reinstatement and the Dec. 6 art route (see Superseded rules at the end of this file). Symphony stays retired; issue #34 stays the log.
 
 **Symphony is retired for GatorBait work.** Do not call, wake, restart or route a handoff through it. Retain its dated receipts as historical evidence; an unfinished task or credit-limit pause is not completed work.
 
@@ -58,7 +123,7 @@ Do not use **Firecrawl** (Brenden: "I'm not paying"), and keep avoiding TinyFish
 
 ## Regular browser and AP Mode — owner direction, Oct. 29, 2026
 
-> Nov. 29 update: ChatGPT Pro and AP Mode are retired for new work. This section is history and explains the provenance of existing ChatGPT-origin masters, which stay valid. TinyFish stays off.
+> Archived Dec. 8, 2026: the Nov. 29 note here is superseded by the Dec. 6 Codex AP Mode art route (see Superseded rules at the end of this file). TinyFish stays off.
 
 Do not use **TinyFish** for this GatorBait workflow. Brenden has authorized regular **ChatGPT Pro in the regular browser** whenever needed for the requested work, and wants its existing **AP Mode skill set** activated for article artwork and thumbnails across all shows. Use the current show profile, verified copy, authentic approved assets and phone-readable design; do not turn every show's thumbnail into the same Florida template. See [Broadcast Graphics](../skills/gatorbait-broadcast-graphics/SKILL.md) and [Muse Handoff](../skills/gatorbait-muse-handoff/SKILL.md).
 
@@ -198,5 +263,18 @@ Truth when sources disagree: live provider state, then the current object and re
 
 Git: branches and PRs; never force-push someone else's branch; no secrets in the repo.
 
+## Superseded rules (archived Dec. 8, 2026)
 
+Archived, not deleted, at Brenden's direction (relayed from his main chat, Dec. 8). Each item was replaced by the dated section named after it. Original wording is kept verbatim.
 
+1. **Nov. 29 item 2 (Anthropic-native only section).** Replaced by the Dec. 2 "Muse and Codex seats reinstated" section. Original:
+   > **The Codex and Muse seats are retired for new work.** Do not route to them, wait on them or ask for their acceptance. Keep their history: delete no file, receipt, skill or `.codex/` and `.agents/` definition.
+
+2. **Nov. 29 item 3 (same section).** Replaced by the Dec. 6 "Standing art route" section. Original:
+   > **Final artwork is made inside Claude with Anthropic-native tools, under Jarvis.** ChatGPT Pro and AP Mode are retired for new work. Existing ChatGPT-origin masters stay valid with their recorded provenance; do not regenerate or relabel them. New art records its own provenance: the Claude session, the tool, the prompt and reference inputs and the original master. The craft standard is unchanged: verified copy, authentic approved photography and logos, Barlow hierarchy and phone-readable design. Rights, credit, media-permanence and publication gates still apply.
+
+3. **Nov. 29 note under "Current routing".** Replaced by the Dec. 2 reinstatement and the Dec. 6 art route. Original:
+   > Nov. 29 update: the Muse and Codex seats named in this section are retired for new work, and final artwork is now made inside Claude. Jarvis is the controller, the production writer and the owner of intake and social outbound. See the Nov. 29 standing order above. Symphony stays retired; issue #34 stays the log.
+
+4. **Nov. 29 note under "Regular browser and AP Mode".** Replaced by the Dec. 6 art route (Codex AP Mode Art Director). Original:
+   > Nov. 29 update: ChatGPT Pro and AP Mode are retired for new work. This section is history and explains the provenance of existing ChatGPT-origin masters, which stay valid. TinyFish stays off.

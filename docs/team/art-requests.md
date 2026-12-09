@@ -1,0 +1,11 @@
+# Art requests ledger
+
+One line per request to the Codex AP Mode Art Director (issue #34). Checked at every hourly sweep. Status: requested, accepted, delivered, QC, live, done. More than 1 hour pending: re-ping once. More than 3 hours: one line to Brenden.
+
+| Item | Requested (ET) | Status | Notes |
+| --- | --- | --- | --- |
+| ReliaQuest Bowl cover (story 96b7c556) | Dec. 6, 5:48 p.m. | delivered 6:26 p.m. (PR #724, tampa-bound-v2); QC passed; waiting on Brenden's yes | Live cover is a Spears photo with the bowl logo until he approves. |
+| Sunday roundup cover (87-47 Vermont) | Dec. 6, 5:48 p.m. | delivered 6:26 p.m. (PR #724, Florida Rolls); QC passed; live 6:40 p.m. | Roundup published with the Codex cover. Done. |
+| Collins cover (story b7567704) | Dec. 9, about 1:45 p.m. ET | requested (#34) | Brenden: ChatGPT AP Mode preferred. Live cover is Spears frame 65 until art returns. No likeness of Collins. |
+| All-SEC cover (story e1b2c1a7) | Dec. 9, about 1:45 p.m. ET | requested (#34) | Live cover is Spears frame 59. |
+| ap-mode-art skill file (.agents/skills/ap-mode-art/SKILL.md) | Dec. 9, about 1:45 p.m. ET | requested (#34) | Brenden: make the AP Mode recipe copyable. |

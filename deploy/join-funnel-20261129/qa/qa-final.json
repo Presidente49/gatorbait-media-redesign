@@ -1,0 +1,378 @@
+{
+ "tag": "final",
+ "live": false,
+ "at": "2026-11-29T19:43:08.077Z",
+ "embedChars": 14583,
+ "widths": {
+  "320": {
+   "present": true,
+   "vw": 320,
+   "vh": 568,
+   "covers": true,
+   "z": "2147483000",
+   "onTop": true,
+   "docOverflowX": 0,
+   "rootOverflowX": 0,
+   "rootScrollH": 622,
+   "off": [],
+   "fonts": [
+    "Barlow"
+   ],
+   "barlowLoaded": [
+    "400",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "close": {
+    "w": 44,
+    "h": 44,
+    "top": 12,
+    "bottom": 56
+   },
+   "email": {
+    "w": 260,
+    "h": 52,
+    "top": 333,
+    "bottom": 385
+   },
+   "button": {
+    "w": 260,
+    "h": 56,
+    "top": 395,
+    "bottom": 451
+   },
+   "card": {
+    "w": 288,
+    "h": 284,
+    "top": 266,
+    "bottom": 550
+   },
+   "trust": {
+    "w": 288,
+    "h": 38,
+    "top": 564,
+    "bottom": 602
+   },
+   "h1": "Florida Gators news, free in your inbox.",
+   "h1Lines": 2,
+   "htmlLocked": true,
+   "state": "ready",
+   "pageErrors": [
+    "ReferenceError: wixTagManager is not defined",
+    "ReferenceError: wixTagManager is not defined"
+   ],
+   "buttonAboveFold": true,
+   "done": {
+    "state": "done",
+    "title": "You're in.",
+    "cardTop": 266,
+    "desk": {
+     "h": 52,
+     "w": 260,
+     "href": "https://www.gatorbaitmedia.com/recruiting?src=join"
+    },
+    "docOverflowX": 0
+   }
+  },
+  "390": {
+   "present": true,
+   "vw": 390,
+   "vh": 844,
+   "covers": true,
+   "z": "2147483000",
+   "onTop": true,
+   "docOverflowX": 0,
+   "rootOverflowX": 0,
+   "rootScrollH": 844,
+   "off": [],
+   "fonts": [
+    "Barlow"
+   ],
+   "barlowLoaded": [
+    "400",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "close": {
+    "w": 44,
+    "h": 44,
+    "top": 12,
+    "bottom": 56
+   },
+   "email": {
+    "w": 326,
+    "h": 52,
+    "top": 462,
+    "bottom": 514
+   },
+   "button": {
+    "w": 326,
+    "h": 56,
+    "top": 524,
+    "bottom": 580
+   },
+   "card": {
+    "w": 358,
+    "h": 321,
+    "top": 360,
+    "bottom": 681
+   },
+   "trust": {
+    "w": 358,
+    "h": 18,
+    "top": 695,
+    "bottom": 713
+   },
+   "h1": "Florida Gators news, free in your inbox.",
+   "h1Lines": 2,
+   "htmlLocked": true,
+   "state": "ready",
+   "pageErrors": [
+    "ReferenceError: wixTagManager is not defined",
+    "ReferenceError: wixTagManager is not defined"
+   ],
+   "buttonAboveFold": true,
+   "done": {
+    "state": "done",
+    "title": "You're in.",
+    "cardTop": 360,
+    "desk": {
+     "h": 52,
+     "w": 326,
+     "href": "https://www.gatorbaitmedia.com/recruiting?src=join"
+    },
+    "docOverflowX": 0
+   }
+  },
+  "430": {
+   "present": true,
+   "vw": 430,
+   "vh": 844,
+   "covers": true,
+   "z": "2147483000",
+   "onTop": true,
+   "docOverflowX": 0,
+   "rootOverflowX": 0,
+   "rootScrollH": 844,
+   "off": [],
+   "fonts": [
+    "Barlow"
+   ],
+   "barlowLoaded": [
+    "400",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "close": {
+    "w": 44,
+    "h": 44,
+    "top": 12,
+    "bottom": 56
+   },
+   "email": {
+    "w": 366,
+    "h": 52,
+    "top": 441,
+    "bottom": 493
+   },
+   "button": {
+    "w": 366,
+    "h": 56,
+    "top": 503,
+    "bottom": 559
+   },
+   "card": {
+    "w": 398,
+    "h": 302,
+    "top": 340,
+    "bottom": 642
+   },
+   "trust": {
+    "w": 398,
+    "h": 18,
+    "top": 656,
+    "bottom": 674
+   },
+   "h1": "Florida Gators news, free in your inbox.",
+   "h1Lines": 2,
+   "htmlLocked": true,
+   "state": "ready",
+   "pageErrors": [
+    "ReferenceError: wixTagManager is not defined",
+    "ReferenceError: wixTagManager is not defined"
+   ],
+   "buttonAboveFold": true,
+   "done": {
+    "state": "done",
+    "title": "You're in.",
+    "cardTop": 340,
+    "desk": {
+     "h": 52,
+     "w": 366,
+     "href": "https://www.gatorbaitmedia.com/recruiting?src=join"
+    },
+    "docOverflowX": 0
+   }
+  },
+  "1366": {
+   "present": true,
+   "vw": 1366,
+   "vh": 900,
+   "covers": true,
+   "z": "2147483000",
+   "onTop": true,
+   "docOverflowX": 0,
+   "rootOverflowX": 0,
+   "rootScrollH": 900,
+   "off": [],
+   "fonts": [
+    "Barlow"
+   ],
+   "barlowLoaded": [
+    "400",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "close": {
+    "w": 44,
+    "h": 44,
+    "top": 24,
+    "bottom": 68
+   },
+   "email": {
+    "w": 362,
+    "h": 52,
+    "top": 410,
+    "bottom": 462
+   },
+   "button": {
+    "w": 362,
+    "h": 56,
+    "top": 472,
+    "bottom": 528
+   },
+   "card": {
+    "w": 414,
+    "h": 324,
+    "top": 295,
+    "bottom": 619
+   },
+   "trust": {
+    "w": 414,
+    "h": 18,
+    "top": 637,
+    "bottom": 655
+   },
+   "h1": "Florida Gators news, free in your inbox.",
+   "h1Lines": 2,
+   "htmlLocked": true,
+   "state": "ready",
+   "pageErrors": [
+    "ReferenceError: wixTagManager is not defined",
+    "ReferenceError: wixTagManager is not defined"
+   ],
+   "buttonAboveFold": true,
+   "done": {
+    "state": "done",
+    "title": "You're in.",
+    "cardTop": 357,
+    "desk": {
+     "h": 52,
+     "w": 362,
+     "href": "https://www.gatorbaitmedia.com/recruiting?src=join"
+    },
+    "docOverflowX": 0
+   }
+  }
+ },
+ "flows": {
+  "submit": {
+   "invalid": {
+    "msg": "Enter a valid email address.",
+    "requests": 0
+   },
+   "token": {
+    "clientId": "1565816d-bbbc-45c1-b82a-31f10d3e2c71",
+    "grantType": "anonymous"
+   },
+   "submission": {
+    "submission": {
+     "formId": "6babfee8-147f-428a-9e14-6b72f6225835",
+     "submissions": {
+      "email_gatorbait": "qa-mock@example.com",
+      "subscribe_gatorbait": true,
+      "signup_source": "join-fb"
+     }
+    }
+   },
+   "lead": [
+    [
+     "track",
+     "Lead",
+     {
+      "content_name": "GatorBait free email",
+      "content_category": "join-fb"
+     }
+    ]
+   ],
+   "pendingKey": true
+  },
+  "untaggedResend": {
+   "submissions": [
+    {
+     "email_gatorbait": "qa-mock@example.com",
+     "subscribe_gatorbait": true,
+     "signup_source": "join-fb"
+    },
+    {
+     "email_gatorbait": "qa-mock@example.com",
+     "subscribe_gatorbait": true
+    }
+   ],
+   "state": "done"
+  },
+  "serverError": {
+   "state": "ready",
+   "msg": "That didn't go through. Try again in a minute.",
+   "disabled": false,
+   "lead": false
+  },
+  "noFbq": {
+   "state": "done",
+   "fbqErrors": []
+  },
+  "close": {
+   "present": false,
+   "url": "/?utm_source=facebook&utm_medium=paid_social&utm_campaign=join_test",
+   "locked": false,
+   "scrollable": "visible"
+  },
+  "escape": {
+   "present": false,
+   "url": "/?utm_source=facebook&utm_medium=paid_social&utm_campaign=join_test",
+   "focused": ""
+  },
+  "route /": {
+   "overlay": false
+  },
+  "route /magazine": {
+   "overlay": false
+  },
+  "route /?utm_source=facebook&utm_medium=paid_social&utm_campaign=join_test": {
+   "overlay": false
+  },
+  "route /join": {
+   "overlay": true,
+   "closeTo": "/?utm_source=facebook&utm_medium=paid_social&utm_campaign=join_test"
+  }
+ },
+ "fail": []
+}

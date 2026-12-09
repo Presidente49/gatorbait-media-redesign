@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "label": "before-webkit-390-recruiting",
+  "engine": "webkit",
+  "videoClickOffsetS": 7.85,
+  "width": 390,
+  "kind": "recruiting",
+  "startUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs",
+  "href": "/gatorbait-media-blogs/categories/gator-recruiting",
+  "endUrl": "https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting",
+  "candidate": "live-v5",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": null,
+  "bubbleReachedDocument": true,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/gatorbait-media-blogs/categories/gator-recruiting"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 167,
+  "newDocFirstSampleMs": 323,
+  "firstInMs": 506,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 1066,
+  "clsNewPage": 0,
+  "shiftsNewPage": [],
+  "errors": [
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs ResizeObserver loop completed with undelivered notifications.",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs Fetch API cannot load https: /www.gatorbaitmedia.com/gatorbait-media-blogs/page/4?gbmnp=1796004433942 due to access control checks.",
+   "pageerror https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gator-recruiting ResizeObserver loop completed with undelivered notifications."
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 850,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1050,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 0.951,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1200,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1350,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1450,
+   "doc": "new",
+   "vt": "gbm-vt-go",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1700,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2050,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2300,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2450,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 2550,
+   "doc": "new",
+   "vt": "-",
+   "op": 1,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

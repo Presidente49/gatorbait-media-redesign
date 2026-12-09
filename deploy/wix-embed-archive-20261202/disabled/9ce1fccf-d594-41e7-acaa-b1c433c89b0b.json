@@ -1,0 +1,12 @@
+{
+  "id": "9ce1fccf-d594-41e7-acaa-b1c433c89b0b",
+  "revision": "2",
+  "name": "GBM - Site Experience Pages + Print v1 [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": true,
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<link rel=\"stylesheet\" href=\"https://presidente49.github.io/gatorbait-media-redesign/newsroom-preview/site-experience.css?v=1367cef7e689a9b451422cb7578fe773c5b948de\"><script defer src=\"https://presidente49.github.io/gatorbait-media-redesign/newsroom-preview/site-experience.js?v=bf6650859a276a9f5ea67f31760c27999b6f31aa\"></script>"
+  }
+}

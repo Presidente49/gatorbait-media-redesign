@@ -1,0 +1,68 @@
+{
+ "read": "Dec. 1, 7:11 p.m. ET",
+ "readISO": "2026-12-01T19:11:26.186251-05:00",
+ "espnEvent": "401906775",
+ "urls": [
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906775",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/roster",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/150/roster",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/schedule",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/150/schedule",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/statistics",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/150/statistics",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/injuries",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/150/injuries",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/rankings",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261201&groups=50&limit=200",
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261202&groups=50&limit=200"
+ ],
+ "injuryFeeds": {
+  "florida": [],
+  "duke": [],
+  "summary": null
+ },
+ "leaders": {
+  "57": {
+   "pointsPerGame": [
+    "Thomas Haugh",
+    "17.4"
+   ],
+   "assistsPerGame": [
+    "Alex Condon",
+    "4.5"
+   ],
+   "reboundsPerGame": [
+    "Alex Condon",
+    "8.4"
+   ]
+  },
+  "150": {
+   "pointsPerGame": [
+    "Patrick Ngongba II",
+    "15.7"
+   ],
+   "assistsPerGame": [
+    "Cayden Boozer",
+    "4.0"
+   ],
+   "reboundsPerGame": [
+    "Patrick Ngongba II",
+    "7.9"
+   ]
+  }
+ },
+ "derived": {
+  "florida": {
+   "seven": 0,
+   "tallest": 83,
+   "sr": 7,
+   "fr": 2
+  },
+  "duke": {
+   "seven": 3,
+   "tallest": 86,
+   "sr": 5,
+   "fr": 6
+  }
+ }
+}

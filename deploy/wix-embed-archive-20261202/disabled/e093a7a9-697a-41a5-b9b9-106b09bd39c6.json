@@ -1,0 +1,12 @@
+{
+  "id": "e093a7a9-697a-41a5-b9b9-106b09bd39c6",
+  "revision": "1",
+  "name": "BACKUP - GBM - Category Hub v1 revision 2 before Sep 13 cleanup",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "BODY_END",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<style>#gbm-cats .gcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}#gbm-cats .gcbox{display:flex;align-items:center;min-height:64px;padding:14px 16px;background:#0F1E42;border:1px solid #22336A;border-left:3px solid #FA4616;color:#F2EFE6;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:16px;letter-spacing:-.01em;transition:border-color .18s,background .18s}#gbm-cats .gcbox:hover{background:#13204a;border-color:#FA4616}#gbm-cats .gcbox span{line-height:1.15}</style><script>(function(){if(window.__gbmCats)return;window.__gbmCats=1;var C=[['Football','gator-football'],['Recruiting','gator-recruiting'],['Transfer Portal','ncaa-transfer-portal'],['Basketball','gator-basketball'],['Women’s Basketball','gator-women-s-basketball'],['Baseball','gator-baseball'],['Softball','gator-softball'],['Gymnastics','gator-gymnastics'],['Golf','gator-golf'],['Tennis','gator-tennis'],['Track & Field','gator-track-field'],['Gators in the NFL','gators-in-the-nfl'],['Breaking News','gator-breaking-news'],['The Buddy Martin Show','the-buddy-martin-show']];function build(){var fp=document.getElementById('gbm-fp');if(!fp||document.getElementById('gbm-cats'))return;var boxes='';for(var i=0;i<C.length;i++){boxes+=\"<a class='gcbox' href='/gatorbait-media-blogs/categories/\"+C[i][1]+\"'><span>\"+C[i][0]+\"</span></a>\";}var sec=document.createElement('section');sec.id='gbm-cats';sec.className='sec';sec.innerHTML=\"<div class='w'><div class='sh'><h2>All Gator Sports</h2><a href='/gatorbait-media-blogs'>Every category</a></div><div class='gcgrid'>\"+boxes+\"</div></div>\";var all=fp.querySelectorAll('section');var target=null;for(var j=0;j<all.length;j++){if(all[j].querySelector('.cl')){target=all[j];break;}}if(target&&target.parentNode){target.parentNode.insertBefore(sec,target);}else{fp.appendChild(sec);}}build();setInterval(build,150);})();</script>"
+  }
+}

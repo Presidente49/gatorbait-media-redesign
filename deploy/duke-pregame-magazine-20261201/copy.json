@@ -1,0 +1,126 @@
+{
+  "_note": "Words the desk writes for the Florida-Duke pregame issue. build_issue.py adds every ESPN number. {read} becomes the read time (ET). No invented quotes: each quote below is verbatim from Franz Beard's Dec. 1 column (the wait is over: No. 3 Gators host Duke tonight). Keys starting with _ are notes.",
+  "issue": {
+    "number": "Florida-Duke Pregame",
+    "name": "Duke at Florida",
+    "date": "Tuesday, Dec. 1, 2026",
+    "week": "SEC-ACC Challenge · 9:30 p.m. ET · ESPN",
+    "tagline": "Independent Florida Gators coverage",
+    "pageTitle": "GatorBait Magazine | Pregame: No. 3 Florida vs. No. 13 Duke | Dec. 1, 2026"
+  },
+  "cover": {
+    "kicker": "SEC-ACC Challenge",
+    "date": "Tuesday, Dec. 1",
+    "line": "The wait is over",
+    "tip": "Tip 9:30 p.m. ET",
+    "tv": "ESPN",
+    "place": "Tower Hill Arena · Gainesville, Fla.",
+    "h1": "No. 3 Florida vs. No. 13 Duke",
+    "headline": "No. 3 Florida vs. No. 13 Duke: the pregame issue",
+    "dek": "Injury report, projected starters, both rosters, the polls and the SEC-ACC slate, with Franz Beard\u2019s preview. Tip is 9:30 p.m. ET on ESPN.",
+    "url": "/magazine",
+    "cta": "Read Franz Beard’s preview",
+    "gcCta": "Open the Game Center",
+    "image": {"id": "d3cfa5_f29787599c7a4bc59477451af8e41cc1", "ext": "png", "width": 1086, "height": 1448, "alt": "GatorBait Magazine Game Day Edition cover: The Wait Is Over, No. 3 Florida vs. No. 13 Duke, Tuesday, Dec. 1, 2026, tip 9:30 p.m. ET on ESPN. Photo illustration; archive photos by Chris Spears Photography."}
+  },
+  "gc": {
+    "label": "Game Center",
+    "title": "Follow the game live",
+    "text": "The Game Center carries the live score, play by play, box score and team stats. Everything else on this page is a pregame snapshot with its read time.",
+    "wait": "The Game Center opens on this page at 5 p.m. ET.",
+    "cta": "Open the Game Center",
+    "board": "/group/the-gatorbait-board/discussion",
+    "boardLabel": "Join the GatorBait Board game thread"
+  },
+  "info": [
+    ["Tip-off", "Tuesday, Dec. 1, 9:30 p.m. ET"],
+    ["TV", "ESPN"],
+    ["Venue", "{venue}"],
+    ["Event", "SEC-ACC Challenge"],
+    ["AP poll", "No. {rf} Florida · No. {rd} Duke"],
+    ["Coaches poll", "No. {cf} Florida · No. {cd} Duke"],
+    ["Records", "Florida {recf} · Duke {recd}"],
+    ["Last meeting", "Duke 67, Florida 66 at Cameron Indoor Stadium last season (Franz Beard)"]
+  ],
+  "stakes": {
+    "label": "What to know tonight",
+    "items": [
+      {"k": "The students", "v": "Florida students camped outside the arena Sunday night in the cold and rain. Tommy Haugh handed out pizza to the Rowdy Reptiles, Franz Beard reports.", "by": "Franz Beard, Dec. 1"},
+      {"k": "Last season", "v": "Duke won 67-66 at Cameron Indoor Stadium on a late three by Caleb Foster, and Beard writes that Haugh has had this game circled ever since.", "by": "Franz Beard, Dec. 1"},
+      {"k": "The losses", "v": "Florida’s one loss is 86-76 to Houston in the Players Era tournament in Las Vegas on Nov. 18. Duke has lost to Michigan State, 79-73, and to Illinois, 99-78.", "by": "Scores: ESPN. Context: Franz Beard"},
+      {"k": "The stakes", "v": "Todd Golden said Monday the Gators are \"treating it like a huge game.\" He said Florida does not need Duke to validate what it is doing, but that you need to win these games to stay where you are.", "by": "Golden’s Monday press conference, as reported by Franz Beard"}
+    ]
+  },
+  "injuries": {
+    "label": "Injury and availability report",
+    "jump": "Injuries",
+    "asOf": "As of {read}. Not a final game-day participation list.",
+    "source": "Sources: ESPN injury feeds for both teams, read {read} (nothing listed for either team); Todd Golden’s Monday press conference, as reported by Franz Beard, Dec. 1. Duke Athletics’ site could not be read from our server.",
+    "check": "Check back: status updates at game time. This is a snapshot, not a live feed.",
+    "teams": [
+      {"name": "Florida", "items": [
+        {"pos": "G", "name": "Boogie Fland", "cls": "Jr.", "status": "Not announced", "detail": "Right shoulder. Has missed the last two games. Golden on Monday: \"Still trying to figure it out.\""},
+        {"pos": "G", "name": "CJ Ingram", "cls": "So.", "status": "Getting close", "detail": "Golden said Monday Ingram is \"getting close\" and will probably be suited up tonight. Source: Golden, via Beard."}
+      ], "none": ""},
+      {"name": "Duke", "items": [], "none": "None reported by ESPN as of {read}."}
+    ]
+  },
+  "claims": {"florida_seven_footers": 0, "duke_seven_footers": 3, "florida_tallest_in": 83, "florida_seniors": 7, "duke_freshmen": 6},
+  "starters": {
+    "Florida": ["Alex Condon", "Rueben Chinyelu", "Thomas Haugh", "Urban Klavzar", "Denzel Aberdeen"],
+    "Duke": ["Patrick Ngongba II", "Joaquim Boumtje Boumtje", "Dame Sarr", "John Blackwell", "Cayden Boozer"],
+    "note": "Anticipated lineups per Franz Beard’s Dec. 1 column. Orange chips mark each team’s ESPN season leaders. Heights and classes are ESPN’s (Beard’s column lists Alex Condon at 7-0; ESPN lists 6-11).",
+    "source": "Sources: Franz Beard, Dec. 1; ESPN team leaders and rosters, read {read}. These are projections, not announced starters."
+  },
+  "expected_leaders": {
+    "florida": {"pointsPerGame": ["Thomas Haugh", "17.4"], "assistsPerGame": ["Alex Condon", "4.5"], "reboundsPerGame": ["Alex Condon", "8.4"]},
+    "duke": {"pointsPerGame": ["Patrick Ngongba II", "15.7"], "assistsPerGame": ["Cayden Boozer", "4.0"], "reboundsPerGame": ["Patrick Ngongba II", "7.9"]}
+  },
+  "size": {
+    "label": "Size and experience",
+    "note": "Built from the two rosters below. Heights and classes as ESPN lists them.",
+    "source": "Source: ESPN rosters, read {read}. Every figure here is computed from the roster tables on this page."
+  },
+  "schedule_ahead": 5,
+  "lead": {
+    "kicker": "Franz Beard · Lead story",
+    "title": "The wait is over: No. 3 Gators host Duke tonight",
+    "dek": "Tommy Haugh has had this game circled since last year’s one-point loss at Cameron. Todd Golden says the Gators do not need Duke to validate them, but he wants the win, and Boogie Fland’s status is still open.",
+    "author": "Franz Beard",
+    "date": "Dec. 1",
+    "url": "/post/the-wait-is-over-no-3-gators-host-duke-tonight",
+    "cta": "Read Franz Beard’s column",
+    "image": {"id": "d3cfa5_4f843a0a5613490584be82842ffbf631", "ext": "png", "width": 1600, "height": 900, "alt": "Florida vs. Duke pregame graphic: No. 3 Gators host No. 13 Duke, Tuesday, Dec. 1, 2026, 9:30 p.m. ET on ESPN.", "credit": "Graphic: GatorBait Media"}
+  },
+  "cards": {
+    "label": "More on Florida-Duke",
+    "items": [
+      {"kicker": "Buddy Martin · Column", "date": "Dec. 1", "title": "Free pizza for diligent camper-fans was like fishes and loaves", "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped four days for the Duke game, Buddy Martin writes.", "url": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves", "tip": "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves", "image": {"id": "d3cfa5_861c8a00159a4079b14bdac9a7348710", "al": "n", "ext": "jpg", "width": 960, "height": 885, "alt": "Students packed in line outside Gate 3 at the arena waiting for the Duke game. Photo by Chris Spears.", "credit": "Photo: Chris Spears"}},
+      {"kicker": "GatorBait Staff · Rosters", "date": "Dec. 1", "title": "Seven seniors, six freshmen: Florida and Duke, roster by roster", "excerpt": "Duke lists three players 7 feet or taller and six freshmen. Florida lists none that tall, but seven seniors. A roster-by-roster look at tonight’s matchup.", "url": "/post/florida-goes-deep-duke-goes-tall-the-two-rosters-compared", "tip": "Florida goes deep, Duke goes tall: The two rosters compared", "image": {"id": "16b519_42ed85d3056d4115bc41187e34fc1fc0", "al": "n", "ext": "jpg", "width": 3000, "height": 2416, "alt": "Florida guard drives around a screen set by Alex Condon, No. 21, during a game. Photo: Chris Spears, GatorBait Media.", "credit": "Photo: Chris Spears, GatorBait Media"}},
+      {"kicker": "Franz Beard · Column", "date": "Nov. 30", "title": "Two defenses with something to prove: the stops will decide Florida-Duke", "excerpt": "Houston outscored Florida 44-18 in the paint. Illinois’ guards scored 73 points against Duke. Beard says Tuesday may come down to who gets stops, and whether Boogie Fland’s right shoulder lets Florida defend the perimeter.", "url": "/post/the-big-question-for-florida-duke-where-is-the-defense", "tip": "The big question for Florida-Duke: Where is the defense?", "image": {"id": "ae876a_4bbf0c8d86b94cee858b2a1bd2eb946c", "ext": "jpg", "width": 1920, "height": 1080, "alt": "A Florida coach at a press-conference podium in front of a Gators sponsor backdrop.", "credit": "Photo courtesy of the University of Florida (UAA)"}}
+    ]
+  },
+  "more": {
+    "label": "More from GatorBait",
+    "items": [
+      {"kicker": "GatorBait Staff · Basketball", "date": "Dec. 1", "title": "Florida dismisses three women’s basketball players, including leading scorer Kiyomi McMiller", "excerpt": "Kiyomi McMiller, Jade Weathersby and Jordan Jones are out, effective immediately, the program announced Tuesday.", "url": "/post/florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller", "image": {"id": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251", "al": "n", "ext": "jpg", "width": 2000, "height": 1333, "alt": "A Florida women’s basketball player in a white No. 32 jersey dribbles past a defender in a red jersey. Photo: UAA Communications.", "credit": "Photo: UAA Communications"}},
+      {"kicker": "Franz Beard · Recruiting", "date": "Dec. 1", "title": "Florida’s 2027 class could be its best-ranked since 2013", "excerpt": "On the eve of Signing Day, Beard writes that Florida’s class is ranked No. 6, led by five-star tackle Maxwell Hiller and receiver Easton Royal.", "url": "/post/signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013", "tip": "Signing Day eve: Florida poised for its highest-ranked class since 2013", "image": {"id": "ae876a_48c4d4e71cab4eda8053ef7d733d14bb", "ext": "jpg", "width": 1920, "height": 1080, "alt": "A Florida football coach speaks at a press conference in front of a Gators sponsor backdrop.", "credit": "Photo courtesy of the University of Florida (UAA)"}},
+      {"kicker": "Buddy Martin · Column", "date": "Nov. 30", "title": "Buddy Martin on the SEC and LSU: hit them hard, but think before you expel a charter member", "excerpt": "Fine them, put them on probation, Martin says, but think hard before booting a charter member of the conference.", "url": "/post/boot-lsu-sankey-might-be-shooting-the-sec-in-its-own-purple-and-gold-foot", "tip": "Boot LSU? Sankey Might Be Shooting the SEC in Its Own Purple-and-Gold Foot", "image": {"id": "d3cfa5_8f6068c1d05b491493525cc02f4852bd", "ext": "jpg", "width": 1920, "height": 1080, "alt": "Tiger Stadium at night as LSU takes the field, with fireworks, smoke and a packed crowd.", "credit": "Photo by Katherine Seghers/LSU Strategic Communications. Graphic: GatorBait Media."}},
+      {"kicker": "GatorBait Staff · Recruiting", "date": "Nov. 30", "title": "The recruiting road closes, and Florida expects nearly its whole class in January", "excerpt": "Florida expects 26 of its 27 commitments to enroll early, per Gators Wire. The class is still No. 5 in the 247Sports Composite two days before signing.", "url": "/post/florida-recruiting-notebook-early-enrollees-dead-period-nov-30", "tip": "Recruiting Notebook: The road closes, and January fills up fast", "image": {"id": "d3cfa5_58efa2e815034435a4f11f4cb838469b", "ext": "jpg", "width": 1600, "height": 900, "alt": "GatorBait Recruiting Notebook series card: Recruiting Desk, commitments, targets and signing day.", "credit": "Cover graphic: GatorBait Media"}},
+      {"kicker": "GatorBait Staff · Football", "date": "Nov. 30", "title": "The 2027 roster reckoning begins, and the first question is at quarterback", "excerpt": "Jon Sumrall put retention and separation talks on hold until after Florida State. Florida won 26-10, so the decisions start now.", "url": "/post/sumrall-retention-week-2027-roster-quarterback", "tip": "Retention Week: Sumrall’s 2027 roster reckoning starts at quarterback", "image": {"id": "16b519_83edbb612ce447179d2d3d59ef908374", "al": "n", "ext": "jpg", "width": 458, "height": 700, "alt": "Florida quarterback Aaron Philo, No. 12, holds a football during warmups at Florida State on Nov. 27, 2026.", "credit": "Photo by Chris Spears, GatorBait Media"}}
+    ]
+  },
+  "reference": {
+    "label": "Reference desk",
+    "links": [
+      {"label": "All current stories", "url": "/gatorbait-media-blogs"},
+      {"label": "The GatorBait Board", "url": "/group/the-gatorbait-board/discussion"},
+      {"label": "Official Florida roster", "url": "https://floridagators.com/sports/mens-basketball/roster"},
+      {"label": "Florida basketball schedule", "url": "https://floridagators.com/sports/mens-basketball/schedule"}
+    ],
+    "next": "Florida vs. Vermont · Sunday, Dec. 6 · SEC Network."
+  },
+  "strings": {
+    "asOf": "Florida-Duke pregame, Tuesday, Dec. 1, 2026. Every number was read from ESPN on {read}; articles link to the original posts. Pregame snapshot, no live claims: the Game Center carries live data."
+  }
+}

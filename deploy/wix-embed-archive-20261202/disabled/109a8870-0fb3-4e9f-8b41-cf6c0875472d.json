@@ -1,0 +1,12 @@
+{
+  "id": "109a8870-0fb3-4e9f-8b41-cf6c0875472d",
+  "revision": "4",
+  "name": "GBM - AdSense Auto Ads Free Routes v1",
+  "enabled": false,
+  "loadOnce": false,
+  "position": "HEAD",
+  "embedData": {
+    "category": "ADVERTISING",
+    "html": "<script>(function(){try{var p=window.location.pathname||\"/\";var ok=p===\"/\"||p.indexOf(\"/post/\")===0||p.indexOf(\"/gatorbait-media-blogs\")===0;if(!ok)return;if(document.querySelector('script[data-gbm-adsense=\"1\"]')||document.querySelector('script[src*=\"pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6592453291626199\"]'))return;var s=document.createElement(\"script\");s.async=true;s.crossOrigin=\"anonymous\";s.src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6592453291626199\";s.setAttribute(\"data-gbm-adsense\",\"1\");document.head.appendChild(s);}catch(e){}})();</script>"
+  }
+}

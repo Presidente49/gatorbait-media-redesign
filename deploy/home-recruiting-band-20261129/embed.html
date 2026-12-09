@@ -1,0 +1,136 @@
+<!-- GBM - Home Recruiting Band v1 (Nov. 29, 2026). One slim promo band on / only. Kill switch: disable this embed. -->
+<style id="gbm-rband-css">
+#gbm-rband{box-sizing:border-box;margin:24px 0 0;padding:12px 14px;background:#08143A;color:#fff;font-family:Barlow,sans-serif;border-left:4px solid #FA4616;display:flex;flex-direction:column;gap:8px;contain:layout paint}
+#gbm-rband *{box-sizing:border-box;font-family:Barlow,sans-serif;margin:0}
+#gbm-rband .rb-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+#gbm-rband .rb-tag{display:inline-block;align-self:flex-start;background:#FA4616;color:#fff;font-size:11px;line-height:1;font-weight:800;letter-spacing:.1em;padding:3px 6px 2px;text-transform:uppercase}
+#gbm-rband .rb-h{font-size:18px;line-height:1.2;font-weight:700;color:#fff;overflow-wrap:anywhere}
+#gbm-rband .rb-sub{font-size:14px;line-height:1.35;font-weight:500;color:#D5DAEA}
+#gbm-rband .rb-links{display:flex;gap:8px;flex-wrap:wrap}
+#gbm-rband .rb-a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;flex:1 1 0;font-size:15px;font-weight:700;letter-spacing:.02em;text-decoration:none;white-space:nowrap;border:2px solid #FA4616;color:#fff;background:transparent}
+#gbm-rband .rb-a::after{content:'';width:7px;height:7px;margin-left:7px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
+#gbm-rband .rb-a.rb-p{background:#FA4616}
+#gbm-rband .rb-a:hover{text-decoration:underline}
+#gbm-rband .rb-a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (min-width:768px){
+#gbm-rband{margin-top:32px;flex-direction:row;align-items:center;justify-content:space-between;gap:24px;padding:16px 22px}
+#gbm-rband .rb-copy{flex:1 1 auto}
+#gbm-rband .rb-h{font-size:22px}
+#gbm-rband .rb-links{flex:0 0 auto;flex-wrap:nowrap}
+#gbm-rband .rb-a{flex:0 0 auto;padding:0 16px;font-size:16px}
+#gbm-rband .rb-sub{font-size:15px}
+}
+</style>
+<script>
+(function () {
+  'use strict';
+  if (window.__GBM_RBAND__) return;
+  window.__GBM_RBAND__ = { v: 1 };
+
+  // Copy switch, no redeploy: after this instant (Dec. 3, 11:59 p.m. ET) the band shows evergreen copy.
+  var EXPIRE_UTC = Date.UTC(2026, 11, 4, 4, 59, 0); // Dec. 4, 2026, 4:59 a.m. UTC
+  var ID = 'gbm-rband';
+  var SRC = '?src=home-band';
+  var WAIT_MS = 20000;
+
+  function now() { return typeof window.__GBM_RBAND_NOW === 'number' ? window.__GBM_RBAND_NOW : Date.now(); }
+  function isHome() { var p = location.pathname; return p === '/' || p === ''; }
+
+  function build() {
+    var live = now() <= EXPIRE_UTC;
+    var el = document.createElement('aside');
+    el.id = ID;
+    el.setAttribute('aria-label', 'Recruiting Desk');
+    el.setAttribute('data-mode', live ? 'signing-day' : 'evergreen');
+    var copy = document.createElement('div');
+    copy.className = 'rb-copy';
+    var tag = document.createElement('span');
+    tag.className = 'rb-tag';
+    tag.textContent = live ? 'New' : 'Recruiting';
+    var h = document.createElement('p');
+    h.className = 'rb-h';
+    h.textContent = live
+      ? 'Signing Day watch: We\u2019re tracking every Gators commitment and portal move.'
+      : 'Track every Gators commitment and portal move, and talk about it on the GatorBait Board.';
+    copy.appendChild(tag);
+    copy.appendChild(h);
+    if (live) {
+      var sub = document.createElement('p');
+      sub.className = 'rb-sub';
+      sub.textContent = 'Our Recruiting Desk is updated around the clock through Signing Day, Wednesday, Dec. 2. Talk about it on the new GatorBait Board.';
+      copy.appendChild(sub);
+    }
+    var links = document.createElement('div');
+    links.className = 'rb-links';
+    [['/recruiting', 'Recruiting Desk', 'rb-a rb-p'], ['/transfer-portal', 'Transfer Portal', 'rb-a'], ['/group/the-gatorbait-board/discussion', 'Message Board', 'rb-a']].forEach(function (l) {
+      var a = document.createElement('a');
+      a.href = l[0] + SRC;
+      a.className = l[2];
+      a.textContent = l[1];
+      links.appendChild(a);
+    });
+    el.appendChild(copy);
+    el.appendChild(links);
+    return el;
+  }
+
+  // Insert only where nothing on screen moves: the first slot that starts at least SAFE px below
+  // the visible screen, judged only after the page has settled (load + fonts), because the home
+  // reflows by hundreds of px during startup. Inserting below the screen moves nothing the reader sees.
+  var SAFE = 120;
+  function anchor(main) {
+    var bottom = window.innerHeight + SAFE;
+    var picks = ['.gl-follow', '.bc-body', '.sh-lower'];
+    for (var i = 0; i < picks.length; i++) {
+      var n = main.querySelector(':scope > ' + picks[i]);
+      if (n && n.getBoundingClientRect().top >= bottom) return n;
+    }
+    return null;
+  }
+
+  function tryMount() {
+    if (!isHome() || document.getElementById(ID)) return;
+    var main = document.querySelector('#gbm-live.gbm-sports-home #sh-main');
+    if (!main || !main.querySelector(':scope > .bc-hero') || !main.querySelector(':scope > .gl-follow')) return;
+    var at = anchor(main);
+    if (at) at.parentNode.insertBefore(build(), at); // no slot below the screen: skip this view
+  }
+
+  function settled(cb) {
+    function fonts() {
+      var f = document.fonts && document.fonts.ready;
+      var go = function () { requestAnimationFrame(function () { requestAnimationFrame(cb); }); };
+      if (f && f.then) f.then(go, go); else go();
+    }
+    if (document.readyState === 'complete') fonts();
+    else window.addEventListener('load', fonts, { once: true });
+  }
+
+  var mo = null, timer = 0, raf = 0, gen = 0;
+  function stop() {
+    if (mo) { mo.disconnect(); mo = null; }
+    if (timer) { clearTimeout(timer); timer = 0; }
+  }
+  function start() {
+    stop();
+    var my = ++gen;
+    if (!isHome()) { var old = document.getElementById(ID); if (old) old.remove(); return; }
+    settled(function () {
+      if (my !== gen) return;
+      tryMount();
+      if (!window.MutationObserver) return;
+      // Stays on for WAIT_MS only, so a home re-render in that window gets the band back once.
+      mo = new MutationObserver(function () {
+        if (raf) return;
+        raf = requestAnimationFrame(function () { raf = 0; tryMount(); });
+      });
+      mo.observe(document.body || document.documentElement, { childList: true, subtree: true });
+      timer = setTimeout(stop, WAIT_MS); // bounded: never a permanent observer
+    });
+  }
+
+  window.addEventListener('popstate', start);
+  window.addEventListener('gbmroutechange', start);
+  start();
+})();
+</script>

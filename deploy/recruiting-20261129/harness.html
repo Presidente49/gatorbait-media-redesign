@@ -1,11 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recruiting tracker harness</title><meta name="description" content="harness">
-<style>body{margin:0;background:#fff}#gbm-site-header{background:#0021A5;color:#fff;font:700 18px Barlow,Arial,sans-serif;padding:16px}#SITE_PAGES{padding:24px 16px;font:16px Barlow,Arial,sans-serif;color:#4a5570;border-top:1px dashed #c5ccdb}</style>
+<style>body{margin:0;background:#fff}#gbm-site-header{background:#0021A5;color:#fff;font:700 18px Barlow,Arial,sans-serif;padding:16px}#SITE_PAGES{min-height:1500px;box-sizing:border-box;padding:24px 16px;font:16px Barlow,Arial,sans-serif;color:#4a5570;border-top:1px dashed #c5ccdb}</style>
 </head><body>
-<!-- Local preview. Default is the live mode: the tracker sits above the section's story list (keep). Add ?solo=1 to see it as the whole page. -->
+<!-- Local preview. The Signee Board bundle loads first, as the loader starts it beside the tracker (?noboard=1 leaves it out; ?board=<ms> starts it late, as a slow connection would). Default is the live mode: the tracker sits above the section's story list (keep). Add ?solo=1 to see it as the whole page,
+     #portal to open at the Transfer Portal section. The built-in snapshots are shown; ?pfeed=<url> loads portal data from <url> instead (the QA script
+     serves its test fixture that way). -->
 <div id="gbm-site-header">GatorBait Media (harness header)</div>
-<div id="SITE_CONTAINER"><div id="SITE_PAGES">The Recruiting section's story list starts here on the live page.</div></div>
-<script>window.__GBM_RECRUIT_CFG__={force:1,feed:'',keep:!/[?&]solo=1/.test(location.search)};</script>
+<div id="SITE_CONTAINER"><div id="SITE_PAGES">The Recruiting section's story list starts here on the live page. (Held tall, like the live list, so a deep link can scroll.)</div></div>
+<!-- ?bodyscroll=1 reproduces the live Wix page, where the body is the scroller (html fixed height, body overflow-y: scroll), so
+     window.scrollTo and window.scrollY do nothing. -->
+<script>if(/[?&]bodyscroll=1/.test(location.search)){var s=document.createElement('style');s.textContent='html{height:100%;overflow:hidden}body{height:100%;overflow-y:scroll}';document.head.appendChild(s);}</script>
+<script>window.__GBM_RECRUIT_CFG__={force:1,feed:'',portalFeed:decodeURIComponent((/[?&]pfeed=([^&#]+)/.exec(location.search)||[0,''])[1]),keep:!/[?&]solo=1/.test(location.search)};</script>
+<script>(function(){var q=/[?&]board=(\d+)/.exec(location.search);if(/[?&]noboard=1/.test(location.search))return;
+if(!q){document.write('<script src="../../sports-live/recruiting-board.js"><\/script>');return}
+window.__GBM_BOARD_P__=new Promise(function(r){setTimeout(function(){var s=document.createElement('script');s.src='../../sports-live/recruiting-board.js';s.onload=function(){r(1)};s.onerror=function(){r(0)};document.head.appendChild(s)},+q[1])})})();</script>
 <script src="../../sports-live/recruiting-tracker.js"></script>
 </body></html>

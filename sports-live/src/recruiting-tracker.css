@@ -11,35 +11,58 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit a:focus-visible,#gbm-recruit button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
 #gbm-recruit small{display:block;font:500 13px/1.4 var(--f);color:var(--mute)}
 #gbm-recruit .rt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-#gbm-recruit .rt-w{max-width:1280px;margin:0 auto;padding:0 16px 16px}
-#gbm-recruit .rt-in{border-top:6px solid var(--or)}
+#gbm-recruit .rt-w{max-width:1280px;margin:0 auto;padding:0 16px 10px}
+#gbm-recruit .rt-in{padding-top:8px}
+/* The hero (the page's h1) sits above the Signee Board, on the board's width, under the orange rule that used to cap the whole tracker. */
+#gbm-recruit .rt-wh{max-width:1760px;padding-bottom:0}
+#gbm-recruit .rt-wh .rt-hero{border-top:6px solid var(--or)}
+#gbm-recruit .rt-c27{scroll-margin-top:104px}
 
-#gbm-recruit .rt-hero{padding:14px 0 10px}
-#gbm-recruit .rt-k{font:700 13px/1.3 var(--c);letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+#gbm-recruit .rt-hero{padding:12px 0 6px}
 #gbm-recruit h1{margin:4px 0 6px;font:800 34px/.95 var(--c);text-transform:uppercase;letter-spacing:-.005em;color:var(--blue)}
-#gbm-recruit .rt-asof{font:500 15px/1.45 var(--f);color:var(--mute)}
+#gbm-recruit .rt-intro{display:inline;margin-right:.35em;font:400 16px/1.45 var(--f);color:var(--ink)}
+#gbm-recruit .rt-asof{display:inline;font:500 15px/1.45 var(--f);color:var(--mute)}
 #gbm-recruit .rt-asof b{color:var(--ink);font-weight:700}
 #gbm-recruit .rt-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}
 #gbm-recruit .rt-tile{min-width:0;padding:8px 10px 10px;background:var(--soft);border-top:4px solid var(--blue)}
 #gbm-recruit .rt-big{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px}
 #gbm-recruit .rt-big b{font:800 32px/1 var(--c);color:var(--blue);white-space:nowrap}
-#gbm-recruit .rt-big span{font:700 12px/1.2 var(--c);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+#gbm-recruit .rt-big span{font:700 13px/1.2 var(--c);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
 #gbm-recruit .rt-svc{margin-top:4px;font:700 14px/1.25 var(--f);color:var(--ink)}
-#gbm-recruit .rt-tile small{margin-top:2px;font-size:12px;line-height:1.3}
-#gbm-recruit .rt-cnt{list-style:none;margin-top:10px;font:500 15px/1.4 var(--f);color:var(--ink)}
+#gbm-recruit .rt-tile small{margin-top:2px;font-size:13px;line-height:1.3}
+#gbm-recruit .rt-cnt{list-style:none;margin-top:8px;font:500 15px/1.4 var(--f);color:var(--ink)}
 #gbm-recruit .rt-cnt b{display:inline-block;min-width:44px;font:800 17px/1.2 var(--c);letter-spacing:.04em;color:var(--blue)}
+#gbm-recruit .rt-lm{margin-top:8px;font:400 14px/1.4 var(--f);color:var(--ink)}
+#gbm-recruit .rt-lm b{font-weight:700}
 #gbm-recruit .rt-p{margin-top:6px;font:400 15px/1.4 var(--f);color:var(--mute)}
-#gbm-recruit .rt-sign{margin-top:10px;padding:8px 12px;background:#fff6f1;border-left:5px solid var(--or);font:400 14px/1.45 var(--f);color:var(--ink)}
+#gbm-recruit .rt-sign{margin-top:10px;padding:6px 12px;background:#fff6f1;border-left:5px solid var(--or);font:400 14px/1.45 var(--f);color:var(--ink)}
 
-#gbm-recruit .rt-lh{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:12px}
+/* Transfer Portal (#portal): heading, one summary line, the window line, then three closed groups. It shares the summary's stack. */
+#gbm-recruit .rt-side{min-width:0}
+#gbm-recruit .rt-port{margin-top:10px;scroll-margin-top:8px}
+#gbm-recruit .rt-port>h2{font:800 22px/1.1 var(--c);text-transform:uppercase;color:var(--blue)}
+#gbm-recruit .rt-ps{margin-top:3px;font:500 15px/1.4 var(--f);color:var(--ink)}
+#gbm-recruit .rt-ps b{font:800 16px/1 var(--c);color:var(--blue)}
+#gbm-recruit .rt-pw{margin-top:4px;padding-left:10px;border-left:4px solid var(--or);font:400 14px/1.45 var(--f);color:var(--ink)}
+#gbm-recruit .rt-pw b{font-weight:700}
+#gbm-recruit .rt-ps+.rt-pw{font-size:13px;line-height:1.4}
+#gbm-recruit .rt-nw{white-space:nowrap}
+#gbm-recruit .rt-pg{margin-top:8px;border-bottom:1px solid var(--line)}
+#gbm-recruit .rt-pqs{max-width:78ch}
+#gbm-recruit .rt-cards+.rt-pqs{margin-top:12px}
+#gbm-recruit .rt-pq{font:400 15px/1.45 var(--f);color:var(--ink)}
+#gbm-recruit .rt-pq+.rt-pq{margin-top:10px}
+#gbm-recruit .rt-pq small{margin-top:2px}
+
+#gbm-recruit .rt-lh{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:8px}
 #gbm-recruit .rt-lh h2{display:flex;align-items:center;gap:8px;font:800 22px/1.1 var(--c);text-transform:uppercase;color:var(--blue)}
 #gbm-recruit .rt-gc{display:inline-block;min-width:26px;padding:3px 7px;text-align:center;font:700 14px/1.1 var(--c);letter-spacing:.04em;color:#fff;background:var(--blue)}
-#gbm-recruit .rt-all{flex:0 0 auto;min-width:96px;min-height:36px;margin:0;padding:0 12px;border:1px solid #b9c2d6;border-radius:0;background:#fff;color:var(--blue);font:700 14px/1 var(--c);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#gbm-recruit .rt-all{flex:0 0 auto;min-width:96px;min-height:44px;margin:0;padding:0 12px;border:1px solid #b9c2d6;border-radius:0;background:#fff;color:var(--blue);font:700 14px/1 var(--c);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 #gbm-recruit .rt-all:hover{border-color:var(--blue)}
 #gbm-recruit .rt-cols,#gbm-recruit .rt-more{border-bottom:1px solid var(--line)}
-#gbm-recruit .rt-more{margin-top:10px}
+#gbm-recruit .rt-more{margin-top:6px}
 #gbm-recruit details{display:block;border-top:1px solid var(--line)}
-#gbm-recruit summary{display:flex;align-items:center;gap:10px;min-height:43px;padding:0 12px;cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none}
+#gbm-recruit summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none}
 #gbm-recruit summary::-webkit-details-marker{display:none}
 #gbm-recruit summary::marker{content:""}
 #gbm-recruit summary h2,#gbm-recruit summary h3{font:700 17px/1.2 var(--c);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
@@ -51,20 +74,24 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit .rt-pi{margin-bottom:10px;font:400 15px/1.45 var(--f);color:var(--mute);max-width:78ch}
 #gbm-recruit .rt-sub{display:flex;align-items:center;gap:8px;margin:14px 0 8px;font:700 16px/1.2 var(--c);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
 #gbm-recruit .rt-pi+.rt-sub{margin-top:0}
+/* Basketball group: a list label or the next line after a card list or a portal line keeps its distance. */
+#gbm-recruit .rt-cards+.rt-pi,#gbm-recruit .rt-pq+.rt-pi{margin-top:12px}
+#gbm-recruit .rt-pi .rt-gc{margin-left:4px}
 
 #gbm-recruit .rt-cards{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px}
 #gbm-recruit .rt-card{min-width:0;padding:12px 14px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue)}
 #gbm-recruit .rt-ct{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
 #gbm-recruit .rt-nm{font:800 22px/1.1 var(--c);letter-spacing:.01em;text-transform:none;color:var(--ink)}
-#gbm-recruit .rt-b{display:inline-block;padding:3px 7px;font:700 12px/1.2 var(--c);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+#gbm-recruit .rt-b{display:inline-block;padding:3px 7px;font:700 13px/1.2 var(--c);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 #gbm-recruit .rt-b.ok{background:var(--blue);color:#fff}
 #gbm-recruit .rt-b.un{background:#fff;color:var(--ink);border:1px solid var(--or);box-shadow:inset 3px 0 0 var(--or);padding-left:10px}
 #gbm-recruit .rt-mm{margin-top:4px;font:700 15px/1.3 var(--f);color:var(--ink)}
 #gbm-recruit .rt-nt{margin-top:6px;font:400 14px/1.45 var(--f);color:var(--mute)}
 #gbm-recruit dl{margin-top:4px}
 #gbm-recruit dl>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding-top:6px}
-#gbm-recruit dt{font:700 12px/1.75 var(--c);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+#gbm-recruit dt{font:700 13px/1.6 var(--c);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 #gbm-recruit dd{min-width:0;font:400 15px/1.4 var(--f);color:var(--ink)}
+#gbm-recruit dd a,#gbm-recruit .rt-pq a,#gbm-recruit .rt-lm a,#gbm-recruit .rt-pw a{padding-block:4px}
 #gbm-recruit .rt-r{list-style:none}
 #gbm-recruit .rt-r li+li{margin-top:6px}
 #gbm-recruit .rt-r b{font-weight:700}
@@ -78,12 +105,22 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit .rt-src p+p{margin-top:10px}
 #gbm-recruit .rt-src b{color:var(--ink)}
 
+/* Under 1180 px the page is one stack: summary, then the 2027 commitments, then the Transfer Portal, then the rest. CSS order only. */
+@media(max-width:1179.98px){
+#gbm-recruit .rt-in{display:flex;flex-direction:column}
+#gbm-recruit .rt-side,#gbm-recruit .rt-list{display:contents}
+#gbm-recruit .rt-top{order:1}
+#gbm-recruit .rt-c27{order:2}
+#gbm-recruit .rt-port{order:3}
+#gbm-recruit .rt-more{order:4}
+}
 @media(min-width:600px){#gbm-recruit .rt-w{padding:0 24px 20px}}
 @media(min-width:720px){
 #gbm-recruit .rt-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;align-items:start;border-bottom:0}
 #gbm-recruit .rt-cols.rt-one{grid-template-columns:minmax(0,1fr)}
 #gbm-recruit .rt-col{border-bottom:1px solid var(--line)}
 }
+@media(min-width:1000px){#gbm-recruit .rt-wh{padding-left:28px;padding-right:28px}}
 @media(min-width:1180px){
 #gbm-recruit .rt-in{display:grid;grid-template-columns:360px minmax(0,1fr);gap:0 40px;align-items:start}
 #gbm-recruit h1{font-size:40px}

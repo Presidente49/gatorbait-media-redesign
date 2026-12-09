@@ -1,0 +1,212 @@
+{
+ "summary": {
+  "label": "after-chromium-390-home-article-hash",
+  "engine": "chromium",
+  "videoClickOffsetS": 7.17,
+  "width": 390,
+  "kind": "home-article-hash",
+  "startUrl": "https://www.gatorbaitmedia.com/",
+  "href": "/post/florida-gators-2026-roster-and-schedule-update-auburn-opens-sec-play#schedule",
+  "endUrl": "https://www.gatorbaitmedia.com/post/florida-gators-2026-roster-and-schedule-update-auburn-opens-sec-play#schedule",
+  "candidate": "v6-under-test.html",
+  "navigation": "full page load (new document)",
+  "clickCaptureFirst": true,
+  "afterDispatch": {
+   "ev": "click-after-dispatch",
+   "vtOut": true,
+   "dp": true,
+   "doc": "wkewu",
+   "t": 1796004330850,
+   "path": "/"
+  },
+  "bubbleReachedDocument": false,
+  "navigateEvents": [
+   {
+    "type": "push",
+    "hash": false,
+    "dest": "/post/florida-gators-2026-roster-and-schedule-update-auburn-opens-sec-play"
+   }
+  ],
+  "pushStates": [],
+  "firstOutMs": 6,
+  "newDocFirstSampleMs": 450,
+  "firstInMs": 1045,
+  "vtClassesSeen": [
+   "gbm-vt-out",
+   "gbm-vt-in",
+   "gbm-vt-go"
+  ],
+  "minOpacityOld": 0,
+  "minOpacityNew": 0,
+  "fullyVisibleMs": 2869,
+  "clsNewPage": 1.0105,
+  "shiftsNewPage": [
+   {
+    "ms": 4474,
+    "v": 0.0009,
+    "src": [
+     "gbm-ms-shop"
+    ]
+   },
+   {
+    "ms": 5447,
+    "v": 1,
+    "src": [
+     "bgLayers_pageBackground_uix2p"
+    ]
+   },
+   {
+    "ms": 5715,
+    "v": 0.0096,
+    "src": [
+     "DIV",
+     "DIV",
+     "DIV"
+    ]
+   }
+  ],
+  "errors": [
+   "console Access to fetch at 'https://www.youtube.com/feeds/videos.xml?channel_id=UCtR8b1sKFuwaRjKy5BiXRvA' from origin 'https://www.gatorbaitmedia.com' has been blocked by CORS policy: No 'Access-Control-Allow",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Error: Controller loading error. Please check https://bo.wix.com/pages/yoshi/docs/editor-flow/issues/controller-error for more info\n    at https://static.parastorage.com/services/adsense-editor-ooi/1.",
+   "console Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+   "console Access to fetch at 'https://sentry.wixpress.com/api/6129/envelope/?sentry_key=bcea6319e2dd4b1aaecfde5bec98f9ed&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.120.3' from origin 'https://",
+   "console Failed to load resource: net::ERR_FAILED",
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "console Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ]
+ },
+ "strip50ms": [
+  {
+   "ms": 0,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 1,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 50,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.824,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 100,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0.426,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 150,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 200,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 250,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 300,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 350,
+   "doc": "old",
+   "vt": "gbm-vt-out",
+   "op": 0,
+   "cls": 0.1041,
+   "y": 0
+  },
+  {
+   "ms": 450,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 500,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 550,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 600,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 650,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 700,
+   "doc": "new",
+   "vt": "-",
+   "op": null,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1000,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  },
+  {
+   "ms": 1250,
+   "doc": "new",
+   "vt": "gbm-vt-in",
+   "op": 0,
+   "cls": 0,
+   "y": 0
+  }
+ ]
+}

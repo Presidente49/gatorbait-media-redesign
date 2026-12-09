@@ -1,0 +1,116 @@
+{
+ "$comment": "The cover image of every story in the Signing Day issue, as the live post carries it. A read-only copy of Wix Blog v3 Query Posts (POST https://www.wixapis.com/v3/posts/query, filter slug $hasSome, fieldset URL) for the production site. build_issue.py joins it to copy.json by post slug, so no image id, size or alt text is typed into copy.json and the issue cannot keep a cover the post no longer has. To re-sync after a cover change, run the same query and replace the cover blocks here. The alt text is the post's own (media.altText, else media.wixMedia.image.altText). The credit is typed: the closing credit sentence of that alt text, or the credit the earlier issue carried for a photo that did not change.",
+ "read": {
+  "site": "18fb3a4e-d7f6-414a-aeb9-3047db3ea115",
+  "source": "Wix Blog v3 Query Posts, read-only",
+  "readAt": "2026-12-02T22:26Z",
+  "readAtET": "Dec. 2, 2026, 5:26 p.m. ET",
+  "verifiedAgainLive": "All eight cover ids, sizes and last-published times re-read from Wix Blog v3 at 8:02 p.m. ET Dec. 2 and they match this file; the Live post cover is the signee montage B."
+ },
+ "posts": {
+  "signing-day-live-florida-s-2027-class-signs": {
+   "postId": "a9c14f1a-175c-4ca8-ae4c-7d09973ffae9",
+   "lastPublished": "2026-12-02T22:06:25.094Z",
+   "cover": {
+    "id": "d3cfa5_2b4b17fe60ae4788b95aab3a243a4869",
+    "ext": "jpg",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Six Florida football signees in official signing-day portraits. Photos: Florida Athletics.",
+    "credit": "Photos: Florida Athletics",
+    "file": "2026.12.2 Signing Day Live cover - Florida 2027 signees montage B (Photos by Florida Athletics).jpg"
+   }
+  },
+  "signing-day-tracker-follow-every-gators-signing-all-day": {
+   "postId": "5dfb356d-7796-401e-9f51-ee46d361071b",
+   "lastPublished": "2026-12-02T22:06:25.819Z",
+   "cover": {
+    "id": "16b519_def32a1436b9454a907cca7674a69058",
+    "ext": "jpg",
+    "width": 3000,
+    "height": 2091,
+    "alt": "Florida players celebrate on the turf in front of Gators fans after the 26-10 win at Florida State on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+    "credit": "Photo: Chris Spears, GatorBait Media",
+    "file": "11.27.26 Florida football vs FSU (csp5) (77 of 88).jpg"
+   }
+  },
+  "signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013": {
+   "postId": "98ffcf9c-3bfe-41da-8ad9-e7845f5400c6",
+   "lastPublished": "2026-12-01T11:14:00Z",
+   "cover": {
+    "id": "ae876a_48c4d4e71cab4eda8053ef7d733d14bb",
+    "ext": "jpg",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Florida head coach Jon Sumrall at the postgame press conference after Florida's 26-10 win at Florida State on Nov. 27, 2026. Frame from Florida Gators/UAA video.",
+    "credit": "Photo courtesy of the University of Florida (UAA)",
+    "file": "cover-sumrall-fsu-postgame-900s.jpg"
+   }
+  },
+  "florida-recruiting-notebook-early-enrollees-dead-period-nov-30": {
+   "postId": "13f5c70d-857a-4764-8d51-04e30680952e",
+   "lastPublished": "2026-11-30T13:10:30.117Z",
+   "cover": {
+    "id": "16b519_c39f0066989748f4932442a823596654",
+    "ext": "jpg",
+    "width": 3000,
+    "height": 2216,
+    "alt": "Florida's No. 13 sprints upfield past a Florida State defender in the Gators' 26-10 win on Nov. 27, 2026. Photo: Chris Spears, GatorBait Media.",
+    "credit": "Photo: Chris Spears, GatorBait Media",
+    "file": "11.27.26 Florida football vs FSU (csp5) (68 of 88).jpg"
+   }
+  },
+  "turnovers-sink-gators-duke-beats-no-3-florida-74-63": {
+   "postId": "fa385f76-b8db-431b-b24a-d355b054c408",
+   "lastPublished": "2026-12-02T04:46:58.527Z",
+   "cover": {
+    "id": "d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca",
+    "ext": "jpg",
+    "width": 1368,
+    "height": 770,
+    "alt": "Florida's Thomas Haugh (No. 10) goes up for a shot over Duke's No. 21 under the basket. Photo: Chris Spears, GatorBait Media.",
+    "credit": "Photo: Chris Spears, GatorBait Media",
+    "file": "Florida-Duke banner_ Haugh over Duke No. 21 (GatorBait Media).jpg"
+   }
+  },
+  "gators-own-the-glass-lead-duke-32-30-at-the-half": {
+   "postId": "06394c56-e398-476c-b755-15b5256c93dd",
+   "lastPublished": "2026-12-02T04:46:31.820Z",
+   "cover": {
+    "id": "d3cfa5_b774edb9313b47378c9071de19c55def",
+    "ext": "jpg",
+    "width": 1280,
+    "height": 718,
+    "alt": "Fans and courtside guests watch from the baseline during the Florida-Duke game at the O'Connell Center on Dec. 1, 2026. Photo: Chris Spears, GatorBait Media.",
+    "credit": "Photo: Chris Spears, GatorBait Media",
+    "file": "2026.12.1 Fla vs Duke - 14 courtside crowd (Photo by Chris Spears).jpg"
+   }
+  },
+  "free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves": {
+   "postId": "01732a57-810a-4b70-b8b5-7aafa6ec11fd",
+   "lastPublished": "2026-12-01T11:36:30Z",
+   "cover": {
+    "id": "d3cfa5_861c8a00159a4079b14bdac9a7348710",
+    "ext": "jpg",
+    "width": 960,
+    "height": 885,
+    "alt": "Students packed in line outside Gate 3 at the arena waiting for the Duke game. Photo by Chris Spears.",
+    "credit": "Photo: Chris Spears",
+    "file": "Free Pizza Camper-Fans (Photo by Chris Spears).jpg"
+   }
+  },
+  "florida-dismisses-three-women-s-basketball-players-including-leading-scorer-kiyomi-mcmiller": {
+   "postId": "b675f707-647e-42d7-b656-86955b985e03",
+   "lastPublished": "2026-12-02T23:58:13.843Z",
+   "cover": {
+    "id": "d3cfa5_7226a504d16f4eacbc61ac3f95fad251",
+    "ext": "jpg",
+    "width": 2000,
+    "height": 1333,
+    "alt": "Florida women's basketball guard Kiyomi McMiller drives to the basket. Photo: UAA Communications.",
+    "credit": "Photo: UAA Communications",
+    "file": "Kiyomi McMiller driving - Florida women's basketball (UAA).jpg"
+   }
+  }
+ }
+}

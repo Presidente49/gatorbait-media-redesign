@@ -1,0 +1,13 @@
+{
+  "id": "00a976dd-49ca-4894-aaf6-bcf131a268d4",
+  "revision": "4",
+  "name": "GBM - Remove Franz Morning Promo v1 [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": false,
+  "domain": "gatorbaitmedia.com",
+  "position": "HEAD",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<script>(function(){\n    function isHome(){var p=(location.pathname||'').replace(/\\/+$/,'');return p===''||p==='/';}\n    function norm(s){return (s||'').replace(/\\s+/g,' ').trim();}\n    function removePromo(){\n      if(!isHome()) return false;\n      var nodes=document.querySelectorAll('h1,h2,h3,h4,p,span,div,section');\n      var anchor=null;\n      for(var i=0;i<nodes.length;i++){\n        var t=norm(nodes[i].textContent);\n        if(t==='FREE EVERY MORNING'||t.indexOf('FREE EVERY MORNING')===0){anchor=nodes[i];break;}\n      }\n      if(!anchor) return false;\n      var el=anchor;\n      for(var j=0;j<10&&el&&el!==document.body;j++,el=el.parentElement){\n        var text=norm(el.innerText||el.textContent);\n        if(/Franz Beard[’']s Thoughts of the Day/i.test(text)&&/GET IT FREE/i.test(text)){\n          el.remove();\n          return true;\n        }\n        if(el.tagName==='MAIN'||el.id==='SITE_PAGES'||/SITE_PAGES/.test(el.id||'')) break;\n      }\n      return false;\n    }\n    removePromo();\n    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',removePromo,{once:true});\n    [25,75,150,300,600,1200,2400,5000].forEach(function(ms){setTimeout(removePromo,ms)});\n    try{var o=new MutationObserver(removePromo);o.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},12000)}catch(e){}\n  })();</script>"
+  }
+}

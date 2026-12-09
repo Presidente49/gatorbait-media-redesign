@@ -1,0 +1,5 @@
+# Recruiting Watch outputs live on the bot-only branch data/recruiting-watch, never on main.
+# tools/recruiting/watch-branch.mjs restores them here, tools/recruiting/watch.mjs updates them, and
+# watch-branch.mjs publishes them back. Read the feed on that branch: recruiting/watch/NEW.md first.
+*
+!.gitignore

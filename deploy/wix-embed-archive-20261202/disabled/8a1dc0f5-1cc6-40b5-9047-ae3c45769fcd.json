@@ -1,0 +1,13 @@
+{
+  "id": "8a1dc0f5-1cc6-40b5-9047-ae3c45769fcd",
+  "revision": "2",
+  "name": "GBM - Message Board 404 Guard [SAFE MODE OFF]",
+  "enabled": false,
+  "loadOnce": false,
+  "domain": "gatorbaitmedia.com",
+  "position": "HEAD",
+  "embedData": {
+    "category": "ESSENTIAL",
+    "html": "<script>\n(function(){\n  function cleanText(s){return (s||\"\").replace(/\\s+/g,\" \").trim().toLowerCase();}\n  function hideDeadMessageBoardLinks(){\n    var links=document.querySelectorAll('a[href]');\n    for(var i=0;i<links.length;i++){\n      var a=links[i];\n      var t=cleanText(a.textContent);\n      var h=(a.getAttribute('href')||'').toLowerCase();\n      var deadText=(t==='message board'||t==='message boards'||t==='forum'||t==='forums'||t==='discussion board');\n      var deadHref=(h.indexOf('/message-board')!==-1||h.indexOf('/messageboard')!==-1||h.indexOf('/forums')!==-1||h.indexOf('/forum')!==-1);\n      if(deadText||deadHref){\n        var row=a.closest('li,[role=\"menuitem\"]');\n        (row||a).style.setProperty('display','none','important');\n        (row||a).setAttribute('aria-hidden','true');\n      }\n    }\n  }\n  function guardOldRoute(){\n    var p=(location.pathname||'').toLowerCase().replace(/\\/+$/,'');\n    if(p==='/message-board'||p==='/messageboard'||p==='/forum'||p==='/forums'){\n      location.replace('/');\n      return true;\n    }\n    return false;\n  }\n  if(guardOldRoute()) return;\n  hideDeadMessageBoardLinks();\n  if(document.readyState==='loading'){\n    document.addEventListener('DOMContentLoaded',hideDeadMessageBoardLinks,{once:true});\n  }\n  try{\n    var o=new MutationObserver(hideDeadMessageBoardLinks);\n    o.observe(document.documentElement,{childList:true,subtree:true});\n    setTimeout(function(){o.disconnect()},10000);\n  }catch(e){}\n  [250,750,1500,3000].forEach(function(ms){setTimeout(hideDeadMessageBoardLinks,ms)});\n})();\n</script>"
+  }
+}

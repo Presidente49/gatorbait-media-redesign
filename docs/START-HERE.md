@@ -59,6 +59,10 @@ Brenden, Dec. 5, 2026: "The background should have those scales" and "I like the
 3. **Photos:** only cleared photos (Chris Spears's game photos, with credit on the card; the held headdress, cigar and banner photos stay out) or images already used on the site. Never an image under 1,000 px wide as a hero without saying so.
 4. **Share images:** every link people share (stories, categories, pages) needs a branded og:image. Blog category covers are set (14 categories, Dec. 5, #34 receipts); keep new ones to the same look.
 
+## Think like a magazine — owner direction, Dec. 9, 2026
+
+Brenden, Dec. 9: "We gotta think like a magazine, so we have to have lots of variety and great graphics, things with several layers on them, things that look extremely clean and professional and sized correctly." Every cover and graphic: real variety across any run of covers (no repeated image, no one look on five stories in a row), layered compositions (photo, type, brand elements), clean and professional, sized to the destination (16:9 at 1600x900 or larger, checked at 390 and 1366). The Codex AP Mode route in "Standing art route" makes the art; Jarvis audits the newest 15 covers for repeats before and after each swap (deploy/cover-audit-20261209/ is the template).
+
 ## Homepage lead: Franz or Buddy, except breaking news — owner direction, Dec. 9, 2026
 
 Brenden, Dec. 9: breaking news may hold the homepage lead. Franz or Buddy still lead otherwise, so staff pieces, notebooks and show posts are backdated behind the newest Franz or Buddy post. A breaking story (confirmed staff, roster, portal or bowl news) is not backdated while it is fresh; once Franz or Buddy publishes, move it behind them.

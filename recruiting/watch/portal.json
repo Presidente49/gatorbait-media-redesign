@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-09T12:02:34.168Z",
+ "generatedAt": "2026-12-09T12:34:53.826Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -683,20 +683,7 @@
    "outlet": "WRUF 98.1 FM",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUdzeHoyVUtFM1QtN291TEtZQW1DVElYSUREWU5vUnMtTFNJLU1nMnIxcTV6WDRiWUdsNUZYb0hjNlpXQUhtQzV6SjlIZWZyT05vanNWTVBwQVVLT0hlTkttOTdtNFFFZUVtblJLR1FkVnV4SzFLLUphVjBORWxSZ0d3dS1vVTJ4TEVieEhlQWtUQ3ZRMGZFbGpHRQ?oc=5",
-   "publishedAt": "2026-12-09T11:46:42.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Gators’ football transfer tracker: Jon Sumrall overhauls 2027 roster",
-   "outlet": "Orlando Sentinel",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVJQLXd1Y1d1ZzFsVlRZaW9HeEw2NFFVTlM4UnlpX1NxOEgwQ1JldVBzdUkyb0hKdTRUVEl2NFdZUVAxakFYZERJa1lRbHlOUFluLTBOMDNVakRCYzdqT1JFaTI1b1BFWWVjVmVqNFhKTGswTkd1Y1JGc3pnNWs3WnNWa01rcWRXRWRvUmVCS0lDOHRZMV9DY29KTXE4UEpUU3NXbkdUT2laX0d5a3pQckFsaUh1MDJPY1lsTHYtaWNYcG1yeDJaOE15dlhlUEFla2JvVXNpd1c5Y1RBVTh2R19yQmRJZG8?oc=5",
-   "publishedAt": "2026-12-09T10:42:36.000Z",
+   "publishedAt": "2026-12-09T11:46:15.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -784,12 +771,12 @@
   },
   {
    "title": "Florida first-year safety Kaiden Hall plans to enter transfer portal",
-   "outlet": "Miami Herald",
+   "outlet": "AOL.com",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yUlg4dXlNUlFvcms1Q1FjVElFY1lmWDhoQ29BaXhLWEhTQ00zOVpxN1lnaGFoYkhMd25BWUhIYURSaG9sdE0zNFhnN0VwRzVFaW1vYVg4UmlYODlFeFNydXhfNXhDV1E?oc=5",
-   "publishedAt": "2026-12-08T16:47:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWFR1Q0Y0bS1CcEpSdjc0cHdXeXBQa0hIcXhmc1FCY1ByYkY1SHBrWkNVUk1jc3lJWjBwOVllNk1td3JLZ21rR2VDeHFiWjdfYy0xdmpOT2JsbzRVU3h0VGZkaGNnYzlXanl5ZXo2aUYyMWhFMkdRNFc3cGpZRzlGTjR3?oc=5",
+   "publishedAt": "2026-12-08T16:47:25.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kaiden Hall",
@@ -806,6 +793,19 @@
    "topic": "portal",
    "portalKind": null,
    "player": "Aaron Philo",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Gators’ football transfer tracker: Jon Sumrall overhauls 2027 roster",
+   "outlet": "Orlando Sentinel",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVJQLXd1Y1d1ZzFsVlRZaW9HeEw2NFFVTlM4UnlpX1NxOEgwQ1JldVBzdUkyb0hKdTRUVEl2NFdZUVAxakFYZERJa1lRbHlOUFluLTBOMDNVakRCYzdqT1JFaTI1b1BFWWVjVmVqNFhKTGswTkd1Y1JGc3pnNWs3WnNWa01rcWRXRWRvUmVCS0lDOHRZMV9DY29KTXE4UEpUU3NXbkdUT2laX0d5a3pQckFsaUh1MDJPY1lsTHYtaWNYcG1yeDJaOE15dlhlUEFla2JvVXNpd1c5Y1RBVTh2R19yQmRJZG8?oc=5",
+   "publishedAt": "2026-12-08T08:00:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
    "confirmation": "tip"
   },
   {

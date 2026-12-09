@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T18:18:34.202Z",
+ "generatedAt": "2026-12-09T19:13:41.749Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-09T18:18:34.202Z",
+  "checkedAt": "2026-12-09T19:13:41.749Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 1
   },
   {
    "id": "floridagators",
@@ -49,5 +47,90 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Source: Heisman Trophy winner Weinke returning to FSU as QB coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50732172/source-chris-weinke-returning-florida-state-qb-coach",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Michigan speaks with Wake's Dickert; Stein, Dillingham not interested",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Ex-UNC staffer files lawsuit alleging racial discrimination by ex-GM Lombardi",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Mora allegedly abused staff, meddled in player medical care at Colorado State",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50725104/mora-tenure-csu-marked-allegations-abuse",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Eastern Michigan hires Georgia assistant Donté Williams as football coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50726514/eastern-michigan-hires-georgia-assistant-donte-williams-football-coach",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Ohio State WR Smith favorite to win Heisman as books hope for upset",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50721968/ohio-state-jeremiah-smith-favorite-win-heisman-trophy",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Hokies expected to fire DC Pry for 2nd straight year",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50724887/virginia-tech-expected-fire-dc-brent-pry-sources-say",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "👀 Lil Wayne's son chasing his football dream",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50725082/dwayne-carter-iii-lil-wayne-son-gainesville",
+   "publishedAt": "2026-12-09T15:53:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Welcome to NFL draft season: 30 questions on QBs, standout prospects and teams to watch",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+   "publishedAt": "2026-12-09T15:28:27.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
+   "publishedAt": "2026-12-09T15:28:20.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Strengths, faults and early best bets for the CFP: Breaking down all 12 teams",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50664820/college-football-playoff-betting-favorites-underdogs-bets",
+   "publishedAt": "2026-12-09T15:28:20.000Z",
+   "feed": "espn-ncf"
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-09T00:03:57.481Z",
+ "generatedAt": "2026-12-09T00:42:36.281Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "CJ Bronaugh",
+   "title": "Florida cornerback CJ Bronaugh entering the transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR203S1VPY0pjSEtaWVJBY3JsZm5XX2s0R0Y3WTF4RlhVVFo2MWFKc3JrZ20ydmxWUm9sT1QtTFFXMS1IaHlyYlNZUDk2RlFyLUhiaUV5ZXBJYXNiUjk1LUFMZEdGRlFIRGpjWE5naDdKWDEtcmVGaDdvSDVjUU5yRWJyaXptSC0zd0hYM2FBUzlJbzJjOGJZbGVOSHB4TzRKcFY5VXM1TV95djg?oc=5",
+   "publishedAt": "2026-12-09T00:24:33.000Z",
+   "firstSeenAt": "2026-12-09T00:42:36.281Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Florida cornerback CJ Bronaugh entering the transfer portal\" (7:24 p.m. Dec. 8). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -630,6 +642,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida cornerback CJ Bronaugh entering the transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR203S1VPY0pjSEtaWVJBY3JsZm5XX2s0R0Y3WTF4RlhVVFo2MWFKc3JrZ20ydmxWUm9sT1QtTFFXMS1IaHlyYlNZUDk2RlFyLUhiaUV5ZXBJYXNiUjk1LUFMZEdGRlFIRGpjWE5naDdKWDEtcmVGaDdvSDVjUU5yRWJyaXptSC0zd0hYM2FBUzlJbzJjOGJZbGVOSHB4TzRKcFY5VXM1TV95djg?oc=5",
+   "publishedAt": "2026-12-09T00:24:33.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "CJ Bronaugh",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators 2027 outgoing transfer tracker",
    "outlet": "247Sports",
    "via": "Google News",
@@ -747,19 +772,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida safety Kaiden Hall entering the transfer portal",
-   "outlet": "On3",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVg1SzBVdFEwZUtMMjJYc3Z0aVNxZDU5c3lnMEdFbmpPTGRhTUJYUXNPNG42M0s1MHoyUDd4UmtCRHhJcGFTWk9iR3R2ajg2VENaU01zZUM2RFpCVENfd2ItRU1IaW96U29tTXFEYnN4UllCN0VIX29TeUIyREl3amliekZDUEh6LU5LT1g3aEVRWndJU01tMDFQVElxV01aYXIwbXhjMm15SkVZVXc?oc=5",
-   "publishedAt": "2026-12-07T23:18:59.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Kaiden Hall",
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida safety Kaiden Hall plans to enter NCAA Transfer Portal",
    "outlet": "On3",
    "via": "Google News",
@@ -826,7 +838,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 47,
+  "portal_entry_out": 48,
   "portal_commit_in": 3,
   "portal_target": 1
  }

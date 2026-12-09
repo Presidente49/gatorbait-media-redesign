@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-09T12:48:15.062Z",
+ "generatedAt": "2026-12-09T13:02:33.161Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida's highest-rated recruit from 2026 class to enter transfer portal",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0ZhWmdCSDFoSllFT1ZfVVJKYUtZM29XT2Y0bnA2UGRlSFl4MlJkc1J5b2R6Z0llR0g1Zkh1bGhSTktNcjBISGtrV0dnMnMyVGlXek1CTi1PSUQ3ekxSckdOSlpvMDk4blRzZmhxeWNfaTI3VkJPTW1TNk1nWGdfa2tOWlRkd00xMzE2NURwYThENEJrVDNJT2VZV2hmWDN6dEdZ?oc=5",
+   "publishedAt": "2026-12-09T12:03:48.000Z",
+   "firstSeenAt": "2026-12-09T13:02:33.161Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Florida's highest-rated recruit from 2026 class to enter transfer portal\" (7:03 a.m. Dec. 9). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -666,6 +678,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida's highest-rated recruit from 2026 class to enter transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0ZhWmdCSDFoSllFT1ZfVVJKYUtZM29XT2Y0bnA2UGRlSFl4MlJkc1J5b2R6Z0llR0g1Zkh1bGhSTktNcjBISGtrV0dnMnMyVGlXek1CTi1PSUQ3ekxSckdOSlpvMDk4blRzZmhxeWNfaTI3VkJPTW1TNk1nWGdfa2tOWlRkd00xMzE2NURwYThENEJrVDNJT2VZV2hmWDN6dEdZ?oc=5",
+   "publishedAt": "2026-12-09T12:03:48.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators Lose Top Defensive Signee, True Freshman to Transfer Portal",
    "outlet": "Sports Illustrated",
    "via": "Google News",
@@ -748,7 +773,7 @@
    "outlet": "Vols Wire",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYW85eGcxWGlpTUlkUGthWkFjVHdxS3FxeFd2ZDRhTmtWVWh4dzlWVXFBMndfZkdtM3UzZ0lEZ196MUpXM1ZmT1NvWlFvYkJlZ19xdEc5d1JJSlZCbi10UU9IWnV5ellTbm53MjZxNFJKYS1SbkIwMndqSm1RUDJvQ2l6NGFvNkZjUTloR1FjRk1CUHZjYktFVFh5cHN1YXlwTmJtUU1qdDRUZzNDYjByWjVEMjlKekI1bU5pdjVnOTlIRk9MdjR2Szg0a0dwLVR5bGxuaUZreE9CSjRkbFFMNk53cGpzaVVpVV92T0ZTZl9mdnc0czZTT1BsS2FyRmVvbFVXWHFVMVppSnZzalZN?oc=5",
-   "publishedAt": "2026-12-08T20:30:00.000Z",
+   "publishedAt": "2026-12-08T20:43:45.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -901,7 +926,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 50,
+  "portal_entry_out": 51,
   "portal_commit_in": 3,
   "portal_target": 1
  }

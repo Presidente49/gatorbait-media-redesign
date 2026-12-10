@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-10T10:02:59.643Z",
+ "generatedAt": "2026-12-10T10:27:34.782Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "Florida football coaches, GM offer glimpse into 2027 portal approach",
+   "outlet": "Gainesville Sun (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVlRUZ3V1S0w4ZmZjUkV5SjJ2R1hfYlM1eE8zc25fY2Voa2diZWNrS1lnTHo2YVAxdFNkNkFIbnNIYVJFSnFIWjJ1allQc3ByejBuS1NhTUpXRG93U282bTFWeGdVX0JDZ1BoZjF0bUl4c2lmbklyUzM2cS1xM3VJQ0lQOHI4ekhKN0F3OUxGMDB0RlFwSDhDX0Q3ZUlFei1SUjR3TWs4YUZPc3lBb1c0c3g1YVIwaHB1WHpybFdONHlfZjhpbk52MEx0aXUtV2pXRWRESGx5QmxnQkhy?oc=5",
+   "publishedAt": "2026-12-10T10:06:00.000Z",
+   "firstSeenAt": "2026-12-10T10:27:34.782Z",
+   "confirmation": "tip",
+   "summary": "Gainesville Sun (via Google News): \"Florida football coaches, GM offer glimpse into 2027 portal approach\" (5:06 a.m. Dec. 10). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -702,6 +714,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida football coaches, GM offer glimpse into 2027 portal approach",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVlRUZ3V1S0w4ZmZjUkV5SjJ2R1hfYlM1eE8zc25fY2Voa2diZWNrS1lnTHo2YVAxdFNkNkFIbnNIYVJFSnFIWjJ1allQc3ByejBuS1NhTUpXRG93U282bTFWeGdVX0JDZ1BoZjF0bUl4c2lmbklyUzM2cS1xM3VJQ0lQOHI4ekhKN0F3OUxGMDB0RlFwSDhDX0Q3ZUlFei1SUjR3TWs4YUZPc3lBb1c0c3g1YVIwaHB1WHpybFdONHlfZjhpbk52MEx0aXUtV2pXRWRESGx5QmxnQkhy?oc=5",
+   "publishedAt": "2026-12-10T10:06:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators Football Transfer Portal Tracker",
    "outlet": "WRUF 98.1 FM",
    "via": "Google News",
@@ -832,19 +857,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Cornerback CJ Bronaugh to Enter Transfer Portal in January",
-   "outlet": "BVM Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjY2YWlGeWhUODdneGRVbk5kZW14Zkc1TWt4U09QeXZXWmdVa29YQnNHbGxpdS1HeVpObTdHVlpqTGVGOWZjbnZ4OGt1M0NLcWdrSlJ4V0pkUGd6MWc1TjhFcTRXOE1pbEkxWlpucjcxQjNlUEhWZXFiMndDQ0dldFY3TGVPTDdNWTBxbllxM2huRWxBdl81OXZLTXlIQ2VocXc?oc=5",
-   "publishedAt": "2026-12-09T01:25:28.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida Gators Freshman CJ Bronaugh Enters NCAA Transfer Portal After One Season",
    "outlet": "Wisevoter",
    "via": "Google News",
@@ -939,6 +951,6 @@
  "counts": {
   "portal_entry_out": 52,
   "portal_commit_in": 3,
-  "portal_target": 2
+  "portal_target": 3
  }
 }

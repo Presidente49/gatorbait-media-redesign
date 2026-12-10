@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-10",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "Updated Dec. 4, 2026: Leaving now lists six Gators (Johnson, McCoy, Guervil, Luckas, Groce, Jones), each on two named outlets read Dec. 4. Plans only; none has entered. Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
+    "note": "Updated Dec. 10, 2026: CJ Bronaugh (On3 and 247Sports' Swamp247, Dec. 8) and Kaiden Hall (On3 Dec. 7, then WRUF and the Gainesville Sun trackers, Dec. 9) are each now carried by two or more named outlets, read Dec. 10 about 8 a.m. ET; plans only, none has entered. Updated Dec. 4, 2026: Leaving now lists six Gators (Johnson, McCoy, Guervil, Luckas, Groce, Jones), each on two named outlets read Dec. 4. Plans only; none has entered. Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
     "windows": [
       {
         "sport": "football",
@@ -326,13 +326,15 @@
       "eligibility": "Freshman, four years left",
       "status": "Announced",
       "statusDate": "2026-12-07",
-      "basis": "one-outlet",
-      "verified": false,
+      "basis": "two-outlets",
+      "verified": true,
       "sources": [
-        "https://www.on3.com/news/florida-safety-kaiden-hall-plans-to-enter-ncaa-transfer-portal/"
+        "https://www.on3.com/news/florida-safety-kaiden-hall-plans-to-enter-ncaa-transfer-portal/",
+        "https://www.wruf.com/headlines/2026/12/09/2026-florida-gators-football-transfer-portal-tracker/",
+        "https://www.miamiherald.com/sports/article318470484.html"
       ],
-      "readDate": "2026-12-07",
-      "publicNote": "Plans to enter when the portal opens Jan. 4, per On3. Not yet confirmed by a second outlet, the player or Florida. No destination."
+      "readDate": "2026-12-10",
+      "publicNote": "Plans to enter when the portal opens Jan. 4, per On3, WRUF and the Gainesville Sun. No destination."
     },
     {
       "sport": "football",
@@ -341,13 +343,15 @@
       "eligibility": "Freshman, four years left",
       "status": "Announced",
       "statusDate": "2026-12-08",
-      "basis": "one-outlet",
-      "verified": false,
+      "basis": "two-outlets",
+      "verified": true,
       "sources": [
-        "https://www.on3.com/teams/florida-gators/news/florida-quarterback-cj-bronaugh-entering-the-transfer-portal/"
+        "https://www.on3.com/teams/florida-gators/news/florida-quarterback-cj-bronaugh-entering-the-transfer-portal/",
+        "https://247sports.com/college/florida/article/florida-football-gators-transfer-portal-cornerback-cj-bronaugh-intends-to-enter-ncaa-roster-offseason-294130056/",
+        "https://www.wruf.com/headlines/2026/12/09/2026-florida-gators-football-transfer-portal-tracker/"
       ],
-      "readDate": "2026-12-08",
-      "publicNote": "Plans to enter when the portal opens Jan. 4, per On3. Not yet confirmed by a second outlet, the player or Florida. No destination."
+      "readDate": "2026-12-10",
+      "publicNote": "Plans to enter when the portal opens Jan. 4, per On3 and 247Sports (Swamp247). No destination."
     }
   ],
   "coming": [],

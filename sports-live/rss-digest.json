@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T20:15:27.302Z",
+ "generatedAt": "2026-12-10T23:16:09.192Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-10T20:15:27.302Z",
+  "checkedAt": "2026-12-10T23:16:09.192Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Gator Football: So Who's This New QB In The Portal? Wait Just A Minute!",
-   "link": "https://www.gatorbaitmedia.com/post/gator-football-so-who-s-this-new-qb-in-the-portal-wait-just-a-minute",
-   "publishedAt": "2026-12-10T19:14:16.000Z"
+   "title": "Buddy Martin: A year of GatorBait is $49 before we head to Tampa",
+   "link": "https://www.gatorbaitmedia.com/post/buddy-martin-a-year-of-gatorbait-is-49-before-we-head-to-tampa",
+   "publishedAt": "2026-12-10T22:31:18.000Z"
   },
   "problems": []
  },

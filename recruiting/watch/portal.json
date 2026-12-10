@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-10T13:43:57.380Z",
+ "generatedAt": "2026-12-10T14:02:54.064Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
+   "outlet": "Heavy.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGQyN1JMWFR3MTBCYzZ6MUNJM2NjbDRLSE9SZmllSlRDWWZfU2FKVERWU2phTkJrY0RoSjVsd0NtYmlGWjZ3MU5kMzlqVzhIYTlWRGR4QVR4eXM4aEk1Z09pWDc2d1RWelNRTlRnaEk5Yng5N0owbUF1dlRxOU9NaDVyd3Jac25SYW16UXdPczJBaXh0U3lOaUdBSFU5eDlJTUpmeU5pWWNmbHdXN1ljN05aTQ?oc=5",
+   "publishedAt": "2026-12-10T13:51:36.000Z",
+   "firstSeenAt": "2026-12-10T14:02:54.064Z",
+   "confirmation": "tip",
+   "summary": "Heavy.com (via Google News): \"Former Florida 5-Star QB Recruit Enters Transfer Portal\" (8:51 a.m. Dec. 10). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -714,6 +726,19 @@
  ],
  "headlines": [
   {
+   "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGQyN1JMWFR3MTBCYzZ6MUNJM2NjbDRLSE9SZmllSlRDWWZfU2FKVERWU2phTkJrY0RoSjVsd0NtYmlGWjZ3MU5kMzlqVzhIYTlWRGR4QVR4eXM4aEk1Z09pWDc2d1RWelNRTlRnaEk5Yng5N0owbUF1dlRxOU9NaDVyd3Jac25SYW16UXdPczJBaXh0U3lOaUdBSFU5eDlJTUpmeU5pWWNmbHdXN1ljN05aTQ?oc=5",
+   "publishedAt": "2026-12-10T13:51:36.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators 2027 outgoing transfer tracker",
    "outlet": "247Sports",
    "via": "Google News",
@@ -883,19 +908,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "What Gators Decision on Aaron Philo Could Mean for Portal Plans on Offense",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzluU0RZSFRVSDdCYXVUTEY4YnR4UzF2ZHhjV0pnbXM2QjBFS0M0bDlLT3NfYXlQUFVmN05QZjNHUGhtV2ZnVlJlODRLZm5IRUh0ck9nMFgyeGFja0J4MkFYRWQ1R0FtUlZTRWFJZ1haMlF0QWJwQVFzczQ2a3hLWC1BS2lwYVkzNnZyS1B1am9YTlRsckVvWGV1bTA1aDhm?oc=5",
-   "publishedAt": "2026-12-08T23:00:04.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida Safety Kaiden Hall Plans Transfer",
    "outlet": "Wisevoter",
    "via": "Google News",
@@ -949,7 +961,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 52,
+  "portal_entry_out": 53,
   "portal_commit_in": 3,
   "portal_target": 3
  }

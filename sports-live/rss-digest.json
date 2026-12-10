@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T12:24:27.291Z",
+ "generatedAt": "2026-12-10T13:18:40.814Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-10T12:24:27.291Z",
+  "checkedAt": "2026-12-10T13:18:40.814Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Current trends indicate not a big year for transfer QBs",
-   "link": "https://www.gatorbaitmedia.com/post/current-trends-indicate-not-a-big-year-for-transfer-qbs",
-   "publishedAt": "2026-12-09T21:53:52.000Z"
+   "title": "Holiday sale: GatorBait All Access is $49 for your first year",
+   "link": "https://www.gatorbaitmedia.com/post/holiday-sale-gatorbait-all-access-is-49-for-your-first-year",
+   "publishedAt": "2026-12-10T13:00:11.000Z"
   },
   "problems": []
  },

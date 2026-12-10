@@ -3,7 +3,6 @@
 // use and returns the matching {label, url} list. An "answered" reply with no valid citation is downgraded to
 // "not in our data", so every claim a reader sees has a link behind it.
 
-import Anthropic from '@anthropic-ai/sdk';
 import type { Grounding } from './grounding.ts';
 import { TRACKER_URL } from './grounding.ts';
 import { REFUSALS } from './guard.ts';
@@ -124,9 +123,17 @@ export async function askModel(opts: {
   apiKey: string; model: string; maxTokens: number; grounding: Grounding; question: string; today: string;
   fetch?: (input: string | URL | Request, init?: RequestInit) => Promise<Response>;
 }): Promise<ModelCall> {
-  const client = new Anthropic({ apiKey: opts.apiKey, maxRetries: 1, timeout: 25_000, ...(opts.fetch ? { fetch: opts.fetch } : {}) });
-  const body = buildRequest(opts.model, opts.maxTokens, opts.grounding, opts.question, opts.today);
-  const msg = await client.beta.messages.create(body as Parameters<typeof client.beta.messages.create>[0]) as Anthropic.Beta.Messages.BetaMessage;
+  const { betas, ...body } = buildRequest(opts.model, opts.maxTokens, opts.grounding, opts.question, opts.today) as ReturnType<typeof buildRequest> & { betas?: string[] };
+  const doFetch = opts.fetch ?? fetch;
+  const headers: Record<string, string> = { 'content-type': 'application/json', 'x-api-key': opts.apiKey, 'anthropic-version': '2023-06-01' };
+  if (betas?.length) headers['anthropic-beta'] = betas.join(',');
+  let res: Response | undefined;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    res = await doFetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers, body: JSON.stringify(body), signal: AbortSignal.timeout(25_000) });
+    if (res.status < 500 && res.status !== 429) break;
+  }
+  if (!res || !res.ok) throw Object.assign(new Error('model_http'), { status: res ? res.status : 0 });
+  const msg = await res.json() as { usage: Record<string, number | undefined>; model: string; stop_reason: string | null; content: Array<{ type: string; text?: string }> };
   const u = msg.usage;
   const usage: Usage = {
     input_tokens: u.input_tokens || 0,

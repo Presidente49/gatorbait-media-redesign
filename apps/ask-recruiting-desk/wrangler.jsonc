@@ -1,4 +1,4 @@
-// Ask the Recruiting Desk. NOT DEPLOYED. Deploy steps: deploy/ask-recruiting-desk-20261129/README.md.
+// Ask the Recruiting Desk. Deployed Dec. 9, 2026 to Cloudflare, switched off (ASK_ENABLED false, no API key). Deploy notes: README.md.
 // The Anthropic key is a secret (`wrangler secret put ANTHROPIC_API_KEY`); it never goes in this file.
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
@@ -10,7 +10,7 @@
   "observability": { "enabled": true },
   "kv_namespaces": [
     // Create with `npx wrangler kv namespace create ASK_KV` and paste the id here before the first deploy.
-    { "binding": "ASK_KV", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
+    { "binding": "ASK_KV", "id": "7f4f594967164e87be36c5bdee8a3e3c" }
   ],
   "vars": {
     // Closed until Jarvis flips this to "true" after the guarded embed check.
@@ -24,7 +24,7 @@
     "DAILY_QUESTION_CEILING": "150",
     "DATA_REPO": "Presidente49/gatorbait-media-redesign",
     // Pin to the merge commit on main that holds the recruits.json to answer from.
-    "DATA_SHA": "REPLACE_WITH_MAIN_COMMIT_SHA",
+    "DATA_SHA": "cf9e87e7ea52bef53b6b7a501faaf52a3cf5d255",
     "RSS_URL": "https://www.gatorbaitmedia.com/blog-feed.xml",
     "ALLOWED_ORIGINS": "https://www.gatorbaitmedia.com,https://gatorbaitmedia.com",
     "IP_HASH_SALT": "gbm-ask-recruiting-v1"

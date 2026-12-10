@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T07:20:13.448Z",
+ "generatedAt": "2026-12-10T11:16:20.024Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-10T07:20:13.448Z",
+  "checkedAt": "2026-12-10T11:16:20.024Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 1
   },
   {
    "id": "floridagators",
@@ -49,5 +47,90 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Sorsby says he should have taken accountability sooner, grateful for NFL chance",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nfl/story/_/id/50733756/sorsby-taken-accountability-gambling-sooner",
+   "publishedAt": "2026-12-10T03:44:32.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50736108/jake-dickert-acknowledges-michigan-interest-wake",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Review claims CSU football put players' health, safety at risk",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50736711/review-says-csu-football-put-players-health-safety-risk",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Dawson accepts FAU job, to continue as Miami OC through CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50736866/miami-offensive-coordinator-shannon-dawson-verbally-accepts-florida-atlantic-head-coach-job",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Protect College Sports Act passes committee, moves to House floor for key votes",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Ohio State QB St. Clair planning to enter transfer portal",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Georgia lands No. 1 RB in back-to-back classes as Hartsfield commits for 2028",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50734554/georgia-lands-no-1-rb-2028-class-hartsfield-commits",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Source: Heisman Trophy winner Weinke returning to FSU as QB coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50732172/source-chris-weinke-returning-florida-state-qb-coach",
+   "publishedAt": "2026-12-10T01:25:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "👀 Lil Wayne's son chasing his football dream",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50725082/dwayne-carter-iii-lil-wayne-son-gainesville",
+   "publishedAt": "2026-12-10T01:25:25.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Heisman race: Utah's Devon Dampier makes strong closing argument",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50714697/heisman-race-utah-devon-dampier",
+   "publishedAt": "2026-12-09T21:37:39.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Welcome to NFL draft season: 30 questions on QBs, standout prospects and teams to watch",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+   "publishedAt": "2026-12-09T15:28:27.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
+   "publishedAt": "2026-12-09T15:28:20.000Z",
+   "feed": "espn-ncf"
+  }
+ ]
 }

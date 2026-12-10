@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-10T19:42:29.288Z",
+ "generatedAt": "2026-12-10T20:02:35.478Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Get Major News on Star Defender Amid Transfer Portal Buzz",
+   "outlet": "Heavy.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRS1DUDRsQzBjdU9xT1VZdWxvRTlHTnd5QzhrM0dRM0JtSXUtYW9BdXNqaGJYS3o3Z0lveFRnamxoNzA5R0hDTHptemxqcHVCR3BVLTRpZjhYWEQ3OVRqTW1DMTNUMEV3c29hM2RCVHBySlBpWEt3ZjZqZmFQd2EtclpsVDdtVmxqV1R4dTluZjBndHVt?oc=5",
+   "publishedAt": "2026-12-10T19:52:09.000Z",
+   "firstSeenAt": "2026-12-10T20:02:35.478Z",
+   "confirmation": "tip",
+   "summary": "Heavy.com (via Google News): \"Gators Get Major News on Star Defender Amid Transfer Portal Buzz\" (2:52 p.m. Dec. 10). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -762,6 +774,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Get Major News on Star Defender Amid Transfer Portal Buzz",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRS1DUDRsQzBjdU9xT1VZdWxvRTlHTnd5QzhrM0dRM0JtSXUtYW9BdXNqaGJYS3o3Z0lveFRnamxoNzA5R0hDTHptemxqcHVCR3BVLTRpZjhYWEQ3OVRqTW1DMTNUMEV3c29hM2RCVHBySlBpWEt3ZjZqZmFQd2EtclpsVDdtVmxqV1R4dTluZjBndHVt?oc=5",
+   "publishedAt": "2026-12-10T19:52:09.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Jayden Woods returning to Gators after entering transfer portal following 2025 season",
    "outlet": "Orlando Sentinel",
    "via": "Google News",
@@ -781,7 +806,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
    "publishedAt": "2026-12-10T18:48:13.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1048,6 +1073,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Florida Set to Lose Key, Young Defender to Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU1NelBFUUI0QldhOFdrdWpzaTRYWmgzSnNaWHo2bzk1U0kwLVpxLTVtMzdoTkN4TTIteld3bGdiX1BnSlJoMnA0OVF1b2dNWjYyZTRyS2JEMkVWNmgySld2WWc4Rk5ETTZPSHhNaG9LX2RoMHU0M0pkWUtjTDh1OGt4U0NPeWxLcWJjTHA3VnFjd2xCczN3N082NkpPaVRNMmtMYXJySVFGSnZM?oc=5",
+   "publishedAt": "2026-12-08T20:29:06.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida first-year safety Kaiden Hall plans to enter transfer portal",
    "outlet": "Gators Wire",
    "via": "Google News",
@@ -1059,24 +1097,11 @@
    "portalKind": "portal_entry_out",
    "player": "Kaiden Hall",
    "confirmation": "tip"
-  },
-  {
-   "title": "Florida Set to Lose Key, Young Defender to Transfer Portal",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXpRZ0d3OFhuSnNSLXNUaEFzSzhfS2VtRlQ3amZkS0dEZERGTUg4V1RaODRvZDhNSG1fazBOYmM1ZG9TUS15cVNNV1NuRHdaZHk4cG80SnlyUmw3aXZzMzIwLUEtTDFpYjlfaFloYzAtYlpOUEZrd0QzekM0RXdNRl9SM3JGRnNIZThRbXpTZng3dmV0RkZZ?oc=5",
-   "publishedAt": "2026-12-08T19:57:20.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
   }
  ],
  "counts": {
   "portal_entry_out": 56,
-  "portal_commit_in": 3,
+  "portal_commit_in": 4,
   "portal_target": 3
  }
 }

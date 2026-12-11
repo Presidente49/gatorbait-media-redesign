@@ -1,0 +1,36 @@
+<!-- GBM_HOLIDAY_BAR_V1: Holiday sale bar (fixed bottom; home and /post/* only; shows 2026-12-10T05:00Z to 2027-01-01T04:59:59Z). Remove by disabling this embed. -->
+<script id="gbm-hbar-js">(function(){'use strict';if(window.__GBM_HBAR__)return;window.__GBM_HBAR__=1;
+var START=Date.UTC(2026,11,10,5,0,0),END=Date.UTC(2027,0,1,4,59,59),KEY='gbm_hbar_closed_v1';
+var BUY='/pricing-plans/subscribe?utm_source=site&utm_medium=bar&utm_campaign=holiday49',GIFT='/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=bar&utm_campaign=holiday_gift';
+var CSS='#gbm-hbar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;background:#0021A5;color:#fff;border-top:4px solid #FA4616;font-family:Barlow,Arial,sans-serif;text-align:left;box-shadow:0 -4px 18px rgba(0,0,0,.25)}'
++'#gbm-hbar *{box-sizing:border-box}'
++'#gbm-hbar .hb-in{max-width:1240px;margin:0 auto;padding:12px 56px 12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}'
++'#gbm-hbar .hb-t{margin:0;font:600 17px/1.35 Barlow,Arial,sans-serif;color:#fff}'
++'#gbm-hbar .hb-t b{font-weight:800;text-transform:uppercase;letter-spacing:.06em}'
++'#gbm-hbar .hb-c{display:inline-block;padding:0 7px;background:#fff;color:#0021A5;font-weight:800;letter-spacing:.06em}'
++'#gbm-hbar .hb-b{flex:0 0 auto;display:flex;align-items:center;gap:14px}'
++'#gbm-hbar a.hb-j{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;background:#FA4616;color:#08143A;font:800 15px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}'
++'#gbm-hbar a.hb-g{color:#fff;font:700 15px/1.2 Barlow,Arial,sans-serif;text-decoration:underline;white-space:nowrap}'
++'#gbm-hbar button.hb-x{position:absolute;top:50%;right:10px;transform:translateY(-50%);width:44px;height:44px;border:0;background:transparent;color:#fff;font:400 30px/1 Arial,sans-serif;cursor:pointer;padding:0}'
++'#gbm-hbar a:focus-visible,#gbm-hbar button:focus-visible{outline:3px solid #fff;outline-offset:2px}'
++'@media(max-width:820px){#gbm-hbar .hb-in{flex-direction:column;align-items:stretch;gap:8px;padding:10px 50px 10px 14px}#gbm-hbar .hb-t{font-size:15px}#gbm-hbar .hb-b{gap:12px}#gbm-hbar a.hb-j{flex:1 1 auto;padding:0 12px}#gbm-hbar button.hb-x{top:2px;right:2px;transform:none;width:40px;height:40px;font-size:26px}}';
+function path(){return(location.pathname||'/').replace(/\/+$/,'')||'/'}
+function live(){var n=Date.now();return n>=START&&n<=END}
+function closed(){try{return sessionStorage.getItem(KEY)==='1'}catch(e){return false}}
+function okPath(){var p=path();return p==='/'||/^\/post\//.test(p)}
+function css(){if(document.getElementById('gbm-hbar-css'))return;var s=document.createElement('style');s.id='gbm-hbar-css';s.textContent=CSS;(document.head||document.documentElement).appendChild(s)}
+function pad(on){var b=document.body;if(!b)return;if(on){if(!b.getAttribute('data-hb-pad')){b.setAttribute('data-hb-pad',b.style.paddingBottom||'0');var h=document.getElementById('gbm-hbar');b.style.paddingBottom=((h?h.offsetHeight:64))+'px'}}else if(b.getAttribute('data-hb-pad')!==null){var v=b.getAttribute('data-hb-pad');b.style.paddingBottom=v==='0'?'':v;b.removeAttribute('data-hb-pad')}}
+function mount(){var o=document.getElementById('gbm-hbar');
+if(!live()||closed()||!okPath()){if(o){o.remove();pad(false)}return}
+if(o||!document.body)return;
+css();var n=document.createElement('aside');n.id='gbm-hbar';n.setAttribute('aria-label','Holiday sale');
+n.innerHTML='<div class="hb-in"><p class="hb-t"><b>Holiday sale:</b> All Access $49 for your first year with code <span class="hb-c">HOLIDAY49</span>. Ends Dec. 31.</p><div class="hb-b"><a class="hb-j" href="'+BUY+'">Join for $49</a><a class="hb-g" href="'+GIFT+'">Give a year as a gift</a></div></div><button class="hb-x" type="button" aria-label="Close holiday sale bar">&times;</button>';
+n.querySelector('.hb-x').addEventListener('click',function(){try{sessionStorage.setItem(KEY,'1')}catch(e){}mount()});
+document.body.appendChild(n);pad(true)}
+function run(){try{mount()}catch(e){}}
+try{new MutationObserver(run).observe(document.documentElement,{childList:true})}catch(e){}
+window.addEventListener('popstate',run);window.addEventListener('gbmroutechange',run);
+var last=path();setInterval(function(){if(path()!==last){last=path()}run()},1500);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>

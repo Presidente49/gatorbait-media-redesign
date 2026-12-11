@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-11T00:48:31.366Z",
+ "generatedAt": "2026-12-11T01:08:03.143Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -991,6 +991,19 @@
    "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida cornerback, former Tennessee target plans to transfer",
+   "outlet": "AOL.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGVoUnl3clRLajJTb1BQVlEtNzVmSFNialdjX29kTDJ5Q3l2QVNlczJmNG9ZNk5TbEpnMjV4QTdVTlMtckIweG1tY0xSUjlrS0hMbXNZZXlOelhCRDVJNy1IZnZRM0lkSEJmbjR6eGstTEs3OHNTUFVrVG5yVDFOcGxLRVNxNnBPT250NDlzcw?oc=5",
+   "publishedAt": "2026-12-09T12:41:05.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_target",
    "player": null,
    "confirmation": "tip"
   },

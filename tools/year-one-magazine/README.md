@@ -2,7 +2,7 @@
 
 Print-on-demand issue for MagCloud: 8.25 x 10.75 in, saddle stitch, 48 pages, covers in the same PDF. Built in HTML/CSS and rendered with Chromium (Playwright `page.pdf`). No Canva, no generated imagery, no AI faces. Nothing here touches MagCloud, Wix or Shopify: no account, order, proof, coupon or sale.
 
-Built Dec. 10, 2026. Heavy outputs (PDF, PNGs) stay out of git; `preview/contact-sheet.jpg` is the only committed image.
+Built Dec. 10, 2026; redesign pass Dec. 11, 2026 (Barlow type, large photos with text wrapped around cutouts, dead-space fixes, swap list). Heavy outputs (PDF, PNGs) stay out of git; `preview/contact-sheet.jpg` is the only committed image.
 
 ## What it is
 
@@ -40,11 +40,15 @@ node render.mjs OUT_DIR          # PDF + DOM preflight (overflow, safe zone, dpi
 python3 preview.py OUT_DIR/gatorbait-year-one-print.pdf OUT_DIR/prev 70   # page PNGs
 python3 spreads.py OUT_DIR/gatorbait-year-one-print.pdf OUT_DIR          # low-res spread PDF + contact sheet
 python3 preflight.py OUT_DIR     # PREFLIGHT.md
+python3 swap-list.py OUT_DIR     # SWAP-LIST.md (pages and photo ids that need Chris's originals)
+python3 manifest-report.py OUT_DIR   # PHOTO-MANIFEST.md
 ```
 
 Delivered files (scratchpad `year-one/`): `gatorbait-year-one-print.pdf` (print-ready, 48 pp, bleed, fonts embedded), `gatorbait-year-one-spreads-preview.pdf` (low-res reader spreads), `contact-sheet.jpg`, `page-png/` (every page), `PREFLIGHT.md`.
 
 ## Swapping in Chris's full-size originals
+
+**Start with [SWAP-LIST.md](SWAP-LIST.md):** every page and photo id that needs an original, with the scale needed for 300 dpi.
 
 `photos.json` is the manifest. Drop `originals/<KEY>.jpg` (for example `originals/FAU-16.jpg`) or set `"local": "/path/file.jpg"` on the entry, then run `prep-images.py`, `cutouts.py --force` (cutout keys only: FSU-69, AUB-101, VAN-38, SC-9), `build.mjs`, `render.mjs`. dpi is recomputed from the real pixels and `PREFLIGHT.md` lists what is still under 300. At 8.75 x 11.25 in (full page plus bleed) a photo needs about 2625 x 3375 px of the cropped area; a 3000 px-wide landscape original cropped to portrait lands near 150-190 dpi, so the full-bleed heroes will stay on the flag list until the larger originals arrive. Full table: [PHOTO-MANIFEST.md](PHOTO-MANIFEST.md).
 
@@ -64,8 +68,8 @@ Every story is a GatorBait post (Wix ids f9fde4e2, 2bad74a1, 8a0c4b1a, 03c7b5fe,
    - Captions name a player only where the jersey shows the name or the file name states it.
 5. **Byline mismatch.** afdc35d0 ("Controversy, Kiffin and Sumrall") is bylined Franz Beard, not Buddy Martin, so p. 4 runs it as Franz's column. There is no "letter from Buddy Martin" because no such post exists and none was invented. Buddy is credited on the Campbell story.
 6. **Honors (p. 34):** postseason All-SEC was not found on FloridaGators.com today; the page carries records and the preseason nods only.
-7. **Cutouts and art:** the Sumrall and player cutouts are background removal on Chris's own frames (rembg, local); no pixel of any face was generated or retouched. Under the Dec. 6 art route new creative normally goes through the Codex AP Mode seat; this book uses authentic photography, brand scales texture and type only, so no generated art needs provenance. Jarvis or Brenden decides whether the cover wants a Codex pass.
-8. **Fonts (flag):** Playfair Display (headlines, quotes), Source Serif 4 (body), Bebas Neue (scores, kickers, numbers), Oswald (labels), Alfa Slab One (installed, reserved). All SIL OFL. **Barlow and Barlow Condensed are not used**: Brenden dislikes Barlow and asked for magazine faces; the site's Barlow-only rule is a web rule. Say so if he wants Barlow Condensed for labels.
+7. **Cutouts and art (Dec. 11: cutouts now also on the FAU, Campbell and Texas story pages, so text wraps around Philo, Brown/Pearl and the Texas defender; wraps are CSS `shape-outside` polygons):** the Sumrall and player cutouts are background removal on Chris's own frames (rembg, local); no pixel of any face was generated or retouched. Under the Dec. 6 art route new creative normally goes through the Codex AP Mode seat; this book uses authentic photography, brand scales texture and type only, so no generated art needs provenance. Jarvis or Brenden decides whether the cover wants a Codex pass.
+8. **Fonts:** Barlow (body), Barlow Semi Condensed (labels, kickers), Barlow Condensed (headlines, scores, numbers, running marks). Brenden, Dec. 11: Barlow typography. All SIL OFL, from Fontsource, installed by `install.sh`, embedded in the PDF. The earlier Playfair/Source Serif/Bebas/Oswald set is gone.
 9. **Color:** the PDF is sRGB (Chromium cannot write CMYK). MagCloud converts on upload; if a CMYK PDF is wanted, convert with Ghostscript or Acrobat (not installed here) and re-run preflight. Orange #FA4616 and blue #0021A5 will shift slightly in CMYK; check the proof.
 10. **Brand texture:** the gator-scale background (`assets/brand/...1920x1080.jpg`) prints as a dark texture at low dpi on a few headers; it is a texture, not a photograph.
 11. **Not verified/ no logos:** no UF logos or marks; "Florida" appears as text. Photos credited to UAA appear under Brenden's credit rule (docs/PHOTO-ATTRIBUTION.md). The team page says the issue is not affiliated with UF or UAA.

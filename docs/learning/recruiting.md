@@ -1,0 +1,23 @@
+# Peer loop: Recruiting facts (reviewer: independent re-check agent)
+
+First cycle, Dec. 11, 2026. Sample: the 7:51 a.m. Notebook, the 1:51 p.m. breaking sweep, the Wilson watch runs, the Google Alerts read.
+
+## Log
+
+- 2026-12-11 WIN: 1:51 p.m. sweep found nothing new and posted nothing; checked against the live blog feed so it did not repeat Dec. 10 stories.
+- 2026-12-11 MISS (watch tool): portal-gap-check parsed the headline "Gators Get Amazing QB News Prior to the Portal Opening" as a player named "News Prior". It also flagged DJ Lagway as "leaving" though he is at Baylor.
+- 2026-12-11 NEAR MISS: StickToTheModel's tracker listed Dallas Wilson as "plans to enter" (Dec. 8) from one unvetted X account. WRUF (Dec. 9) and the Gainesville Sun (Dec. 7) did not list him. Held under the two-outlet rule.
+- 2026-12-11 WIN: Google Alerts (Brenden's Gmail) cross-checked against our coverage; the Collins firing (Dec. 8) was already ours Dec. 9. One alert pointed to Gator Country and was ignored per rule.
+- 2026-12-11 OPEN: the stadium financing story has two figures ($1.45 billion on FloridaGators.com and Yahoo; $1.373 billion in the Orlando Sentinel). Do not publish until reconciled against the school's own release.
+
+## Change one thing (this cycle)
+
+Add Google Alerts (Brenden's Gmail, sender googlealerts-noreply@google.com) as a read-only lead source in every Recruiting Desk and Master Control sweep. Leads only; facts still need two named outlets.
+
+## Proposed (needs a tool PR, not made here)
+
+portal-gap-check: skip names that contain no capitalized first and last name, and skip players whose current team is not Florida. Aggregator trackers (one X account as source) never count as an outlet.
+
+## Next cycle
+
+Re-sample five sweeps. Score: stories that repeat a prior day (target 0), single-source items published (target 0), false-positive names from the gap check. Close after two clean cycles.

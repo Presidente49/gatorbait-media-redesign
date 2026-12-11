@@ -1,3 +1,10 @@
+---
+name: gatorbait-agency
+description: Package and distribute approved GatorBait editorial and shows (social, email, repurposing). Predates pipeline v2; the live social loop is gatorbait-social-package.
+---
+
+> **Status (Dec. 11, 2026): reference.** Written in September. Roles named here (Juice, Flaco) are historical. For the current daily social loop use [gatorbait-social-package](../gatorbait-social-package/SKILL.md); Meta posting is Muse/Marlowe's lane, Jarvis prepares and hands off. `docs/START-HERE.md` wins.
+
 # GatorBait Agency Skill
 
 ## Activation

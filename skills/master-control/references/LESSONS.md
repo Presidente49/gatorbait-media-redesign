@@ -1005,3 +1005,20 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - Have it post a #34 line on success, so a missing receipt shows.
 - When a show post finds Brenden's episode art, use the art as the cover. Import it from `deploy/show-art/` at a pinned commit, and record its provenance in that folder's README.
 
+## Lesson 132: re-query the blog for the same title immediately before every create or publish (Dec. 11, 2026)
+- The writers portal auto-published Franz's column at 12:45 UTC and the copy desk published its own copy a minute later, so two emails went out.
+- Fixed with an unpublished duplicate and a 301.
+
+**The rule:** query posts and drafts for the title right before any create or publish, not at the start of the run. This applies to every routine that publishes.
+
+## Lesson 133: embeds, redirects and feeds (Dec. 11, 2026)
+- Route-gate every embed in its own script; stay under 15,000 characters; PATCH with the current revision and category ESSENTIAL.
+- A page-owned script can reset what an embed set (the show page resets its title). Re-apply once, guarded, never in a loop: a MutationObserver on `document.title` froze the browser.
+- Change a redirect by deleting then creating it.
+- The podcast list feeds from full episodes only; Shorts live in a separate key. `/shorts/<id>` returns 200 for a Short and 303 for a regular video.
+- Details: `skills/gatorbait-embeds/SKILL.md`, `skills/gatorbait-show-hub/SKILL.md`.
+
+## Lesson 134: GitHub proxy limits (Dec. 11, 2026)
+- `gh api` REST only. The proxy blocks GraphQL, Pages build triggers and check-run writes. Pages rebuilds itself after a merge.
+- New Workers can return error 1042 for about a minute; do not redeploy. ESPN HTML and a gatorbaitmedia.com user agent can 403; default curl works.
+

@@ -1,3 +1,10 @@
+---
+name: gatorbait-site-operations
+description: Production-stability and mobile-first rules for the live GatorBait Wix site. Older reference; wix-master and master-control are canonical.
+---
+
+> **Status (Dec. 11, 2026): reference.** Written in September. Current Wix work goes through [wix-master](../wix-master/SKILL.md) and [master-control](../master-control/SKILL.md); embed rules are in [gatorbait-embeds](../gatorbait-embeds/SKILL.md). Keep this file for its mobile QC checklist (`MOBILE-QC.md`).
+
 # GatorBait Site Operations Skill
 
 ## Purpose

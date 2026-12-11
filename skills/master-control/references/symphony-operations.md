@@ -74,4 +74,4 @@ A paging loop was rejected during the initial read; bounded single calls succeed
 
 ## Portable specialists
 
-Reproduce a useful observable workflow by recording its purpose, inputs, actual tool/schema requirements, decision steps, output contract and one demonstrated example. Recheck destination permissions and tools; a copied role does not transfer credentials, hidden prompts or platform powers. Use the existing [Symphony Pit Crew skill](../../symphony-pit-crew/SKILL.md) for this specialist role.
+Reproduce a useful observable workflow by recording its purpose, inputs, actual tool/schema requirements, decision steps, output contract and one demonstrated example. Recheck destination permissions and tools; a copied role does not transfer credentials, hidden prompts or platform powers. Use the existing [Symphony Pit Crew skill](../../_archive/symphony-pit-crew/SKILL.md) for this specialist role.

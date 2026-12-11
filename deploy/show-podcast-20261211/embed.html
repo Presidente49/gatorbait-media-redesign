@@ -1,31 +1,85 @@
-<!-- GBM_SHOW_PODCAST_V1: "Listen to the Podcast" section on /the-buddy-martin-show only. SoundCloud player for user 8482146 (same account as the podcast RSS feed) updates itself; Apple Podcasts link to listing 1321645302. Adds one section, changes nothing else. Remove by disabling this embed. -->
-<script id="gbm-podcast-js">(function(){'use strict';if(window.__GBM_PODCAST__)return;window.__GBM_PODCAST__=1;
-var R=/^\/the-buddy-martin-show\/?$/,ID='gbm-podcast-sec';
+<!-- GBM_SHOW_PODCAST_V2: "Listen to the podcast" on /the-buddy-martin-show only. Episodes come from the podcast-feed Worker (the show's SoundCloud RSS, dated JSON), listed newest first with year / date-range / search filters and inline play. Falls back to the SoundCloud player if the Worker is down. Also sets the page's SEO (title, description, social tags, PodcastSeries + BreadcrumbList JSON-LD). Remove by disabling this embed. -->
+<script id="gbm-podcast-js">(function(){'use strict';if(window.__GBM_PODCAST2__)return;window.__GBM_PODCAST2__=1;
+var R=/^\/the-buddy-martin-show\/?$/,ID='gbm-podcast-sec',API='https://podcast-feed.gatorbaitmedia.workers.dev/episodes.json';
+var SITE='https://www.gatorbaitmedia.com',URL0=SITE+'/the-buddy-martin-show',APPLE='https://podcasts.apple.com/us/podcast/id1321645302',SCP='https://soundcloud.com/the_buddy_martin_show',YT='https://www.youtube.com/@TheBuddyMartinShow',RSS='https://feeds.soundcloud.com/users/soundcloud:users:8482146/sounds.rss';
+var TITLE='The Buddy Martin Show | Florida Gators Podcast & Live Show',DESC='Buddy Martin’s Florida Gators show, live Monday through Thursday at 9 p.m. ET on YouTube. Watch, listen on Apple Podcasts and browse every episode by date.';
 var SC='https://w.soundcloud.com/player/?url='+encodeURIComponent('https://api.soundcloud.com/users/8482146')+'&color=%230021A5&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false';
-var APPLE='https://podcasts.apple.com/us/podcast/id1321645302';
-var CSS='#'+ID+' .pod-card{background:#fff;border:1px solid #d9dfee;border-top:4px solid #FA4616;border-radius:6px;padding:18px;margin:0}'
-+'#'+ID+' .pod-lede{margin:0 0 14px;font:500 17px/1.45 Barlow,Arial,sans-serif;color:#10264b}'
-+'#'+ID+' iframe{display:block;width:100%;height:450px;border:0;border-radius:4px}'
-+'#'+ID+' .pod-row{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}'
-+'#'+ID+' a.pod-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:4px;font:800 15px/1 Barlow,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:#0021A5;color:#fff}'
-+'#'+ID+' a.pod-btn.alt{background:#FA4616;color:#08143A}'
-+'#'+ID+' a:focus-visible{outline:3px solid #0021A5;outline-offset:2px}'
-+'@media(max-width:600px){#'+ID+' .pod-card{padding:12px}#'+ID+' iframe{height:400px}#'+ID+' a.pod-btn{flex:1 1 100%}}';
+var MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'],PAGE=25,eps=null,shown=PAGE,st={q:'',y:'',f:'',t:'',s:'new'},booted=false,seoDone=false;
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fd(s){var p=s.split('-');return MON[+p[1]-1]+' '+(+p[2])+', '+p[0]}
+function fdur(s){if(!s)return'';var a=s.split(':').map(Number),h=a.length===3?a[0]:0,m=a.length===3?a[1]:a[0];if(isNaN(m))return'';return h?(h+' hr'+(m?' '+m+' min':'')):(m+' min')}
+function iso(s){var a=(s||'').split(':').map(Number);if(a.length===3)return'PT'+(a[0]?a[0]+'H':'')+a[1]+'M'+a[2]+'S';if(a.length===2)return'PT'+a[0]+'M'+a[1]+'S';return''}
+var CSS='#ID .pd{background:#fff;border:1px solid #d9dfee;border-top:4px solid #FA4616;border-radius:6px;padding:18px}'
++'#ID .pd-lede{margin:0 0 14px;font:500 17px/1.45 Barlow,Arial,sans-serif;color:#10264b}'
++'#ID .pd-f{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr auto;gap:10px;align-items:end;margin:0 0 12px}'
++'#ID .pd-f label{display:block;font:700 12px/1.2 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4a5a7a;margin:0 0 4px}'
++'#ID .pd-f input,#ID .pd-f select{width:100%;min-height:44px;box-sizing:border-box;border:1px solid #b9c3dc;border-radius:4px;padding:0 10px;font:500 16px Barlow,Arial,sans-serif;color:#10264b;background:#fff}'
++'#ID button{min-height:44px;border:0;border-radius:4px;padding:0 18px;font:800 14px/1 Barlow,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;background:#0021A5;color:#fff}'
++'#ID button.pd-r{background:#fff;color:#0021A5;border:2px solid #0021A5}'
++'#ID .pd-n{margin:6px 0 8px;font:600 15px Barlow,Arial,sans-serif;color:#4a5a7a}'
++'#ID ul{list-style:none;margin:0;padding:0;border-top:1px solid #e3e8f4}'
++'#ID li.ep{display:grid;grid-template-columns:130px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #e3e8f4}'
++'#ID .d{font:700 15px Barlow,Arial,sans-serif;color:#FA4616}#ID h3.t{margin:0;font:700 18px/1.3 Barlow,Arial,sans-serif;color:#10264b;text-transform:none;letter-spacing:0}'
++'#ID .a{display:flex;align-items:center;gap:12px}#ID .du{font:600 14px Barlow,Arial,sans-serif;color:#4a5a7a;white-space:nowrap}#ID button.pl{background:#FA4616;color:#08143A;min-width:72px}'
++'#ID li.ep audio{grid-column:1/-1;width:100%;margin-top:4px}'
++'#ID .more{display:block;margin:14px auto 0}'
++'#ID iframe{display:block;width:100%;height:450px;border:0}'
++'#ID .row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 0}#ID a.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:4px;font:800 14px/1 Barlow,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;background:#0021A5;color:#fff}#ID a.b.alt{background:#FA4616;color:#08143A}'
++'#ID .cta{margin:16px 0 0;padding:14px 16px;background:#0021A5;color:#fff;border-radius:4px;font:600 17px/1.4 Barlow,Arial,sans-serif}#ID .cta a{color:#fff;font-weight:800}'
++'#ID :focus-visible{outline:3px solid #FA4616;outline-offset:2px}'
++'@media(max-width:820px){#ID .pd-f{grid-template-columns:1fr 1fr}#ID .pd-f .q{grid-column:1/-1}#ID li.ep{grid-template-columns:1fr;gap:6px}#ID .a{justify-content:space-between}}'
++'@media(max-width:600px){#ID .pd{padding:12px}#ID .row a.b{flex:1 1 100%}}';
+CSS=CSS.replace(/#ID/g,'#'+ID);
 function css(){if(document.getElementById('gbm-podcast-css'))return;var s=document.createElement('style');s.id='gbm-podcast-css';s.textContent=CSS;(document.head||document.documentElement).appendChild(s)}
+function meta(sel,attr,val,mk){var e=document.head.querySelector(sel);if(!e&&mk){e=document.createElement('meta');mk(e);document.head.appendChild(e)}if(e)e.setAttribute(attr,val)}
+function seo(){if(seoDone)return;seoDone=true;try{document.title=TITLE;
+meta('meta[name="description"]','content',DESC,function(e){e.name='description'});
+meta('meta[property="og:title"]','content',TITLE,function(e){e.setAttribute('property','og:title')});
+meta('meta[property="og:description"]','content',DESC,function(e){e.setAttribute('property','og:description')});
+meta('meta[name="twitter:title"]','content',TITLE,function(e){e.name='twitter:title'});
+meta('meta[name="twitter:description"]','content',DESC,function(e){e.name='twitter:description'})}catch(e){}}
+function ld(id,obj){var o=document.getElementById(id);if(o)o.remove();var s=document.createElement('script');s.type='application/ld+json';s.id=id;s.text=JSON.stringify(obj);document.head.appendChild(s)}
+function schema(list){var org={'@type':'Organization','@id':SITE+'/#organization','name':'GatorBait Media'};
+var series={'@context':'https://schema.org','@type':'PodcastSeries','@id':URL0+'#podcast','name':'The Buddy Martin Show','url':URL0,'description':DESC,'inLanguage':'en-US','webFeed':RSS,'author':{'@type':'Person','name':'Buddy Martin'},'publisher':org,'sameAs':[APPLE,SCP,YT]};
+if(list&&list.length)series.episode=list.slice(0,20).map(function(e){var o={'@type':'PodcastEpisode','name':e.t,'datePublished':e.d,'url':e.l||URL0,'partOfSeries':{'@id':URL0+'#podcast'},'associatedMedia':{'@type':'AudioObject','contentUrl':e.u,'encodingFormat':'audio/mpeg'}};var d=iso(e.dur);if(d){o.timeRequired=d;o.associatedMedia.duration=d}return o});
+ld('gbm-ld-podcast',series);
+ld('gbm-ld-crumbs',{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'GatorBait Media','item':SITE+'/'},{'@type':'ListItem','position':2,'name':'The Buddy Martin Show','item':URL0}]})}
+function view(){var l=eps.filter(function(e){if(st.y&&e.d.slice(0,4)!==st.y)return false;if(st.f&&e.d<st.f)return false;if(st.t&&e.d>st.t)return false;if(st.q&&(e.t+' '+(e.s||'')).toLowerCase().indexOf(st.q)<0)return false;return true});if(st.s==='old')l=l.slice().reverse();return l}
+function draw(root){var l=view(),box=root.querySelector('.list'),n=root.querySelector('.pd-n'),mo=root.querySelector('.more');
+n.textContent=l.length===eps.length?eps.length+' episodes, '+fd(eps[0].d)+' back to '+fd(eps[eps.length-1].d):(l.length?l.length+' of '+eps.length+' episodes':'No episodes match. Try a wider date range.');
+box.innerHTML=l.slice(0,shown).map(function(e){return'<li class="ep"><div class="d">'+esc(fd(e.d))+'</div><h3 class="t">'+esc(e.t)+'</h3><div class="a"><span class="du">'+esc(fdur(e.dur))+'</span><button type="button" class="pl" data-u="'+esc(e.u)+'" aria-label="Play '+esc(e.t)+'">Play</button></div></li>'}).join('');
+mo.style.display=l.length>shown?'block':'none'}
+function ctaHtml(){var n=Date.now(),on=n>=Date.UTC(2026,11,10,5,0,0)&&n<=Date.UTC(2027,0,1,4,59,59);
+return on?'Every show, column and Magazine in one place: <a href="/pricing-plans/subscribe?utm_source=site&utm_medium=podcast&utm_campaign=holiday49">GatorBait All Access is $49 for your first year with code HOLIDAY49</a>. Ends Dec. 31.':'Every show, column and Magazine in one place: <a href="/pricing-plans/subscribe?utm_source=site&utm_medium=podcast&utm_campaign=show_page">join GatorBait All Access</a>.'}
+function build(root,list){eps=list;var yrs={};eps.forEach(function(e){yrs[e.d.slice(0,4)]=1});var ys=Object.keys(yrs).sort().reverse();
+root.querySelector('.pd').innerHTML='<p class="pd-lede">Full episodes of The Buddy Martin Show, newest first. New shows post after each live show, Monday through Thursday.</p>'
++'<form class="pd-f" role="search" aria-label="Filter episodes" onsubmit="return false"><div class="q"><label for="pd-q">Search</label><input id="pd-q" type="search" placeholder="Guest, topic or team"></div>'
++'<div><label for="pd-y">Year</label><select id="pd-y"><option value="">All years</option>'+ys.map(function(y){return'<option>'+y+'</option>'}).join('')+'</select></div>'
++'<div><label for="pd-f">From</label><input id="pd-f" type="date"></div><div><label for="pd-t">To</label><input id="pd-t" type="date"></div>'
++'<div><label for="pd-s">Sort</label><select id="pd-s"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div><button type="button" class="pd-r">Reset</button></form>'
++'<p class="pd-n" aria-live="polite"></p><ul class="list"></ul><button type="button" class="more">Show more episodes</button>'
++'<div class="row"><a class="b" href="'+APPLE+'" target="_blank" rel="noopener">Listen on Apple Podcasts</a><a class="b alt" href="'+SCP+'" target="_blank" rel="noopener">Open on SoundCloud</a><a class="b" href="'+YT+'" target="_blank" rel="noopener">Watch on YouTube</a></div><p class="cta">'+ctaHtml()+'</p>';
+function sync(){st.q=root.querySelector('#pd-q').value.trim().toLowerCase();st.y=root.querySelector('#pd-y').value;st.f=root.querySelector('#pd-f').value;st.t=root.querySelector('#pd-t').value;st.s=root.querySelector('#pd-s').value;shown=PAGE;draw(root)}
+['#pd-q','#pd-y','#pd-f','#pd-t','#pd-s'].forEach(function(q){var e=root.querySelector(q);e.addEventListener(q==='#pd-q'?'input':'change',sync)});
+root.querySelector('.pd-r').addEventListener('click',function(){root.querySelector('#pd-q').value='';root.querySelector('#pd-y').value='';root.querySelector('#pd-f').value='';root.querySelector('#pd-t').value='';root.querySelector('#pd-s').value='new';sync()});
+root.querySelector('.more').addEventListener('click',function(){shown+=PAGE;draw(root)});
+root.querySelector('.list').addEventListener('click',function(ev){var b=ev.target.closest('button.pl');if(!b)return;var li=b.closest('li'),old=root.querySelector('li audio');if(old){var ol=old.closest('li');old.pause();old.remove();if(ol===li){b.textContent='Play';return}var ob=ol.querySelector('button.pl');if(ob)ob.textContent='Play'}
+var a=document.createElement('audio');a.controls=true;a.autoplay=true;a.preload='none';a.src=b.getAttribute('data-u');a.setAttribute('aria-label','Player');li.appendChild(a);b.textContent='Close'});
+draw(root);schema(eps)}
+function fallback(root){root.querySelector('.pd').innerHTML='<p class="pd-lede">Full episodes of The Buddy Martin Show, newest first.</p><iframe title="The Buddy Martin Show podcast player" loading="lazy" allow="autoplay" src="'+SC+'"></iframe><div class="row"><a class="b" href="'+APPLE+'" target="_blank" rel="noopener">Listen on Apple Podcasts</a><a class="b alt" href="'+SCP+'" target="_blank" rel="noopener">Open on SoundCloud</a></div>';schema(null)}
+function load(root){if(booted)return;booted=true;fetch(API).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d.episodes||!d.episodes.length)throw 0;build(root,d.episodes)}).catch(function(){fallback(root)})}
 function mount(){var o=document.getElementById(ID);
-if(!R.test(location.pathname||'')){if(o)o.remove();return}
-if(o)return;
+if(!R.test(location.pathname||'')){if(o){o.remove();booted=false}seoDone=false;return}
+seo();if(document.title!==TITLE)document.title=TITLE;if(o)return;
 var m=document.getElementById('gbm-showpage');if(!m)return;
 var secs=[].slice.call(m.querySelectorAll('section.s-sec')),at=null;
 for(var i=0;i<secs.length;i++){var h=secs[i].querySelector('h2');if(h&&/watch and listen/i.test(h.textContent)){at=secs[i];break}}
 if(!at||!at.parentNode)return;
-css();var s=document.createElement('section');s.id=ID;s.className='s-sec';
-s.innerHTML='<h2 class="s-h">Listen to the podcast</h2><div class="pod-card"><p class="pod-lede">Full episodes of The Buddy Martin Show, newest first. New episodes appear here on their own.</p><iframe title="The Buddy Martin Show podcast player" loading="lazy" allow="autoplay" src="'+SC+'"></iframe><div class="pod-row"><a class="pod-btn" href="'+APPLE+'" target="_blank" rel="noopener">Listen on Apple Podcasts</a><a class="pod-btn alt" href="https://soundcloud.com/the_buddy_martin_show" target="_blank" rel="noopener">Open on SoundCloud</a></div></div>';
-at.parentNode.insertBefore(s,at)}
+css();var s=document.createElement('section');s.id=ID;s.className='s-sec';s.innerHTML='<h2 class="s-h">Listen to the podcast</h2><div class="pd"><p class="pd-lede">Loading episodes…</p></div>';
+at.parentNode.insertBefore(s,at);booted=false;load(s)}
 function run(){try{mount()}catch(e){}}
 try{new MutationObserver(run).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}
-window.addEventListener('popstate',run);window.addEventListener('gbmroutechange',run);
-setInterval(run,1500);
+window.addEventListener('popstate',run);window.addEventListener('gbmroutechange',run);setInterval(run,1500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
 </script>

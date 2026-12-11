@@ -58,6 +58,32 @@ lead), the game story (`cover`, one medium card, display `headline` plus the rea
 `coverage` (one-line rows), then a 6-tile By the Numbers strip, score by score, box score, game flow, up next. Optional item fields: `tip` (real post title, shown as the link title), `cta`, `video`.
 No `teasers` or `lines` (the "Also inside" list is gone). The 6-tile strip is fixed in the generator (no yards bars).
 
+Designed cover (Nov. 29, "Flowers in Flight"): optional `cover.art` `{id, width, height, title, alt, credit, wallpapers: [{label, id, width, height, file}]}`
+(ids as `d3cfa5_<32 hex>~mv2.jpg`; it lives in `copy.json` too, so a regenerated issue keeps it). When present, the page opens with the finished art
+whole (3:4 box, full width on phones, 560 px centered from 600 px, eager with `fetchpriority=high` and width/height set), nothing over it, a visually
+hidden h1 (`title`), and one row "Download wallpaper: Phone · Desktop" (full-size static.wixstatic.com file with `?dn=<file>`, new tab). The scoreboard
+strip follows unchanged except that it is no longer the h1. `qa.mjs` then checks the art box, the links and that no layout shift touches the cover,
+and skips the story-above-the-fold check. `QA_ART_DIR=<dir>` serves `<dir>/<wix id>.jpg` in place of the stand-in so the screenshots show the real art.
+
+Newsletter-magazine layout (Nov. 29, Brenden): the cover row holds an empty `#gbm-mag-promo-slot` (the sale embed appends its promo there; no promo copy
+in the bundle; `:empty` hides it), the art, and "In this issue" (every story in page order, labelled by writer or, for staff pieces, rubric, then
+"Game widgets" anchors in page order). From 1000 px the panel sits beside the art, top-aligned and centered with it; from 1200 px a filled slot
+adds a left column (300 px, 320 px from 1600 px); below that the slot is full width above the art and the panel sits under the download row.
+After the score strip: the game story (wide photo, drop cap), By the numbers, Buddy Martin's two columns as a mirrored spread, Score by score,
+further column stories photo right, Game flow, the first two `duo` stories as a 2-up (Franz Beard, Road Warriors) and the rest photo left
+(McCloud), Box score, the `coverage` rows with thumbnails, Up next. Every story carries its own photo (Wix srcset up to the native width,
+width/height set, lazy, fixed CSS ratio boxes). Chris Spears is credited only on his `16b519_` uploads, so a photo's `credit` is now optional
+in `build_issue.py`. This edition no longer bundles the pregame renderer or its live feed (a no-op `pgStop` stays for the shared unmount):
+177,508 bytes, under the unchanged 212 KB cap. `qa.mjs` also checks the panel, the anchor landings, the block order, photos, credits, lazy
+loading and fonts; `QA_SALE_EMBED=<embed html>` injects the sale embed and checks the promo lands in the slot (its own markup is reported).
+
+Email signups (Nov. 29, "grow our email list"): a second, compact instance of the site's capture component sits right after the cover row
+(phones: after the download row and the panel, before the score strip; desktop: a full-width slim white band). Same form (6babfee8, double
+opt-in), same submission path and the same consent line as the Up next signup, which stays; it is tagged `magazine-top` and its ids carry
+`-top`, so both forms work on one page. Its copy: "Free · Every game week", "Get the GatorBait Magazine and game alerts by email", "Sign me up".
+A reader who already signed up sees no top band. `qa.mjs` checks both forms and, at 390 px, dry-runs the top one with every Wix call answered
+locally (no contact is created). The "In this issue" rules use `--pm-cta` (#fa4616), the page's one sanctioned orange.
+
 ## The copy file (`copy.example.json` has every field with a placeholder and notes)
 
 A `[REQUIRED ...]` or `[HEADLINE]`-style placeholder stops the build. A value that is exactly `[OPTIONAL ...]` is ignored, so leave

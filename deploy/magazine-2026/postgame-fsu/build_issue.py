@@ -192,7 +192,7 @@ def norm_image(img, where):
     if not (isinstance(w, int) and isinstance(h, int) and w > 0 and h > 0): err('%s: image width and height must be whole numbers (the real pixel size; the frame uses them as its aspect ratio)' % where)
     credit = str(img.get('credit') or '').strip(); alt = str(img.get('alt') or '').strip()
     if not alt: err('%s: image alt text is required' % where)
-    if not credit: err('%s: image credit is required' % where)
+    # The credit is optional (Nov. 29): Chris Spears is credited only on his 16b519_ uploads; other photos carry no credit line.
     if credit and credit not in alt: alt = (alt + ' ' + credit).strip()
     return {'id': i, 'ext': ext, 'width': w, 'height': h, 'alt': alt, 'credit': credit, 'uaa': bool(img.get('uaa', False))}
 

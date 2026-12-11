@@ -49,7 +49,10 @@ const DUKE = !POSTGAME && VARIANT === 'duke' && issue.layout === 'pregame' && is
 const SIGNING = !POSTGAME && VARIANT === 'signing' && issue.layout === 'pregame' && issue.edition === 'signing';
 const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '') + (DUKE ? read('sports-live/src/magazine-pregame-standards.css') + read('sports-live/src/magazine-duke.css') : '') + (SIGNING ? read('sports-live/src/magazine-duke.css') + read('sports-live/src/magazine-signing.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
 // capture.js goes first: magazine.js mounts synchronously at its end, and the postgame signup needs window.GBM_CAPTURE by then.
-const runtimeBase = (POSTGAME ? read('sports-live/src/capture.js') + '\n;' : '') + read('sports-live/src/magazine.js') + read('sports-live/src/magazine-feed.js') + read('sports-live/src/magazine-pregame.js') +
+// The FSU postgame editorial edition leaves out the pregame renderer and its live feed (src/magazine-pregame.js, src/magazine-feed.js):
+// magazine.js calls renderPregame and pgStart only for layout 'pregame', nothing else references either file, and neither runs at load.
+// The shared unmount still calls pgStop(), so that edition gets a no-op (the pregame timers it clears never start in a postgame issue).
+const runtimeBase = (POSTGAME ? read('sports-live/src/capture.js') + '\n;' : '') + read('sports-live/src/magazine.js') + (FSU_ED ? '  function pgStop() {}\n' : read('sports-live/src/magazine-feed.js') + read('sports-live/src/magazine-pregame.js')) +
   (POSTGAME ? '\n' + read('sports-live/src/magazine-postgame.js') : '');
 // The Wednesday Edition is a link-card issue: only the one hard-coded edition note differs from the weekly renderer.
 const baseRuntime = VARIANT === 'wednesday' ? runtimeBase.replace('Six complete articles \u00b7 October 1 edition', 'Twelve stories \u00b7 Wednesday Edition, October 7') :

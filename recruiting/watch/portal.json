@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-11T21:02:24.298Z",
+ "generatedAt": "2026-12-11T21:23:52.271Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Showing Interest In 'Impact' Center In Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTk4wc1Yxb0dPTlpGU1NkbmdyUFdEN2Nxa1BPbUFGREtfMF9FVVhSTnlYVVVxYW5EQjRoZnNuNkJveEFCQzVHbVhJZjFDY3VrNjBwV2Z2TjBxNlJJc3lHMDVBYnRiRjhzcDd0Q1l1TTBvU25ZWmpEbDZSVmpOdWhuU2d4TlQtRjI3WWl6M2s5V3JlWjRleGM5cmtNSzk2WjNaZ2tZbFZic3VTR21IX0hV?oc=5",
+   "publishedAt": "2026-12-11T21:10:53.000Z",
+   "firstSeenAt": "2026-12-11T21:23:52.271Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Gators Showing Interest In 'Impact' Center In Transfer Portal\" (4:10 p.m. Dec. 11). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_commit_in",
    "sport": "football",
@@ -774,6 +786,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Showing Interest In 'Impact' Center In Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTk4wc1Yxb0dPTlpGU1NkbmdyUFdEN2Nxa1BPbUFGREtfMF9FVVhSTnlYVVVxYW5EQjRoZnNuNkJveEFCQzVHbVhJZjFDY3VrNjBwV2Z2TjBxNlJJc3lHMDVBYnRiRjhzcDd0Q1l1TTBvU25ZWmpEbDZSVmpOdWhuU2d4TlQtRjI3WWl6M2s5V3JlWjRleGM5cmtNSzk2WjNaZ2tZbFZic3VTR21IX0hV?oc=5",
+   "publishedAt": "2026-12-11T21:10:53.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Star Center Entering Portal Could Be Gators Answer to Offensive Line Woes",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -946,6 +971,6 @@
  "counts": {
   "portal_entry_out": 56,
   "portal_commit_in": 4,
-  "portal_target": 3
+  "portal_target": 4
  }
 }

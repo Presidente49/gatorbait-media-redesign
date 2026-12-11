@@ -3,6 +3,8 @@ name: gatorbait-community
 description: Operate and grow the GatorBait Message Board as a first-class GatorBait property, using Discourse as the discussion engine and GatorBait identity/membership as the business layer.
 ---
 
+> **Status (Dec. 11, 2026): superseded in part.** The board is a Wix Groups group ("The GatorBait Board", group `74041d23-8785-41f7-8715-7f5562804685`), not Discourse. Moderation runs from `automation/board-moderation/moderate.md` (hide, never delete; replies are drafted, not posted, because replies email members). The Discourse material below is history.
+
 # GatorBait Community
 
 ## Product identity

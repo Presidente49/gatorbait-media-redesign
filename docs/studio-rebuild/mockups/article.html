@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tough choice, tough result | Studio article mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<style>
+.ahead{padding:var(--s5) var(--gut) var(--s4);display:grid;gap:var(--s4)}
+.ahead .disp{font-size:clamp(36px,5vw,76px);max-width:18ch}
+.cover{margin:0 var(--gut);border-radius:var(--radius);overflow:hidden;box-shadow:0 26px 60px #00103c99;position:relative}
+.cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.cover figcaption{position:absolute;right:10px;bottom:8px;font:600 11px/1 var(--sans);color:#fff;background:#00103ccc;padding:5px 8px;border-radius:4px}
+.body{display:grid;gap:var(--s5);padding:var(--s4) var(--gut) 0}
+.sheet.story{padding:var(--s5) var(--s4)}
+.story p{font:400 18px/1.62 var(--sans);margin:0 0 var(--s4);color:#14264f}
+.story p:first-child::first-letter{float:left;font:800 68px/.78 var(--cond);margin:6px 8px 0 0;color:var(--or);text-shadow:0 2px 0 #00103c22}
+.pull{margin:var(--s5) 0;padding:var(--s4) var(--s4) var(--s4) var(--s5);border-radius:8px;position:relative;
+  background:linear-gradient(135deg,#0b318a,#061e4d);color:#fff;box-shadow:0 14px 30px #00103c44}
+.pull::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:8px 0 0 8px;background:var(--or-grad);box-shadow:0 0 14px #f94000aa}
+.pull q{display:block;font:700 22px/1.25 var(--cond);quotes:"\201C" "\201D"}
+.pull cite{display:block;margin-top:var(--s2);font:600 13px/1 var(--sans);font-style:normal;color:#c3cfea}
+.meta{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.chip{font:700 12px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff33;color:#fff}
+.rail{display:grid;gap:var(--s3);align-content:start}
+.rail .pc{aspect-ratio:16/10}
+.signup{padding:var(--s4);border-radius:var(--radius);background:linear-gradient(135deg,#0b318ae6,#061e4df2),var(--bg) center/cover;border:1px solid #ffffff24;box-shadow:var(--lift)}
+.signup h3{font:800 var(--t-h4)/1 var(--cond);text-transform:uppercase;margin:var(--s2) 0;color:#fff}
+.signup input{width:100%;font:500 16px/1 var(--sans);padding:12px;border-radius:8px;border:0;margin:var(--s2) 0}
+.btn{display:inline-block;font:800 var(--t-s)/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:999px;background:var(--or-grad);color:#fff;box-shadow:0 0 18px #f9400066,inset 0 1px 0 #ffffff55}
+.keep{padding:0 var(--gut)}
+.keep .grid{display:grid;gap:var(--s3)}
+.keep .pc{aspect-ratio:16/10}
+@media (min-width:640px){.keep .grid{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){
+  .ahead{grid-template-columns:1fr auto;align-items:end}
+  .body{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+  .sheet.story{padding:var(--s6) clamp(32px,5vw,72px)}
+  .story{max-width:none}
+  .story p{font-size:19px;max-width:68ch}
+  .rail{position:sticky;top:16px}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+  <header class="hdr">
+    <a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a>
+    <nav class="nav"><a href="#">News</a><a href="#">Football</a><a class="on" href="#">Basketball</a><a href="#">Recruiting</a><a href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">Board</a></nav>
+    <a class="join" href="#">Join</a>
+  </header>
+  <div class="ahead">
+    <div>
+      <span class="kick">Column · Gator Basketball</span>
+      <h1 class="disp">Tough choice, tough result for Golden, Gators vs. Duke</h1>
+      <p class="dek">Todd Golden held Boogie Fland out against Duke, and Cayden Boozer made the Gators pay in a 74-63 loss at the O-Dome.</p>
+      <div class="by">By Franz Beard <small>Dec. 2, 2026 · 6 min read</small></div>
+    </div>
+    <div class="meta"><span class="chip">Share</span><span class="chip">Comments</span></div>
+  </div>
+</div>
+
+<figure class="cover" style="margin-top:0">
+  <img src="https://static.wixstatic.com/media/d3cfa5_e2a5ab89f0ae46b8b44d8892945731e6~mv2.jpg/v1/fill/w_1600,h_900,al_c,q_78,enc_jpg/cover.jpg" alt="Florida against Duke at the O'Connell Center">
+  <figcaption>Photo by Chris Spears, GatorBait Media</figcaption>
+</figure>
+
+<div class="body">
+  <article class="sheet story">
+    <p>Todd Golden chose a big picture answer and paid a price for his decision Tuesday night where a record crowd of 11,262 sardined into every nook and cranny of the O-Dome endured the best game of Cayden Boozer's college basketball career.</p>
+    <p>In a game in which he emerged from the shadow of twin brother Cameron, last year's national player of the year, Cayden Boozer was here, there and everywhere, dominating play at both ends of the court. He scored, he facilitated, rebounded and defended his way to 25 points, six rebounds, seven assists and four steals.</p>
+    <p>When Duke had the ball, Boozer controlled the tempo and got the Blue Devils into an easy flow. When Duke was defending the Gators, he was a pest who made life miserable for Florida shooters.</p>
+    <p>Boozer gone wild was the price Golden and the third-ranked Gators paid for keeping Boogie Fland in civvies, occupying a prominent place midway down the Florida bench, resting his injured right shoulder.</p>
+    <div class="pull"><q>It is a very long season and I don't think it makes a lot of sense for us to put him in a precarious situation trying to get back from this injury.</q><cite>Todd Golden, after the 74-63 loss to Duke</cite></div>
+    <p>It's entirely possible that Fland would have provided a short-sighted answer to the Boozer problem but upon weighing the risk of instant gratification vs. long term goals, Golden chose the big picture answer.</p>
+    <p>The immediate return on the decision wasn't pretty. If anything it was dog's butt ugly because Boozer spent 38 minutes wearing out Denzel Aberdeen, Urban Klavzar and anyone else Golden assigned the task of neutralizing the Duke point guard.</p>
+    <p style="font-size:13px;color:#56668a;margin:0">Mockup excerpt. The full column runs on the live post.</p>
+  </article>
+  <aside class="rail">
+    <div class="signup">
+      <span class="kick">Free newsletter</span>
+      <h3>Get every Gators story first</h3>
+      <input type="email" placeholder="Email address" aria-label="Email address">
+      <a class="btn" href="#">Sign up</a>
+    </div>
+    <a class="pc" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca~mv2.jpg/v1/fill/w_680,h_425,al_c,q_75,enc_jpg/r1.jpg" alt=""><div class="tx"><span class="kick">Game story</span><h3>Turnovers sink Gators: Duke beats No. 3 Florida 74-63</h3></div></a>
+  </aside>
+</div>
+
+<section class="keep">
+  <div class="sh"><h2>Keep reading</h2><a href="#">Basketball</a></div>
+  <div class="grid">
+    <a class="pc" href="#"><img src="https://static.wixstatic.com/media/16b519_42ed85d3056d4115bc41187e34fc1fc0~mv2.jpg/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/k1.jpg" alt=""><div class="tx"><span class="kick">Basketball</span><h3>Seven seniors, six freshmen: Florida and Duke, roster by roster</h3><div class="by">By GatorBait Staff</div></div></a>
+    <a class="pc" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_861c8a00159a4079b14bdac9a7348710~mv2.jpg/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/k2.jpg" alt=""><div class="tx"><span class="kick">Column</span><h3>Free pizza for diligent camper-fans was like fishes and loaves</h3><div class="by">By Buddy Martin</div></div></a>
+    <a class="pc gfx" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_2a0d6a0822e54f1494b72ece7fce0a64~mv2.png/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/k3.jpg" alt=""><div class="tx"><span class="kick">Basketball</span><h3>The ink is dry: meet Florida basketball's six 2027 signees</h3><div class="by">By GatorBait Staff</div></div></a>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="cols">
+    <div><a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a><p>Florida Gators news, columns, the Magazine and the Buddy Martin Show.</p></div>
+    <div><h4>Sections</h4><a href="#">Football</a><a href="#">Basketball</a><a href="#">Recruiting</a><a href="#">Stats</a></div>
+    <div><h4>GatorBait</h4><a href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">The Board</a><a href="#">About</a></div>
+    <div><h4>Account</h4><a href="#">Join</a><a href="#">Log in</a><a href="#">Contact</a><a href="#">Policies</a></div>
+  </div>
+</footer>
+<p class="mock-note">Studio rebuild mockup, Dec. 2, 2026. Real column text (excerpt) and photo; not the live site. In Studio this is the Blog Post page template, styled once for every post.</p>
+</body></html>

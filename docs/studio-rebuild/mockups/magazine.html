@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signing Day Magazine | Studio mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<style>
+.spread{display:grid;gap:var(--s4);padding:var(--s4) var(--gut) 0}
+.cov{position:relative;border-radius:14px;overflow:hidden;padding:var(--s5) var(--s4);isolation:isolate;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;
+  background:linear-gradient(180deg,#061e4d33 0%,#061e4db3 52%,#00103cf5 100%),url(https://static.wixstatic.com/media/16b519_31d97e72240d497dbcc8854ec82f7a82~mv2.jpg/v1/fill/w_1400,h_1100,al_c,q_75,enc_jpg/cover.jpg) center 35%/cover;
+  border:1px solid #ffffff2e;box-shadow:0 26px 60px #00103c99,inset 0 1px 0 #ffffff40}
+.cov::before{content:"";position:absolute;inset:0;background:var(--bg) left top/cover;opacity:.28;mix-blend-mode:screen;z-index:-1}
+.issue{display:inline-flex;gap:8px;align-items:center;font:800 12px/1 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.issue b{padding:5px 8px;border-radius:4px;background:linear-gradient(180deg,#2b57ff,#0021a5)}
+.cov .disp{font-size:clamp(50px,7.4vw,112px)}
+.count{display:flex;align-items:flex-end;gap:var(--s3);margin-top:var(--s4)}
+.count .n{font:800 clamp(84px,12vw,170px)/.8 var(--cond);background:var(--or-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 0 var(--deep)) drop-shadow(0 0 22px #f9400088)}
+.count .of{font:800 clamp(26px,3.4vw,44px)/.95 var(--cond);text-transform:uppercase;color:#fff;text-shadow:0 3px 0 var(--deep);padding-bottom:.18em}
+.meter{display:grid;grid-template-columns:repeat(27,1fr);gap:3px;margin-top:var(--s3)}
+.meter i{height:12px;border-radius:2px;background:#ffffff26}
+.meter i.on{background:linear-gradient(180deg,#ff8a57,#f94000);box-shadow:0 0 8px #f9400099}
+.src{font:500 12px/1.4 var(--sans);color:#c3cfea;margin-top:var(--s3)}
+.credit{position:absolute;right:10px;top:10px;font:600 11px/1 var(--sans);color:#fff;background:#00103ccc;padding:5px 8px;border-radius:4px}
+.idx{border-radius:14px;padding:var(--s4);background:linear-gradient(160deg,#0b318ae6,#08286ed9 46%,#061e4df2);border:1px solid #ffffff24;box-shadow:var(--lift)}
+.idx ol{list-style:none;margin:var(--s3) 0 0;padding:0;counter-reset:i}
+.idx li{counter-increment:i;display:grid;grid-template-columns:44px 1fr;gap:var(--s3);align-items:center;padding:var(--s3) 0;border-top:1px solid #ffffff1f}
+.idx li::before{content:counter(i,decimal-leading-zero);font:800 30px/1 var(--cond);background:var(--or-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 var(--deep))}
+.idx h3{font:800 var(--t-l)/1.05 var(--cond);text-transform:uppercase;margin:0;color:#fff}
+.idx small{display:block;font:500 12px/1.3 var(--sans);color:#c3cfea;margin-top:3px}
+.snap{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2);margin-top:var(--s4)}
+.snap div{padding:var(--s3);border-radius:8px;background:#ffffff12;border:1px solid #ffffff26;text-align:center}
+.snap b{display:block;font:800 34px/1 var(--cond);color:#fff;text-shadow:0 2px 0 var(--deep)}
+.snap span{font:700 11px/1.2 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:#c3cfea}
+.lists{padding:0 var(--gut)}
+.sheet.list{padding:var(--s4)}
+.list h2{font:800 var(--t-h3)/1 var(--cond);text-transform:uppercase;margin:0;color:var(--ink)}
+.list .note{font:500 13px/1.4 var(--sans);color:var(--mute);margin:var(--s1) 0 var(--s3)}
+.list ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.list li{display:grid;grid-template-columns:52px 1fr auto;gap:var(--s3);align-items:center;padding:10px 0;border-top:1px solid var(--rule)}
+.list .pos{font:800 14px/1 var(--cond);letter-spacing:.06em;text-align:center;padding:8px 0;border-radius:6px;color:#fff;background:linear-gradient(180deg,#2b57ff,#0021a5);box-shadow:inset 0 1px 0 #ffffff40}
+.list .nm{font:700 16px/1.2 var(--sans);color:var(--ink)}
+.list .nm small{display:block;font:500 13px/1.3 var(--sans);color:var(--mute)}
+.list .st{font:800 12px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;padding:6px 9px;border-radius:999px}
+.list .signed .st{color:#fff;background:var(--or-grad);box-shadow:0 0 10px #f9400055}
+.list .pend .st{color:var(--ink);background:var(--tint);border:1px solid var(--rule)}
+.two{display:grid;gap:var(--s4)}
+@media (min-width:760px){.list ul.many{grid-template-columns:1fr 1fr;column-gap:var(--s5)}}
+@media (min-width:1000px){
+  .spread{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+  .cov{min-height:640px;padding:var(--s6)}
+  .two{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);align-items:start}
+  .list ul.many{grid-template-columns:1fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+  <header class="hdr">
+    <a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a>
+    <nav class="nav"><a href="#">News</a><a href="#">Football</a><a href="#">Basketball</a><a href="#">Recruiting</a><a class="on" href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">Board</a></nav>
+    <a class="join" href="#">Join</a>
+  </header>
+  <div class="tick"><b>Magazine</b><span>National Signing Day edition · Wednesday, Dec. 2</span></div>
+  <section class="spread">
+    <div class="cov">
+      <span class="credit">Photo by Chris Spears, GatorBait Media</span>
+      <span class="issue"><b>GatorBait Magazine</b> National Signing Day</span>
+      <h1 class="disp">Florida's 2027 class signs</h1>
+      <div class="count"><span class="n">25</span><span class="of">of 27<br>signed</span></div>
+      <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      <p class="src">Signings: Florida's signing-day page (nsd.floridagators.com), read 12:04 p.m. ET Dec. 2.</p>
+    </div>
+    <aside class="idx">
+      <span class="kick">In this issue</span>
+      <ol>
+        <li><div><h3>Signing Day live: Florida's 2027 class signs</h3><small>GatorBait Staff · updated all day</small></div></li>
+        <li><div><h3>Signing Day eve: highest-ranked class since 2013</h3><small>Franz Beard · Dec. 1</small></div></li>
+        <li><div><h3>Every signee, by position</h3><small>The full board, below</small></div></li>
+        <li><div><h3>Hiller and Royal: the two still to sign</h3><small>Recruiting desk</small></div></li>
+      </ol>
+      <div class="snap"><div><b>25</b><span>Signed</span></div><div><b>2</b><span>To sign</span></div><div><b>No. 5</b><span>247 Composite*</span></div></div>
+      <p class="src">*247Sports Composite team ranking, read Nov. 29.</p>
+    </aside>
+  </section>
+</div>
+
+<section class="lists">
+  <div class="sh"><h2>The board</h2><a href="#">Recruiting tracker</a></div>
+  <div class="two">
+    <div class="sheet list">
+      <h2>Signed</h2><p class="note">Listed as signed on Florida's signing-day page.</p>
+      <ul class="many">
+<li class="signed"><span class="pos">CB</span><span class="nm">Raheem Floyd<small>East St. Louis · East St. Louis, IL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">OT</span><span class="nm">Elijah Hutcheson<small>Roanoke Catholic · Roanoke, VA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">IOL</span><span class="nm">Peyton Miller<small>Anna · Anna, TX</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">WR</span><span class="nm">Elias Pearl<small>Port Charlotte · Port Charlotte, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">RB</span><span class="nm">Andrew Beard II<small>Prince Avenue Christian School · Bogart, GA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">S</span><span class="nm">Kamarion Johnson<small>Clinch County · Homerville, GA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">CB</span><span class="nm">Aamaury Fountain<small>Dodge County · Eastman, GA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">WR</span><span class="nm">Tramond Collins<small>Cottondale · Cottondale, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">LB</span><span class="nm">Ja&#x27;Bios Smith<small>Swainsboro · Swainsboro, GA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">QB</span><span class="nm">Davin Davidson<small>Cardinal Mooney · Sarasota, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">DL</span><span class="nm">Cahron Wheeler<small>St. Paul&#x27;s School · Baltimore, MD</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">CB</span><span class="nm">Kamauri Whitfield<small>The First Academy · Orlando, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">CB</span><span class="nm">Amare Nugent<small>American Heritage · Plantation, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">TE</span><span class="nm">Tommy Douglas<small>Hun School · Princeton, NJ</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">TE</span><span class="nm">Jackson Ballinger<small>Centerburg · Centerburg, OH</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">DL</span><span class="nm">Zahmar Tookes<small>Brighton · Rochester, NY</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">WR</span><span class="nm">Anthony Jennings<small>Dillard · Fort Lauderdale, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">DL</span><span class="nm">De&#x27;Voun Kendrick<small>Carrollwood Day · Tampa, FL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">S</span><span class="nm">Kailib Dillard<small>Jenks · Jenks, OK</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">LB</span><span class="nm">Ellis McGaskin<small>Williamson · Mobile, AL</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">S</span><span class="nm">Robert Geathers III<small>Providence Day School · Charlotte, NC</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">RB</span><span class="nm">Terrance Grant Jr.<small>DeMatha Catholic · Hyattsville, MD</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">OT</span><span class="nm">Moreno Fisher<small>Hough · Cornelius, NC</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">K</span><span class="nm">Aaron McWilliams<small>East Coweta · Sharpsburg, GA</small></span><span class="st">Signed</span></li>
+<li class="signed"><span class="pos">LS</span><span class="nm">Jaydee Lane<small>Simpson County Academy · Mendenhall, MS</small></span><span class="st">Signed</span></li>
+      </ul>
+    </div>
+    <div class="sheet list">
+      <h2>Still to sign</h2><p class="note">Verbal commitments. A player moves up when Florida lists him as signed.</p>
+      <ul>
+<li class="pend"><span class="pos">OT</span><span class="nm">Maxwell Hiller<small>Coatesville · Coatesville, PA</small></span><span class="st">Committed</span></li>
+<li class="pend"><span class="pos">WR</span><span class="nm">Easton Royal<small>Brother Martin · New Orleans, LA</small></span><span class="st">Committed</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="cols">
+    <div><a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a><p>Florida Gators news, columns, the Magazine and the Buddy Martin Show.</p></div>
+    <div><h4>Sections</h4><a href="#">Football</a><a href="#">Basketball</a><a href="#">Recruiting</a><a href="#">Stats</a></div>
+    <div><h4>GatorBait</h4><a href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">The Board</a><a href="#">About</a></div>
+    <div><h4>Account</h4><a href="#">Join</a><a href="#">Log in</a><a href="#">Contact</a><a href="#">Policies</a></div>
+  </div>
+</footer>
+<p class="mock-note">Studio rebuild mockup, Dec. 2, 2026. Names from recruiting/recruits.json (as of Dec. 2). In Studio the board is a CMS collection with a repeater, updated by the recruiting desk through the API.</p>
+</body></html>

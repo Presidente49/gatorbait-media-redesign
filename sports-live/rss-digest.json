@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T19:14:38.390Z",
+ "generatedAt": "2026-12-11T20:16:28.642Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-11T19:14:38.390Z",
+  "checkedAt": "2026-12-11T20:16:28.642Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 4
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,104 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Deacons done with Michigan-bound Dickert, won't coach in CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Patricia to 'move on' after 2 seasons as Buckeyes' defensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Alabama AD: 'Highly convinced' DeBoer wouldn't leave for Michigan job",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50745367/alabama-ad-highly-convinced-kalen-deboer-leave",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: New Mexico finalizing deal with Louisiana Tech's Cumbie as new HC",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50753030/sources-new-mexico-hiring-louisiana-tech-cumbie-coach",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFP 'confident' in BYU's field conditions as Sitake downplays grass will be a factor",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Huskers suspend freshman lineman after arrest for high-speed chase",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50752745/nebraska-suspends-dylan-berymon-following-high-speed-chase",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "South Carolina star edge rusher Stewart declaring for NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "👀 Lil Wayne's son chasing his football dream",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50725082/dwayne-carter-iii-lil-wayne-son-gainesville",
-   "publishedAt": "2026-12-11T17:54:56.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Finance bros, football fans and a ferry ride to West Point",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50401791/army-ferry-ride-veterans-day",
-   "publishedAt": "2026-12-11T17:43:40.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Army-Navy 25 years after 9/11: Psychological toll, lives lost, bonds eternal",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
-   "publishedAt": "2026-12-11T17:43:39.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Jake Dickert leaving Wake Forest: Top candidates, roster priorities",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50747865/wake-forest-dickert-candidates-roster",
-   "publishedAt": "2026-12-11T17:32:43.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-   "publishedAt": "2026-12-11T12:14:50.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "2020 Alabama, 2019 LSU and every CFP team ever, ranked",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
-   "publishedAt": "2026-12-10T18:38:07.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

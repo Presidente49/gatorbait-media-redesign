@@ -1,0 +1,31 @@
+<!-- GBM_SHOW_PODCAST_V1: "Listen to the Podcast" section on /the-buddy-martin-show only. SoundCloud player for user 8482146 (same account as the podcast RSS feed) updates itself; Apple Podcasts link to listing 1321645302. Adds one section, changes nothing else. Remove by disabling this embed. -->
+<script id="gbm-podcast-js">(function(){'use strict';if(window.__GBM_PODCAST__)return;window.__GBM_PODCAST__=1;
+var R=/^\/the-buddy-martin-show\/?$/,ID='gbm-podcast-sec';
+var SC='https://w.soundcloud.com/player/?url='+encodeURIComponent('https://api.soundcloud.com/users/8482146')+'&color=%230021A5&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false';
+var APPLE='https://podcasts.apple.com/us/podcast/id1321645302';
+var CSS='#'+ID+' .pod-card{background:#fff;border:1px solid #d9dfee;border-top:4px solid #FA4616;border-radius:6px;padding:18px;margin:0}'
++'#'+ID+' .pod-lede{margin:0 0 14px;font:500 17px/1.45 Barlow,Arial,sans-serif;color:#10264b}'
++'#'+ID+' iframe{display:block;width:100%;height:450px;border:0;border-radius:4px}'
++'#'+ID+' .pod-row{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 0}'
++'#'+ID+' a.pod-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:4px;font:800 15px/1 Barlow,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:#0021A5;color:#fff}'
++'#'+ID+' a.pod-btn.alt{background:#FA4616;color:#08143A}'
++'#'+ID+' a:focus-visible{outline:3px solid #0021A5;outline-offset:2px}'
++'@media(max-width:600px){#'+ID+' .pod-card{padding:12px}#'+ID+' iframe{height:400px}#'+ID+' a.pod-btn{flex:1 1 100%}}';
+function css(){if(document.getElementById('gbm-podcast-css'))return;var s=document.createElement('style');s.id='gbm-podcast-css';s.textContent=CSS;(document.head||document.documentElement).appendChild(s)}
+function mount(){var o=document.getElementById(ID);
+if(!R.test(location.pathname||'')){if(o)o.remove();return}
+if(o)return;
+var m=document.getElementById('gbm-showpage');if(!m)return;
+var secs=[].slice.call(m.querySelectorAll('section.s-sec')),at=null;
+for(var i=0;i<secs.length;i++){var h=secs[i].querySelector('h2');if(h&&/watch and listen/i.test(h.textContent)){at=secs[i];break}}
+if(!at||!at.parentNode)return;
+css();var s=document.createElement('section');s.id=ID;s.className='s-sec';
+s.innerHTML='<h2 class="s-h">Listen to the podcast</h2><div class="pod-card"><p class="pod-lede">Full episodes of The Buddy Martin Show, newest first. New episodes appear here on their own.</p><iframe title="The Buddy Martin Show podcast player" loading="lazy" allow="autoplay" src="'+SC+'"></iframe><div class="pod-row"><a class="pod-btn" href="'+APPLE+'" target="_blank" rel="noopener">Listen on Apple Podcasts</a><a class="pod-btn alt" href="https://soundcloud.com/the_buddy_martin_show" target="_blank" rel="noopener">Open on SoundCloud</a></div></div>';
+at.parentNode.insertBefore(s,at)}
+function run(){try{mount()}catch(e){}}
+try{new MutationObserver(run).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}
+window.addEventListener('popstate',run);window.addEventListener('gbmroutechange',run);
+setInterval(run,1500);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>

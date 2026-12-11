@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "source": "Regular signed-in ChatGPT Pro, normal Chat, 6 Pro; AP Mode",
+  "conversation": "https://chatgpt.com/c/6b1b49f6-aab0-83e9-baa0-582462058257",
+  "reference_inputs": [
+    "florida-gators-official.png",
+    "reference-gator-scales.jpg"
+  ],
+  "prompt": "prompt.txt",
+  "initial_submission": "First paragraph submitted alone by newline input; full exact prompt then submitted and superseded initial run. Both retained in chat.",
+  "original_download": "buddy-martin-show-dec-10-2026.jpg",
+  "original_sha256": "087130554cfa3c34b59d06027de03b412e8b3d47c263088f4982a6eb946d00f5",
+  "original_bytes": 1077653,
+  "master_dimensions": [
+    1920,
+    1080
+  ],
+  "derivatives": {
+    "buddy-martin-show-dec-10-2026.png": "Lossless PNG conversion of ChatGPT-provided JPEG; no creative alterations.",
+    "phone-390.png": "Mechanical proportional resize of PNG to 390x219."
+  },
+  "no_photo": "No person or venue photography used. Headset is generated editorial illustration.",
+  "authentic_logo": "Original supplied Florida Gators mark placed by ChatGPT, source https://floridagators.com/images/logos/site/site.png",
+  "status": "Candidate held for Brenden art review; no publication or scheduling."
+}

@@ -1,0 +1,1730 @@
+{
+ "ranAt": "2026-12-01T22:51:37.852Z",
+ "fails": 0,
+ "results": [
+  {
+   "sc": "base",
+   "w": 320,
+   "name": "baseline renders, no band, lead is Duke column",
+   "ok": true,
+   "detail": "lead=/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1144, hero bottom 1124"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "422/702 vs 422/702"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 288x301"
+  },
+  {
+   "sc": "live",
+   "w": 320,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.0003, same scenario without the band 0.0922"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1100, hero bottom 1080"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "378/702 vs 378/702"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 288x301"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.1516, same scenario without the band 0.1516"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 301, final 301, live 301"
+  },
+  {
+   "sc": "slow",
+   "w": 320,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 44px vs 44px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "lead identical to the same scenario without the band",
+   "ok": true,
+   "detail": "/post/philo-s-injury-could-give-tramell-jones-jr-his-opening"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "feed down: band shows the saved stories, nothing else changes",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=2 more=0"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "2 vs baseline 2"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1113, hero bottom 1093"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "422/671 vs 422/671"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 288x301"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.0117, same scenario without the band 0.0117"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 301, final 301, live 301"
+  },
+  {
+   "sc": "down",
+   "w": 320,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 0px vs 0px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "old",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "old",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "old",
+   "w": 320,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "old",
+   "w": 320,
+   "name": "band hidden when stories are 14+ days old",
+   "ok": true
+  },
+  {
+   "sc": "old",
+   "w": 320,
+   "name": "rundown unchanged vs baseline when band hidden",
+   "ok": true
+  },
+  {
+   "sc": "next",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "next",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "next",
+   "w": 320,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "next",
+   "w": 320,
+   "name": "newest two football picks: spring QB column then Eddie",
+   "ok": true,
+   "detail": "/post/qa-spring-qb , /post/2026-gator-football-predictions-exit-interview"
+  },
+  {
+   "sc": "lead",
+   "w": 320,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "lead",
+   "w": 320,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 320 <= 320"
+  },
+  {
+   "sc": "lead",
+   "w": 320,
+   "name": "lead is the football column, band does not repeat it",
+   "ok": true
+  },
+  {
+   "sc": "base",
+   "w": 390,
+   "name": "baseline renders, no band, lead is Duke column",
+   "ok": true,
+   "detail": "lead=/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1124, hero bottom 1105"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "422/683 vs 422/683"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 358x324"
+  },
+  {
+   "sc": "live",
+   "w": 390,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.1107, same scenario without the band 0.1107"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1080, hero bottom 1061"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "378/683 vs 378/683"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 358x324"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.1803, same scenario without the band 0.1803"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 324, final 324, live 324"
+  },
+  {
+   "sc": "slow",
+   "w": 390,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 44px vs 44px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "lead identical to the same scenario without the band",
+   "ok": true,
+   "detail": "/post/philo-s-injury-could-give-tramell-jones-jr-his-opening"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "feed down: band shows the saved stories, nothing else changes",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=2 more=0"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "2 vs baseline 2"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1129, hero bottom 1109"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "422/687 vs 422/687"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 358x324"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.0032, same scenario without the band 0.0032"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 324, final 324, live 324"
+  },
+  {
+   "sc": "down",
+   "w": 390,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 0px vs 0px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "old",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "old",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "old",
+   "w": 390,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "old",
+   "w": 390,
+   "name": "band hidden when stories are 14+ days old",
+   "ok": true
+  },
+  {
+   "sc": "old",
+   "w": 390,
+   "name": "rundown unchanged vs baseline when band hidden",
+   "ok": true
+  },
+  {
+   "sc": "next",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "next",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "next",
+   "w": 390,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "next",
+   "w": 390,
+   "name": "newest two football picks: spring QB column then Eddie",
+   "ok": true,
+   "detail": "/post/qa-spring-qb , /post/2026-gator-football-predictions-exit-interview"
+  },
+  {
+   "sc": "lead",
+   "w": 390,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "lead",
+   "w": 390,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 390 <= 390"
+  },
+  {
+   "sc": "lead",
+   "w": 390,
+   "name": "lead is the football column, band does not repeat it",
+   "ok": true
+  },
+  {
+   "sc": "base",
+   "w": 430,
+   "name": "baseline renders, no band, lead is Duke column",
+   "ok": true,
+   "detail": "lead=/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1129, hero bottom 1109"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "397/712 vs 397/712"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 398x289"
+  },
+  {
+   "sc": "live",
+   "w": 430,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.1287, same scenario without the band 0.0000"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1085, hero bottom 1065"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "353/712 vs 353/712"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 398x289"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.2069, same scenario without the band 0.2069"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 289, final 289, live 289"
+  },
+  {
+   "sc": "slow",
+   "w": 430,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 44px vs 44px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "lead identical to the same scenario without the band",
+   "ok": true,
+   "detail": "/post/philo-s-injury-could-give-tramell-jones-jr-his-opening"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "feed down: band shows the saved stories, nothing else changes",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=2 more=0"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "2 vs baseline 2"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1137, hero bottom 1117"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "397/720 vs 397/720"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 398x289"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.0000, same scenario without the band 0.0000"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 289, final 289, live 289"
+  },
+  {
+   "sc": "down",
+   "w": 430,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 0px vs 0px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "old",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "old",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "old",
+   "w": 430,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "old",
+   "w": 430,
+   "name": "band hidden when stories are 14+ days old",
+   "ok": true
+  },
+  {
+   "sc": "old",
+   "w": 430,
+   "name": "rundown unchanged vs baseline when band hidden",
+   "ok": true
+  },
+  {
+   "sc": "next",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "next",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "next",
+   "w": 430,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "next",
+   "w": 430,
+   "name": "newest two football picks: spring QB column then Eddie",
+   "ok": true,
+   "detail": "/post/qa-spring-qb , /post/2026-gator-football-predictions-exit-interview"
+  },
+  {
+   "sc": "lead",
+   "w": 430,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "lead",
+   "w": 430,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 430 <= 430"
+  },
+  {
+   "sc": "lead",
+   "w": 430,
+   "name": "lead is the football column, band does not repeat it",
+   "ok": true
+  },
+  {
+   "sc": "base",
+   "w": 1366,
+   "name": "baseline renders, no band, lead is Duke column",
+   "ok": true,
+   "detail": "lead=/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1058, hero bottom 1031"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "295/736 vs 295/736"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 1184x224"
+  },
+  {
+   "sc": "live",
+   "w": 1366,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.0170, same scenario without the band 0.3012"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=8 more=4"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "8 vs baseline 8"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1014, hero bottom 987"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "251/736 vs 251/736"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 1184x224"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.2076, same scenario without the band 0.2085"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 224, final 224, live 224"
+  },
+  {
+   "sc": "slow",
+   "w": 1366,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 44px vs 44px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "lead identical to the same scenario without the band",
+   "ok": true,
+   "detail": "/post/philo-s-injury-could-give-tramell-jones-jr-his-opening"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "band present with two cards",
+   "ok": true,
+   "detail": "2 cards"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "feed down: band shows the saved stories, nothing else changes",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "cards are Eddie Gilley then Franz Beard (newest first)",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "bylines verified",
+   "ok": true,
+   "detail": "By Eddie Gilley · Dec. 1 | By Franz Beard · Dec. 1"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "heading text and Barlow",
+   "ok": true,
+   "detail": "On the football beat / Barlow, Arial, Helvetica, sans-serif"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "thumbnails loaded",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "two different photos",
+   "ok": true
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "no story repeated in rundown or More stories",
+   "ok": true,
+   "detail": "rows=2 more=0"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "rundown keeps the same row count as the same scenario without the band (backfilled)",
+   "ok": true,
+   "detail": "2 vs baseline 2"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "band sits directly under the lead",
+   "ok": true,
+   "detail": "band top 1039, hero bottom 1011"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "lead rect identical to baseline",
+   "ok": true,
+   "detail": "295/716 vs 295/716"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "band fits the width and stays compact",
+   "ok": true,
+   "detail": "band 1184x224"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "layout shift recorded (informational, band is height-stable first paint vs final)",
+   "ok": true,
+   "detail": "cls 0.1078, same scenario without the band 0.1035"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "first paint (baked) and final band heights match the live band",
+   "ok": true,
+   "detail": "early 224, final 224, live 224"
+  },
+  {
+   "sc": "down",
+   "w": 1366,
+   "name": "Follow module moves no more than it does without the band when the feed arrives",
+   "ok": true,
+   "detail": "moved 0px vs 0px without the band (site's own lead refresh)"
+  },
+  {
+   "sc": "old",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "old",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "old",
+   "w": 1366,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "old",
+   "w": 1366,
+   "name": "band hidden when stories are 14+ days old",
+   "ok": true
+  },
+  {
+   "sc": "old",
+   "w": 1366,
+   "name": "rundown unchanged vs baseline when band hidden",
+   "ok": true
+  },
+  {
+   "sc": "next",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "next",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "next",
+   "w": 1366,
+   "name": "lead identical to the same scenario without the band (Duke column)",
+   "ok": true,
+   "detail": "/post/the-wait-is-over-no-3-gators-host-duke-tonight"
+  },
+  {
+   "sc": "next",
+   "w": 1366,
+   "name": "newest two football picks: spring QB column then Eddie",
+   "ok": true,
+   "detail": "/post/qa-spring-qb , /post/2026-gator-football-predictions-exit-interview"
+  },
+  {
+   "sc": "lead",
+   "w": 1366,
+   "name": "no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "sc": "lead",
+   "w": 1366,
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": "scrollWidth 1366 <= 1366"
+  },
+  {
+   "sc": "lead",
+   "w": 1366,
+   "name": "lead is the football column, band does not repeat it",
+   "ok": true
+  }
+ ]
+}

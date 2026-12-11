@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 11 at 5:27 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 11 at 5:43 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -15,7 +15,6 @@ _No commitment, flip, decommitment, signing or class-rank change in the last 24 
 - **2:24 p.m.** Dec. 10 · PORTAL ENTRY OUT · **DJ Lagway** · tip: WCJB (via Google News): "Former Gators quarterback DJ Lagway to enter transfer portal" (11:56 a.m. Dec. 10). A tip: read the story and confirm with a named source. [WCJB (via Google News)](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlBPX0RiVVdQX3ZXLUR5NmVVeW04V1lxNE9tYW5fdHU4ZDZKWnRGR1dZb2FuUjBRWEwtVDhCZnZxMENhNWNQUDFRNTJodG9hOUJMeVhCY1Y1c0FsRUFzNVN6YlRUbTdxTzJUQjJWbF9fSDgtUl9qdFhCR3NsV3FMazkzdWVoV3dITGpKQkR4a3E3bGdw0gGoAUFVX3lxTE9QcEZnMGJlLWxCZ19UN0FkTUREZjRpUUhnaUtlUUctZFljSlBNQ0c5aFpld09CTDd6ZWlqWllRbnFOdlIyRzQ2MFpKdVJOVHZySEhoR2RMd01JM3lJSFc5NVI4OUtOS1pmZXRPdFBTT3JTX01QVHdpaVpLTjdrOVpGM3NFcGt2WmhxNGlZVWQ4ZmxINmgxSHU2RmFRVkxjeUdtVUt3Mzl4ag?oc=5)
 - **12:43 p.m.** Dec. 10 · PORTAL ENTRY OUT · **DJ Lagway** · tip: A to Z Sports (via Google News): "Former Florida QB DJ Lagway is back in the transfer portal, and it could impact the Gators in 2027" (12:27 p.m. Dec. 10). A tip: read the story and confirm with a named source. [A to Z Sports (via Google News)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmVpeFpMX1IyY1k2VjN0NWlCNW5HYjJzM2FWMVhzV3EzSTYxeFlidTNhblVFTVQ3VlpIOS04b3M0TlNHaUpzeEJoa0RRektjN2hjNG55YWJQTzhiUWIxcjdFTlE3RF9ZWlpTNXJYbUVOTnFGRHNKZWx1d3IxTmpRa0t1MDBHM3B1anM0WnlEbGk3R2hzTHVYeFJudHI3TGIya0VBZGdhNEJleDR1cEdrRnZvaDRLLVRDY1ZQS0hkY0prcHlhTG1kMU16ZkNkTUs4dFFlTjFlc1hSSkVjc1JNelhnTmhzWHp4eUNTZFlvdw?oc=5)
 - **9:02 a.m.** Dec. 10 · PORTAL ENTRY OUT · tip: Heavy.com (via Google News): "Former Florida 5-Star QB Recruit Enters Transfer Portal" (8:51 a.m. Dec. 10). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGQyN1JMWFR3MTBCYzZ6MUNJM2NjbDRLSE9SZmllSlRDWWZfU2FKVERWU2phTkJrY0RoSjVsd0NtYmlGWjZ3MU5kMzlqVzhIYTlWRGR4QVR4eXM4aEk1Z09pWDc2d1RWelNRTlRnaEk5Yng5N0owbUF1dlRxOU9NaDVyd3Jac25SYW16UXdPczJBaXh0U3lOaUdBSFU5eDlJTUpmeU5pWWNmbHdXN1ljN05aTQ?oc=5)
-- **5:27 a.m.** Dec. 10 · PORTAL TARGET · tip: Gainesville Sun (via Google News): "Florida football coaches, GM offer glimpse into 2027 portal approach" (5:06 a.m. Dec. 10). A tip: read the story and confirm with a named source. [Gainesville Sun (via Google News)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVlRUZ3V1S0w4ZmZjUkV5SjJ2R1hfYlM1eE8zc25fY2Voa2diZWNrS1lnTHo2YVAxdFNkNkFIbnNIYVJFSnFIWjJ1allQc3ByejBuS1NhTUpXRG93U282bTFWeGdVX0JDZ1BoZjF0bUl4c2lmbklyUzM2cS1xM3VJQ0lQOHI4ekhKN0F3OUxGMDB0RlFwSDhDX0Q3ZUlFei1SUjR3TWs4YUZPc3lBb1c0c3g1YVIwaHB1WHpybFdONHlfZjhpbk52MEx0aXUtV2pXRWRESGx5QmxnQkhy?oc=5)
 
 ## X leads (unverified posts; confirm the account and a second source)
 
@@ -42,8 +41,8 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 5:27 a.m.) | 27 commits at the last good read, Dec. 10 11:29 p.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 5:27 a.m.) | 3 commits at the last good read, Dec. 10 9:32 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 5:43 a.m.) | 27 commits at the last good read, Dec. 10 11:29 p.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 5:43 a.m.) | 3 commits at the last good read, Dec. 10 9:32 p.m.; not loading now |
 
 - 247Sports Composite class rank (2027): No. 6 at the last good read.
 - 247Sports class rank (2027): No. 11 at the last good read.
@@ -52,24 +51,24 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 11 5:27 a.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 11 5:27 a.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 11 5:43 a.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 11 5:43 a.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 11 4:28 a.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 11 4:28 a.m. |
-| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 10 11:29 p.m. |
+| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 10 11:29 p.m. |
 | 247Sports Florida 2028 commits | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 10 9:32 p.m. |
-| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 11 5:02 a.m. |
+| 247Sports Composite 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 11 5:02 a.m. |
 | 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 10 10:31 p.m. |
-| 247Sports Florida 2027 targets | not loaded: HTTP 406 |  | Dec. 10 8:08 p.m. |
+| 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 10 8:08 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 11 5:27 a.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 11 5:27 a.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 11 5:27 a.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 11 5:43 a.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 11 5:43 a.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 29 | Dec. 11 5:43 a.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 28 | Dec. 11 5:27 a.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 33 | Dec. 11 5:27 a.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 28 | Dec. 11 5:43 a.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 33 | Dec. 11 5:43 a.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

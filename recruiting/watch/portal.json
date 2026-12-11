@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-11T16:02:34.012Z",
+ "generatedAt": "2026-12-11T16:28:34.173Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -775,7 +775,7 @@
  "headlines": [
   {
    "title": "Star Center Entering Portal Could Be Gators Answer to Offensive Line Woes",
-   "outlet": "Yahoo",
+   "outlet": "Yahoo Sports",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVljX2lOdVZVXy13alRsTzNlUWgzU2w4Y1ZqelFEbHlVUGpROUlpWlRDWWJ2ajJuV294ZTNfbVZObkR5SEN4S3ptWU9WTG9RVUZzVERxZGhDcS03VVRMUmRCbEFIblFxOS05dWN5QlJoQWZmXy1IX2ZxR05ZRkNJcEpTbU9tMG5Q?oc=5",
    "publishedAt": "2026-12-10T23:00:02.000Z",
@@ -820,6 +820,19 @@
    "publishedAt": "2026-12-10T21:28:47.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "DJ Lagway’s second transfer comes after a season that complicates his narrative towards Florida",
+   "outlet": "Hail Florida Hail",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEJKY2JsdVZSdzhrQmlnZzNVb1JBUEYyaFFjZE1LTFFXSVl6aldZSUJWaTFTY0c2TmJucTNNZWVZb0VvOGJ5YVpWbGhWN3ltcHRuVDhFM19CREtJbmZpRTFLRzAzd3hXd1NKMk5US1dRNEh4YlpPTkcxNGNZRENNUlM2YkxOWHhjZ2hadFNLMmRUOHJjZTRIR0oxZ0VRU2RZMUd1cVpJM0ViSDVpQzFCVVVCa1BPQzlMVE13eEZSNk8?oc=5",
+   "publishedAt": "2026-12-10T21:00:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,

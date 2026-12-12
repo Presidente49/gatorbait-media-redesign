@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-12T19:23:49.837Z",
+ "generatedAt": "2026-12-12T19:41:30.220Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "TJ Abrams",
+   "title": "Florida Gators wide receiver TJ Abrams entering the transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkllVGN1WldRYnZOdUNSUmdRVzhEWXNzR1Foa1oxMWZOU05UWF9CVWlkS0tkaWFQaEdoenA2Q1g2TGZPaEZLaGw1blI3bW82NEFDdlFGc2VwZWtKbmR3YmcxZ3RqQVNhZ2RKYXA2UWxwaER1akVKVDF1ZDZCaGZOMjJTM0QtaGdTN2RZeHJLb3l4TUtVeG5lVU9zbjQ0N3g4NFVmMg?oc=5",
+   "publishedAt": "2026-12-12T19:34:55.000Z",
+   "firstSeenAt": "2026-12-12T19:41:30.220Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Florida Gators wide receiver TJ Abrams entering the transfer portal\" (2:34 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -786,6 +798,32 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators wide receiver TJ Abrams entering the transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkllVGN1WldRYnZOdUNSUmdRVzhEWXNzR1Foa1oxMWZOU05UWF9CVWlkS0tkaWFQaEdoenA2Q1g2TGZPaEZLaGw1blI3bW82NEFDdlFGc2VwZWtKbmR3YmcxZ3RqQVNhZ2RKYXA2UWxwaER1akVKVDF1ZDZCaGZOMjJTM0QtaGdTN2RZeHJLb3l4TUtVeG5lVU9zbjQ0N3g4NFVmMg?oc=5",
+   "publishedAt": "2026-12-12T19:34:55.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "TJ Abrams",
+   "confirmation": "tip"
+  },
+  {
+   "title": "DJ Lagway Transfer Portal Landing Spots: 5 Potential Fits for Former Baylor, Florida QB for 2027",
+   "outlet": "Sportsnaut",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNzZkcmZzQXpSWHplTlIzTEw4ZlliZGVZR1k3cVRBMmk4MkMyM01aQ3R6VWs1cnp1S3RKazhmamd0b09oQUFVaFpEUlFpT0NEMmRoZHVSQlRwdjFsUlZBazN0WWU0bm1VWmlOcVdNcGRTeWhxcE5vcFd5OHV5Z0hYWXduYjUzMUVFYjhZYw?oc=5",
+   "publishedAt": "2026-12-12T19:32:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators Showing Interest In 'Impact' Center In Transfer Portal",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -875,23 +913,10 @@
    "portalKind": null,
    "player": null,
    "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators' Jayden Woods Re-Signs After Transfer Portal Entry, Ends 2025 With 10 Sacks",
-   "outlet": "Wisevoter",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWRmallkbkJIS0NuM21tRVJJZFN4STFjaTdoVGl2bFE5aVhZLVlXOWM4QlAwQVl5eG5lUXBGWUtSTnBiT1owU1ZZN0k5VEFYQ0hPRTRHRHlGUDVwRXNkaWVMaVJESUFGNF9OVGdSdjRGSERmUGlIN3IyMHFCb1F3cDdIel9fTm50U3p1RlhVZ2pwVmcySkU1eg?oc=5",
-   "publishedAt": "2026-12-10T19:29:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
   }
  ],
  "counts": {
-  "portal_entry_out": 56,
+  "portal_entry_out": 57,
   "portal_commit_in": 4,
   "portal_target": 4
  }

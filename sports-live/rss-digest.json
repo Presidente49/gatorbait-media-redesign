@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T20:16:28.642Z",
+ "generatedAt": "2026-12-12T02:22:09.015Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-11T20:16:28.642Z",
+  "checkedAt": "2026-12-12T02:22:09.015Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 4
   },
   {
    "id": "floridagators",
@@ -49,5 +47,104 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "How many Ferraris? What the money spent on CFB coach buyouts this cycle could buy you",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50746115/college-football-coaching-carousel-buyout",
+   "publishedAt": "2026-12-12T01:13:52.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Hale: Jake Dickert, Wake Forest and a broken CFB system",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
+   "publishedAt": "2026-12-12T01:11:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Dickert leaving Wake Forest: Top candidates, roster priorities",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50747865/wake-forest-dickert-candidates-roster",
+   "publishedAt": "2026-12-12T01:11:26.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Wake Forest QB Lopez holds 'nothing against' Dickert, respects AD's CFP call",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755629/wake-forest-gio-lopez-holds-jake-dickert-respects-athletic-director-cfp-decision",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Wake Forest AD says Dickert decision on CFP was his call",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Alabama hires longtime Kiffin assistant Weis Jr. for OC vacancy",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Patricia to 'move on' after 2 seasons as Buckeyes' defensive coordinator",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Crimson Tide re-sign starting QB Russell, WR Brooks for '27 season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Miami OL Cantwell plans to enter transfer portal, sources say",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755922/miami-ol-jackson-cantwell-plans-enter-college-football-transfer-portal",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: New Mexico finalizing deal with Louisiana Tech's Cumbie as new HC",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50753030/sources-new-mexico-hiring-louisiana-tech-cumbie-coach",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Huskers suspend freshman lineman after arrest for high-speed chase",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50752745/nebraska-suspends-dylan-berymon-following-high-speed-chase",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "👀 Lil Wayne's son chasing his football dream",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50725082/dwayne-carter-iii-lil-wayne-son-gainesville",
+   "publishedAt": "2026-12-12T00:21:31.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
+   "publishedAt": "2026-12-11T23:40:02.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "2020 Alabama, 2019 LSU and every CFP team ever, ranked",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
+   "publishedAt": "2026-12-11T22:57:09.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

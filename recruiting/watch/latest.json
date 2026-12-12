@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2026-12-12T21:02:20.958Z",
- "writtenAt": "2026-12-12T21:02:20.958Z",
- "runMs": 17334,
+ "generatedAt": "2026-12-12T21:24:30.142Z",
+ "writtenAt": "2026-12-12T21:24:30.142Z",
+ "runMs": 1154,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2026-12-06",
@@ -26,11 +26,10 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-12T21:02:20.958Z",
+     "readAt": "2026-12-12T21:24:30.142Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
-      "api",
-      "page"
+      "api"
      ],
      "count": 27,
      "commits": [
@@ -1891,7 +1890,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-12T21:02:20.958Z",
+     "asOf": "2026-12-12T21:24:30.142Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1911,11 +1910,10 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-12T21:02:20.958Z",
+     "readAt": "2026-12-12T21:24:30.142Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
-      "api",
-      "page"
+      "api"
      ],
      "count": 3,
      "commits": [
@@ -2044,7 +2042,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-12T21:02:20.958Z",
+     "asOf": "2026-12-12T21:24:30.142Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -2059,6 +2057,58 @@
   }
  },
  "headlines": [
+  {
+   "title": "Florida freshman cornerback to enter transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+   "publishedAt": "2026-12-12T20:53:22.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming",
+   "outlet": "A to Z Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRW5uaXI5NWpmUE9UT2REZ3RwYVQzY3h1VGpvWGd4RlpYbjhWR0tQOTA2cVRiaGhPQVV0WW5iMkZhMF8xWW1kZHZ4VEJzNGluMkRBUHptY1lNLTZBRFJ6MjlVbmFKRHBmSi1vbjRXUEM4cDZpXzAwQWdjT1ZXdlhmaTVtZmRZT3lLamk1by1SYXBfZlJfMXoyUmw4WlloY21FcDRsTWNrWTFwTjNmRGdMb0x1eFVKd25BOGllTWJUU052cmVPNjYwd2tndmlYc2lkT2NPNmQwSGRmTHhEOHp5blZIbjAzMW1FemczM05fYw?oc=5",
+   "publishedAt": "2026-12-12T20:43:09.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida football transfer tracker | WR TJ Abrams entering portal",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3NhRDloU2lhcDZvTC0zdFE2VEQ0SEVXd2lrWUVVMTJLOHdENzhVa1JjS1RGeEFQVVdmeHNfa3FBd0MyV2ZZUjYwLVhKdGFqNzd3OGxVS2NHbUdOSFJNR2Nqczc2eUI0VWVNZW9kT2xhZ3Qtdm8xa3JZUV9KcWlSSU1HRm9tdVRpa09nZEx6SDdsOEw0NjZ4ZGFGZkp0cEZNWFpUcW1QNU50QnBWcHlSNmtnRnljcE1GaVZueE1ZQUoxVUJYV1I3bC1CNHR3UXlxcFRTckJzYm4xQ2lvVXh6RDRGU3dLdw?oc=5",
+   "publishedAt": "2026-12-12T20:31:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "TJ Abrams",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators cornerback CJ Hester plans to enter transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
+   "publishedAt": "2026-12-12T20:30:27.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "CJ Hester",
+   "confirmation": "tip"
+  },
   {
    "title": "Florida Gators Football Transfer Portal Tracker",
    "outlet": "WRUF 98.1 FM",
@@ -2269,6 +2319,42 @@
    }
   },
   "leads": [
+   {
+    "type": "portal_entry_out",
+    "sport": "football",
+    "name": "CJ Hester",
+    "title": "Florida Gators cornerback CJ Hester plans to enter transfer portal",
+    "outlet": "On3 (via Google News)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
+    "publishedAt": "2026-12-12T20:30:27.000Z",
+    "firstSeenAt": "2026-12-12T21:24:30.142Z",
+    "confirmation": "tip",
+    "summary": "On3 (via Google News): \"Florida Gators cornerback CJ Hester plans to enter transfer portal\" (3:30 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+   },
+   {
+    "type": "portal_entry_out",
+    "sport": "football",
+    "name": null,
+    "title": "Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming",
+    "outlet": "A to Z Sports (via Google News)",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRW5uaXI5NWpmUE9UT2REZ3RwYVQzY3h1VGpvWGd4RlpYbjhWR0tQOTA2cVRiaGhPQVV0WW5iMkZhMF8xWW1kZHZ4VEJzNGluMkRBUHptY1lNLTZBRFJ6MjlVbmFKRHBmSi1vbjRXUEM4cDZpXzAwQWdjT1ZXdlhmaTVtZmRZT3lLamk1by1SYXBfZlJfMXoyUmw4WlloY21FcDRsTWNrWTFwTjNmRGdMb0x1eFVKd25BOGllTWJUU052cmVPNjYwd2tndmlYc2lkT2NPNmQwSGRmTHhEOHp5blZIbjAzMW1FemczM05fYw?oc=5",
+    "publishedAt": "2026-12-12T20:43:09.000Z",
+    "firstSeenAt": "2026-12-12T21:24:30.142Z",
+    "confirmation": "tip",
+    "summary": "A to Z Sports (via Google News): \"Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming\" (3:43 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+   },
+   {
+    "type": "portal_entry_out",
+    "sport": "football",
+    "name": null,
+    "title": "Florida freshman cornerback to enter transfer portal",
+    "outlet": "Yahoo Sports (via Google News)",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+    "publishedAt": "2026-12-12T20:53:22.000Z",
+    "firstSeenAt": "2026-12-12T21:24:30.142Z",
+    "confirmation": "tip",
+    "summary": "Yahoo Sports (via Google News): \"Florida freshman cornerback to enter transfer portal\" (3:53 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+   },
    {
     "type": "portal_entry_out",
     "sport": "football",
@@ -3088,6 +3174,58 @@
   ],
   "headlines": [
    {
+    "title": "Florida freshman cornerback to enter transfer portal",
+    "outlet": "Yahoo Sports",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+    "publishedAt": "2026-12-12T20:53:22.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": null,
+    "confirmation": "tip"
+   },
+   {
+    "title": "Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming",
+    "outlet": "A to Z Sports",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRW5uaXI5NWpmUE9UT2REZ3RwYVQzY3h1VGpvWGd4RlpYbjhWR0tQOTA2cVRiaGhPQVV0WW5iMkZhMF8xWW1kZHZ4VEJzNGluMkRBUHptY1lNLTZBRFJ6MjlVbmFKRHBmSi1vbjRXUEM4cDZpXzAwQWdjT1ZXdlhmaTVtZmRZT3lLamk1by1SYXBfZlJfMXoyUmw4WlloY21FcDRsTWNrWTFwTjNmRGdMb0x1eFVKd25BOGllTWJUU052cmVPNjYwd2tndmlYc2lkT2NPNmQwSGRmTHhEOHp5blZIbjAzMW1FemczM05fYw?oc=5",
+    "publishedAt": "2026-12-12T20:43:09.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": null,
+    "confirmation": "tip"
+   },
+   {
+    "title": "Florida football transfer tracker | WR TJ Abrams entering portal",
+    "outlet": "Gainesville Sun",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3NhRDloU2lhcDZvTC0zdFE2VEQ0SEVXd2lrWUVVMTJLOHdENzhVa1JjS1RGeEFQVVdmeHNfa3FBd0MyV2ZZUjYwLVhKdGFqNzd3OGxVS2NHbUdOSFJNR2Nqczc2eUI0VWVNZW9kT2xhZ3Qtdm8xa3JZUV9KcWlSSU1HRm9tdVRpa09nZEx6SDdsOEw0NjZ4ZGFGZkp0cEZNWFpUcW1QNU50QnBWcHlSNmtnRnljcE1GaVZueE1ZQUoxVUJYV1I3bC1CNHR3UXlxcFRTckJzYm4xQ2lvVXh6RDRGU3dLdw?oc=5",
+    "publishedAt": "2026-12-12T20:31:00.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": "TJ Abrams",
+    "confirmation": "tip"
+   },
+   {
+    "title": "Florida Gators cornerback CJ Hester plans to enter transfer portal",
+    "outlet": "On3",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
+    "publishedAt": "2026-12-12T20:30:27.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": "CJ Hester",
+    "confirmation": "tip"
+   },
+   {
     "title": "Florida Gators Football Transfer Portal Tracker",
     "outlet": "WRUF 98.1 FM",
     "via": "Google News",
@@ -3232,7 +3370,7 @@
    }
   ],
   "counts": {
-   "portal_entry_out": 60,
+   "portal_entry_out": 63,
    "portal_commit_in": 4,
    "portal_target": 4
   }
@@ -3253,11 +3391,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 116,
+   "ms": 134,
    "items": 27,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T21:02:20.958Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -3265,46 +3403,46 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 18,
+   "ms": 12,
    "items": 3,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T21:02:20.958Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 471,
-   "items": 27,
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202 with no content (bot manager)",
+   "ms": 83,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-12T21:02:20.958Z"
   },
   "espn-page-2028": {
    "label": "ESPN Florida 2028 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 571,
-   "items": 3,
+   "ok": false,
+   "status": 0,
+   "reason": "not requested: www.espn.com answered \"HTTP 202 with no content (bot manager)\" earlier this run",
+   "ms": 0,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-12T21:02:20.958Z"
   },
   "247-commits-2027": {
    "label": "247Sports Florida 2027 commits",
    "url": "https://247sports.com/college/florida/season/2027-football/commits/",
    "ok": false,
-   "status": 200,
-   "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 47,
+   "status": 406,
+   "reason": "HTTP 406",
+   "ms": 87,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-12T20:42:08.124Z"
   },
   "247-commits-2028": {
@@ -3316,19 +3454,19 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-11T18:02:31.748Z"
   },
   "247-composite-2027": {
    "label": "247Sports Composite 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 72,
+   "status": 200,
+   "reason": "bot check (JavaScript \"Client Challenge\" page)",
+   "ms": 65,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-12T19:23:49.837Z"
   },
   "247-rank-2027": {
@@ -3340,7 +3478,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-12T20:42:08.124Z"
   },
   "247-targets-2027": {
@@ -3352,7 +3490,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": "2026-12-11T01:08:03.143Z"
   },
   "247-portal-2027": {
@@ -3364,7 +3502,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -3373,11 +3511,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 108,
+   "ms": 162,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T21:02:20.958Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -3385,11 +3523,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 94,
+   "ms": 130,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T21:02:20.958Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -3397,11 +3535,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 155,
+   "ms": 108,
    "items": 29,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T21:02:20.958Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -3409,10 +3547,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 189,
+   "ms": 230,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -3424,7 +3562,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -3436,32 +3574,32 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": null
   },
   "google-news-portal": {
    "label": "Google News search: Florida Gators transfer portal (tips only)",
    "url": "https://news.google.com/rss/search?q=%22Florida%20Gators%22%20%22transfer%20portal%22%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "status": 503,
-   "reason": "HTTP 503",
-   "ms": 8252,
-   "items": null,
+   "ok": true,
+   "status": 200,
+   "reason": null,
+   "ms": 260,
+   "items": 30,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T20:42:08.124Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
    "url": "https://news.google.com/rss/search?q=%22Florida%20Gators%22%20(commit%20OR%20commitment%20OR%20flip%20OR%20decommit%20OR%20signs%20OR%20signing%20OR%20%22transfer%20portal%22%20OR%20NIL)%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "status": 503,
-   "reason": "HTTP 503",
-   "ms": 8667,
-   "items": null,
+   "ok": true,
+   "status": 200,
+   "reason": null,
+   "ms": 408,
+   "items": 44,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
-   "lastOkAt": "2026-12-12T20:42:08.124Z"
+   "checkedAt": "2026-12-12T21:24:30.142Z",
+   "lastOkAt": "2026-12-12T21:24:30.142Z"
   },
   "x": {
    "label": "X recent search (leads only; Claude cloud session with the X key)",
@@ -3472,7 +3610,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T21:02:20.958Z",
+   "checkedAt": "2026-12-12T21:24:30.142Z",
    "lastOkAt": null
   }
  }

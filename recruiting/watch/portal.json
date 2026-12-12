@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-12T21:02:20.958Z",
+ "generatedAt": "2026-12-12T21:24:30.142Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,42 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "CJ Hester",
+   "title": "Florida Gators cornerback CJ Hester plans to enter transfer portal",
+   "outlet": "On3 (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
+   "publishedAt": "2026-12-12T20:30:27.000Z",
+   "firstSeenAt": "2026-12-12T21:24:30.142Z",
+   "confirmation": "tip",
+   "summary": "On3 (via Google News): \"Florida Gators cornerback CJ Hester plans to enter transfer portal\" (3:30 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming",
+   "outlet": "A to Z Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRW5uaXI5NWpmUE9UT2REZ3RwYVQzY3h1VGpvWGd4RlpYbjhWR0tQOTA2cVRiaGhPQVV0WW5iMkZhMF8xWW1kZHZ4VEJzNGluMkRBUHptY1lNLTZBRFJ6MjlVbmFKRHBmSi1vbjRXUEM4cDZpXzAwQWdjT1ZXdlhmaTVtZmRZT3lLamk1by1SYXBfZlJfMXoyUmw4WlloY21FcDRsTWNrWTFwTjNmRGdMb0x1eFVKd25BOGllTWJUU052cmVPNjYwd2tndmlYc2lkT2NPNmQwSGRmTHhEOHp5blZIbjAzMW1FemczM05fYw?oc=5",
+   "publishedAt": "2026-12-12T20:43:09.000Z",
+   "firstSeenAt": "2026-12-12T21:24:30.142Z",
+   "confirmation": "tip",
+   "summary": "A to Z Sports (via Google News): \"Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming\" (3:43 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida freshman cornerback to enter transfer portal",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+   "publishedAt": "2026-12-12T20:53:22.000Z",
+   "firstSeenAt": "2026-12-12T21:24:30.142Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Florida freshman cornerback to enter transfer portal\" (3:53 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -834,6 +870,58 @@
  ],
  "headlines": [
   {
+   "title": "Florida freshman cornerback to enter transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+   "publishedAt": "2026-12-12T20:53:22.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators lose talented player to the transfer portal, and it's one we should have seen coming",
+   "outlet": "A to Z Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRW5uaXI5NWpmUE9UT2REZ3RwYVQzY3h1VGpvWGd4RlpYbjhWR0tQOTA2cVRiaGhPQVV0WW5iMkZhMF8xWW1kZHZ4VEJzNGluMkRBUHptY1lNLTZBRFJ6MjlVbmFKRHBmSi1vbjRXUEM4cDZpXzAwQWdjT1ZXdlhmaTVtZmRZT3lLamk1by1SYXBfZlJfMXoyUmw4WlloY21FcDRsTWNrWTFwTjNmRGdMb0x1eFVKd25BOGllTWJUU052cmVPNjYwd2tndmlYc2lkT2NPNmQwSGRmTHhEOHp5blZIbjAzMW1FemczM05fYw?oc=5",
+   "publishedAt": "2026-12-12T20:43:09.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida football transfer tracker | WR TJ Abrams entering portal",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3NhRDloU2lhcDZvTC0zdFE2VEQ0SEVXd2lrWUVVMTJLOHdENzhVa1JjS1RGeEFQVVdmeHNfa3FBd0MyV2ZZUjYwLVhKdGFqNzd3OGxVS2NHbUdOSFJNR2Nqczc2eUI0VWVNZW9kT2xhZ3Qtdm8xa3JZUV9KcWlSSU1HRm9tdVRpa09nZEx6SDdsOEw0NjZ4ZGFGZkp0cEZNWFpUcW1QNU50QnBWcHlSNmtnRnljcE1GaVZueE1ZQUoxVUJYV1I3bC1CNHR3UXlxcFRTckJzYm4xQ2lvVXh6RDRGU3dLdw?oc=5",
+   "publishedAt": "2026-12-12T20:31:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "TJ Abrams",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators cornerback CJ Hester plans to enter transfer portal",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
+   "publishedAt": "2026-12-12T20:30:27.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "CJ Hester",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators Football Transfer Portal Tracker",
    "outlet": "WRUF 98.1 FM",
    "via": "Google News",
@@ -978,7 +1066,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 60,
+  "portal_entry_out": 63,
   "portal_commit_in": 4,
   "portal_target": 4
  }

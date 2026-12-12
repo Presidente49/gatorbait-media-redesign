@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-12T22:02:36.329Z",
+ "generatedAt": "2026-12-12T22:24:35.940Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators See Another Wide Receiver Opt to Enter Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXRwcEZ3M0hGQlhQc0hLTVZNLUVmUC14UldtQTRjRWJTcG0zOF9UekY0Wi1HWnFlNVFfak5uRU5XdVRmNVNrWXItX1AtS0w3ZU1ONER2RE1TMVNSLWJoMVhLd051ZFk2M2VEMlFYQUR6ZVUzdmE3TU91VFVxZkhUVGF1Tk1zbHpuekFQWW80bzBLMUw1RkctbGFxZnJQRHdYWHI4eXppMko?oc=5",
+   "publishedAt": "2026-12-12T22:15:46.000Z",
+   "firstSeenAt": "2026-12-12T22:24:35.940Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Gators See Another Wide Receiver Opt to Enter Transfer Portal\" (5:15 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -870,11 +882,24 @@
  ],
  "headlines": [
   {
-   "title": "Florida freshman cornerback to enter transfer portal",
-   "outlet": "Gators Wire",
+   "title": "Gators See Another Wide Receiver Opt to Enter Transfer Portal",
+   "outlet": "Sports Illustrated",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnowMjRpWFZWN3BTT3pLeUFxdjhrMEJJc1N4STdlcy1Iai1kT2tuT2VhSW5mdV9OOWxRZGpJblRlNGxEU29UX0xMcjNmNXVJVEtvc3M4aHdmOVRyY1g5Q193NWhScjB2UDNTeU1jalNTRC1KN3pXRTRZMXQ4SXJ5TTRaZkVVellVQzdpeHBYMnpLaVE0U2o4VndTMXQwR25UWlRpc3FQeC14VVpCeGhkTnIzT3pHaUo3OGNhbXhhUHh3MGU3aWZ0YW9NYjduUTVYaXdTOWFPSHk?oc=5",
-   "publishedAt": "2026-12-12T20:53:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXRwcEZ3M0hGQlhQc0hLTVZNLUVmUC14UldtQTRjRWJTcG0zOF9UekY0Wi1HWnFlNVFfak5uRU5XdVRmNVNrWXItX1AtS0w3ZU1ONER2RE1TMVNSLWJoMVhLd051ZFk2M2VEMlFYQUR6ZVUzdmE3TU91VFVxZkhUVGF1Tk1zbHpuekFQWW80bzBLMUw1RkctbGFxZnJQRHdYWHI4eXppMko?oc=5",
+   "publishedAt": "2026-12-12T22:15:46.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida freshman cornerback to enter transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
+   "publishedAt": "2026-12-12T20:53:22.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -949,10 +974,10 @@
   },
   {
    "title": "Florida Gators wide receiver to enter transfer portal",
-   "outlet": "Yahoo Sports",
+   "outlet": "Gators Wire",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWtQZ1BnSFFERTR6dmlRMzR0S3ppbi03R3hTd29rNmNkNWdkYU9TRjZINTNsNndOb2lVSGp3eTBMTElUa083bEZqdzZ5QVo5S284Y1lzUWdabXRpYjhKN2pBMmtTeFZZMnNFNDBaTUJteXpMcjRjbnBicUdrRUN0aHo1X250R01sYUp0NWxkbkpYUVhWaUVocjU2MEQxRTFKSlE?oc=5",
-   "publishedAt": "2026-12-12T19:47:33.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXJQclFyXzd6enlSa0c0dkhpNlExaDNNTER3eTdRUHdzcE5lQTRLdTluSkY5OTJ0bHVJaXMzbTRhUEkwcXV4Tlp3Q3VSUEdKeFNFUlkwUFphX0JRNTNiSXk2R3EyN1BtQlRfTG01T244RGFOeVVjaVpNNE9JS2tYYkZtb1dDT1VOc29IUGtWUzZKdUpJZWRXSVhMS0U5MjNKb1liWmRiQS1FODM2ZWdGTUFqODRubTJxYmxSV0JfQ0lLUGpsMVpTdXcxakE4cHktdDA0TXdiSFM?oc=5",
+   "publishedAt": "2026-12-12T19:47:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -1040,7 +1065,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 63,
+  "portal_entry_out": 64,
   "portal_commit_in": 4,
   "portal_target": 4
  }

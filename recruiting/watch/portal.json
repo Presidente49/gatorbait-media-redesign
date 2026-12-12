@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-12T19:41:30.220Z",
+ "generatedAt": "2026-12-12T20:02:23.491Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,42 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "TJ Abrams",
+   "title": "Florida WR TJ Abrams plans to enter NCAA transfer portal",
+   "outlet": "247Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHBFbkJMSmszandZZzN5VXZTR01ENTVEWWRWRi1ESmI5d2ZnQzNBekFqaXVybEg5Y0JwanpzemVSbDR4VTJ2N3BfU29uZlZvaDVXUzNqMjMwdUMxQ2NxSFhQLTlaX3pjdC1ZSzk0QjgtOHZJQmpyZjNZLVR5NGdZbXZ2ajZ6bDI2U0FmYTFZSE5LendKcFh4LUMwRTFJcHJ2RlltLWZ3b2ZUOHgtdHF2OEllV0czZFE5NnN6YjVhQmc1UF9PZC1wVQ?oc=5",
+   "publishedAt": "2026-12-12T19:41:31.000Z",
+   "firstSeenAt": "2026-12-12T20:02:23.491Z",
+   "confirmation": "tip",
+   "summary": "247Sports (via Google News): \"Florida WR TJ Abrams plans to enter NCAA transfer portal\" (2:41 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators wide receiver to enter transfer portal",
+   "outlet": "Gators Wire (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXJQclFyXzd6enlSa0c0dkhpNlExaDNNTER3eTdRUHdzcE5lQTRLdTluSkY5OTJ0bHVJaXMzbTRhUEkwcXV4Tlp3Q3VSUEdKeFNFUlkwUFphX0JRNTNiSXk2R3EyN1BtQlRfTG01T244RGFOeVVjaVpNNE9JS2tYYkZtb1dDT1VOc29IUGtWUzZKdUpJZWRXSVhMS0U5MjNKb1liWmRiQS1FODM2ZWdGTUFqODRubTJxYmxSV0JfQ0lLUGpsMVpTdXcxakE4cHktdDA0TXdiSFM?oc=5",
+   "publishedAt": "2026-12-12T19:47:00.000Z",
+   "firstSeenAt": "2026-12-12T20:02:23.491Z",
+   "confirmation": "tip",
+   "summary": "Gators Wire (via Google News): \"Florida Gators wide receiver to enter transfer portal\" (2:47 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators Wide Receiver TJ Abrams Plans to Enter Transfer Portal",
+   "outlet": "Wisevoter (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2RITzN1VjRtLTZ3MWFVZVdlQWZEYkhjOWtGQkdmeENIM0p6bHBYSFpMNjJpRl9CNF9PTDZFbzhRQ2JPTXRydlFjT0l0VlA1QlFVb1FpMmUwa0JnQnZHd2hvUndLS01ILXNyUk9rcG0zdWlhZ0Fyd3ZLSFFmYjM3VS16VERLbmhuQVRsOUFlNkRNMnNS?oc=5",
+   "publishedAt": "2026-12-12T19:51:00.000Z",
+   "firstSeenAt": "2026-12-12T20:02:23.491Z",
+   "confirmation": "tip",
+   "summary": "Wisevoter (via Google News): \"Florida Gators Wide Receiver TJ Abrams Plans to Enter Transfer Portal\" (2:51 p.m. Dec. 12). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -798,6 +834,45 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators Wide Receiver TJ Abrams Plans to Enter Transfer Portal",
+   "outlet": "Wisevoter",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2RITzN1VjRtLTZ3MWFVZVdlQWZEYkhjOWtGQkdmeENIM0p6bHBYSFpMNjJpRl9CNF9PTDZFbzhRQ2JPTXRydlFjT0l0VlA1QlFVb1FpMmUwa0JnQnZHd2hvUndLS01ILXNyUk9rcG0zdWlhZ0Fyd3ZLSFFmYjM3VS16VERLbmhuQVRsOUFlNkRNMnNS?oc=5",
+   "publishedAt": "2026-12-12T19:51:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators wide receiver to enter transfer portal",
+   "outlet": "Gators Wire",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXJQclFyXzd6enlSa0c0dkhpNlExaDNNTER3eTdRUHdzcE5lQTRLdTluSkY5OTJ0bHVJaXMzbTRhUEkwcXV4Tlp3Q3VSUEdKeFNFUlkwUFphX0JRNTNiSXk2R3EyN1BtQlRfTG01T244RGFOeVVjaVpNNE9JS2tYYkZtb1dDT1VOc29IUGtWUzZKdUpJZWRXSVhMS0U5MjNKb1liWmRiQS1FODM2ZWdGTUFqODRubTJxYmxSV0JfQ0lLUGpsMVpTdXcxakE4cHktdDA0TXdiSFM?oc=5",
+   "publishedAt": "2026-12-12T19:47:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida WR TJ Abrams plans to enter NCAA transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHBFbkJMSmszandZZzN5VXZTR01ENTVEWWRWRi1ESmI5d2ZnQzNBekFqaXVybEg5Y0JwanpzemVSbDR4VTJ2N3BfU29uZlZvaDVXUzNqMjMwdUMxQ2NxSFhQLTlaX3pjdC1ZSzk0QjgtOHZJQmpyZjNZLVR5NGdZbXZ2ajZ6bDI2U0FmYTFZSE5LendKcFh4LUMwRTFJcHJ2RlltLWZ3b2ZUOHgtdHF2OEllV0czZFE5NnN6YjVhQmc1UF9PZC1wVQ?oc=5",
+   "publishedAt": "2026-12-12T19:41:31.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "TJ Abrams",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators wide receiver TJ Abrams entering the transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -916,7 +991,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 57,
+  "portal_entry_out": 60,
   "portal_commit_in": 4,
   "portal_target": 4
  }

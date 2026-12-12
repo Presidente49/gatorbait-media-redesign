@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2026-12-12T04:45:29.012Z",
- "writtenAt": "2026-12-12T04:45:29.012Z",
- "runMs": 1186,
+ "generatedAt": "2026-12-12T05:02:43.142Z",
+ "writtenAt": "2026-12-12T05:02:43.142Z",
+ "runMs": 1555,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2026-12-06",
@@ -26,7 +26,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-12T04:45:29.012Z",
+     "readAt": "2026-12-12T05:02:43.142Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
       "api"
@@ -1890,7 +1890,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-12T04:45:29.012Z",
+     "asOf": "2026-12-12T05:02:43.142Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1910,7 +1910,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-12T04:45:29.012Z",
+     "readAt": "2026-12-12T05:02:43.142Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
       "api"
@@ -2042,7 +2042,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-12T04:45:29.012Z",
+     "asOf": "2026-12-12T05:02:43.142Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -2149,6 +2149,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Gators Linked to All-American Iowa State Transfer",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGJSeUVmQnlCMElueE9BcjczNHphU0xjNVFZbHlmRUhpRThxVUNMZ2Qwc3hMUFJNdUhLTjVWdUZTeldKLW1LcUdzS3laTldSV0ZQOHAwQ0I4T3p5VUk4eHkwODNIVVhKcktvWG95NnRvcDdic0pfSUgzYVdFZXUtVVdLODhHdFF5TWNCZzlsdnByWHYzOW5Ma0dRVUIxbUdR?oc=5",
+   "publishedAt": "2026-12-10T21:28:47.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators Linked to Coveted 4-Star Auburn Transfer Linebacker",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -2240,19 +2253,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Gators Linked to All-American Iowa State Transfer",
-   "outlet": "Heavy.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlo0LWpBclRaOExSa0NMZ0VQcGs5UG0zSUswWjdPRzVYRVFyTkY3cW5kUkl0bk1wUFJ0TkVEb1BwR3lkZnlOVDdERU9OekRWc0tlWXRKdDVQMnRzRUpBblRFcnBsN21IWUlPSGZNREF0OXBLNy1nWkplY2xLNk5veFpoYjJRSU12bzRzLVZuU0FfTXg2NDdudHJodG5QaklfNlQ4?oc=5",
-   "publishedAt": "2026-12-10T18:28:47.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Former Florida QB DJ Lagway is back in the transfer portal, and it could impact the Gators in 2027",
    "outlet": "A to Z Sports",
    "via": "Google News",
@@ -2292,6 +2292,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1U1eXB0N21fM0h1WEhhaTBac1g4ZkNreFFReGU5MnM2ZlkzczJBb1NYbURxWVRVanNJenY5M0ZGSTR6RGlDQTQ2cDYxcUhSandiZzFPa3ZlREpEbllSMmg3dTM0dXI2cDliYWJyRkNNXzBJaE5EeGtTYWVudFdzU1ZfUF8zR1pjb2FjNkQ0ZFplWWJM?oc=5",
+   "publishedAt": "2026-12-10T16:51:36.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "4-star Edge Mikel Morgan talks contenders in his recruitment, where Florida stands",
    "outlet": "On3",
    "via": "Google News",
@@ -2328,19 +2341,6 @@
    "topic": "portal",
    "portalKind": null,
    "player": "DJ Lagway",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
-   "outlet": "Heavy.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGQyN1JMWFR3MTBCYzZ6MUNJM2NjbDRLSE9SZmllSlRDWWZfU2FKVERWU2phTkJrY0RoSjVsd0NtYmlGWjZ3MU5kMzlqVzhIYTlWRGR4QVR4eXM4aEk1Z09pWDc2d1RWelNRTlRnaEk5Yng5N0owbUF1dlRxOU9NaDVyd3Jac25SYW16UXdPczJBaXh0U3lOaUdBSFU5eDlJTUpmeU5pWWNmbHdXN1ljN05aTQ?oc=5",
-   "publishedAt": "2026-12-10T13:51:36.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
    "confirmation": "tip"
   },
   {
@@ -3194,6 +3194,19 @@
     "confirmation": "tip"
    },
    {
+    "title": "Gators Linked to All-American Iowa State Transfer",
+    "outlet": "Yahoo Sports",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGJSeUVmQnlCMElueE9BcjczNHphU0xjNVFZbHlmRUhpRThxVUNMZ2Qwc3hMUFJNdUhLTjVWdUZTeldKLW1LcUdzS3laTldSV0ZQOHAwQ0I4T3p5VUk4eHkwODNIVVhKcktvWG95NnRvcDdic0pfSUgzYVdFZXUtVVdLODhHdFF5TWNCZzlsdnByWHYzOW5Ma0dRVUIxbUdR?oc=5",
+    "publishedAt": "2026-12-10T21:28:47.000Z",
+    "sport": "football",
+    "feed": "google-news-portal",
+    "topic": "portal",
+    "portalKind": null,
+    "player": null,
+    "confirmation": "tip"
+   },
+   {
     "title": "Gators Linked to Coveted 4-Star Auburn Transfer Linebacker",
     "outlet": "Yahoo Sports",
     "via": "Google News",
@@ -3233,19 +3246,6 @@
     "confirmation": "tip"
    },
    {
-    "title": "Gators Linked to All-American Iowa State Transfer",
-    "outlet": "Heavy.com",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlo0LWpBclRaOExSa0NMZ0VQcGs5UG0zSUswWjdPRzVYRVFyTkY3cW5kUkl0bk1wUFJ0TkVEb1BwR3lkZnlOVDdERU9OekRWc0tlWXRKdDVQMnRzRUpBblRFcnBsN21IWUlPSGZNREF0OXBLNy1nWkplY2xLNk5veFpoYjJRSU12bzRzLVZuU0FfTXg2NDdudHJodG5QaklfNlQ4?oc=5",
-    "publishedAt": "2026-12-10T18:28:47.000Z",
-    "sport": "football",
-    "feed": "google-news-recruiting",
-    "topic": "portal",
-    "portalKind": null,
-    "player": null,
-    "confirmation": "tip"
-   },
-   {
     "title": "Former Florida QB DJ Lagway is back in the transfer portal, and it could impact the Gators in 2027",
     "outlet": "A to Z Sports",
     "via": "Google News",
@@ -3272,6 +3272,19 @@
     "confirmation": "tip"
    },
    {
+    "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
+    "outlet": "Yahoo Sports",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1U1eXB0N21fM0h1WEhhaTBac1g4ZkNreFFReGU5MnM2ZlkzczJBb1NYbURxWVRVanNJenY5M0ZGSTR6RGlDQTQ2cDYxcUhSandiZzFPa3ZlREpEbllSMmg3dTM0dXI2cDliYWJyRkNNXzBJaE5EeGtTYWVudFdzU1ZfUF8zR1pjb2FjNkQ0ZFplWWJM?oc=5",
+    "publishedAt": "2026-12-10T16:51:36.000Z",
+    "sport": "football",
+    "feed": "google-news-portal",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": null,
+    "confirmation": "tip"
+   },
+   {
     "title": "Former Florida Gators QB Heading Back to Transfer Portal",
     "outlet": "Yahoo Sports",
     "via": "Google News",
@@ -3295,19 +3308,6 @@
     "topic": "portal",
     "portalKind": null,
     "player": "DJ Lagway",
-    "confirmation": "tip"
-   },
-   {
-    "title": "Former Florida 5-Star QB Recruit Enters Transfer Portal",
-    "outlet": "Heavy.com",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGQyN1JMWFR3MTBCYzZ6MUNJM2NjbDRLSE9SZmllSlRDWWZfU2FKVERWU2phTkJrY0RoSjVsd0NtYmlGWjZ3MU5kMzlqVzhIYTlWRGR4QVR4eXM4aEk1Z09pWDc2d1RWelNRTlRnaEk5Yng5N0owbUF1dlRxOU9NaDVyd3Jac25SYW16UXdPczJBaXh0U3lOaUdBSFU5eDlJTUpmeU5pWWNmbHdXN1ljN05aTQ?oc=5",
-    "publishedAt": "2026-12-10T13:51:36.000Z",
-    "sport": "football",
-    "feed": "google-news-recruiting",
-    "topic": "portal",
-    "portalKind": "portal_entry_out",
-    "player": null,
     "confirmation": "tip"
    },
    {
@@ -3346,11 +3346,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 275,
+   "ms": 272,
    "items": 27,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -3358,11 +3358,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 27,
+   "ms": 53,
    "items": 3,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
@@ -3370,10 +3370,10 @@
    "ok": false,
    "status": 202,
    "reason": "HTTP 202 with no content (bot manager)",
-   "ms": 31,
+   "ms": 137,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-12T03:45:28.519Z"
   },
   "espn-page-2028": {
@@ -3385,43 +3385,43 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-12T03:45:28.519Z"
   },
   "247-commits-2027": {
    "label": "247Sports Florida 2027 commits",
    "url": "https://247sports.com/college/florida/season/2027-football/commits/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 107,
+   "status": 200,
+   "reason": "bot check (JavaScript \"Client Challenge\" page)",
+   "ms": 163,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-12T04:02:29.666Z"
   },
   "247-commits-2028": {
    "label": "247Sports Florida 2028 commits",
    "url": "https://247sports.com/college/florida/season/2028-football/commits/",
    "ok": false,
-   "status": 0,
-   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
-   "ms": 0,
+   "status": 406,
+   "reason": "HTTP 406",
+   "ms": 202,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-11T18:02:31.748Z"
   },
   "247-composite-2027": {
    "label": "247Sports Composite 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
    "ok": false,
-   "status": 200,
-   "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 198,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-12T02:45:26.956Z"
   },
   "247-rank-2027": {
@@ -3433,7 +3433,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-11T22:41:35.840Z"
   },
   "247-targets-2027": {
@@ -3445,7 +3445,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": "2026-12-11T01:08:03.143Z"
   },
   "247-portal-2027": {
@@ -3457,7 +3457,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -3466,11 +3466,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 297,
+   "ms": 262,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -3478,11 +3478,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 294,
+   "ms": 308,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -3490,11 +3490,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 283,
+   "ms": 268,
    "items": 29,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -3502,10 +3502,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 219,
+   "ms": 502,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -3517,7 +3517,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -3529,7 +3529,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": null
   },
   "google-news-portal": {
@@ -3538,11 +3538,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 297,
-   "items": 30,
+   "ms": 273,
+   "items": 29,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
@@ -3550,11 +3550,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 324,
+   "ms": 390,
    "items": 38,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
-   "lastOkAt": "2026-12-12T04:45:29.012Z"
+   "checkedAt": "2026-12-12T05:02:43.142Z",
+   "lastOkAt": "2026-12-12T05:02:43.142Z"
   },
   "x": {
    "label": "X recent search (leads only; Claude cloud session with the X key)",
@@ -3565,7 +3565,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-12T04:45:29.012Z",
+   "checkedAt": "2026-12-12T05:02:43.142Z",
    "lastOkAt": null
   }
  }

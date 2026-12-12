@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-12T21:24:30.142Z",
+ "generatedAt": "2026-12-12T21:41:29.502Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -871,10 +871,10 @@
  "headlines": [
   {
    "title": "Florida freshman cornerback to enter transfer portal",
-   "outlet": "Yahoo Sports",
+   "outlet": "Gators Wire",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkZuVEJKWDRyZS1DQTBOeG9lMjFnSjA5ZTJTQXZiNGZva0hfVDI2T05MMUItUTVFTm5tQmNGUmtjSXZLRWt3eUNNdWpyVkktaFNuMi13Sk9lZmhtcFBlUk1DOFViT0VsVkJHMElxX1lfU3J4aWV4UmJQUnVSeHA1N3QzdW15blpOVnB6Z29MLUZiUGdFRGFWV3JBVVhoNFphS1ZqNGVDelhwRUNY?oc=5",
-   "publishedAt": "2026-12-12T20:53:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnowMjRpWFZWN3BTT3pLeUFxdjhrMEJJc1N4STdlcy1Iai1kT2tuT2VhSW5mdV9OOWxRZGpJblRlNGxEU29UX0xMcjNmNXVJVEtvc3M4aHdmOVRyY1g5Q193NWhScjB2UDNTeU1jalNTRC1KN3pXRTRZMXQ4SXJ5TTRaZkVVellVQzdpeHBYMnpLaVE0U2o4VndTMXQwR25UWlRpc3FQeC14VVpCeGhkTnIzT3pHaUo3OGNhbXhhUHh3MGU3aWZ0YW9NYjduUTVYaXdTOWFPSHk?oc=5",
+   "publishedAt": "2026-12-12T20:53:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -915,7 +915,7 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ1aVdEakJHSXEyZ2xUVmxaa19xRmYxWTI0WHVFZDhScjZ4UkhrWWpJNC15ejJfSDdOaDk0SEJEbUFXdWtWeWZ6bjZaRnNxbEY1ZFZGMHdPZ0NORkJKU25RS3dLcEV4RXlINEJYWnI2MW9iOFRGcmo2SWJxVktVdjJGLWdNLTNqb0FPbnBWNlh2Z1plSEVhd0hQdWdYX2t4TUNJQTMwdktQZXUzbVJGMEQtZw?oc=5",
    "publishedAt": "2026-12-12T20:30:27.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "CJ Hester",
@@ -1001,10 +1001,10 @@
   },
   {
    "title": "Gators Showing Interest In 'Impact' Center In Transfer Portal",
-   "outlet": "Yahoo Sports",
+   "outlet": "roundtable.io",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnlYQy12NEVTQ2Y0eUp2Vi13R25MQlhPdllnbFVjQnNxWGQ0V3NVa0RmbFNmb3RCUm9XWEJibmxlZ3dIVmMzcWtnZTBWOGJQRm5jRERWTlo5X2VhTWxiX1RuXzZyQy1DS2JEWE44VmZWT1RZQnhKb2V4NE9tS1pMSTc2UzBkQnVjME9QM0Q1R3l4bWlBUE5vZ0hJMi1vQjVQdmFLeXN3?oc=5",
-   "publishedAt": "2026-12-11T21:06:22.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTk4wc1Yxb0dPTlpGU1NkbmdyUFdEN2Nxa1BPbUFGREtfMF9FVVhSTnlYVVVxYW5EQjRoZnNuNkJveEFCQzVHbVhJZjFDY3VrNjBwV2Z2TjBxNlJJc3lHMDVBYnRiRjhzcDd0Q1l1TTBvU25ZWmpEbDZSVmpOdWhuU2d4TlQtRjI3WWl6M2s5V3JlWjRleGM5cmtNSzk2WjNaZ2tZbFZic3VTR21IX0hV?oc=5",
+   "publishedAt": "2026-12-11T21:10:53.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -1044,19 +1044,6 @@
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWJxWVBUV2owZ2hQc3BDcFdka0xaLUU4NDdkUEpfalNKWHhOeTNZc0x3RVpaU0lzY0NuTjFZbklId1o0ejhnUU5hY3g0Mms1QmRsbWl1djRCYTFnM1VPMkVYbXpWZ0hPWjh1SWNqSlE0S2JoY2hIR213Q3pUaW11WkhVSmFLUERMLUg5QnVDRVRPNW5Ya01icTZ0Rk1Pb2JibUJZVXRXb0JoaGR0Z004TURRME12Zw?oc=5",
    "publishedAt": "2026-12-10T22:00:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Gators Linked to All-American Iowa State Transfer",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGJSeUVmQnlCMElueE9BcjczNHphU0xjNVFZbHlmRUhpRThxVUNMZ2Qwc3hMUFJNdUhLTjVWdUZTeldKLW1LcUdzS3laTldSV0ZQOHAwQ0I4T3p5VUk4eHkwODNIVVhKcktvWG95NnRvcDdic0pfSUgzYVdFZXUtVVdLODhHdFF5TWNCZzlsdnByWHYzOW5Ma0dRVUIxbUdR?oc=5",
-   "publishedAt": "2026-12-10T21:28:47.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",

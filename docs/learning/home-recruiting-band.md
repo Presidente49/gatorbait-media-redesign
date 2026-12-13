@@ -71,3 +71,5 @@ All rounds ran on the real live homepage with the embed injected in the test bro
 4. **An element inside the box can still clip its text.** Check `scrollWidth > clientWidth` on each button, not only the button's box against the viewport.
 5. **The site's runtime owns route changes.** Firing `popstate` toward a non-home path makes the home runtime do a full navigation, so a test cannot fake an in-page route change; test home events in place and real navigation away and back.
 6. **A promo below the fold costs nothing in jump but needs a click check.** Placement that cannot move content is safe by construction; whether readers see it is a separate question, answered by the `src=home-band` clicks, not by the build.
+
+- Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.

@@ -50,3 +50,5 @@ Split by the `join` value: `/?join=fb-a` and `/?join=fb-b` give `signup_source` 
 - A site-wide script that styles or closes "newsletter" popups will treat any new `role="dialog"` signup as one of them. Check what the live page does to a new overlay, not just the overlay alone.
 - Wix moves focus after load; anything modal-like needs its own focus handling.
 - The consent banner sits above everything and must; plan the first screen so the form is visible above it on short phones.
+
+- Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.

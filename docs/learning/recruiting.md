@@ -21,3 +21,8 @@ portal-gap-check: skip names that contain no capitalized first and last name, an
 ## Next cycle
 
 Re-sample five sweeps. Score: stories that repeat a prior day (target 0), single-source items published (target 0), false-positive names from the gap check. Close after two clean cycles.
+
+## Log (Dec. 13)
+
+- Dec. 13 sample: repeats of a prior day 0; single-source items published 0 (Abrams and Hester worded "plans to enter," two outlets named; DJ Coleman tackle count taken from ESPN's 41 after On3 and Gators Wire said 42). False-positive names from the gap check: 0 seen. Tracker embed repinned so /recruiting shows Abrams, Hester, Bronaugh.
+- Dec. 13: Notebook posts are the strongest recruiting traffic (about 117 to 212 sessions per post within a day). Clean cycle 1 of 2.

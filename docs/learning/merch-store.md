@@ -7,3 +7,5 @@
 **Change one thing.** 1) product mix; 2) price points; 3) design family (logo, show art, scales pattern); 4) where the site links to the store.
 ## Log
 - Dec. 6: research agent started on bestsellers, licensing and print-on-demand.
+
+- Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.

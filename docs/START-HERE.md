@@ -84,6 +84,16 @@ Brenden: "Remember the rule on posting from our media bin: if we can, if not, ma
 3. **Recurring graphics only for real series** (for example Recruiting Notebook, the daily GatorBait News roundup, show episode art). One-off stories get their own look.
 4. Before making a graphic, look at the newest 8 post covers and the last cards in `deploy/` and pick a different composition. Record the choice in the #34 receipt.
 
+## Cover photo order — owner standing order, Dec. 13, 2026
+
+Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for every post from now on:
+
+1. **Game action first.** Use a credited game-action photo whenever one exists (Chris Spears frames in the Wix media bin, then Florida Athletics or UAA match photos, credited).
+2. **No action shot: a coach sideline shot** from a game.
+3. **Podium or press-conference shots only when the story is about the press conference or about the coach.**
+4. This overrides the "Recurring graphics" line above for news stories: the Recruiting Notebook card is a last resort, not the default. Show art and sale graphics are unchanged.
+5. Portrait frames get a landscape crop that keeps the face and the ball in frame; check the hero at 390 and 1366 before the receipt. Do not imply a photo shows the player in the story unless the jersey or caption confirms it.
+
 ## Standing orders — owner direction, Nov. 28, 2026
 
 Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):

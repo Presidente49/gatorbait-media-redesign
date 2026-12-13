@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2026-12-13T04:45:25.852Z",
- "writtenAt": "2026-12-13T04:45:25.852Z",
- "runMs": 1232,
+ "generatedAt": "2026-12-13T05:02:26.006Z",
+ "writtenAt": "2026-12-13T05:02:26.006Z",
+ "runMs": 1457,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2026-12-06",
@@ -26,11 +26,10 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-13T04:45:25.852Z",
+     "readAt": "2026-12-13T05:02:26.006Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
-      "api",
-      "page"
+      "api"
      ],
      "count": 27,
      "commits": [
@@ -998,12 +997,12 @@
      "url": "https://247sports.com/season/2027-football/compositeteamrankings/"
     },
     "247Sports": {
-     "ok": false,
-     "stale": true,
+     "ok": true,
+     "stale": false,
      "baseline": true,
      "rank": 11,
      "points": 261.24,
-     "readAt": "2026-12-13T03:02:36.002Z",
+     "readAt": "2026-12-13T05:02:26.006Z",
      "url": "https://247sports.com/season/2027-football/teamrankings/"
     }
    },
@@ -1891,7 +1890,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-13T04:45:25.852Z",
+     "asOf": "2026-12-13T05:02:26.006Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1911,11 +1910,10 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2026-12-13T04:45:25.852Z",
+     "readAt": "2026-12-13T05:02:26.006Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
-      "api",
-      "page"
+      "api"
      ],
      "count": 3,
      "commits": [
@@ -2044,7 +2042,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2026-12-13T04:45:25.852Z",
+     "asOf": "2026-12-13T05:02:26.006Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -2059,6 +2057,19 @@
   }
  },
  "headlines": [
+  {
+   "title": "Florida football losing receiver to transfer portal",
+   "outlet": "ClutchPoints",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDVucmg1SGZ6WmJubmphSi1HUEgzNDlENzBnWjRiWVlKQkVKM0IzOUJmb2F6SGpwT2FMbjJTU3R1ZHJheFBYUi1tNWw1aDRIQXdvcVhkN1ZuazlKUERxZ0xmSW45eFFmTVFpQXJSQzY1Y2EtaVlqVjNRb0JFWHptcmpTUGduN0xhdjRuNUpEMXM2VnI0VXU3N2hIOHBOUTZQVnpwakhXazJkWlhERmc?oc=5",
+   "publishedAt": "2026-12-13T04:41:15.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
   {
    "title": "Florida Gators Football Transfer Portal Tracker",
    "outlet": "WRUF 98.1 FM",
@@ -2078,32 +2089,6 @@
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
    "publishedAt": "2026-12-12T23:59:38.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida football losing receiver to transfer portal",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenFtdHVhU1dDOUNJd1pVdjZIRjJvbXJEMUI3d0JURkoxcFRVTEdpY1JRVTNKNXltS21rM2o0NkRpWVdQZW1YRDNfa3J1NTRpT0pkVU1YNUowN0NwWlUwMTBQb3BHUTkxUEJndGo1V1lvbVN6bU4zVzBySllGWEY2bVg3RWJrLVVTQkhKQ3BkM2ItbFdDNXAxbmI0WC1tUHEwUHQ2NUFDVUxzRjA?oc=5",
-   "publishedAt": "2026-12-12T23:48:53.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida football news: Gators losing receiver to transfer portal",
-   "outlet": "ClutchPoints",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDVucmg1SGZ6WmJubmphSi1HUEgzNDlENzBnWjRiWVlKQkVKM0IzOUJmb2F6SGpwT2FMbjJTU3R1ZHJheFBYUi1tNWw1aDRIQXdvcVhkN1ZuazlKUERxZ0xmSW45eFFmTVFpQXJSQzY1Y2EtaVlqVjNRb0JFWHptcmpTUGduN0xhdjRuNUpEMXM2VnI0VXU3N2hIOHBOUTZQVnpwakhXazJkWlhERmc?oc=5",
-   "publishedAt": "2026-12-12T22:52:07.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -3201,6 +3186,19 @@
   ],
   "headlines": [
    {
+    "title": "Florida football losing receiver to transfer portal",
+    "outlet": "ClutchPoints",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDVucmg1SGZ6WmJubmphSi1HUEgzNDlENzBnWjRiWVlKQkVKM0IzOUJmb2F6SGpwT2FMbjJTU3R1ZHJheFBYUi1tNWw1aDRIQXdvcVhkN1ZuazlKUERxZ0xmSW45eFFmTVFpQXJSQzY1Y2EtaVlqVjNRb0JFWHptcmpTUGduN0xhdjRuNUpEMXM2VnI0VXU3N2hIOHBOUTZQVnpwakhXazJkWlhERmc?oc=5",
+    "publishedAt": "2026-12-13T04:41:15.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": null,
+    "player": null,
+    "confirmation": "tip"
+   },
+   {
     "title": "Florida Gators Football Transfer Portal Tracker",
     "outlet": "WRUF 98.1 FM",
     "via": "Google News",
@@ -3219,32 +3217,6 @@
     "via": "Google News",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
     "publishedAt": "2026-12-12T23:59:38.000Z",
-    "sport": "football",
-    "feed": "google-news-recruiting",
-    "topic": "portal",
-    "portalKind": null,
-    "player": null,
-    "confirmation": "tip"
-   },
-   {
-    "title": "Florida football losing receiver to transfer portal",
-    "outlet": "Yahoo Sports",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenFtdHVhU1dDOUNJd1pVdjZIRjJvbXJEMUI3d0JURkoxcFRVTEdpY1JRVTNKNXltS21rM2o0NkRpWVdQZW1YRDNfa3J1NTRpT0pkVU1YNUowN0NwWlUwMTBQb3BHUTkxUEJndGo1V1lvbVN6bU4zVzBySllGWEY2bVg3RWJrLVVTQkhKQ3BkM2ItbFdDNXAxbmI0WC1tUHEwUHQ2NUFDVUxzRjA?oc=5",
-    "publishedAt": "2026-12-12T23:48:53.000Z",
-    "sport": "football",
-    "feed": "google-news-portal",
-    "topic": "portal",
-    "portalKind": null,
-    "player": null,
-    "confirmation": "tip"
-   },
-   {
-    "title": "Florida football news: Gators losing receiver to transfer portal",
-    "outlet": "ClutchPoints",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDVucmg1SGZ6WmJubmphSi1HUEgzNDlENzBnWjRiWVlKQkVKM0IzOUJmb2F6SGpwT2FMbjJTU3R1ZHJheFBYUi1tNWw1aDRIQXdvcVhkN1ZuazlKUERxZ0xmSW45eFFmTVFpQXJSQzY1Y2EtaVlqVjNRb0JFWHptcmpTUGduN0xhdjRuNUpEMXM2VnI0VXU3N2hIOHBOUTZQVnpwakhXazJkWlhERmc?oc=5",
-    "publishedAt": "2026-12-12T22:52:07.000Z",
     "sport": "football",
     "feed": "google-news-recruiting",
     "topic": "portal",
@@ -3418,11 +3390,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 111,
+   "ms": 234,
    "items": 27,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -3430,34 +3402,34 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 12,
+   "ms": 47,
    "items": 3,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 310,
-   "items": 27,
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202 with no content (bot manager)",
+   "ms": 30,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-13T04:45:25.852Z"
   },
   "espn-page-2028": {
    "label": "ESPN Florida 2028 class page (commit dates)",
    "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 397,
-   "items": 3,
+   "ok": false,
+   "status": 0,
+   "reason": "not requested: www.espn.com answered \"HTTP 202 with no content (bot manager)\" earlier this run",
+   "ms": 0,
+   "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-13T04:45:25.852Z"
   },
   "247-commits-2027": {
@@ -3466,10 +3438,10 @@
    "ok": false,
    "status": 406,
    "reason": "HTTP 406",
-   "ms": 131,
+   "ms": 79,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-13T04:02:51.340Z"
   },
   "247-commits-2028": {
@@ -3481,7 +3453,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-13T02:46:18.214Z"
   },
   "247-composite-2027": {
@@ -3490,23 +3462,23 @@
    "ok": false,
    "status": 200,
    "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 116,
+   "ms": 163,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-13T04:02:51.340Z"
   },
   "247-rank-2027": {
    "label": "247Sports 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/teamrankings/",
-   "ok": false,
-   "status": 0,
-   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
-   "ms": 0,
-   "items": null,
+   "ok": true,
+   "status": 200,
+   "reason": null,
+   "ms": 173,
+   "items": 50,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T03:02:36.002Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "247-targets-2027": {
    "label": "247Sports Florida 2027 targets",
@@ -3517,7 +3489,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": "2026-12-11T01:08:03.143Z"
   },
   "247-portal-2027": {
@@ -3529,7 +3501,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -3538,11 +3510,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 101,
+   "ms": 160,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -3550,11 +3522,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 312,
+   "ms": 153,
    "items": 30,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -3562,11 +3534,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 93,
+   "ms": 147,
    "items": 29,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -3574,10 +3546,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 240,
+   "ms": 337,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -3589,7 +3561,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -3601,7 +3573,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": null
   },
   "google-news-portal": {
@@ -3610,11 +3582,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 293,
+   "ms": 251,
    "items": 24,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
@@ -3622,11 +3594,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 321,
+   "ms": 628,
    "items": 35,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
-   "lastOkAt": "2026-12-13T04:45:25.852Z"
+   "checkedAt": "2026-12-13T05:02:26.006Z",
+   "lastOkAt": "2026-12-13T05:02:26.006Z"
   },
   "x": {
    "label": "X recent search (leads only; Claude cloud session with the X key)",
@@ -3637,7 +3609,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2026-12-13T04:45:25.852Z",
+   "checkedAt": "2026-12-13T05:02:26.006Z",
    "lastOkAt": null
   }
  }

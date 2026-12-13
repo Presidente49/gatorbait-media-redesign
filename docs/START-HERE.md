@@ -84,6 +84,15 @@ Brenden: "Remember the rule on posting from our media bin: if we can, if not, ma
 3. **Recurring graphics only for real series** (for example Recruiting Notebook, the daily GatorBait News roundup, show episode art). One-off stories get their own look.
 4. Before making a graphic, look at the newest 8 post covers and the last cards in `deploy/` and pick a different composition. Record the choice in the #34 receipt.
 
+## Sources of truth — owner standing order, Dec. 13, 2026
+
+Brenden, Dec. 13: "You don't have to use just ESPN, like we know what we're talking about. Their information is out there. You can use other sites as source of truth, like floridagators.com."
+
+1. **ESPN is not the only source.** Scores, schedules, stats, records and game facts may come from any reliable primary or established source: FloridaGators.com and other official school sites, the SEC and NCAA, opponents' official sites, and established outlets' box scores and game stories. Attribute the source in the story or the receipt, as before.
+2. **FloridaGators.com counts as a source of truth** on its own. Do not hold a fact, a stat line or a recap waiting for ESPN to post the same thing.
+3. **When two sources disagree,** prefer the official box score, say which one was used in the receipt, and leave the number out only if neither can be confirmed.
+4. **Unchanged:** never Gator Country; the recruiting and portal rule (the player's own announcement, the school, or two named outlets); nothing from memory; minors get football facts only.
+
 ## Cover photo order — owner standing order, Dec. 13, 2026
 
 Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for every post from now on:

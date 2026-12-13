@@ -17,3 +17,8 @@ Copy desk run prompt: **re-query the blog for the same title or slug immediately
 ## Next cycle
 
 Re-sample the next five outputs. Score: duplicates (target 0), stat errors found by QC after publish (target 0), cover mismatch (target 0). Close the loop after two clean cycles.
+
+## Log (Dec. 13)
+
+- Dec. 13 sample: duplicates 0 (every create re-queried the blog first). Stat errors found by QC after publish: 1 (Franz column halftime score 45-37 should be 45-38, plus a "kenpo" typo; fixed in place, no email). Cover mismatch 0 after the cover swaps. Georgia Tech recap: ESPN and FloridaGators.com disagreed on four numbers; we used ESPN's box score or dropped the number.
+- Dec. 13 rule added: when sources disagree, prefer the official box score and name the source in the #34 receipt (Brenden, Dec. 13: FloridaGators.com and other established sources count; never Gator Country). Cycle not clean (one post-publish error), so the loop stays open.

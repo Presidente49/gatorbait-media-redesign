@@ -15,3 +15,10 @@
 - Dec. 6: the ReliaQuest Bowl story first shipped with a template card, which Brenden rejected ("worst graphic I've ever seen"). Swapped to a Chris Spears game photo, then a photo plus the official bowl logo. Rule reinforced: news covers are real cleared photography or Codex art with a new composition, never a repeated template card. Opponent-colors check: every frame in the bin is Florida vs. Florida State, so say so and do not caption it as a Nebraska photo.
 - Dec. 6: both cover swaps set the media url but not the id, so the feed item lost its image and the homepage lead rendered blank until the id and url were set together (render-qc caught it). Always set id AND url, then check the homepage lead at 320 and 390 after any cover change.
 - Dec. 6: an art request without a follow-up check sat unseen. Every art request now goes in docs/team/art-requests.md and is checked each hourly sweep; Codex wakes Jarvis through PR #723.
+
+## Log (Dec. 13)
+
+- Dec. 13 weekly read: newest 12 live covers are 12 of 12 real credited photos (Chris Spears, UAA, game action), 0 template cards, 0 cropped faces or text. Pass line (8 of 12 real photos, 2 or fewer same-template graphics, zero bad crops) met. First clean cycle; one more clean cycle closes the loop.
+- Dec. 13: new standing order recorded in docs/START-HERE.md (cover photo order): game action first, coach sideline second, podium or press-conference only for press-conference stories, Notebook card last. Eight covers swapped to game photos today; both id and url set on each.
+- Dec. 13 watch item: the FSU bin (88 frames) now carries five covers. Frames are all different, but pull Georgia Tech and Duke frames for basketball stories and rotate football frames so no two football stories share one.
+- Dec. 13 open template issue: basketball stories still show the "Gators Football" label and football strip. Needs the Wix Editor; Brenden's yes not needed, a Mac-session item.

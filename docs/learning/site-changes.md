@@ -23,3 +23,8 @@ Sale checklist item: **every button that says a promo price must land on a page 
 ## Next cycle
 
 Re-sample five changes. Score: changes that needed a follow-up fix within 24 hours (target 0), reader-found misses (target 0). Close after two clean cycles.
+
+## Log (Dec. 13)
+
+- Dec. 13 sample: five live changes (Gators today box v2, tracker repin, eight cover swaps, Georgia Tech recap rewrite, volleyball recap). Follow-up fixes within 24 hours: 1 (Gators today box showed the Dec. 31 bowl with a time and no date; fixed the same day with a Next game rule). Reader-found misses: 0. Not clean, loop stays open.
+- Dec. 13 rule added: a time is never shown without its date; on a Gators game day the box says "Gators today," otherwise "Next game" with the full date and time. Each change was verified at 390, 430 and desktop with no horizontal scroll.

@@ -7,3 +7,5 @@
 **Guardrails.** Embed d205ddd1 (rev 2, bundle pinned to a commit). Never edit the issue embed 1dd74333.
 ## Log
 - Dec. 5: live at 320/390/430/1366, orange borders; newest post first.
+
+- Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.

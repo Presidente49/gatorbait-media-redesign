@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-13T15:41:28.268Z",
+ "generatedAt": "2026-12-13T16:02:33.392Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators To Lose Offensive Playmaker in Transfer Portal",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHBGMXlhUW9RMDhqYWU3VFV5WGxkVWp6cjVySW1FeXdUdVE4cGpvTTFxNnQyNVhyRFBFaGs1TEUzaTFGdXBEVWp2OUt6SGhfa1FJS3pqSkpLb3FKVS1DWFJoVGFNbVpZQm9sNi1mMncwcWUyaVRTMlBGY1ZWXzZGbzJvTEJnRWZEdlNrNEpKSzlLMV91TF9PTXNkc3BrbjJjZXM1OWFQQTM?oc=5",
+   "publishedAt": "2026-12-13T15:15:13.000Z",
+   "firstSeenAt": "2026-12-13T16:02:33.392Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Florida Gators To Lose Offensive Playmaker in Transfer Portal\" (10:15 a.m. Dec. 13). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -894,6 +906,32 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators, Jon Sumrall Dealt Yet Another Blow in Transfer Portal",
+   "outlet": "Yardbarker",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd3VNSUdzOVhKOHoyaWZrNGJFRVgwYUpIQmZST2FlbWk3RVlGWl9fc3V0U0R1VXgwcS14MENEaXFFOXBMWW1lR3JldnBfUS15a2c0YUVNU2lOS2hIOW4xU0hiMUE4WUFXWjd0aUF1Z0xTTEZjRUJZSncyY3NJNGhfUTE4SlBBdTMyaFRxLVV3ZVU3VHdpZlJrSXdNNDc0N2o4VVZxSGZsUHRvaWo5RlROdll1cTFMV3h3V2MzZnlJSmFCN2hCbXE2TDFJcjJUQmh3Rlp1N0F3?oc=5",
+   "publishedAt": "2026-12-13T15:53:20.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators To Lose Offensive Playmaker in Transfer Portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHBGMXlhUW9RMDhqYWU3VFV5WGxkVWp6cjVySW1FeXdUdVE4cGpvTTFxNnQyNVhyRFBFaGs1TEUzaTFGdXBEVWp2OUt6SGhfa1FJS3pqSkpLb3FKVS1DWFJoVGFNbVpZQm9sNi1mMncwcWUyaVRTMlBGY1ZWXzZGbzJvTEJnRWZEdlNrNEpKSzlLMV91TF9PTXNkc3BrbjJjZXM1OWFQQTM?oc=5",
+   "publishedAt": "2026-12-13T15:15:13.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Losing 4-Star, 3-Time State Champion to Transfer Portal",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1090,7 +1128,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 65,
+  "portal_entry_out": 66,
   "portal_commit_in": 4,
   "portal_target": 4
  }

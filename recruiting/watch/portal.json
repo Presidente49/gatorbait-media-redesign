@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-14T22:02:22.728Z",
+ "generatedAt": "2026-12-14T22:25:55.207Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": null,
+   "title": "Florida volleyball lands 2 key transfers Becca Kelley, Naomy Govou to prove it's not going anywhere",
+   "outlet": "Hail Florida Hail (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY25XT2JtWDJxbHQ2NzZjMTRHOEQxNGZ5cjRYYmlVemg0S0lEbE0wdFg0NXFzN3BubFpNd0pOMHBFMURwLUMxVDlsdG1zQmV0RWhwSGs0bE42TmduNUdFZjFiX1RMcHpheDd3bDRNTDdmSUs3NTFTZW8wME43aldwWnFvR0RjU1hCaUI2NXZaR0JuZG1FWEVNQkZCZWM5aGJ6Um1JZWZNd3gzWm85aGt2Y3lzT0VDOWIxMEtTNU13aEFBdHN3UXJRMGR6a0dJWGt4c1lPbDRB?oc=5",
+   "publishedAt": "2026-12-14T22:00:01.000Z",
+   "firstSeenAt": "2026-12-14T22:25:55.207Z",
+   "confirmation": "tip",
+   "summary": "Hail Florida Hail (via Google News): \"Florida volleyball lands 2 key transfers Becca Kelley, Naomy Govou to prove it's not going anywhere\" (5 p.m. Dec. 14). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -930,6 +942,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida volleyball lands 2 key transfers Becca Kelley, Naomy Govou to prove it's not going anywhere",
+   "outlet": "Hail Florida Hail",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY25XT2JtWDJxbHQ2NzZjMTRHOEQxNGZ5cjRYYmlVemg0S0lEbE0wdFg0NXFzN3BubFpNd0pOMHBFMURwLUMxVDlsdG1zQmV0RWhwSGs0bE42TmduNUdFZjFiX1RMcHpheDd3bDRNTDdmSUs3NTFTZW8wME43aldwWnFvR0RjU1hCaUI2NXZaR0JuZG1FWEVNQkZCZWM5aGJ6Um1JZWZNd3gzWm85aGt2Y3lzT0VDOWIxMEtTNU13aEFBdHN3UXJRMGR6a0dJWGt4c1lPbDRB?oc=5",
+   "publishedAt": "2026-12-14T22:00:01.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "How Florida WR TJ Abrams hitting transfer portal shapes Gators' 2027 receiver room",
    "outlet": "Hail Florida Hail",
    "via": "Google News",
@@ -1034,19 +1059,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "DJ Lagway Transfer Portal Landing Spots: 5 Potential Fits for Former Baylor, Florida QB for 2027",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR0hPV0RHX2hqWDZNTTJyNVVpZ3pnV1ZoZWw4Rmp0VlZSSlRwWGpXOUlMV2VzaWE3dzlUVEE5UTJpX0NUWlRGZWNOR2l5Y25yZW5COFZpWFVrVE1oeE1SLTdPUmh6XzZvOGpib0ZGeEdTLXJRRFVDN2N1WkRJMzIzSVdTOHdqMkFVUVo4ajY2ZTRwQXY3Slo1dW5SLTRjWmM2QV9ReWN0Q2pLdmF2a0NhRE8wOFh3UGxCbnozb0txM3lfSUlkNDl5MlpSM1A5cFU1bHJzb3NQWE95VFliekRneUc4NU5ad1k?oc=5",
-   "publishedAt": "2026-12-13T04:31:05.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Auburn hit with two more transfer portal departures ahead of Gator Bowl",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1088,7 +1100,7 @@
  ],
  "counts": {
   "portal_entry_out": 68,
-  "portal_commit_in": 4,
+  "portal_commit_in": 5,
   "portal_target": 4
  }
 }

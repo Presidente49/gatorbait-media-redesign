@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-14T18:02:45.387Z",
+ "generatedAt": "2026-12-14T18:29:31.940Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators To Lose Former Four-Star Recruit in Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblg1M1pqbTlWUEFIbVp5OWk4c1hJVEdXeTdTQV9oZ0EzTWYxeVU2QU1JTEZwd0VjeXg4RlhRUkx3OGZqM3lVNkdaaDYxWEprd3FodG80VFBzMURJcTJndi1mWVM4dkNtRHhqTFd0SGI4ckxBcnZDZlAtcUdLSW1CSlFRd0ZPcFFBT1BVS0UzNnpLRGd2c3RzN2w2alFKOFB6dml2U21xaldIQ0NTdG8zYjFxeW5CNEI3?oc=5",
+   "publishedAt": "2026-12-14T18:03:26.000Z",
+   "firstSeenAt": "2026-12-14T18:29:31.940Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida Gators To Lose Former Four-Star Recruit in Transfer Portal\" (1:03 p.m. Dec. 14). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -918,6 +930,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators To Lose Former Four-Star Recruit in Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblg1M1pqbTlWUEFIbVp5OWk4c1hJVEdXeTdTQV9oZ0EzTWYxeVU2QU1JTEZwd0VjeXg4RlhRUkx3OGZqM3lVNkdaaDYxWEprd3FodG80VFBzMURJcTJndi1mWVM4dkNtRHhqTFd0SGI4ckxBcnZDZlAtcUdLSW1CSlFRd0ZPcFFBT1BVS0UzNnpLRGd2c3RzN2w2alFKOFB6dml2U21xaldIQ0NTdG8zYjFxeW5CNEI3?oc=5",
+   "publishedAt": "2026-12-14T18:03:26.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida freshman cornerback CJ Hester plans to enter transfer portal",
    "outlet": "Miami Herald",
    "via": "Google News",
@@ -958,9 +983,9 @@
   },
   {
    "title": "Former Tennessee top eight target, Florida wide receiver to transfer",
-   "outlet": "Vols Wire",
+   "outlet": "Yahoo Sports",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaUVkYTJZTTZOY1BDY0liSGJvMXhoeElMWGlBZmFBb3RFSEtrY093YV9rVmZmeUU2V1oxRTNVMTFZdS1lZVFyVEhOM1lWZVBkUGYzZXlSVTdhSEtpM00yY3NwVy16ZWwzaGVvbzdtQjR4bmhqTTB0SDVTTkhfMkdkeUN5emswQzR4b1F5Rk4wNEpvZzQtUkJvYzNfRk55UDktVGVLOXVxYTRia0hOZy0wY2htMFFVZUM2X1N4djF4a3Q2aEIteDZ2TzgxSUdmMTEwMHJycl83di1USUdjT0V1dFFlbnFUOTYtSWluWnMtYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWF9KTTVrRHZsVXBleHZnLVhtdWJMSWNROFpLbDN6dXBjbndhZ3UzM2RCRWczaWV4WVBXTWpSNTJGdlJQWEpqZmlsRlhnX0pEVkJ0VHFhTlBGS0Y3dlB3WXpFX2JoZ1UyOXVSNjdHM3Bqc2tHLVp1eVdMbEpZYlNWbUJiQmFXNUhiMk9CbVRFZnJydktvQWthZ203cFFqaWlZ?oc=5",
    "publishedAt": "2026-12-13T15:16:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
@@ -1114,7 +1139,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 67,
+  "portal_entry_out": 68,
   "portal_commit_in": 4,
   "portal_target": 4
  }

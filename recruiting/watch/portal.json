@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-14T15:02:33.419Z",
+ "generatedAt": "2026-12-14T15:28:11.435Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "CJ Hester",
+   "title": "Florida freshman cornerback CJ Hester plans to enter transfer portal",
+   "outlet": "Gators Wire (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQby1MV2c2Y3c4Y2IxYlJ3STkxWkM5M0Z4bTRUUy1FLXcxX1RRTFdDdjVRd3dOTVkyLU53eXdLQk5SRmRtdmtvaUNiQlVrbjRCaVlSSkpIM04yQTVXM05mVWVpVkd6RlRwY1RFU1B2d2oydUNxLWRuYVhWSmdLc250UXNtVVJ5Tlg5bGRobE5oZk81SmlkNUh5T3ZWMHJpZDlFc0RGdE9ONXdIRDJtVkJXaGl6UzdqR0doNWQ5MWV2S0VnWjlueG05Sy1FTEE4aUV1SC1xanNkQQ?oc=5",
+   "publishedAt": "2026-12-14T15:14:00.000Z",
+   "firstSeenAt": "2026-12-14T15:28:11.435Z",
+   "confirmation": "tip",
+   "summary": "Gators Wire (via Google News): \"Florida freshman cornerback CJ Hester plans to enter transfer portal\" (10:14 a.m. Dec. 14). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -906,6 +918,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida freshman cornerback CJ Hester plans to enter transfer portal",
+   "outlet": "Gators Wire",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQby1MV2c2Y3c4Y2IxYlJ3STkxWkM5M0Z4bTRUUy1FLXcxX1RRTFdDdjVRd3dOTVkyLU53eXdLQk5SRmRtdmtvaUNiQlVrbjRCaVlSSkpIM04yQTVXM05mVWVpVkd6RlRwY1RFU1B2d2oydUNxLWRuYVhWSmdLc250UXNtVVJ5Tlg5bGRobE5oZk81SmlkNUh5T3ZWMHJpZDlFc0RGdE9ONXdIRDJtVkJXaGl6UzdqR0doNWQ5MWV2S0VnWjlueG05Sy1FTEE4aUV1SC1xanNkQQ?oc=5",
+   "publishedAt": "2026-12-14T15:14:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "CJ Hester",
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators See Another Wide Receiver Opt to Enter Transfer Portal",
    "outlet": "شبكة تواصل الإخبارية",
    "via": "Google News",
@@ -1089,7 +1114,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 66,
+  "portal_entry_out": 67,
   "portal_commit_in": 4,
   "portal_target": 4
  }

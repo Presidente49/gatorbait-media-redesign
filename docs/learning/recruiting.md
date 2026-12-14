@@ -26,3 +26,8 @@ Re-sample five sweeps. Score: stories that repeat a prior day (target 0), single
 
 - Dec. 13 sample: repeats of a prior day 0; single-source items published 0 (Abrams and Hester worded "plans to enter," two outlets named; DJ Coleman tackle count taken from ESPN's 41 after On3 and Gators Wire said 42). False-positive names from the gap check: 0 seen. Tracker embed repinned so /recruiting shows Abrams, Hester, Bronaugh.
 - Dec. 13: Notebook posts are the strongest recruiting traffic (about 117 to 212 sessions per post within a day). Clean cycle 1 of 2.
+
+## Log (Dec. 14)
+
+- Dec. 14 sample: repeats of a prior day 0 (Hester and Abrams left out on purpose); single-source items published 0 (On3's two Martenson stories read as summaries only and labeled that way). False-positive names from the gap check: 2 ("News Prior" is a headline fragment, "DJ Lagway" is a Baylor QB). Clean cycle 2 for repeats and single-source; not clean for false positives.
+- Dec. 14 change one thing: recruiting/portal-gap-ignore.json plus an `ignore` argument in tools/recruiting/portal-gap-check.mjs (with a test), so known false positives stop appearing. Cooper Martenson added to the tracker as a 2028 Target (PR #769, merged). Re-sample next cycle: false positives target 0.

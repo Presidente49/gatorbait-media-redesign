@@ -16,4 +16,12 @@ ChatGPT automatically converted attached image filenames to `.webp`; original do
 
 The issue is dated Dec. 13, 2026. Record 9-2 and No. 9 are Jarvis's approved facts for that issue, not a statement of current standings.
 
-Status: production underway. No final master or release claimed by this record. Jarvis owns upload and placement after Brenden review.
+Status: portrait and separately recomposed landscape masters downloaded and inspected at original size, 390 pixels and 1366 pixels wide. Jarvis owns upload and placement after Brenden review. No public release.
+
+Portrait source: 24 raster layers in PSD; editable type parameters in Source/cover.py. Landscape source: 22-layer PSD, copy.json, masks, fonts, both exact prompts and provenance. Both original downloaded ZIP archives retained unchanged.
+
+Mechanical local derivatives: sips resampleWidth 390 and 1366, aspect ratio preserved, no creative modification. Proofs at 1366 pixels enlarge the portrait master for display inspection; they do not add original detail.
+
+Known art departure: both orange kicker strips use dark navy lettering; brief specified white. Main headline, subhead, stats, date, names and credit are retained.
+
+Review PR: https://github.com/Presidente49/gatorbait-media-redesign/pull/771

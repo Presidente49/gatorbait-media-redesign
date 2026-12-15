@@ -283,8 +283,8 @@ for r in rankings['rankings']:
 if not ap or not co:
     sys.exit('ERROR: Florida is not in the ESPN AP and Coaches polls')
 ap_t = dt.datetime.fromisoformat(ap[2].replace('Z', '+00:00')).astimezone(ET)
-if ap[0] != 9:
-    warn.append('AP rank is now %s; the cover copy and the issue week line say No. 9' % ap[0])
+if ap[0] != 7:
+    warn.append('AP rank is now %s; the cover art and the issue week line say No. 7' % ap[0])
 
 # ---------------------------------------------------------------- copy and photos
 photos = copy['photos']

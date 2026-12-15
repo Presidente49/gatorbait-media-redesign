@@ -4,6 +4,7 @@
 // it tells the desk which leads still need the two-outlet check before a row is added.
 // Run from the repo root:
 //   node tools/recruiting/portal-gap-check.mjs [watch-portal.json] [portal.json]
+// Known false positives (a headline fragment read as a name, a non-roster player) live in recruiting/portal-gap-ignore.json as {name, reason}.
 // With no watch file it reads recruiting/watch/portal.json from the bot-only branch (git fetch origin data/recruiting-watch first).
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -12,7 +13,8 @@ import { pathToFileURL } from 'node:url';
 const TYPE_GROUP = { portal_entry_out: 'leaving', portal_commit_in: 'coming', portal_target: 'targets' };
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
-export function gaps(watch, tracker, now = Date.now(), hours = 48) {
+export function gaps(watch, tracker, now = Date.now(), hours = 48, ignore = []) {
+  const skip = new Set(ignore.map((i) => norm(i.name)));
   const listed = new Map();
   for (const g of ['leaving', 'coming', 'targets']) for (const r of tracker[g] || []) listed.set(norm(r.name), g);
   const named = new Map();
@@ -22,6 +24,7 @@ export function gaps(watch, tracker, now = Date.now(), hours = 48) {
     if (!group) continue;
     if (!l.name) { const t = Date.parse(l.firstSeenAt || l.publishedAt || ''); if (Number.isFinite(t) && now - t <= hours * 3600e3) unnamed.push(l); continue; }
     const k = norm(l.name);
+    if (skip.has(k)) continue;
     const e = named.get(k) || { name: l.name, group, sport: l.sport, outlets: new Set(), urls: [], first: l.firstSeenAt || l.publishedAt };
     e.outlets.add((l.outlet || '').replace(/\s*\(via Google News\)/, ''));
     e.urls.push(l.url);
@@ -44,7 +47,8 @@ export function report(r) {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const wf = process.argv[2], tf = process.argv[3] || 'recruiting/portal.json';
   const watch = JSON.parse(wf ? fs.readFileSync(wf, 'utf8') : execFileSync('git', ['show', 'origin/data/recruiting-watch:recruiting/watch/portal.json'], { encoding: 'utf8' }));
-  const text = report(gaps(watch, JSON.parse(fs.readFileSync(tf, 'utf8'))));
+  const ignore = fs.existsSync('recruiting/portal-gap-ignore.json') ? JSON.parse(fs.readFileSync('recruiting/portal-gap-ignore.json', 'utf8')) : [];
+  const text = report(gaps(watch, JSON.parse(fs.readFileSync(tf, 'utf8')), Date.now(), 48, ignore));
   console.log(text);
   process.exit(/NOT ON TRACKER|LIST MISMATCH/.test(text) ? 2 : 0);
 }

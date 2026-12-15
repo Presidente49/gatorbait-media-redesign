@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-14",
   "latestMoves": [
    {
     "text": "Roberts, Thompson and Aleu signed elsewhere",
@@ -105,7 +105,7 @@
    "2027:Flipped": 1,
    "2027:Target": 4,
    "2028:Committed": 3,
-   "2028:Target": 4,
+   "2028:Target": 5,
    "2027:Signed": 27
   },
   "sourcesRead": [
@@ -4777,7 +4777,61 @@
      "read": "Florida in his final eight, told to On3's Hayes Fawcett"
     }
    ]
-  }
+  },
+ {
+  "name": "Cooper Martenson",
+  "position": "OT",
+  "highSchool": "Marist School",
+  "city": "Atlanta",
+  "state": "GA",
+  "classYear": 2028,
+  "height": "6-5",
+  "weight": null,
+  "status": "Target",
+  "commitDate": null,
+  "ratings": [
+   {
+    "service": "ESPN",
+    "stars": null,
+    "rating": 80,
+    "nationalRank": 209,
+    "positionRank": null,
+    "readDate": "2026-12-14",
+    "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/273586"
+   },
+   {
+    "service": "On3",
+    "stars": 4,
+    "rating": null,
+    "nationalRank": 243,
+    "positionRank": null,
+    "readDate": "2026-12-14",
+    "url": "https://www.on3.com/rivals/cooper-martenson-288764/"
+   }
+  ],
+  "sources": [
+   "https://www.espn.com/college-sports/football/recruiting/player/_/id/273586",
+   "https://www.on3.com/rivals/cooper-martenson-288764/"
+  ],
+  "verified": true,
+  "inGatorBaitPost": true,
+  "note": "Uncommitted per ESPN (grade 80, No. 209). On3 four-star, No. 243 Rivals Industry Ranking; WRUF called him a three-star Dec. 1. Weight differs by outlet (ESPN 280, On3 285), so omitted.",
+  "publicNote": "On3 reported Dec. 13 that Florida is pushing for him and that he could decide in the spring. GatorBait read the reports as summaries only.",
+  "sourceLog": [
+   {
+    "service": "ESPN",
+    "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/273586",
+    "readDate": "2026-12-14",
+    "read": "recruit record: OT, Marist School, 6-5, grade 80, No. 209, Undecided"
+   },
+   {
+    "service": "On3",
+    "url": "https://www.on3.com/rivals/cooper-martenson-288764/",
+    "readDate": "2026-12-14",
+    "read": "profile: four-star, No. 243 Rivals Industry Ranking, Florida offer"
+   }
+  ]
+ }
  ],
  "basketball": {
   "asOf": "2026-12-02",

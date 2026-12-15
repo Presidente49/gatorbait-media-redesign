@@ -7,3 +7,5 @@
 **Guardrails.** Never touch Home Code 622d8ece or skin 0c13f955; the embed is 7ca45db7 (rev 3). The Recruiting band must stay below the first screen.
 ## Log
 - Dec. 6: moved after the lead story, scales restyle; embed rev 3. Band QC passes after the order swap.
+
+- Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.

@@ -23,3 +23,13 @@ Sale checklist item: **every button that says a promo price must land on a page 
 ## Next cycle
 
 Re-sample five changes. Score: changes that needed a follow-up fix within 24 hours (target 0), reader-found misses (target 0). Close after two clean cycles.
+
+## Log (Dec. 13)
+
+- Dec. 13 sample: five live changes (Gators today box v2, tracker repin, eight cover swaps, Georgia Tech recap rewrite, volleyball recap). Follow-up fixes within 24 hours: 1 (Gators today box showed the Dec. 31 bowl with a time and no date; fixed the same day with a Next game rule). Reader-found misses: 0. Not clean, loop stays open.
+- Dec. 13 rule added: a time is never shown without its date; on a Gators game day the box says "Gators today," otherwise "Next game" with the full date and time. Each change was verified at 390, 430 and desktop with no horizontal scroll.
+
+## Log (Dec. 14)
+
+- Dec. 14 sample: five live changes (holiday sale band, Support GatorBait band and card, plans-page buttons and Renew link, Gift Membership product, Recruiting Notebook post). Follow-up fixes within 24 hours: 3. (1) The two new bands, cloned from the Cyber Weekend band, each re-inserted themselves above the Magazine on /magazine and hung the page; fixed by turning off the Support band's Magazine placement. (2) Plans-page button colors fought Wix's skin and had to be forced inline. (3) The $49 gift add-to-cart silently dropped the item until a digital file and the customTextFields key were fixed. Reader-found misses: 1 (Muse, signed out, found the gift cart bug). Not clean, loop stays open.
+- Dec. 14 rules added: (a) a cloned embed gets its placement checked on every page it can touch, including /magazine, in a real browser, before it is called live; two embeds must never anchor to the same node and re-check their own position. (b) Colors on Wix pages are set inline with important. (c) A product is not done until a signed-out checkout (not only a cart) is retested; Wix can mark a digital order Fulfilled when the PDF emails, so gift orders are checked daily against a private log (scheduled check created Dec. 14).

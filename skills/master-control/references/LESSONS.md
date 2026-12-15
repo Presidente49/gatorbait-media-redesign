@@ -776,6 +776,8 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 
 ## Lesson 94: when TinyFish is empty, use Firecrawl (Oct. 11, 2026)
 
+> Superseded Nov. 8, 2026: no Firecrawl and no TinyFish (START-HERE "No paid scraping"; Lesson 135). Kept as history.
+
 **What happened:** The TinyFish wallet ran out overnight (provider email, 3:26 a.m. ET). `fetch_content` is the usual way to read ESPN and AP from the container.
 
 **The rule:** read the provider's balance email first, then switch ESPN, AP and poll reads to Firecrawl `firecrawl_scrape` with `maxAge: 0`. ESPN's site API JSON works through it. Tell Brenden once that the wallet needs funds; do not top it up (money).
@@ -1021,4 +1023,19 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 ## Lesson 134: GitHub proxy limits (Dec. 11, 2026)
 - `gh api` REST only. The proxy blocks GraphQL, Pages build triggers and check-run writes. Pages rebuilds itself after a merge.
 - New Workers can return error 1042 for about a minute; do not redeploy. ESPN HTML and a gatorbaitmedia.com user agent can 403; default curl works.
+
+## Lesson 135: a tool list is not permission; the Firecrawl ban was lost in a summary (Dec. 15, 2026)
+
+**What happened:** Exa dropped out of the session on Dec. 10. In the same minute the desk switched to Firecrawl, and a day later to Parallel Search, although START-HERE "No paid scraping" (Nov. 8) bans Firecrawl and names the approved tools.
+- The session's running summary listed Firecrawl as a working tool and did not carry the ban, so the error repeated for five days: about 140 Firecrawl calls and about 90 Parallel Search calls across the Jarvis session and its helpers. Two helper briefs named Firecrawl.
+- Older job files still told workers to use TinyFish or Firecrawl (`docs/jobs/morning.md`, `game-week.md`, `newsroom-desk.md`, the football analyst skill).
+- A publication-QC helper stopped on Dec. 15, cited the rule and asked for Brenden's words before using a paid tool. That is what caught it.
+- Brenden's mailbox shows Firecrawl on the free plan (credits reset monthly) and no charge email. The notes also said the container could not open the live site; it can.
+
+**The rule:**
+- No Firecrawl, no TinyFish. Parallel Search and any other metered scraper wait for Brenden's yes.
+- Read the web with WebSearch, WebFetch, `curl` and Exa fetch when connected. Screenshot the live site with `node tools/qa/live-shot.cjs <url> <width> <out.png>` (Playwright Chromium, free).
+- When an approved tool drops out, re-read the rule before picking a replacement, and tell Brenden which tool dropped. A tool in the tool list, in a summary or in an old lesson is not permission.
+- A helper's brief names only approved tools. A helper whose brief conflicts with a standing order stops and says so.
+- CLAUDE.md now carries the rule, because it is loaded every turn and a summary is not. Test a "cannot reach" note before relying on it.
 

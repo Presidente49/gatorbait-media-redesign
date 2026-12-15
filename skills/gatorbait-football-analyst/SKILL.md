@@ -55,7 +55,7 @@ A thread is a single claim the numbers support and a reader can check. It explai
 | Full play list with participants | ESPN core | `https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/<id>/competitions/<id>/plays?limit=400` |
 | Schedule, scores, ids | ESPN | `site.api.espn.com/apis/site/v2/sports/football/college-football/teams/57/schedule`; Florida is team 57 |
 | Conference records | ESPN standings | `apis/v2/sports/football/college-football/standings?group=8` (do not use scoreboard `records[1]`) |
-| Game notes, box score, quotes context | FloridaGators.com | Exa fetch tool or Firecrawl; official box score settles disputes |
+| Game notes, box score, quotes context | FloridaGators.com | WebFetch, or Exa fetch when connected (no Firecrawl); official box score settles disputes |
 | Advanced stats (PPA, success rate, stuff rate, line yards) | CFBD API | Use `CFBD_API_KEY` (or the key variable the environment names) from the environment, header `Authorization: Bearer <key>`: `/stats/game/advanced`, `/games/teams`, `/ppa/games`. Never write the key into a file, log, commit or prompt. No key: say CFBD is unavailable and use ESPN-derived metrics only |
 
 Verification rules:

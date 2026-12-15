@@ -30,3 +30,10 @@ test('leads with no player name are counted, and headline-only types are ignored
 test('a clean tracker says so', () => {
   assert.match(report(gaps({ leads: [] }, { leaving: [], coming: [], targets: [] })), /matches the watch/);
 });
+
+test('a name on the ignore list is skipped, so a headline fragment or a non-roster player is not reported', () => {
+  const watch = { leads: [lead('portal_entry_out', 'News Prior', 'roundtable'), lead('portal_entry_out', 'DJ Lagway', 'ESPN')] };
+  const tracker = { leaving: [], coming: [], targets: [] };
+  assert.equal(gaps(watch, tracker).missing.length, 2);
+  assert.equal(gaps(watch, tracker, Date.now(), 48, [{ name: 'news prior' }, { name: 'DJ Lagway' }]).missing.length, 0);
+});

@@ -22,3 +22,5 @@
 - Dec. 13: new standing order recorded in docs/START-HERE.md (cover photo order): game action first, coach sideline second, podium or press-conference only for press-conference stories, Notebook card last. Eight covers swapped to game photos today; both id and url set on each.
 - Dec. 13 watch item: the FSU bin (88 frames) now carries five covers. Frames are all different, but pull Georgia Tech and Duke frames for basketball stories and rotate football frames so no two football stories share one.
 - Dec. 13 open template issue: basketball stories still show the "Gators Football" label and football strip. Needs the Wix Editor; Brenden's yes not needed, a Mac-session item.
+
+- Dec. 14 read (newest 12 live posts): 12 of 12 real credited photos, 0 template cards, 12 different image files, no bad crops seen in alt text or renders. Today's Notebook cover is a Chris Spears FSU game-action frame (41 of 88), not the Notebook card. Pass line met for a second cycle in a row: loop closed. Keep the standing cover order and the watch item (rotate football frames, pull Georgia Tech and Duke frames for basketball).

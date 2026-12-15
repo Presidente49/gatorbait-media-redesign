@@ -2,10 +2,12 @@
 
 Issue date: Dec. 13, 2026. Commissioned by Brenden for Jarvis on Dec. 15.
 
-Brief: [issue #34 request](https://github.com/Presidente49/gatorbait-media-redesign/issues/34#issuecomment-7682927411).
+[Review PR #771](https://github.com/Presidente49/gatorbait-media-redesign/pull/771) · [Image review page](review.html)
+
+Complete: portrait 1024 × 1536 PNG, separately composed 1600 × 900 share PNG, layered PSD source ZIPs, phone/desktop proofs, exact prompts and provenance. See STATUS.md and PROVENANCE.md.
 
 Creative session: https://chatgpt.com/c/6b215946-0770-83ea-8533-4f85c89ea228 — regular ChatGPT, Brenden Pro, AP Mode.
 
-Production underway. Finished assets will be added after inspection. This is not a release or an approval.
+Review note: kicker lettering is dark navy rather than requested white. Record/rank belong to the dated Dec. 13 issue.
 
-**HOLD for Brenden art review.** Jarvis owns final QC, upload and placement. Do not alter live copy.json, Wix, email or social from this branch.
+**HOLD for Brenden art review.** Jarvis owns final QC, upload and placement. No live Wix, email or social changes.

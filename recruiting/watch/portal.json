@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-15T19:23:27.524Z",
+ "generatedAt": "2026-12-15T19:42:15.620Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Sources: Florida Volleyball Outside Hitters Chose to Enter Transfer Portal",
+   "outlet": "WRUF 98.1 FM (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbjY0aGFfdkJxWXRUczRpQmQwcDkwRGZpd3NzWWRoM3NZZ0xpNGl2SktIcXhJeVQtY0p5ZFdYV3VXNHZtLTVlZng5X2c0czlTdjhyQU9OMmlqZVFpbG5EdjU4V1lkREViSXJIWFRVX3hmeUVkYW5jQldxU0hrM0FqN1haWVZFOXQ0N0V4ZWdsZ1hnU1k2aExCWUlDOUNfWmRnZ3V3ekkyN2Y3bzdvTkFrZHdlUFBSWFE?oc=5",
+   "publishedAt": "2026-12-15T19:26:22.000Z",
+   "firstSeenAt": "2026-12-15T19:42:15.620Z",
+   "confirmation": "tip",
+   "summary": "WRUF 98.1 FM (via Google News): \"Sources: Florida Volleyball Outside Hitters Chose to Enter Transfer Portal\" (2:26 p.m. Dec. 15). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_commit_in",
    "sport": "football",
@@ -942,6 +954,19 @@
  ],
  "headlines": [
   {
+   "title": "Sources: Florida Volleyball Outside Hitters Chose to Enter Transfer Portal",
+   "outlet": "WRUF 98.1 FM",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbjY0aGFfdkJxWXRUczRpQmQwcDkwRGZpd3NzWWRoM3NZZ0xpNGl2SktIcXhJeVQtY0p5ZFdYV3VXNHZtLTVlZng5X2c0czlTdjhyQU9OMmlqZVFpbG5EdjU4V1lkREViSXJIWFRVX3hmeUVkYW5jQldxU0hrM0FqN1haWVZFOXQ0N0V4ZWdsZ1hnU1k2aExCWUlDOUNfWmRnZ3V3ekkyN2Y3bzdvTkFrZHdlUFBSWFE?oc=5",
+   "publishedAt": "2026-12-15T19:26:22.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida QB Drawing Transfer Portal Attention",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1060,7 +1085,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 68,
+  "portal_entry_out": 69,
   "portal_commit_in": 5,
   "portal_target": 4
  }

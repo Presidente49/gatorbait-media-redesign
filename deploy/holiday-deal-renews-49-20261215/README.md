@@ -38,7 +38,7 @@ The bar's "before" body is the r2 version from earlier the same day (it steps as
 
 PATCH each embed back to its `-before.html` body with the current revision, re-sending category ESSENTIAL. No site publish is needed either way.
 
-## Sale post updated too (8:29 p.m. ET)
+## Sale post updated too (8:29 p.m. ET, Dec. 15)
 
 Post `9faf6a22-ea75-47d0-a768-7f946fd8bd6b` (GatorBait Staff, first published Dec. 10), updated in place with no email. The address keeps its old slug so links do not break.
 
@@ -52,7 +52,7 @@ Post `9faf6a22-ea75-47d0-a768-7f946fd8bd6b` (GatorBait Staff, first published De
 
 The gift sentence now repeats what the gift product page says. Rollback: put the "Before" text back in the draft and update-publish.
 
-## Live check (local Chromium, 8:25 to 8:32 p.m. ET)
+## Live check (local Chromium, 8:22 to 8:30 p.m. ET)
 
 - /pricing-plans at 390, 430 and 1366 px: the note and the billing line read the new wording; the page shows no HOLIDAY49, no "first year" and no "$99 a year".
 - Homepage at 390, 430 and 1366: band and bar read the new wording.

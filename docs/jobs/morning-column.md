@@ -23,6 +23,9 @@ Jarvis runs this file. The agents are read-only specialists; only Jarvis writes 
 - The picture brief carries the game's box score beside the roster. Two Florida players can share a number.
 - The writer opens the story behind every feed headline it uses. A feed blurb is not a source.
 - A headline never carries a clock time that will pass that day.
+- When the lead is an event later that day, the writer files the after-version too: headline, first two paragraphs and closer. Jarvis makes one in-place edit when the event is confirmed on a primary source, and links any story another desk has already posted on it.
+- When an item turns on a court ruling, the copy desk opens the order. Who ruled and what was ordered come from the court's own words.
+- Before a same-day update, read the live post again and compare it with the published copy. Another desk may have added to it.
 - Cost. The first run used about 1.45 million agent tokens and ran the account into its usage limit for four hours. Run one desk agent (the copy desk, with the intake checklist), cap the writer at 15 web calls, and run the live check as a script that writes its verdict to a file before anything else.
 
 ## Hard lines

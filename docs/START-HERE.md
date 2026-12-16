@@ -103,6 +103,14 @@ Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for eve
 4. This overrides the "Recurring graphics" line above for news stories: the Recruiting Notebook card is a last resort, not the default. Show art and sale graphics are unchanged.
 5. Portrait frames get a landscape crop that keeps the face and the ball in frame; check the hero at 390 and 1366 before the receipt. Do not imply a photo shows the player in the story unless the jersey or caption confirms it.
 
+## Morning Column and desk learning — owner standing order, Dec. 16, 2026
+
+Brenden, Dec. 16: "GatorBait writer now can write me something based in the parameters of the agent's profile as a journalist, and then take it to the intake desk or copy desk and then take their recommendations on what should be used as a picture or a picture graphic or a blog picture graphic always using the Wix media bin first." And: "Update their learning from the learning loops and continue to do so always."
+
+1. **The Morning Column runs through `docs/jobs/morning-column.md`.** The writer agent drafts from at least four sources read that day, the intake desk and the copy desk read it, Jarvis publishes and a different agent checks the live page. It runs when Brenden asks; it is not scheduled until he says so.
+2. **The desks recommend the picture.** The copy desk or the intake desk names the cover and a backup. The Wix media bin comes first, in the Dec. 13 cover order; a new graphic only when no photo fits.
+3. **Learning is written down after every run, always.** Each desk ends a run with one "one more" line. Jarvis puts it in that desk's log the same day (`skills/gatorbait-writer/references/LEARNINGS.md` and the files in `docs/learning/`), and each agent reads its log before its next run. This covers every desk and every routine, not only the column.
+
 ## Standing orders — owner direction, Nov. 28, 2026
 
 Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):

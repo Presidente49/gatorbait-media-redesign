@@ -32,9 +32,17 @@ Pre-test with local Chromium: the patched code swapped into live story pages bef
 | Buddy Martin column | Column | Column |
 | Women's basketball recap | Basketball | Basketball |
 
+## Show posts read "Live show", not "Column" (9:04 p.m. ET, Dec. 15): live rev 33
+
+"buddy-martin" in a page address maps to Column, so every Buddy Martin Show post ("LIVE NOW: The Buddy Martin Show", `live-now-the-buddy-martin-show-4`) carried the Column label. The first rule in the list was a one-off for a single October show post (`/whatchamacallit/` to "Tonight"). It is now `/martin-show/` to "Live show". Being first, it wins over the Column rule for show posts only.
+
+- `live-r33.html`: the live rev 33 body (14,983 characters, FNV-1a 2893781876). `live-r32.html` is its rollback.
+- Pre-test with both copies of the template swapped (the copy inside the page data escapes every slash, so the rule appears there as `[\/whatchamacallit\/,...`): tonight's show post and the Dec. 3 guest show post read "Live show"; two Buddy Martin columns still read "Column"; the Recruiting Notebook reads "Recruiting"; the Weathersby statement reads "Florida Gators".
+- The October post the old rule covered is itself a show post and now reads "Live show".
+
 ## Rollback
 
-PATCH the embed back to `live-r31.html` with the current revision, re-sending category ESSENTIAL. No site publish is needed either way.
+PATCH the embed back to `live-r32.html` (or `live-r31.html` to undo both changes) with the current revision, re-sending category ESSENTIAL. No site publish is needed either way.
 
 ## Follow-up
 

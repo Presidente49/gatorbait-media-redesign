@@ -885,11 +885,6 @@ s.innerHTML='<div class="gl-fhead"><h2>Follow GatorBait</h2><p>The latest shows,
 glEmailHtml()+
 '<div class="gl-card gl-more"><div class="gl-chead"><h3>More stories</h3><a href="/gatorbait-media-blogs">All stories <span aria-hidden="true">→</span></a></div><div class="gl-srow"></div></div>';
 bx.insertAdjacentElement('afterend',s);
-var news=root.querySelector('.bc-body'),moreStories=s.querySelector('.gl-more');
-if(news&&moreStories){
-  news.insertAdjacentElement('afterend',moreStories);
-  moreStories.style.setProperty('order','1','important');
-}
 glLoadVids(root);glEmailWire(s);
 var go=function(){s.__near=1;glFbLoad(root);glEager(s);};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){io.disconnect();go();}},{rootMargin:'700px 0px'});io.observe(s.querySelector('.gl-fbframe'));}else setTimeout(go,3000);}
 function glMore(root){var row=root.querySelector('.gl-srow');if(!row||!D.all)return;var shown={};homepageStories(D.all).forEach(function(f){shown[storyPath(f[2])]=1;});
@@ -914,6 +909,11 @@ var rows=rundown(root),ttl=root.querySelector('.sh-latest .sh-section-title'),mo
 if(rows){var body=document.createElement('section');body.className='bc-body';body.setAttribute('aria-label','Rundown');
 body.innerHTML='<div class="bc-run"><h2 class="sh-section-title">Latest stories</h2><ol class="bc-rows">'+rows+'</ol>'+(more?'<a class="sh-more" href="'+esc(more.getAttribute('href'))+'">'+esc(more.textContent)+'</a>':'')+'</div><aside class="bc-side" aria-label="Football context and shows"><div class="bc-sd"></div></aside>';
 main.insertBefore(body,front);front.classList.add('bc-moved');
+var moreStories=root.querySelector('.gl-more');
+if(moreStories){
+  body.insertAdjacentElement('afterend',moreStories);
+  moreStories.style.setProperty('order','1','important');
+}
 var tv=root.querySelector('.sh-watch.bc-tv')||[].slice.call(root.querySelectorAll('.sh-watch:not(.sh-reference)')).find(function(w){return w.querySelector('a[href^="/the-buddy-martin-show"]');});
 if(tv){tv.classList.add('bc-tv');body.querySelector('.bc-side').appendChild(tv);}
 var voices=root.querySelector('.sh-voices'),la=root.querySelector('.sh-lower>aside');if(voices&&la){la.appendChild(voices);voices.classList.add('bc-stack');}}

@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "The CFP is here!",
+      "excerpt": "Eddie Gilley: A statistical look at the 12 College Football Playoff teams, offense, defense, special teams and strength of schedule, with Georgia as his pick to win it all.",
+      "url": "https://www.gatorbaitmedia.com/post/the-cfp-is-here",
+      "author": "Eddie Gilley",
+      "firstPublishedDate": "2026-12-16T21:28:41Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/ae876a_f372867dae3e410fa739d077219a8308~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for The CFP is here!"
+      }
+    },
+    {
       "title": "Florida’s 2027 football schedule opens SEC play against Texas A&#38;M, sends Georgia game to Tampa",
       "excerpt": "Florida hosts seven games in 2027. See all 12 dates, the SEC opener against Texas A&M and the Tampa date with Georgia.",
       "url": "https://www.gatorbaitmedia.com/post/florida-gators-2027-football-schedule-dates",
@@ -153,20 +167,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Philo Might Be the Man. Now Somebody Tell Us Where Jones Is Parked."
-      }
-    },
-    {
-      "title": "Recruiting Notebook: Safety DJ Coleman says he is back for 2027",
-      "excerpt": "Florida safety DJ Coleman announced his 2027 return Saturday, and On3 reports a 2028 Jacksonville tackle is warming to the Gators.",
-      "url": "https://www.gatorbaitmedia.com/post/recruiting-notebook-safety-dj-coleman-says-he-is-back-for-2027",
-      "author": "GatorBait Staff",
-      "firstPublishedDate": "2026-12-13T12:54:49Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/d3cfa5_58efa2e815034435a4f11f4cb838469b~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for Recruiting Notebook: Safety DJ Coleman says he is back for 2027"
       }
     }
   ]

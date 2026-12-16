@@ -1022,3 +1022,9 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - `gh api` REST only. The proxy blocks GraphQL, Pages build triggers and check-run writes. Pages rebuilds itself after a merge.
 - New Workers can return error 1042 for about a minute; do not redeploy. ESPN HTML and a gatorbaitmedia.com user agent can 403; default curl works.
 
+
+## Lesson 135: the blog feed escapes "&" twice, so decode feed text before printing it (Dec. 16, 2026)
+
+**What happened:** the first headline with an ampersand in weeks ("... against Texas A&M ...") printed as "TEXAS A&#38;M" in the header ticker, the Keep Reading strip and the Latest list. Wix writes `/blog-feed.xml` titles and descriptions inside CDATA with `&` already encoded as `&#38;`, so `textContent` returns the entity as text. Scripts that print with `textContent`, `createTextNode` or an HTML-escape helper show it raw. Scripts that print with `innerHTML` hide the bug.
+
+**The rule:** every script that reads the feed decodes the text before use: a detached `textarea` (`t.innerHTML = s; t.value`) for one field, or a numeric-entity pass over the CDATA sections when the feed text is handed to another script. Patched Dec. 16 with one guarded replacement each and no site publish: header `7fee4de6` (rev 43), Keep Reading `59e31550` (rev 13), News Wire boot `29d559b0` (rev 10). Still open: section cards `c4b41f6a` (14,988 of 15,000 characters, so it needs a trim first). Home Code `622d8ece` carries the raw text only in a hidden block. Test a new feed reader with a title that holds `&`, a quote and an apostrophe, and sweep the live pages for `&#\d+;` in visible text after any change to one.

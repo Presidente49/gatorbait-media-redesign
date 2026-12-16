@@ -6,6 +6,7 @@ One line per lesson, grouped by subject. `LESSONS.md` is the evidence (what happ
 
 - Lesson 3 (undated): Identify a Wix automation by its ID, origin, message/action ID and revision, never by its friendly name.
 - Lesson 33 (Sept. 26, 2026): Every Update Custom Embed call re-sends the `category` read in the same GET; first-party layout, routing and navigation code stays `ESSENTIAL`, never `FUNCTIONAL`.
+- Lesson 135 (Dec. 16, 2026): Wix's blog feed encodes `&` as `&#38;` inside CDATA; every script that reads the feed decodes titles and excerpts before printing them, and a sweep for `&#\d+;` in visible text follows any change to one.
 - Lesson 47 (Sept. 28, 2026): A full-site publish rolls back page SEO set through the API, so re-apply every page in `docs/PAGE-SEO-2026-09-28.json` after any embed publish and paste the values into the Editor once.
 - Lesson 55 (Sept. 28, 2026): Check a static page's SEO on the rendered live page, not on the API read.
 - Lesson 59 (Sept. 30, 2026): Every production check records the loader commit and `data-fp-build` it saw; expect 30–45 minutes of mixed revisions after an embed change, and ship or roll back by changing `sports-live/current.json` on `main`.

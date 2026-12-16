@@ -314,7 +314,7 @@
     return fetch('/blog-feed.xml?gbbb=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
       var x = new DOMParser().parseFromString(t, 'text/xml'), items = [].slice.call(x.querySelectorAll('item')).map(function (i) {
         var g = function (n) { var e = i.getElementsByTagName(n)[0]; return e ? e.textContent : ''; }, en = i.getElementsByTagName('enclosure')[0], cats = [].slice.call(i.getElementsByTagName('category')).map(function (c) { return c.textContent; });
-        return { url: pathOf(g('link')), title: g('title'), by: g('dc:creator'), ts: Date.parse(g('pubDate')), img: en ? en.getAttribute('url') : '', bb: cats.indexOf('Gator Basketball') > -1 };
+        return { url: pathOf(g('link')), title: (function (s) { var a = document.createElement('textarea'); a.innerHTML = s; return a.value; })(g('title')), by: g('dc:creator'), ts: Date.parse(g('pubDate')), img: en ? en.getAttribute('url') : '', bb: cats.indexOf('Gator Basketball') > -1 };
       });
       return items;
     }).catch(function () { return []; }).then(function (rss) {

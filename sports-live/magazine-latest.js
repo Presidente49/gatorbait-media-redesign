@@ -21,7 +21,7 @@
       function g(t) { var e = it.getElementsByTagName(t)[0]; return e ? e.textContent.trim() : ''; }
       var enc = it.getElementsByTagName('enclosure')[0], link = g('link');
       if (!link || !g('title')) continue;
-      out.push({ t: g('title'), l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: enc ? enc.getAttribute('url') : '' });
+      out.push({ t: (function (s) { var a = document.createElement('textarea'); a.innerHTML = s; return a.value; })(g('title')), l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: enc ? enc.getAttribute('url') : '' });
     }
     return out;
   }

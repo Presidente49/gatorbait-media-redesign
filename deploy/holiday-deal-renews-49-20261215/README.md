@@ -38,6 +38,31 @@ The bar's "before" body is the r2 version from earlier the same day (it steps as
 
 PATCH each embed back to its `-before.html` body with the current revision, re-sending category ESSENTIAL. No site publish is needed either way.
 
+## Sale post updated too (8:29 p.m. ET)
+
+Post `9faf6a22-ea75-47d0-a768-7f946fd8bd6b` (GatorBait Staff, first published Dec. 10), updated in place with no email. The address keeps its old slug so links do not break.
+
+| Part | Before | After |
+| --- | --- | --- |
+| Headline | Holiday sale: GatorBait All Access is $49 for your first year | Holiday sale: GatorBait All Access is $49 a year, and it renews at $49 |
+| Lede | All Access Annual is $49 for the first year with code HOLIDAY49, now through Dec. 31. It renews at the regular $99 a year. | All Access Annual is $49 a year with code MEMBER49, now through Dec. 31. It renews at $49 too, not $99. |
+| Second paragraph | ...Enter code HOLIDAY49 at checkout through Thursday, Dec. 31, and your first year is $49 instead of $99. | ...Enter code MEMBER49 at checkout through Thursday, Dec. 31, and you pay $49 a year instead of $99, this year and every year after. |
+| The terms | The $49 price covers your first year. After that, the membership renews at the regular $99 a year until you cancel. You can cancel any time before your renewal date from My Account. Gift memberships work the same way after the gift year. | The $49 price is not only for the first year. Your membership renews at $49 a year until you cancel. You can cancel any time before your renewal date from My Account. A gift membership is free to the recipient for the gift year, then renews at the regular $99 a year unless they cancel. |
+| How to get it | ...choose All Access Annual and enter HOLIDAY49 at checkout. The code stops working at 11:59 p.m. ET on Thursday, Dec. 31. | ...choose All Access Annual and enter MEMBER49 at checkout. The offer ends at 11:59 p.m. ET on Thursday, Dec. 31. |
+
+The gift sentence now repeats what the gift product page says. Rollback: put the "Before" text back in the draft and update-publish.
+
+## Live check (local Chromium, 8:25 to 8:32 p.m. ET)
+
+- /pricing-plans at 390, 430 and 1366 px: the note and the billing line read the new wording; the page shows no HOLIDAY49, no "first year" and no "$99 a year".
+- Homepage at 390, 430 and 1366: band and bar read the new wording.
+- /magazine at 390: band reads the new wording. /the-buddy-martin-show at 390: the show line reads the new wording. /join at 390: new code only.
+- A story page at 390: the bar reads the new wording and still steps aside for the cookie notice and the email invite.
+- No sideways scroll and no script errors on any page checked. Phone page caches took about three minutes to roll over; desktop about one.
+- `live-390-pricing-home-story.png`: pricing page, homepage and a story at 390 px.
+
+The gift product page is unchanged: a gift is free for the gift year, then renews at $99.
+
 ## Open, and not the site desk's to decide
 
 - MEMBER49 has no end date, though the offer says Dec. 31.

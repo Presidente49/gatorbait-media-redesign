@@ -15,6 +15,7 @@ if (!W.__GBM_NP__ && !W.__GBM_LF__ && FEED.test(location.pathname) && !W.__GBM_N
   var path = location.pathname.replace(/\/+$/, '');
   var pageNo = +((path.match(/\/page\/(\d+)$/) || [0, 1])[1]);
   var base = path.replace(/\/page\/\d+$/, '');
+  var firstMonth = base === ROOT_PATH + '/archive/2019/07';
   var catSlug = (base.match(/\/categories\/([^/]+)$/) || [])[1] || '';
   var isRoot = base === ROOT_PATH && pageNo === 1;
   var TARGET = 40, CAP = 50, MAX_FETCH = 4, EAGER = 4, EXCERPT = 105;
@@ -259,6 +260,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
       (x.desc ? '<p class="np-ex">' + esc(clip(x.desc, EXCERPT)) + '</p>' : '') + (meta ? '<p class="np-meta">' + meta + '</p>' : '') + '</article></li>';
   }
   function pageTitle() {
+    if (firstMonth) return 'July 2019 archive';
     if (catSlug) {
       var c = CAT_BY_SLUG[catSlug];
       if (c) return c[1];
@@ -277,7 +279,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
   function hrefFor(n) { return n <= 1 ? base : base + '/page/' + n; }
   function totalPages() {
     var lastEl = D.querySelector('a[data-hook="pagination__last"]'), lm = lastEl && (lastEl.getAttribute('href') || '').match(/\/page\/(\d+)/);
-    return lm ? +lm[1] : 0;
+    return lm ? +lm[1] : (firstMonth ? pageNo : 0);
   }
   // Real links only: Older stories, then page numbers. Newer goes back to where this view started.
   function footHtml() {
@@ -288,7 +290,11 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
     var pg = '';
     if (pageNo > 1) pg += '<a rel="prev" href="' + esc(hrefFor(Math.max(1, pageNo - 1))) + '">&larr; Newer</a>';
     for (var n = nxt; n <= nxt + 3 && (!total || n <= total); n++) pg += '<a href="' + esc(hrefFor(n)) + '">' + n + '</a>';
-    if (total && nxt + 3 < total) pg += '<a href="' + esc(hrefFor(total)) + '">Last (' + total + ')</a>';
+    // Wix counts all posts but rejects the deep offset for the last general-feed page.
+    // The first publication month is a native archive containing the earliest articles.
+    if (base === ROOT_PATH && total && nxt + 3 < total)
+      pg += '<a href="' + ROOT_PATH + '/archive/2019/07">Oldest stories (July 2019)</a>';
+    else if (total && nxt + 3 < total) pg += '<a href="' + esc(hrefFor(total)) + '">Last (' + total + ')</a>';
     if (pg) out += '<nav class="np-pg" aria-label="More story pages">' + pg + '</nav>';
     return out;
   }
@@ -340,7 +346,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
     }).then(function (t) { cb(nativeFromHtml(t)); }).catch(function () { cb(null); });
   }
   function extend() {
-    if (pageNo > 1 || stopped || !root || !root.isConnected) return;
+    if (pageNo > 1 || stopped || !root || !root.isConnected || (firstMonth && totalPages() === 1)) return;
     var c = navigator.connection || {};
     if (c.saveData || /^(slow-2g|2g|3g)$/.test(c.effectiveType || '')) return refreshFoot();
     var p = 2, tries = 0;

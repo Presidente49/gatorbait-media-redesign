@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-16",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "Updated Dec. 12, 2026: TJ Abrams (WR) and CJ Hester (CB) added to Leaving, read Dec. 12 between 7:51 and 8:15 p.m. ET. Abrams: On3 in its own report, with the Gainesville Sun, Gators Wire and SI crediting On3 (SI also names his agency); ESPN lists him active, 28 catches for 429 yards and one touchdown in three seasons. Hester: On3 and 247Sports each in its own report, with Gators Wire and the Gainesville Sun crediting CBS Sports. Plans only; neither has entered and no player post or school statement was read. Leaving now lists 10 Gators. Updated Dec. 10, 2026: CJ Bronaugh (On3 and 247Sports' Swamp247, Dec. 8) and Kaiden Hall (On3 Dec. 7, then WRUF and the Gainesville Sun trackers, Dec. 9) are each now carried by two or more named outlets, read Dec. 10 about 8 a.m. ET; plans only, none has entered. Updated Dec. 4, 2026: Leaving now lists six Gators (Johnson, McCoy, Guervil, Luckas, Groce, Jones), each on two named outlets read Dec. 4. Plans only; none has entered. Read Nov. 29, 2026, about noon to 12:15 p.m. ET, and re-read for the audit 8:25-8:45 p.m. ET. Updated Dec. 2, 2026: GatorBait Media's Dec. 1 portal watch reports, per reports, that four Florida football players plan to enter the transfer portal; none has entered, and the football window opens Jan. 4, 2027 and the basketball windows in April. As of the Nov. 29 reads, no Florida basketball portal move had been reported: the football window opens Jan. 4, 2027 and the basketball windows in April. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md (a move runs on the player's own announcement, the school, or two named outlets; one outlet only as that outlet's unconfirmed report; banned outlets are never read or credited). Basketball: 247Sports' Florida 2027 basketball portal page showed 0 incoming and 0 outgoing (updated Nov. 18; it does not say men's or women's), and ESPN's men's and women's basketball news feeds carry no portal item. Leads checked and kept out: Heavy (Nov. 29) says Tramell Jones Jr. is 'expected to enter' the portal, from one outlet, not announced; Jadan Baugh is weighing the NFL draft (Hail Florida Hail, Nov. 28-29), which is not a portal move; Muizz Tounkara's portal entry (SI, Dec. 8, 2025) is the previous cycle.",
+    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed.",
     "windows": [
       {
         "sport": "football",
@@ -16,12 +16,9 @@
         "start": "2027-01-04",
         "end": "2027-01-13",
         "source": "NCAA",
-        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
-        "alsoUrls": [
-          "https://www.ncaa.org/news/division-i-cabinet-approves-new-transfer-windows-in-several-sports/"
-        ],
-        "readDate": "2026-11-29",
-        "note": "NCAA Division I Figure 13-1, Notification of Transfer Windows: Football (FBS) and Football (FCS), first day January 4, 2027, final day January 13, 2027. PDF created Oct. 8, 2026; server Last-Modified Oct. 9, 2026. The NCAA's Oct. 7, 2026 release says football's window is 'a 10-day window beginning the first business day following Jan. 1.' Exceptions (a team still playing in the postseason, a head-coach change) were not read from a primary source: the NCAA legislative database returned 403, and the 2024 NCAA notification-of-transfer FAQ predates this cycle. Neither is shown on the page. Re-read Nov. 29, 8:30 p.m. ET: same dates; Last-Modified still Oct. 9, 2026."
+        "sourceUrl": "https://www.ncaa.org/eligibility-center/transfer-rules-and-eligibility/#transfer-windows",
+        "readDate": "2026-12-16",
+        "note": "NCAA Notification of Transfer Windows, 2026-27 Division I table. Limited exceptions may apply."
       },
       {
         "sport": "mens-basketball",
@@ -29,9 +26,9 @@
         "start": "2027-04-06",
         "end": "2027-04-20",
         "source": "NCAA",
-        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
-        "readDate": "2026-11-29",
-        "note": "Figure 13-1, Winter, Men's Basketball: April 6, 2027 to April 20, 2027."
+        "sourceUrl": "https://www.ncaa.org/eligibility-center/transfer-rules-and-eligibility/#transfer-windows",
+        "readDate": "2026-12-16",
+        "note": "NCAA Notification of Transfer Windows, 2026-27 Division I table. Limited exceptions may apply."
       },
       {
         "sport": "womens-basketball",
@@ -39,9 +36,9 @@
         "start": "2027-04-05",
         "end": "2027-04-19",
         "source": "NCAA",
-        "sourceUrl": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
-        "readDate": "2026-11-29",
-        "note": "Figure 13-1, Winter, Women's Basketball: April 5, 2027 to April 19, 2027."
+        "sourceUrl": "https://www.ncaa.org/eligibility-center/transfer-rules-and-eligibility/#transfer-windows",
+        "readDate": "2026-12-16",
+        "note": "NCAA Notification of Transfer Windows, 2026-27 Division I table. Limited exceptions may apply."
       }
     ],
     "status": [
@@ -49,10 +46,10 @@
         "group": "leaving",
         "sport": "football",
         "empty": false,
-        "text": "Ten Gators have reported plans to enter the transfer portal: Dijon Johnson, JaReylan McCoy, Kendall Guervil, Javarii Luckas, Davian Groce, Caden Jones, Kaiden Hall, CJ Bronaugh, TJ Abrams and CJ Hester. None has entered yet; the NCAA football window opens Jan. 4. The Gainesville Sun listed Abrams and Hester on Dec. 12 as the ninth and 10th.",
-        "source": "Gainesville Sun",
-        "sourceUrl": "https://www.gainesville.com/story/sports/college/football/2026/12/12/tracking-who-is-coming-going-for-florida-football-via-transfer-portal/93188436007/",
-        "readDate": "2026-12-12"
+        "text": "WRUF reports that ten Florida football players plan to enter the portal. As of Dec. 16, the reporting reviewed confirms those plans. Formal entries and destinations remain unconfirmed.",
+        "source": "WRUF",
+        "sourceUrl": "https://www.wruf.com/headlines/2026/12/12/2026-florida-gators-football-transfer-portal-tracker/",
+        "readDate": "2026-12-16"
       },
       {
         "group": "coming",
@@ -61,8 +58,8 @@
         "text": "247Sports lists no transfer committed to Florida football for this cycle.",
         "source": "247Sports",
         "sourceUrl": "https://247sports.com/college/florida/season/2027-football/transferportal/",
-        "readDate": "2026-11-29",
-        "note": "Page showed 'Incoming Transfers (0)', same read. Players cannot enter the portal until the window opens Jan. 4, so no transfer can commit before then."
+        "readDate": "2026-12-16",
+        "note": "The 247Sports tracker lists zero incoming transfers for this cycle."
       },
       {
         "group": "targets",
@@ -86,6 +83,24 @@
         "sourceUrl": "https://www.si.com/college/florida/football/three-transfer-portal-running-backs-who-could-make-sense-for-florida-gators",
         "readDate": "2026-11-29",
         "note": "Florida Gators On SI, Michael Gaither, Nov. 24. The audit brief described this as 'expected to look for a veteran RB (SI via Hail Florida Hail, Nov. 29)'; no such Hail Florida Hail story was found (its Nov. 28 and Nov. 29 Jadan Baugh stories do not mention it), and SI's own wording is 'could make sense', so that is what the page says. No player is listed."
+      },
+      {
+        "group": "leaving",
+        "sport": "mens-basketball",
+        "empty": false,
+        "text": "As of Dec. 16, Florida has announced no 2026-27 portal moves in the team news reviewed.",
+        "source": "Florida men's basketball",
+        "sourceUrl": "https://floridagators.com/sports/mens-basketball",
+        "readDate": "2026-12-16"
+      },
+      {
+        "group": "leaving",
+        "sport": "womens-basketball",
+        "empty": false,
+        "text": "As of Dec. 16, Florida has announced no 2026-27 portal moves in the team news reviewed.",
+        "source": "Florida women's basketball",
+        "sourceUrl": "https://floridagators.com/sports/womens-basketball",
+        "readDate": "2026-12-16"
       }
     ],
     "counts": {
@@ -95,137 +110,46 @@
     },
     "sourcesRead": [
       {
-        "label": "NCAA Division I transfer windows (Figure 13-1)",
-        "url": "https://ncaaorg.s3.amazonaws.com/compliance/d1/D1Comp_UndergraduateTransferWindows.pdf",
-        "readDate": "2026-11-29",
+        "label": "NCAA transfer windows",
+        "url": "https://www.ncaa.org/eligibility-center/transfer-rules-and-eligibility/",
+        "readDate": "2026-12-16",
         "ok": true,
-        "result": "Football Jan. 4-13, 2027; men's basketball April 6-20; women's basketball April 5-19."
+        "result": "FBS Jan. 4–13, men’s basketball April 6–20 and women’s basketball April 5–19, 2027."
       },
       {
-        "label": "NCAA release, Oct. 7, 2026",
-        "url": "https://www.ncaa.org/news/division-i-cabinet-approves-new-transfer-windows-in-several-sports/",
-        "readDate": "2026-11-29",
+        "label": "WRUF",
+        "url": "https://www.wruf.com/headlines/2026/12/12/2026-florida-gators-football-transfer-portal-tracker/",
+        "readDate": "2026-12-16",
         "ok": true,
-        "result": "Football: a 10-day window beginning the first business day after Jan. 1."
+        "result": "Ten Florida football players plan to enter."
       },
       {
-        "label": "247Sports Florida football portal page",
+        "label": "TWO·DEEP",
+        "url": "https://www.thetwodeep.com/college/florida/portal",
+        "readDate": "2026-12-16",
+        "ok": true,
+        "result": "Ten outgoing announcements in the tracker updated Dec. 16."
+      },
+      {
+        "label": "247Sports football",
         "url": "https://247sports.com/college/florida/season/2027-football/transferportal/",
-        "readDate": "2026-11-29",
+        "readDate": "2026-12-16",
         "ok": true,
-        "result": "0 incoming, 0 outgoing; updated Nov. 29, 5:07 p.m. CST."
+        "result": "Zero incoming transfers listed."
       },
       {
-        "label": "247Sports Florida basketball portal page",
-        "url": "https://247sports.com/college/florida/season/2027-basketball/transferportal/",
-        "readDate": "2026-11-29",
+        "label": "Florida men's basketball",
+        "url": "https://floridagators.com/sports/mens-basketball",
+        "readDate": "2026-12-16",
         "ok": true,
-        "result": "0 incoming, 0 outgoing; updated Nov. 18."
+        "result": "No 2026-27 portal move announced in the team news reviewed."
       },
       {
-        "label": "ESPN Florida football, men's and women's basketball news feeds",
-        "url": null,
-        "readDate": "2026-11-29",
+        "label": "Florida women's basketball",
+        "url": "https://floridagators.com/sports/womens-basketball",
+        "readDate": "2026-12-16",
         "ok": true,
-        "result": "No portal item for this cycle (site.api.espn.com news, team 57)."
-      },
-      {
-        "label": "SI All Gators",
-        "url": "https://www.si.com/college/florida/football",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "No Florida portal entry or commitment for this cycle."
-      },
-      {
-        "label": "Gainesville Sun, Nov. 17",
-        "url": "https://sports.yahoo.com/articles/florida-football-coach-jon-sumrall-090220547.html",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "Sumrall's portal plans; no player named."
-      },
-      {
-        "label": "SI, Nov. 17 (Sumrall's portal plan)",
-        "url": "https://sports.yahoo.com/articles/sumrall-teases-gators-qb-future-173001478.html",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "10 to 12 difference-makers; no player named."
-      },
-      {
-        "label": "SI, Nov. 24 (running backs who could make sense)",
-        "url": "https://www.si.com/college/florida/football/three-transfer-portal-running-backs-who-could-make-sense-for-florida-gators",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "An experienced back 'could make sense'; none a confirmed target."
-      },
-      {
-        "label": "Orlando Sentinel, Nov. 28",
-        "url": "https://sports.yahoo.com/college-football/articles/gators-offseason-overhaul-begins-jon-213000800.html",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "Exit interviews ahead; offensive line and cornerback needs; no player named."
-      },
-      {
-        "label": "Hail Florida Hail, Nov. 28 and 29 (Jadan Baugh)",
-        "url": "https://hailfloridahail.com/jadan-baugh-suggests-playing-in-florida-s-bowl-game-is-a-possibility-for-now-01m8mb7pd5rz",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "Baugh weighing the NFL draft (deadline Jan. 13); not a portal move."
-      },
-      {
-        "label": "Heavy, Nov. 29 (Florida QB decisions)",
-        "url": "https://heavy.com/sports/college-football/florida-gators/florida-qb-transfer-decisions-aaron-philo-tramell-jones-jr/",
-        "readDate": "2026-11-29",
-        "ok": true,
-        "result": "One outlet says Tramell Jones Jr. is expected to enter; not announced, so not listed."
-      },
-      {
-        "label": "Gainesville Sun and Gators Wire, direct",
-        "url": "https://www.gainesville.com/sports/college/football/",
-        "readDate": "2026-11-29",
-        "ok": false,
-        "result": "HTTP 402 to a direct request; the Sun was read through Yahoo's copy."
-      },
-      {
-        "label": "On3 Florida transfer portal pages",
-        "url": "https://www.on3.com/college/florida-gators/transfer-portal/wire/football/2027/",
-        "readDate": "2026-11-29",
-        "ok": false,
-        "result": "HTTP 403"
-      },
-      {
-        "label": "FloridaGators.com football and basketball rosters",
-        "url": "https://floridagators.com/sports/football/roster",
-        "readDate": "2026-11-29",
-        "ok": false,
-        "result": "HTTP 403 to a direct request; the fetched copy carried only the page title."
-      },
-      {
-        "label": "NCAA legislative database (transfer-window exceptions)",
-        "url": "https://web3.ncaa.org/lsdbi/search/proposalView?id=108963",
-        "readDate": "2026-11-29",
-        "ok": false,
-        "result": "HTTP 403"
-      },
-      {
-        "label": "SI, 247Sports and Saturday Down South stories on the six Gators' reported plans",
-        "url": "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn",
-        "readDate": "2026-12-04",
-        "ok": true,
-        "result": "All six moves are plans reported Dec. 1-4; none has entered or named a destination. On3 pages returned 403 and were not read; On3 is named only as the outlet those reports credit."
-      },
-      {
-        "label": "FloridaGators.com",
-        "url": "https://floridagators.com/sports/football",
-        "readDate": "2026-12-04",
-        "ok": false,
-        "result": "No school statement on any of the six was found."
-      },
-      {
-        "label": "On3, 247Sports, Gainesville Sun, Gators Wire and SI on TJ Abrams and CJ Hester; ESPN and FloridaGators.com player pages",
-        "url": "https://www.gainesville.com/story/sports/college/football/2026/12/12/tracking-who-is-coming-going-for-florida-football-via-transfer-portal/93188436007/",
-        "readDate": "2026-12-12",
-        "ok": true,
-        "result": "Both are plans reported Dec. 12; neither has entered or named a destination. 247Sports' Abrams story did not load (bot check) and is not a source on his row; its Hester story was read. No player post and no school statement was read for either."
+        "result": "No 2026-27 portal move announced in the team news reviewed."
       }
     ]
   },

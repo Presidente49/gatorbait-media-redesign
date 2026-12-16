@@ -59,6 +59,17 @@ return out;
 function buildTerms(){
 var el=document.createElement('section');el.id=TERMS_ID;el.setAttribute('aria-labelledby','gbm-plan-terms-h');
 el.innerHTML='<h2 id="gbm-plan-terms-h">How billing works</h2><p style="margin:0 0 10px">Your membership pays for GatorBait reporting, columns, recruiting coverage, live shows and podcasts.</p><ul><li><strong>Charged when you sign up.</strong> There is no free trial. Your card is charged for the plan you choose: All Access is $99 per year'+(holidayLive()?' ($49 a year with code MEMBER49 through Dec. 31, and it renews at $49)':'')+' or $9.99 per month; Magazine is $49.99 per year or $4.99 per month.</li><li>Your plan renews automatically each billing period at the price shown, until you cancel.</li><li>Cancel anytime in <a href="/account/my-subscriptions">My Account &rarr; My Subscriptions</a>. Canceling stops the next renewal charge.</li></ul><p>Full subscription, cancellation and refund terms are in our <a href="/policies#subscriptions">Policies</a>. Billing question? <a href="/contact">Contact us</a>.</p>';
+var manage=el.querySelector('a[href="/account/my-subscriptions"]');
+manage.target='_top';
+manage.addEventListener('click',function(event){
+ if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ var bar=document.querySelector('.wixui-login-social-bar'),api=window.wixEmbedsAPI;
+ if(!bar||!/^\s*log in\s*$/i.test(bar.textContent)||!api||!api.promptLogin)return;
+ event.preventDefault();event.stopPropagation();
+ function openSubscriptions(){location.assign(manage.href);}
+ try{api.promptLogin({mode:'login',modal:true,onSuccess:openSubscriptions,onError:openSubscriptions});}
+ catch(error){openSubscriptions();}
+});
 return el;
 }
 function buildHoliday(){

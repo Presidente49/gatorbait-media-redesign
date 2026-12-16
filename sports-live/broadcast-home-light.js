@@ -884,7 +884,13 @@ s.innerHTML='<div class="gl-fhead"><h2>Follow GatorBait</h2><p>The latest shows,
 '<div class="gl-card gl-fb"><div class="gl-chead"><h3>GatorBait on Facebook</h3><a class="gl-fblink" href="'+esc(GL.FB_PAGE)+'" target="_blank" rel="noopener">Open page <span aria-hidden="true">→</span></a></div><div class="gl-fbframe" hidden></div><p class="gl-fbtxt">Posts, photos and live updates from the GatorBait newsroom.</p><a class="gl-fbbtn" href="'+esc(GL.FB_PAGE)+'" target="_blank" rel="noopener">Follow GatorBait on Facebook</a></div></div>'+
 glEmailHtml()+
 '<div class="gl-card gl-more"><div class="gl-chead"><h3>More stories</h3><a href="/gatorbait-media-blogs">All stories <span aria-hidden="true">→</span></a></div><div class="gl-srow"></div></div>';
-bx.insertAdjacentElement('afterend',s);glLoadVids(root);glEmailWire(s);
+bx.insertAdjacentElement('afterend',s);
+var news=root.querySelector('.bc-body'),moreStories=s.querySelector('.gl-more');
+if(news&&moreStories){
+  news.insertAdjacentElement('afterend',moreStories);
+  moreStories.style.setProperty('order','1','important');
+}
+glLoadVids(root);glEmailWire(s);
 var go=function(){s.__near=1;glFbLoad(root);glEager(s);};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){io.disconnect();go();}},{rootMargin:'700px 0px'});io.observe(s.querySelector('.gl-fbframe'));}else setTimeout(go,3000);}
 function glMore(root){var row=root.querySelector('.gl-srow');if(!row||!D.all)return;var shown={};homepageStories(D.all).forEach(function(f){shown[storyPath(f[2])]=1;});
 var rest=D.all.filter(function(f){return!shown[storyPath(f[2])]&&wixPhoto(f[4]);}).slice(0,4);if(rest.length<3)return;

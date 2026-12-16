@@ -65,7 +65,7 @@
     return false;
   }
   function isFla(e) { var a = side(e, 'away'), h = side(e, 'home'); return !!((a && String(a.id) === FLA) || (h && String(h.id) === FLA)); }
-  function bestRank(e) { var r = 99; (e.competitors || []).forEach(function (c) { var n = num(c.rank); if (n && n < r) r = n; }); return r; }
+  function bestRank(e) { var r = 99; (e.competitors || []).forEach(function (c) { var n = num(c.rank); if (n >= 1 && n <= 25 && n < r) r = n; }); return r; }
 
   // 12:00 p.m. is "noon"; ":00" is dropped, as in AP style.
   function clock(ms) {
@@ -127,7 +127,7 @@
       '<div class="gd" id="lsb-' + id + '"' + (open ? '' : ' hidden') + '>' + details(e) + '</div></li>';
   }
 
-  function slate(now) { return S.events.filter(function (e) { return inWindow(e, now); }); }
+  function slate(now) { return S.events.filter(function (e) { return inWindow(e, now) && (isFla(e) || bestRank(e) <= 25); }); }
   function order(a, b) {
     var rank = { 'in': 0, pre: 1, post: 2 }, d = rank[a.status] - rank[b.status];
     if (d) return d;
@@ -139,7 +139,7 @@
   function build() {
     var now = Date.now(), all = slate(now), fla = null, rest = [], n = { all: 0, live: 0, final: 0 }, i;
     for (i = 0; i < all.length; i++) {
-      if (!fla && isFla(all[i])) fla = all[i]; else rest.push(all[i]);
+      if (!fla && isFla(all[i])) fla = all[i]; else if (bestRank(all[i]) <= 25) rest.push(all[i]);
     }
     rest.sort(order);
     rest.forEach(function (e) { n.all++; if (e.status === 'in') n.live++; if (e.status === 'post') n.final++; });

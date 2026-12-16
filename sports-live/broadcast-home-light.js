@@ -751,6 +751,11 @@ return front.concat(ordered.filter(function(f){var path=storyPath(f[2]);return!u
    (Replaces the Oct. 27 "named writers first" rule.) The current nine are chosen newest-first, then ordered the same way. */
 function homepageStories(records){
 var seen={},t=Date.now(),current=(records||[]).slice().sort(function(a,b){return b[0]-a[0];}).filter(function(f){var h=storyPath(f[2]);if(!f[0]||f[0]>t+DAY||!h||seen[h])return false;seen[h]=true;return true;}).slice(0,9);
+// Wednesday's editor-selected lead. Keep the rest of the feed in first-publication order.
+if(t>=Date.parse('2026-12-16T05:00:00Z')&&t<Date.parse('2026-12-17T05:00:00Z')){
+  var leadIndex=current.findIndex(function(row){return storyPath(row[2])==='/post/thoughts-of-the-day-december-16-2026';});
+  if(leadIndex>0)current.unshift(current.splice(leadIndex,1)[0]);
+}
 return homepagePackageOrder(current,t);
 }
 /* The Rays recap remains a compact brief even when another package story is absent. */

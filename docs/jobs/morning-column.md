@@ -6,7 +6,7 @@ Jarvis runs this file. The agents are read-only specialists; only Jarvis writes 
 
 ## The prompt
 
-1. **Assign (Jarvis).** Read the newest #34 comments and the last five posts on the site. Name what is already covered today (the Recruiting Notebook, Buddy's and Franz's columns) so the column does not repeat it.
+1. **Assign (Jarvis).** Read the newest #34 comments. Run the 14-day Wix query (published posts and open drafts) and save the list in the filing folder for the intake desk. Name what is already covered today (the Recruiting Notebook, Buddy's and Franz's columns) so the column does not repeat it.
 2. **Write (gatorbait-writer).** One column, 600 to 800 words: what is happening in college football this morning, seen from Florida, and why each item matters to the Gators. Three to five items from the last 24 to 48 hours, biggest first. At least four named sources opened that day. Every number comes from ESPN or FloridaGators.com. Quotes are matched word for word on the page. Never Gator Country. The writer follows `skills/gatorbait-writer/SKILL.md`, `HOUSE-VOICE-CHECK.md` and `SEO-ROUTINE.md`, and reads `LEARNINGS.md` first. It returns the draft, a fact list with paragraph numbers, a source list and the voice-check result.
 3. **Intake desk (gatorbait-intake), in parallel with step 4.** Treat the draft as a filing. Check the last 14 days of posts and the open drafts for the same angle (one canonical post per angle). Confirm every source in the list is a real, dated page from an allowed outlet. List what is missing (links, credit lines, a date that will be stale by publish time) and give a publish-by time.
 4. **Copy desk (gatorbait-copy-desk).** Full claim check, because the copy is agent-written: every row of the fact list against ESPN or FloridaGators.com, AP style, the house-voice gate, the headline, the excerpt and the SEO lines. It returns the corrected copy and the fact table with a status on every row.
@@ -16,6 +16,13 @@ Jarvis runs this file. The agents are read-only specialists; only Jarvis writes 
 8. **Receipt** on #34: the link, the sources, the fixes the desks made, the picture and why, the checks and the rollback.
 9. **Learn, every run.** Each desk returns one line: "one more: the single thing the next column does differently." Jarvis writes them the same day, by PR, into `skills/gatorbait-writer/references/LEARNINGS.md`, `docs/learning/copy-desk.md`, `docs/learning/newsroom.md` (intake), `docs/learning/cover-variety.md` and `docs/learning/morning-column.md`. Each agent reads its own log before it starts. A line that appears twice becomes a rule in this file or in START-HERE.
 10. **Measure.** GA4 at 24 hours (Windsor, sessions and top pages) into `docs/learning/morning-column.md`.
+
+## Mechanics learned on the first run (Dec. 16)
+
+- Read our own site in the installed browser (Playwright through the session proxy). The live site answers curl with a bot check, so a desk that uses curl cannot load a GatorBait link.
+- The picture brief carries the game's box score beside the roster. Two Florida players can share a number.
+- The writer opens the story behind every feed headline it uses. A feed blurb is not a source.
+- A headline never carries a clock time that will pass that day.
 
 ## Hard lines
 

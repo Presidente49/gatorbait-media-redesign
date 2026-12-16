@@ -1,0 +1,17 @@
+# Loop: the Morning Column (from Dec. 16, 2026)
+
+**Hypothesis.** A column that reads the national college football morning through Florida's eyes gives fans a reason to open the site before lunch. Four or five news items, each with a Florida angle, should draw at least as many readers in a day as a Recruiting Notebook.
+**Metric.** GA4 through Windsor (property "GatorBaitMedia", 340655495): page views of the column's own path in its first 24 hours. Baselines: a Recruiting Notebook draws about 117 to 212 sessions in a day (`recruiting.md`, Dec. 13), and Buddy Martin's Dec. 15 column drew 242 views on Dec. 15.
+**Pass/fail.** Pass at 150 page views in 24 hours, read the morning after each column. After two passes in a row, Jarvis asks Brenden whether to put the column on a schedule. It runs only when he asks until then.
+**Change one thing.** 1) publish time (before 8 a.m. against mid-morning); 2) headline (the day's biggest item against the series label first); 3) number of items (three against five); 4) cover (player action against a coach); 5) whether the day's group post carries it.
+**Guardrails.** The pipeline in `docs/jobs/morning-column.md`: writer, then the intake desk and the copy desk, then Jarvis. The desks recommend the picture, Wix media bin first. Numbers come only from ESPN or FloridaGators.com, read that day. Quotes match the page word for word. Never Gator Country. No sale copy. One new-post email and nothing else sent.
+
+## Log
+- Dec. 16, first run. Brenden asked at 8:25 a.m. ET; the column was live at 9:27 a.m. ET, 62 minutes later. The writer took about 28 minutes and 28 web calls, the two desks 19 minutes side by side, and the publish 7 minutes after the desks reported. Post `ea98c699`, `/post/morning-column-florida-2027-sec-schedule-release`, GatorBait Staff, Gator Football.
+- Dec. 16, what ran: five items in 764 words. The SEC's 2 p.m. release of 2027 dates (lead), new offensive coordinators at LSU and Alabama, the playoff field Florida went 1-1 against, the Texas Tech quarterback ruling four days before a playoff game, and the Dec. 31 bowl with Jadan Baugh's decision. Outlets credited in the copy: ESPN, FBSchedules.com, Sports Illustrated, Hail Florida Hail and Gators Wire. Every number was read on ESPN that morning.
+- Dec. 16, what the desks caught: ten copy-desk fixes before publish (`copy-desk.md`), the release time in five places not three (`newsroom.md`), and a shared jersey number in the picture check (`cover-variety.md`). The cover is the copy desk's pick, frame 25.
+- Dec. 16, what slowed it: our own site answered curl with a bot check, so neither desk could load a GatorBait link, and FloridaGators.com returned 403. Jarvis checked the links in the installed browser. The writer went over its web-call budget.
+- Dec. 16, what is time-bound: the lead is true until 2 p.m. ET. A check-in at 2:12 p.m. ET reads the release and updates the column in place (no new email) or files a schedule story.
+- Dec. 16, kept out of the day's Facebook group post on purpose, so that loop's one-post read stays clean. The column's only pushes are the standard new-post email and the app.
+- Dec. 16 one more, from each desk. Copy desk: open the full ESPN story behind every feed headline before filing, and date the claim by when the story was first posted. Intake: Jarvis attaches a Wix export of the last 14 days of published posts to the filing.
+- Next read: Dec. 17 morning, page views of the column's path in GA4 against the 150 line.

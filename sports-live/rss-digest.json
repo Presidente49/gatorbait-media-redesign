@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T15:11:45.444Z",
+ "generatedAt": "2026-12-16T19:09:58.619Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-16T15:11:45.444Z",
+  "checkedAt": "2026-12-16T19:09:58.619Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "College Football Scrum’s Last Hope: See Spot Run",
-   "link": "https://www.gatorbaitmedia.com/post/college-football-scrums-last-hope-see-spot-run",
-   "publishedAt": "2026-12-16T15:00:56.000Z"
+   "title": "Florida’s 2027 football schedule opens SEC play against Texas A&M, sends Georgia game to Tampa",
+   "link": "https://www.gatorbaitmedia.com/post/florida-gators-2027-football-schedule-dates",
+   "publishedAt": "2026-12-16T19:04:00.000Z"
   },
   "problems": []
  },

@@ -37,7 +37,7 @@ if(window.__GBM_PLAN_NOTES__){window.__GBM_PLAN_NOTES__.sync();return;}
 var BENEFITS_ID='gbm-plan-benefits',TERMS_ID='gbm-plan-terms',HOLIDAY_ID='gbm-plan-holiday';
 var H_START=Date.UTC(2026,11,10,5,0,0),H_END=Date.UTC(2027,0,1,4,59,59);
 function holidayLive(){var n=Date.now();return n>=H_START&&n<=H_END;}
-var CTA=/^(try for free|start free trial|start trial|select|select plan|choose|choose plan|get started|buy now|subscribe|sign up free)$/i;
+var CTA=/^(try for free|start free trial|start trial|select|select plan|choose|choose plan|get started|buy now|join now|subscribe|sign up free)$/i;
 var observer=null,deadline=0,frame=0;
 function onPlanPage(){return /^\/pricing-plans(?:\/subscribe)?\/?$/.test(location.pathname||'');}
 function norm(s){return String(s||'').replace(/\s+/g,' ').trim();}

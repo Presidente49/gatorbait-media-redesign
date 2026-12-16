@@ -1,0 +1,25 @@
+<style>
+#gbm-dec16-current{background:#f9f4e8;color:#10223e;padding:clamp(18px,3vw,42px);border-top:5px solid #f4511e}
+#gbm-dec16-current .dec16-grid{max-width:940px;margin:auto;display:grid;grid-template-columns:minmax(98px,155px) 1fr;align-items:center;gap:clamp(16px,4vw,55px)}
+#gbm-dec16-current img{display:block;width:100%;height:auto;box-shadow:4px 6px 0 #daceb5}
+#gbm-dec16-current h2{margin:5px 0;color:#10223e;font:800 clamp(29px,5vw,66px)/1 Barlow,Arial,sans-serif}
+#gbm-dec16-current p{margin:7px 0 12px;color:#223750;font:400 16px/1.4 Barlow,Arial,sans-serif}
+#gbm-dec16-current small,#gbm-dec16-archive{font:700 13px/1.4 Barlow,Arial,sans-serif;letter-spacing:.045em}
+#gbm-dec16-current a{display:inline-block;border-radius:3px;background:#142d51;color:white;padding:11px 16px;font:700 16px/1.4 Barlow,Arial,sans-serif;text-decoration:none}
+#gbm-dec16-current a:focus-visible{outline:3px solid #ec571e;outline-offset:3px}
+#gbm-dec16-archive{padding:12px 4vw;background:#15233a;color:#fff;margin:0}
+@media(max-width:550px){#gbm-dec16-current .dec16-grid{grid-template-columns:86px minmax(0,1fr);gap:16px}#gbm-dec16-current p{font-size:14px}#gbm-dec16-current small{font-size:11px}}
+@media print{#gbm-dec16-current,#gbm-dec16-archive{display:none}}
+</style>
+<script>
+(function(){
+function mount(){
+ var root=document.querySelector('#gbm-magazine-page[data-issue="2026-12-02-signing-day"]');
+ if(!root||!root.querySelector('.pg-wrap.sd'))return false;
+ if(!root.querySelector('#gbm-dec16-current')){
+ root.insertAdjacentHTML('afterbegin','<section id="gbm-dec16-current" aria-labelledby="gbm-dec16-title"><div class="dec16-grid"><img width="928" height="1200" alt="December 16 GatorBait Magazine cover" src="https://static.wixstatic.com/media/d3cfa5_e695d8a2ddb848978719888af8657b32~mv2.jpg"><div><small>GATORBAIT MAGAZINE · DECEMBER 16, 2026</small><h2 id="gbm-dec16-title">See Spot Run</h2><p>Buddy Martin on college football’s last hope, Franz Beard’s Thoughts of the Day and Florida’s 2027 SEC schedule preview.</p><a href="/post/new-edition-gatorbait-magazine">Download / Print PDF</a><p>Members edition · 9 pages</p></div></div></section><p id="gbm-dec16-archive">FROM THE ARCHIVE · DECEMBER 2, 2026 · NATIONAL SIGNING DAY</p>');}
+ document.title='GatorBait Magazine | See Spot Run | December 16, 2026';return true;
+}
+var timer;function sync(){clearInterval(timer);if(!/^\/magazine\/?$/.test(location.pathname))return;var attempts=0;timer=setInterval(function(){if(mount()||++attempts>100)clearInterval(timer)},200)}
+sync();window.addEventListener('gbmroutechange',sync);window.addEventListener('popstate',sync);window.addEventListener('pageshow',sync);
+})();</script>

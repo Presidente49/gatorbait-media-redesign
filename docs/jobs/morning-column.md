@@ -23,6 +23,7 @@ Jarvis runs this file. The agents are read-only specialists; only Jarvis writes 
 - The picture brief carries the game's box score beside the roster. Two Florida players can share a number.
 - The writer opens the story behind every feed headline it uses. A feed blurb is not a source.
 - A headline never carries a clock time that will pass that day.
+- Cost. The first run used about 1.45 million agent tokens and ran the account into its usage limit for four hours. Run one desk agent (the copy desk, with the intake checklist), cap the writer at 15 web calls, and run the live check as a script that writes its verdict to a file before anything else.
 
 ## Hard lines
 

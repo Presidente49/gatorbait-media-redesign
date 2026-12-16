@@ -24,3 +24,10 @@
 - Dec. 13 open template issue: basketball stories still show the "Gators Football" label and football strip. Needs the Wix Editor; Brenden's yes not needed, a Mac-session item.
 
 - Dec. 14 read (newest 12 live posts): 12 of 12 real credited photos, 0 template cards, 12 different image files, no bad crops seen in alt text or renders. Today's Notebook cover is a Chris Spears FSU game-action frame (41 of 88), not the Notebook card. Pass line met for a second cycle in a row: loop closed. Keep the standing cover order and the watch item (rotate football frames, pull Georgia Tech and Duke frames for basketball).
+
+## Log (Dec. 16)
+
+- Dec. 16: first run of the owner's rule that the desks recommend the picture, Wix media bin first. For the Morning Column the copy desk recommended frame 25 of the Chris Spears Florida State set (Nos. 13 and 12 set before a snap, a ReliaQuest board behind them) and the intake desk recommended frame 29 (the kicker). Both named frame 64 (an interception return) as the other action choice. Jarvis took 25 because it shows the player the column ends on, Jadan Baugh, and the bowl sponsor's board. Known cost: it is a pre-snap frame, like the Dec. 14 cover (frame 41).
+- Dec. 16: the day's other cover is frame 38 on the Recruiting Notebook (Nos. 85 and 9 in the end zone). Two covers, two different frames, both real credited photos. The Florida State set now has 26 of its 88 frames used as covers.
+- Dec. 16 near miss: ESPN's roster lists one No. 3 (a cornerback), but ESPN's box score for the game shows a receiver wearing 3 returning punts. The roster also has two No. 6s, two No. 12s and two No. 13s. Rule: name a player in a cover from the jersey, the side of the ball and that game's box score together. The roster alone is not proof.
+- Dec. 16 change one thing: the picture brief sent to the desks carries the game's box score beside the roster, so a shared number is settled before a name goes in the alt text.

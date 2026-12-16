@@ -764,9 +764,9 @@ function editorialDesk(root){
   if (!desk || records.length<3) return;
   var lead=root.querySelector('.sh-lead a[href]');
   var next=records.filter(function(row){return !lead||storyPath(row[2])!==storyPath(lead.href);}).slice(0,2);
-  var html='<h2>From the desk</h2>'+next.map(function(row, index){
+  var html='<h2>From the desk</h2>'+next.map(function(row){
     var photo=wixPhoto(row[4]);
-    return '<article><a href="'+esc(row[2])+'">'+(index===0&&photo?'<img src="'+esc(photo)+'" alt="" width="480" height="320" decoding="async">':'')+
+    return '<article><a href="'+esc(row[2])+'">'+(photo?'<img src="'+esc(photo)+'" alt="" width="480" height="320" decoding="async">':'')+
       '<h3>'+esc(row[1])+'</h3></a>'+homepageByline(row[3],'p')+'</article>';
   }).join('');
   if(desk.innerHTML!==html && desk.__content!==html){desk.innerHTML=html;desk.__content=html;}

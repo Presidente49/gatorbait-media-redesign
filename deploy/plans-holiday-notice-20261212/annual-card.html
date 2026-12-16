@@ -58,7 +58,7 @@ return out;
 }
 function buildTerms(){
 var el=document.createElement('section');el.id=TERMS_ID;el.setAttribute('aria-labelledby','gbm-plan-terms-h');
-el.innerHTML='<h2 id="gbm-plan-terms-h">How billing works</h2><p style="margin:0 0 10px">Your membership pays for GatorBait reporting, columns, recruiting coverage, live shows and podcasts.</p><ul><li><strong>Charged when you sign up.</strong> There is no free trial. Your card is charged for the plan you choose: All Access is $99 per year'+(holidayLive()?' ($49 a year with code MEMBER49 through Dec. 31, and it renews at $49)':'')+' or $9.99 per month; Magazine is $49.99 per year or $4.99 per month.</li><li>Your plan renews automatically each billing period at the price shown, until you cancel.</li><li>Cancel anytime in <a href="/account/my-subscriptions">My Account &rarr; My Subscriptions</a>. Canceling stops the next renewal charge.</li></ul><p>Full subscription, cancellation and refund terms are in our <a href="/policies#subscriptions">Policies</a>. Billing question? <a href="/contact">Contact us</a>.</p>';
+el.innerHTML='<h2 id="gbm-plan-terms-h">How billing works</h2><p style="margin:0 0 10px">Your membership pays for GatorBait reporting, columns, recruiting coverage, live shows and podcasts.</p><ul><li><strong>Charged when you sign up.</strong> There is no free trial. Your card is charged for the plan you choose: All Access is $99 per year'+(holidayLive()?' (through Dec. 31, eligible annual checkouts automatically receive the $49 yearly rate and renew at $49. If checkout shows $99, enter MEMBER49 before paying)':'')+' or $9.99 per month; Magazine is $49.99 per year or $4.99 per month.</li><li>Your plan renews automatically each billing period at the price shown, until you cancel.</li><li>Cancel anytime in <a href="/account/my-subscriptions">My Account &rarr; My Subscriptions</a>. Canceling stops the next renewal charge.</li></ul><p>Full subscription, cancellation and refund terms are in our <a href="/policies#subscriptions">Policies</a>. Billing question? <a href="/contact">Contact us</a>.</p>';
 var manage=el.querySelector('a[href="/account/my-subscriptions"]');
 manage.target='_top';
 manage.addEventListener('click',function(event){
@@ -74,8 +74,8 @@ return el;
 }
 function buildHoliday(){
 var el=document.createElement('section');el.id=HOLIDAY_ID;el.setAttribute('aria-label','Holiday sale');
-el.innerHTML='<p><b>Holiday sale:</b> All Access Annual is $49 a year with code <span class="hp-c">MEMBER49</span>. It renews at $49 too, not $99, until you cancel. One per customer. This is not the Magazine plan. Enter the code at checkout under "Enter a promo code". Ends Dec. 31.<br><a class="hp-g" href="/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=plans&utm_campaign=holiday_gift">Give a Year of GatorBait, $49</a></p><button type="button" id="gbm-plan-holiday-copy">Copy code</button>';
-var b=el.querySelector('button');b.addEventListener('click',function(){var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy code';},2000);};try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('MEMBER49').then(done,function(){});return;}}catch(e){}
+el.innerHTML='<p><b>Holiday sale:</b> All Access Annual is $49 per year through Dec. 31. The offer applies automatically at eligible checkouts and renews at $49 per year until canceled. One per customer. If checkout shows $99, enter <span class="hp-c">MEMBER49</span> under "Enter a promo code" before paying.<br><a class="hp-g" href="/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=plans&utm_campaign=holiday_gift">Give a Year of GatorBait, $49</a></p><button type="button" id="gbm-plan-holiday-copy">Copy fallback code</button>';
+var b=el.querySelector('button');b.addEventListener('click',function(){var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy fallback code';},2000);};try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('MEMBER49').then(done,function(){});return;}}catch(e){}
 try{var t=document.createElement('textarea');t.value='MEMBER49';document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done();}catch(e){}});
 var S=function(n,o){for(var k in o)n.style.setProperty(k,o[k],'important');};
 S(el,{'background':'#0021a5','color':'#fff','border-left':'6px solid #fa4616'});
@@ -107,7 +107,7 @@ function annualOffer(root){
   var note=document.createElement('aside');
   note.id='gbm-annual-offer';
   note.setAttribute('aria-label','All Access Annual offer');
-  note.innerHTML='<strong>$49 per year with MEMBER49</strong><span>Enter <b>MEMBER49</b> at checkout by Dec. 31. Renews at $49 per year until canceled.</span>';
+  note.innerHTML='<strong>$49 per year at checkout</strong><span>Applied automatically through Dec. 31. Renews at $49 per year until canceled. If you see $99, enter <b>MEMBER49</b> before paying.</span>';
   tag.insertAdjacentElement('afterend',note);
   return;
  }

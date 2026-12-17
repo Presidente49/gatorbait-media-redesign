@@ -160,3 +160,43 @@
     var P = obj(D.promo) || {};
     return '<i id="pg-cover"></i><div class="pg-wrap dk bk">' + bkTop(D) + pgMast(D) + bkCover(D) + bkBoard(D) + bkNav() + bkOffer(P.top, 'bk-offer-top') + bkNext(D) + bkRecord(D) + bkResults(D) + bkLeaders(D) + bkStories(D) + bkStrip() + bkRecruiting(D) + bkPortal(D) + bkStandings(D) + bkAhead(D) + pgTeamRosters(D) + bkGallery(D) + bkWomen(D) + bkOffer(P.bottom, 'bk-offer-bottom') + bkJoin(D) + pgFoot(D) + '</div>';
   }
+
+  /* PDF email gate (Brenden, Dec. 17): the Download / Print PDF link asks for an email first, with the same consent box and the same
+   * Wix form as every other GatorBait signup (src/capture.js, tagged "magazine-pdf"). A reader who already signed up goes straight to the file.
+   * Soft gate on purpose: no capture module or no JavaScript means the plain link works. */
+  (function bkPdfGate() {
+    if (window.__GBM_BK_PDFGATE__) return; window.__GBM_BK_PDFGATE__ = 1;
+    var JOINED = 'gbm-capture-joined', panel = null, back = null, fileUrl = '';
+    function joinedNow() { try { return !!window.localStorage.getItem(JOINED); } catch (_) { return false; } }
+    function pdfLink(t) { var a = t && t.closest ? t.closest('a.pg-pdf') : null; return a && a.closest('#gbm-magazine-page[data-issue$="gators-basketball"]') ? a : null; }
+    function build(root) {
+      var C = window.GBM_CAPTURE; if (!C || typeof C.html !== 'function') return null;
+      var h = ''; try { h = String(C.html('home', { short: true, extra: 'bk-cap bk-gate-cap' }) || ''); } catch (_) { return null; }
+      if (h.indexOf('<form') < 0) return null;
+      h = h.replace('data-gbm-capture="home"', 'data-gbm-capture="magazine-pdf"').replace(' fp-mod-capture', '');
+      var d = document.createElement('div'); d.className = 'bk-gate'; d.hidden = true; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'bk-gate-t');
+      d.innerHTML = '<div class="bk-gate-box"><button type="button" class="bk-gate-x" aria-label="Close">×</button><p class="bk-gate-k">Free PDF</p><h2 id="bk-gate-t">Get the PDF. Join the list.</h2><p class="bk-gate-v">Enter your email and say yes to the free GatorBait Magazine email. The download opens right here.</p>' + h + '<p class="bk-gate-done" hidden><b>You are in.</b><a class="pg-btn" href="' + esc(fileUrl) + '" target="_blank" rel="noopener">Download the PDF</a></p></div>';
+      d.addEventListener('click', function (e) { if (e.target === d || (e.target.closest && e.target.closest('.bk-gate-x'))) close(); });
+      root.appendChild(d); return d;
+    }
+    function close() { if (!panel) return; panel.hidden = true; document.documentElement.classList.remove('bk-gate-on'); if (back && back.focus) { try { back.focus(); } catch (_) {} } }
+    function open(a) {
+      var root = a.closest('#gbm-magazine-page'); fileUrl = a.getAttribute('href') || '';
+      if (!panel || !panel.isConnected) panel = build(root);
+      if (!panel) return false;
+      var dl = panel.querySelector('.bk-gate-done a'); if (dl) dl.setAttribute('href', fileUrl);
+      back = a; panel.hidden = false; document.documentElement.classList.add('bk-gate-on');
+      var inp = panel.querySelector('input[type=email]'); if (inp) { try { inp.focus(); } catch (_) {} }
+      return true;
+    }
+    document.addEventListener('click', function (e) {
+      var a = pdfLink(e.target); if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (joinedNow()) return;
+      if (open(a)) e.preventDefault();
+    }, true);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && !panel.hidden) close(); });
+    document.addEventListener('gbm:capture', function (e) {
+      var d = e && e.detail; if (!d || d.source !== 'magazine-pdf' || d.outcome !== 'submitted' || !panel) return;
+      var done = panel.querySelector('.bk-gate-done'); if (done) { done.hidden = false; var l = done.querySelector('a'); if (l && l.focus) { try { l.focus(); } catch (_) {} } }
+    });
+  })();

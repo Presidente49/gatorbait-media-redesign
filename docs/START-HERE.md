@@ -103,6 +103,17 @@ Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for eve
 4. This overrides the "Recurring graphics" line above for news stories: the Recruiting Notebook card is a last resort, not the default. Show art and sale graphics are unchanged.
 5. Portrait frames get a landscape crop that keeps the face and the ball in frame; check the hero at 390 and 1366 before the receipt. Do not imply a photo shows the player in the story unless the jersey or caption confirms it.
 
+## Covers: the writer's pick stays, and every cover fits the front page — owner standing order, Dec. 17, 2026
+
+Brenden, Dec. 17, 8:02 a.m., about a portrait cover on the front-page lead: "Please check the picture and crop it accordingly. I can't even see the players heads. Look at the front page. It's a 16 x 9 crop." At 8:35 a.m. he restated the Dec. 13 order for every cover: "a credited game-action photo (action first, then coach sideline, podium only for press conference or coach stories)", swapped "as an update with no new email", checked "live on phone and desktop". At 8:38 a.m.: "If the writer picked or suggested a cover image for a story, keep that image and just crop it to fit properly instead of replacing it."
+
+1. **The writer's pick stays.** Before choosing a cover, check the writer's filing (the Google Doc, the email and its attachments) and the cover already on the post. If the writer picked or suggested a picture, keep it and only crop it.
+2. **A cover is 16:9, or cut to 16:9, before it goes on a post.** The front page then cuts it again: the desktop lead keeps rows 7% to 88% of the picture, the desktop "From the desk" card keeps rows 17% to 83%, and the phone "From the desk" card keeps columns 16% to 84%. Keep heads, and any words on the picture, inside the box the story will sit in. The measured boxes are in `deploy/column-covers/README.md`.
+3. **Look at it as a picture.** After every publish and every cover swap, open the front page and the story on a phone and on desktop and look at the cover. A matching media id does not show a head cut off.
+4. **A post with explicit SEO tags draws its top picture and share image from them.** Read `seoData.tags` before a cover swap and change `og:image` and `twitter:image` in the same update.
+5. **A cover that is a graphic follows the brand look above before it goes live:** the scale background, chrome and hot-orange display type, the glass photo panel, credit on the card. On Dec. 17 a first cut of a column cover went up on flat navy and had to be swapped 11 minutes later.
+6. **Column covers.** Brenden ordered one for Franz Beard's Dec. 16 "Thoughts of the Day": "Use a game photo as the cover, with Franz's profile picture and the Thoughts of the Day label on it, and make his profile picture just a little smaller than it is now." The template is `deploy/column-covers/totd/`. Using it on other days is his call; rule 1 still comes first.
+
 ## Standing orders — owner direction, Nov. 28, 2026
 
 Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):

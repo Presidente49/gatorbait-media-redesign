@@ -1,0 +1,44 @@
+<!-- GBM_SHOW_V1 src=c913bd111b7b3f389f69f09ddceb234784f63385 immutable=1 bundle=sports-live/show-widget.js route=/the-buddy-martin-show -->
+<script id="gbm-show-loader">(function(){
+if(window.__GBMS_LOADER__)return;window.__GBMS_LOADER__=1;
+var loaded=false,R=/^\/the-buddy-martin-show\/?$/;
+function on(){return R.test(location.pathname||'')}
+var promoObserver,promoTimer;
+function promo(){
+if(promoObserver){promoObserver.disconnect();promoObserver=null}clearTimeout(promoTimer);
+var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),day={};parts.forEach(function(p){day[p.type]=p.value});
+var home=(location.pathname||'/')==='/';if((!on()&&!home)||day.year!=='2026'||day.month!=='11'||day.day!=='10')return;
+function fill(){
+var E='https://www.youtube.com/watch?v=geNktLoJivs',b=document.getElementById('gbm-liveband');
+if(b&&(b.getAttribute('data-lowdown-event')!=='geNktLoJivs'||b.querySelector('.lb-st')||(b.querySelector('.lb-go')||{}).href!==E||b.textContent.indexOf('Buddy')>=0)){
+var mark=b.querySelector('.lb-mark'),logo=b.querySelector('.lb-logo'),sm=mark&&mark.querySelector('small'),tx=b.querySelector('.lb-tx'),go=b.querySelector('.lb-go');
+if(mark&&logo&&sm&&tx&&go){
+mark.href=E;mark.setAttribute('aria-label','Florida Gator Lowdown with Loren Meadows tonight at 9 p.m. ET');
+logo.textContent='FLORIDA GATOR LOWDOWN';logo.style.cssText='display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;color:#10264b;font:800 12px/1.05 "Barlow Condensed",Barlow,sans-serif';
+sm.innerHTML='Loren Meadows<br>Tonight 9 p.m. ET';tx.textContent='Mike McGinnis and WCJB TV20 sports director Jake Rongholt';go.href=E;go.textContent='Watch';go.setAttribute('aria-label','Watch tonight’s Florida Gator Lowdown at 9 p.m. ET');
+var chip=b.querySelector('.lb-st');if(chip)chip.remove();b.setAttribute('aria-label','Florida Gator Lowdown tonight at 9 p.m. ET');b.setAttribute('data-lowdown-event','geNktLoJivs');
+}}
+if(home){
+var W='https://www.youtube.com/watch?v=geNktLoJivs',I='https://static.wixstatic.com/media/d3cfa5_6d89ed9f0f8c4feb86ef495829493a12~mv2.jpg';
+document.querySelectorAll('.sh-watch:not(.sh-reference)').forEach(function(c){
+if(!c.getClientRects().length)return;
+if(c.getAttribute('data-lowdown-event')==='geNktLoJivs'&&c.querySelector('a[href="'+W+'"]')&&c.querySelector('img[src="'+I+'"]'))return;
+c.innerHTML='<a href="'+W+'" style="display:block" aria-label="Watch Florida Gator Lowdown with Loren Meadows tonight at 9 p.m. ET"><img src="'+I+'" width="1280" height="720" style="display:block;width:100%;height:auto" alt="Florida Gator Lowdown with Loren Meadows: Oklahoma fallout, Kentucky next; Mike McGinnis and WCJB’s Jake Rongholt"><h2>Florida Gator Lowdown</h2><p>With Loren Meadows</p><p>Tonight 9 p.m. ET</p></a>';
+c.setAttribute('data-lowdown-event','geNktLoJivs');
+});return;
+}
+var m=document.getElementById('gbm-showpage');if(!m||m.getAttribute('data-lowdown-event')==='geNktLoJivs')return;
+var h=m.querySelector('.s-hero'),c=h&&h.querySelector('.s-card'),t=h&&h.querySelector('h1'),p=h&&h.querySelector('.s-lede'),a=h&&h.querySelector('.s-btn.pri'),k=h&&h.querySelector('.s-kick');if(!h||!c||!t||!p||!a||!k)return;
+k.textContent='Tonight, 9 p.m. ET';t.textContent='Florida Gator Lowdown';p.textContent='Loren Meadows with Mike McGinnis and WCJB TV20 sports director Jake Rongholt. Oklahoma fallout, Kentucky next, hoops and officials.';
+a.href='https://www.youtube.com/watch?v=geNktLoJivs';a.textContent='Watch tonight on YouTube';a.setAttribute('aria-label','Watch Florida Gator Lowdown with Loren Meadows tonight at 9 p.m. ET');
+c.innerHTML='<a href="https://www.youtube.com/watch?v=geNktLoJivs" aria-label="Watch tonight’s Florida Gator Lowdown"><img src="https://static.wixstatic.com/media/d3cfa5_6d89ed9f0f8c4feb86ef495829493a12~mv2.jpg" width="1280" height="720" style="display:block;width:100%;height:auto" alt="Florida Gator Lowdown with Loren Meadows: Oklahoma fallout, Kentucky next; Mike McGinnis and WCJB’s Jake Rongholt"></a><h2>Tonight at 9 p.m. ET</h2><p>Florida Gator Lowdown with Loren Meadows</p>';
+m.setAttribute('aria-label','Florida Gator Lowdown with Loren Meadows');m.setAttribute('data-lowdown-event','geNktLoJivs');document.title='Florida Gator Lowdown with Loren Meadows | GatorBait Media';
+}
+fill();promoObserver=new MutationObserver(fill);promoObserver.observe(document.documentElement,{childList:true,subtree:true});promoTimer=setTimeout(function(){if(promoObserver)promoObserver.disconnect();promoObserver=null},120000);
+}
+function sync(){promo();if(!on()){if(window.__GBM_SHOW__)window.__GBM_SHOW__.sync();return}
+if(window.__GBM_SHOW__&&window.__GBM_SHOW__.ready){window.__GBM_SHOW__.sync();return}
+if(loaded){if(window.__GBM_SHOW__)window.__GBM_SHOW__.sync();return}loaded=true;
+var s=document.createElement('script');s.id='gbm-show-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@c913bd111b7b3f389f69f09ddceb234784f63385/sports-live/show-widget.js';s.onload=promo;s.onerror=function(){loaded=false};document.head.appendChild(s)}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

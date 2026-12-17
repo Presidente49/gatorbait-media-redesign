@@ -1,4 +1,4 @@
-<!-- GBM_SHOW_V1 src=bb0900846bfd20c2ce0a95f754bcf1384429cd60 immutable=1 bundle=sports-live/show-widget.js route=/the-buddy-martin-show -->
+<!-- GBM_SHOW_V1 src=cf62fec27b2abb9a76661436205a8843a4a60b7e immutable=1 bundle=sports-live/show-widget.js route=/the-buddy-martin-show -->
 <script id="gbm-show-loader">(function(){
 if(window.__GBMS_LOADER__)return;window.__GBMS_LOADER__=1;
 var loaded=false,R=/^\/the-buddy-martin-show\/?$/;
@@ -41,6 +41,6 @@ var ytObs;function guard(){if(!on()||ytObs)return;try{ytObs=new MutationObserver
 function sync(){promo();guard();if(!on()){if(window.__GBM_SHOW__)window.__GBM_SHOW__.sync();return}
 if(window.__GBM_SHOW__&&window.__GBM_SHOW__.ready){window.__GBM_SHOW__.sync();return}
 if(loaded){if(window.__GBM_SHOW__)window.__GBM_SHOW__.sync();return}loaded=true;
-var s=document.createElement('script');s.id='gbm-show-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@bb0900846bfd20c2ce0a95f754bcf1384429cd60/sports-live/show-widget.js';s.onload=promo;s.onerror=function(){loaded=false};document.head.appendChild(s)}
+var H=['cdn','fastly','gcore'],n=0;(function add(){var s=document.createElement('script');s.id='gbm-show-bundle';s.async=true;s.integrity='sha256-j9vvwVCdTwIluZ+YNBbG98eCwIhLx06nE5ZDZPNxtv0=';s.crossOrigin='anonymous';s.src='https://'+H[n]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@cf62fec27b2abb9a76661436205a8843a4a60b7e/sports-live/show-widget.js';s.onload=promo;s.onerror=function(){s.remove();if(++n<H.length)add();else loaded=false};document.head.appendChild(s)})()}
 sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
 })();</script>

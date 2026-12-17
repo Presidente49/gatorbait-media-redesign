@@ -42,8 +42,8 @@ for (let i = 0; i < +RUNS; i++) {
   let quiet = null; const iv = inWin.map(r => [r.t - t00, (r.end || r.t + 99) - t00]);
   for (let t = 2; t < WIN / 1000; t += 0.05) { if (!iv.some(([s, e]) => s <= t + 0.5 && e >= t)) { quiet = +t.toFixed(2); break; } }
   const tbt = m.lt.filter(([s]) => s >= (m.fcp || 0) && s < WIN).reduce((a, [, d]) => a + Math.max(0, d - 50), 0);
-  const yt = inWin.filter(r => /youtube\.com|ytimg|googlevideo/.test(r.u)); const gt = inWin.filter(r => /googletagmanager/.test(r.u));
-  res.push({ run: i, swaps, requests: inWin.length, kb: Math.round(inWin.reduce((a, r) => a + r.b, 0) / 1024), quietS: quiet, ytReq: yt.length, ytKB: Math.round(yt.reduce((a, r) => a + r.b, 0) / 1024), gtagReq: gt.length, fcp: Math.round(m.fcp), lcp: m.lcp && Math.round(m.lcp.t), lcpEl: m.lcp && m.lcp.el, tbtMs: Math.round(tbt), cls: +m.cls.toFixed(4), iframes: m.iframes, ytimgImgs: m.imgs, overflowPx: m.sw, podcastRows: m.podcastLi, hero: m.heroH1 });
+  const yt = inWin.filter(r => /youtube\.com|googlevideo/.test(r.u)), ti = inWin.filter(r => /ytimg/.test(r.u)); const gt = inWin.filter(r => /googletagmanager/.test(r.u));
+  res.push({ run: i, swaps, requests: inWin.length, kb: Math.round(inWin.filter(r => !/\/the-buddy-martin-show/.test(r.u)).reduce((a, r) => a + r.b, 0) / 1024), tiReq: ti.length, tiKB: Math.round(ti.reduce((a, r) => a + r.b, 0) / 1024), quietS: quiet, ytReq: yt.length, ytKB: Math.round(yt.reduce((a, r) => a + r.b, 0) / 1024), gtagReq: gt.length, fcp: Math.round(m.fcp), lcp: m.lcp && Math.round(m.lcp.t), lcpEl: m.lcp && m.lcp.el, tbtMs: Math.round(tbt), cls: +m.cls.toFixed(4), iframes: m.iframes, ytimgImgs: m.imgs, overflowPx: m.sw, podcastRows: m.podcastLi, hero: m.heroH1 });
   if (i === 0) await p.screenshot({ path: path.join(OUT, `${mode}-${w}.png`) });
   if (i === 0) { await p.evaluate(() => window.scrollTo(0, 1400)); await p.waitForTimeout(800); await p.screenshot({ path: path.join(OUT, `${mode}-${w}-scrolled.png`) }); }
   await c.close();

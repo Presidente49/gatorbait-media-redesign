@@ -54,16 +54,17 @@
     '#gbm-showpage .s-about{margin:34px 0 0;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:16px;max-width:60em}#gbm-showpage .s-about b{color:var(--navy)}' +
     '@media(max-width:860px){#gbm-showpage .s-hero .s-wrap,#gbm-showpage .s-feat{grid-template-columns:1fr}#gbm-showpage .s-wrap{padding:0 16px}#gbm-showpage .s-hero{padding:26px 0 24px}#gbm-showpage .s-btn{flex:1 1 100%}}';
   function styles() { if (document.getElementById('gbm-showpage-css')) return; var s = document.createElement('style'); s.id = 'gbm-showpage-css'; s.textContent = CSS; document.head.appendChild(s); }
-  function fonts() { if (document.getElementById('gbm-showpage-font')) return; var l = document.createElement('link'); l.id = 'gbm-showpage-font'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap'; document.head.appendChild(l); }
-  function thumb(id, alt, w, h) { return '<a class="s-th" href="https://www.youtube.com/watch?v=' + esc(id) + '" aria-label="Watch: ' + esc(alt) + '"><img loading="lazy" decoding="async" width="' + w + '" height="' + h + '" src="https://i.ytimg.com/vi/' + esc(id) + '/hqdefault.jpg" alt=""></a>'; }
-  function render(D) {
+  function fonts() { if (document.getElementById('gbm-showpage-font')) return; var l = document.createElement('link'); l.id = 'gbm-showpage-font'; l.rel = 'stylesheet'; l.media = 'print'; l.onload = function () { this.media = 'all'; }; l.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap'; document.head.appendChild(l); }
+  function thumb(id, alt, w, h) { return '<a class="s-th" href="https://www.youtube.com/watch?v=' + esc(id) + '" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" width="' + w + '" height="' + h + '" src="https://i.ytimg.com/vi/' + esc(id) + '/' + (w > 320 ? 'hq' : 'mq') + 'default.jpg" alt=""></a>'; }
+  function render(D, part) {
     var st = status(), vids = (D.videos || []).filter(function (v) { return /^[\w-]{6,20}$/.test(v.id || ''); }), f = vids[0], rest = vids.slice(1, 9), t = etParts(new Date());
     var days = ['Mon', 'Tue', 'Wed', 'Thu'].map(function (d, i) { return '<li' + (t.wd === i + 1 ? ' class="on"' : '') + '>' + d + ' 9 p.m. ET</li>'; }).join('');
     var h = '<section class="s-hero"><div class="s-wrap"><div><div class="s-kick">Independent Florida Gators talk</div><h1>The Buddy Martin Show</h1>' +
       '<p class="s-lede">Veteran sportswriter Buddy Martin takes on the Gators live, Monday through Thursday nights. Watch on YouTube, then catch the replay or the podcast.</p>' +
       '<div class="s-btns"><a class="s-btn pri" href="' + LINKS.live + '">Watch live on YouTube</a><a class="s-btn sec" href="' + LINKS.sub + '">Subscribe free</a></div></div>' +
       '<div class="s-card"><span class="s-stat ' + st[0] + '"><i></i>' + esc(st[1]) + '</span><h2>9 p.m. ET, Monday through Thursday</h2><p>' + esc(st[2]) + '</p><ul class="s-sched">' + days + '</ul></div></div></section>';
-    h += '<div class="s-wrap">';
+    if (part === 'hero') return h;
+    h = '<div class="s-wrap">';
     if (f) h += '<section class="s-sec"><h2 class="s-h">Latest episode</h2><div class="s-feat">' + thumb(f.id, f.title, 640, 360) + '<div><div class="s-date">' + esc(fmtDate(f.published)) + '</div><h3><a href="https://www.youtube.com/watch?v=' + esc(f.id) + '">' + esc(f.title) + '</a></h3><a class="s-btn pri" href="https://www.youtube.com/watch?v=' + esc(f.id) + '">Watch now</a></div></div></section>';
     if (rest.length) h += '<section class="s-sec"><h2 class="s-h">More recent shows</h2><ul class="s-grid">' + rest.map(function (v) { return '<li class="s-vid">' + thumb(v.id, v.title, 320, 180) + '<h3><a href="https://www.youtube.com/watch?v=' + esc(v.id) + '">' + esc(v.title) + '</a></h3><div class="s-date">' + esc(fmtDate(v.published)) + '</div></li>'; }).join('') + '</ul></section>';
     h += '<section class="s-sec"><h2 class="s-h">Watch and listen</h2><div class="s-pl">' +
@@ -76,10 +77,16 @@
   }
   function valid(D) { return D && Array.isArray(D.videos) && D.videos.length > 0; }
   function mount(D) {
-    var old = document.getElementById('gbm-showpage'); if (old) old.remove();
     styles(); fonts();
-    var m = document.createElement('main'); m.id = 'gbm-showpage'; m.setAttribute('data-build', BUILD); m.setAttribute('aria-label', 'The Buddy Martin Show');
-    m.innerHTML = render(D);
+    var m = document.getElementById('gbm-showpage');
+    if (m && m.getAttribute('data-build') === BUILD) {
+      [].slice.call(m.children).forEach(function (c) { if (c.className === 's-wrap') c.remove(); });
+      if (D) m.insertAdjacentHTML('beforeend', render(D, 'body'));
+      return;
+    }
+    if (m) m.remove();
+    m = document.createElement('main'); m.id = 'gbm-showpage'; m.setAttribute('data-build', BUILD); m.setAttribute('aria-label', 'The Buddy Martin Show');
+    m.innerHTML = render(D || { videos: [] }, 'hero') + (D ? render(D, 'body') : '');
     var anchor = document.getElementById('gbm-mobile-shell-host') || document.getElementById('gbm-site-header');
     if (anchor && anchor.parentNode === document.body) document.body.insertBefore(m, anchor.nextSibling); else document.body.insertBefore(m, document.body.firstChild);
     document.title = 'The Buddy Martin Show: Live Florida Gators Talk | GatorBait Media';
@@ -88,10 +95,13 @@
   var data = null;
   function load() {
     if (!onRoute() || document.getElementById('gbm-showpage')) return;
-    if (valid(SNAP)) { data = SNAP; mount(SNAP); }
+    if (data) { mount(data); return; }
+    mount(null);
+    var snap = function () { if (!data && valid(SNAP) && onRoute()) { data = SNAP; mount(SNAP); } };
+    setTimeout(snap, 3000);
     fetch(FEED + '?cb=' + Math.floor(Date.now() / 600000), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (D) {
-      if (!valid(D) || !onRoute()) return; if (data && data.fetchedAt === D.fetchedAt && document.getElementById('gbm-showpage')) return; data = D; mount(D);
-    }).catch(function () { if (!document.getElementById('gbm-showpage')) { styles(); var m = document.createElement('main'); m.id = 'gbm-showpage'; m.innerHTML = '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'; document.body.insertBefore(m, document.body.firstChild); } });
+      if (!valid(D) || !onRoute()) return; data = D; mount(D);
+    }).catch(function () { snap(); if (!data) { var m = document.getElementById('gbm-showpage'); if (m && !m.querySelector('.s-wrap')) m.insertAdjacentHTML('beforeend', '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'); } });
   }
   function sync() { if (onRoute()) { load(); return; } var r = document.getElementById('gbm-showpage'); if (r) r.remove(); window.__GBM_SHOW__.ready = false; }
   window.__GBM_SHOW__ = { sync: sync, ready: false, build: BUILD };

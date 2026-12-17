@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 const src = fs.readFileSync('sports-live/src/show.js', 'utf8');
 const data = JSON.parse(fs.readFileSync('sports-live/buddy-videos.json', 'utf8'));
+data.videos = data.videos.slice(0, 10); // the page renders 9; keep the offline snapshot small
 const snap = JSON.stringify(data);
 const build = crypto.createHash('sha256').update(src + snap).digest('hex').slice(0, 8);
 const out = src.replace('/*SHOW*/null/*SHOW-END*/', '/*SHOW*/' + snap + '/*SHOW-END*/').replace('__BUILD__', build);

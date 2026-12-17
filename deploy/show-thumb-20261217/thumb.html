@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><title>TBMS thumbnail Dec. 17</title>
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(../../sports-live/gameday/fonts/BarlowCondensed-800.ttf) format("truetype")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../../sports-live/gameday/fonts/BarlowCondensed-700.ttf) format("truetype")}
+@font-face{font-family:"Barlow";font-weight:700;src:url(../../assets/weather/Barlow-700.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:800;src:url(../../assets/weather/Barlow-800.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0}html,body{width:1920px;height:1080px;background:#06122e}
+#t{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:"Barlow Condensed","Barlow",Arial,sans-serif;color:#fff}
+#t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;transform:scale(1.04)}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,#040d24f2 0%,#071a45e6 36%,#0a2260a0 58%,#0a226018 100%),linear-gradient(0deg,#040d24ee 0%,#040d2400 38%)}
+.top{position:absolute;left:84px;top:62px;display:flex;align-items:center;gap:22px;font:800 40px/1 "Barlow Condensed";letter-spacing:.14em;text-transform:uppercase}
+.top i{width:10px;height:44px;background:#fa4616;display:block}
+.live{margin-left:auto}
+h1{position:absolute;left:84px;top:150px;width:1300px;font:800 176px/.92 "Barlow Condensed";text-transform:uppercase;letter-spacing:-.005em;text-shadow:0 8px 0 #0a1f55,0 16px 34px #000a}
+h1 em{font-style:normal;color:#fa4616;text-shadow:0 8px 0 #7a1d05,0 16px 34px #000a}
+.q{position:absolute;left:84px;top:690px;width:1100px;font:800 66px/1.04 "Barlow Condensed";text-transform:uppercase;color:#fff;border-left:14px solid #fa4616;padding-left:28px;text-shadow:0 4px 18px #000b}
+.q b{color:#ffb089;font-weight:800}
+.bar{position:absolute;left:0;right:0;bottom:0;height:146px;background:#040d24f5;border-top:5px solid #fa4616;display:flex;align-items:center;padding:0 60px;gap:30px}
+.bar span{white-space:nowrap;font:800 46px/1 "Barlow Condensed";letter-spacing:.03em;text-transform:uppercase}
+.bar .dot{width:14px;height:14px;border-radius:50%;background:#fa4616;flex:none}
+.bar .when{margin-left:auto;background:#fa4616;color:#fff;padding:14px 26px 10px;white-space:nowrap;font:800 46px/1 "Barlow Condensed";letter-spacing:.06em}
+.cr{position:absolute;right:30px;bottom:158px;font:700 22px/1 Barlow,Arial;color:#ffffffb0;text-shadow:0 1px 4px #000}
+</style></head><body><div id="t">
+<img id="p" alt="">
+<div class="shade"></div>
+<div class="top"><i></i>The Buddy Martin Show</div>
+<h1>Who are the<br>Gators’ portal<br><em>targets?</em></h1>
+<div class="q">Some say Duke RB Nate Sheppard. <b>Is he the right guy?</b></div>
+<div class="bar"><span>Buddy Martin</span><b class="dot"></b><span>Franz Beard</span><b class="dot"></b><span>Loren Meadows</span><b class="dot"></b><span>Ben Troupe</span><span class="when">Tonight 9 p.m. ET</span></div>
+<div class="cr">Photo: Chris Spears</div>
+</div>
+<script>
+var q=new URLSearchParams(location.search);document.getElementById('p').src='https://static.wixstatic.com/media/'+q.get('img');
+var p=document.getElementById('p');function go(){document.body.setAttribute('data-ready','1')}p.complete?go():(p.onload=go,p.onerror=go);
+</script></body></html>

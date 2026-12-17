@@ -8,16 +8,17 @@ His rule from the same message comes first, on every story: "If the writer picke
 
 ## What is on the cover
 
-Taken from the covers already in the Media Manager:
+It is the house look from `docs/START-HERE.md` ("Brand look: gator scales on everything"), the same one as Franz's column graphic `category-franz-beard-blog.jpg`, with a game photo added:
 
-- The game photo, sharp on the left, with a blurred and darkened copy of the same photo behind everything else.
-- The GATORBAIT wordmark, top left, as on the column graphic `category-franz-beard-blog.jpg`.
-- The orange COLUMN chip, "FRANZ BEARD", and "THOUGHTS OF THE DAY" in white with "DAY" in orange, as on the Oct. 6 and Oct. 7 series covers. The date sits under it in AP style.
-- Franz's picture in its rounded frame on the right, cut from the column graphic and drawn at 598 x 646 on a 1600 x 900 canvas. On the column graphic the frame is 703 x 760, so this is 85% of that size.
-- "gatorbaitmedia.com" bottom left, as on the column graphic.
-- The game photo's credit under Franz's picture. It reads "Game photo by ..." so nobody takes it as the credit for his portrait, whose photographer is not on record.
+- The brand gator-scale background, `assets/brand/gatorbait-background-gator-scales-1920x1080.jpg`. No flat navy.
+- The game photo, sharp on the left. Its right and bottom edges fade into the scales.
+- The GATORBAIT wordmark, top left, chrome and hot orange with the blue extrusion.
+- The orange COLUMN tag, "FRANZ BEARD", and "THOUGHTS OF THE DAY" in chrome with "DAY" in hot orange, as on the Oct. 6 and Oct. 7 series covers. The date sits under it in AP style.
+- Franz's picture in the glass panel, 598 x 646 on a 1600 x 900 canvas. On the column graphic the panel is 704 x 760, so this is 85% of that size, with the same framing.
+- "gatorbaitmedia.com" bottom left.
+- The photo credit under Franz's picture. Both photos on the Dec. 16 cover are Chris Spears's, so it reads "Photos by Chris Spears, GatorBait Media". If the game photo is someone else's, credit each one by name.
 
-Type is Barlow Condensed and Barlow. Orange is `#fa4616`, navy is `#08143a`.
+Type is Barlow Condensed and Barlow only. The chrome, the hot orange and the extrusion are the ones on `deploy/category-cards-20261205/card.html`.
 
 ## Where the front page cuts a cover
 
@@ -38,12 +39,12 @@ So, on the 1600 x 900 canvas:
 
 - The main player's head sits between y 165 and y 590, and between x 250 and x 900. It then shows whole in every box.
 - Franz's face sits between x 1125 and x 1316, inside the narrow phone box.
-- The title's baseline is at y 735, inside the 2.70:1 strip. The date row (y 754 to 785) is inside the desktop lead and wholly below the strip, so the strip drops it cleanly and never cuts through it.
-- The wordmark (y 86 to 144) is inside the desktop lead and wholly above the strip.
-- The site line (y 822 to 859) is below the desktop lead. Only the 16:9 boxes and the share card show it.
+- The title's baseline is at y 733, inside the 2.70:1 strip. The date row (y 754 to 785) is inside the desktop lead and wholly below the strip, so the strip drops it cleanly and never cuts through it.
+- The wordmark (y 84 to 144) is inside the desktop lead and wholly above the strip.
+- The site line (y 820 to 859) is below the desktop lead. Only the 16:9 boxes and the share card show it.
 - The narrow phone box cuts the first letters of the title. At 88 x 72 the title is about 5 pixels tall and cannot be read either way; the two faces are what that box shows.
 
-`render.cjs` checks the text rules and exits with an error if one is broken. The player's head is yours to place with `--px`, `--py` and `--pw`, and `boxes_sim.py` shows the finished cover in each box.
+`render.cjs` checks the text rules, the fonts, the two photos and the brand background, and exits with an error if one is missing or broken. The player's head is yours to place with `--px`, `--py` and `--pw`, and `boxes_sim.py` shows the finished cover in each box.
 
 ## Naming the player
 
@@ -53,19 +54,23 @@ A Florida basketball player is named only when his number shows on the finished 
 
 ```
 python3 deploy/column-covers/totd/make.py --photo /path/to/game-photo.jpg \
-  --date "Dec. 16, 2026" --credit "Game photo by Chris Spears, GatorBait Media" \
+  --date "Dec. 16, 2026" --credit "Photos by Chris Spears, GatorBait Media" \
   --out /tmp/totd/card.html --px 0 --py -10 --pw 1017
 node deploy/column-covers/totd/render.cjs /tmp/totd/card.html /tmp/totd/cover.png
 python3 -c "from PIL import Image; Image.open('/tmp/totd/cover.png').convert('RGB').save('/tmp/totd/cover.jpg', quality=92, subsampling=0, optimize=True)"
 python3 deploy/column-covers/totd/boxes_sim.py /tmp/totd/cover.jpg /tmp/totd/boxes.jpg
 ```
 
-Look at `boxes.jpg` before the cover goes anywhere. Then commit the JPEG here, import it to Wix from the commit's raw URL, set both the cover image id and its URL on the post in one update with no email, and check the story page and the front page on a phone and on desktop. A post with explicit SEO tags needs its `og:image` and `twitter:image` changed in the same update.
+Look at `boxes.jpg` before the cover goes anywhere. Then commit the JPEG here, import it to Wix from the commit's raw URL, set both the cover image id and its URL on the post in one update with no email, and check the story page and the front page on a phone and on desktop. A post with explicit SEO tags needs its `og:image` and `twitter:image` changed in the same update. Change the credit line at the top of the story in the same update if the credit changed.
 
 The game photo comes from the game the column is about, or the team's most recent game. No photograph runs as a cover twice, apart from a column cover that replaces a plain crop of the same frame on the same post.
 
+## Franz's picture
+
+`totd/franz-portrait-1400.jpg` is a 1400 x 933 copy of the Media Manager original `16b519_6ae19f7c44c049c799afd23871bb9fea~mv2.jpg` (3000 x 2000), the photo his column graphic is built from. Its file data credits Chris Spears Photography, with the description "Opening day of spring football for the Florida Gators" and the date March 17, 2022.
+
 ## Covers built
 
-| File | Post | Game photo | Portrait | Built |
-|---|---|---|---|---|
-| `totd-20261216-lloyd-georgia-tech-franz-1920x1080.jpg` (1920 x 1080; SHA-256 starts `7f53b2f6291f411f`) | Franz Beard, "Thoughts of the Day: December 16, 2026" (post `c74957e8`) | Photo by Chris Spears, GatorBait Media: Florida guard Alex Lloyd (4) with the ball against Georgia Tech, Florida 92, Georgia Tech 77, Kia Center, Orlando, Dec. 12, 2026. Frame 20 of 40 in the Media Manager folder "2026.12.12 Fla Bball vs Ga Tech", original `16b519_102f3f8faf3e4e298e4f53c63f6b2e7b~mv2.jpg` (2089 x 3000). No. 4 is Alex Lloyd in ESPN's box score for the game. Placed with `--px 0 --py -10 --pw 1017`. | Cut from the column graphic `d3cfa5_d12abc38f5ab4f05b5a7f0cc9bed0879~mv2.jpg` (`category-franz-beard-blog.jpg`, 1600 x 900), columns 844 to 1539 and rows 74 to 825, saved as `totd/franz-tile.jpg`. | Dec. 17, 2026. Replaces the plain 16:9 crop of the same frame (`deploy/cover-crops/totd-20261216-lloyd-georgia-tech-16x9.jpg`) that went on the post at 8:52 a.m. ET. Franz's filing for the day held no picture and suggested none. |
+| File | Post | Game photo | Built |
+|---|---|---|---|
+| `totd-20261216-lloyd-franz-house-look-1920x1080.jpg` (1920 x 1080; SHA-256 starts `04cdb4aeb59006eb`) | Franz Beard, "Thoughts of the Day: December 16, 2026" (post `c74957e8`) | Photo by Chris Spears, GatorBait Media: Florida guard Alex Lloyd (4) with the ball against Georgia Tech, Florida 92, Georgia Tech 77, Kia Center, Orlando, Dec. 12, 2026. Frame 20 of 40 in the Media Manager folder "2026.12.12 Fla Bball vs Ga Tech", original `16b519_102f3f8faf3e4e298e4f53c63f6b2e7b~mv2.jpg` (2089 x 3000). No. 4 is Alex Lloyd in ESPN's box score for the game. Placed with `--px 0 --py -10 --pw 1017`. | Dec. 17, 2026. Franz's filing for the day held no picture and suggested none. It replaces a first cut from the same morning that put the label on flat navy (commit `9db19675`, Wix media `d3cfa5_feb8025219c245bab9a20a6f96ba48c6~mv2.jpg`), which broke the scales rule, and before that a plain 16:9 crop of the same frame (`deploy/cover-crops/totd-20261216-lloyd-georgia-tech-16x9.jpg`). |

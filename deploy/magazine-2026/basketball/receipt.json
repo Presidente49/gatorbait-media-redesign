@@ -1,6 +1,7 @@
 {
- "read": "Dec. 15, 2:09 p.m. ET",
- "readISO": "2026-12-15T14:09:44.241640-05:00",
+ "read": "Dec. 17, 12:20 p.m. ET",
+ "readISO": "2026-12-17T12:20:28.147149-05:00",
+ "floridagatorsRead": "Dec. 17, 2026, 12:09 p.m. ET",
  "warnings": [
   "SOURCE CONFLICT: Rueben Chinyelu Rebounds ESPN 9.6 vs FloridaGators.com box scores 9.5 (104 in 11 games)"
  ],
@@ -9,9 +10,14 @@
   "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/roster",
   "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57",
   "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/rankings",
-  "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/types/2/teams/57/leaders"
+  "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/types/2/teams/57/leaders",
+  "https://site.api.espn.com/apis/v2/sports/basketball/mens-college-basketball/standings?group=23&season=2027",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2253",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/57",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/57/schedule"
  ],
  "floridagators": [
+  "https://floridagators.com/sports/mens-basketball/schedule",
   "https://floridagators.com/sports/mens-basketball/stats/2026-27/miami/boxscore/28036",
   "https://floridagators.com/sports/mens-basketball/stats/2026-27/jacksonville/boxscore/28103",
   "https://floridagators.com/sports/mens-basketball/stats/2026-27/florida-state/boxscore/28104",
@@ -24,13 +30,16 @@
   "https://floridagators.com/sports/mens-basketball/stats/2026-27/vermont/boxscore/28107",
   "https://floridagators.com/sports/mens-basketball/stats/2026-27/georgia-tech/boxscore/28108"
  ],
+ "recruitingData": {
+  "recruits.json basketball asOf": "2026-12-02",
+  "portal.json asOf": "2026-12-16"
+ },
  "posts": [
   {
    "slug": "orlando-magic-no-9-gators-pull-away-from-georgia-tech-92-77",
    "postId": "132684db-af2f-4c70-8e55-dd425b738787",
    "author": "GatorBait Staff",
    "date": "Dec. 12, 2026",
-   "chars": 2513,
    "paid": false
   },
   {
@@ -38,7 +47,6 @@
    "postId": "5255b7f9-4db9-40d6-b492-38db56216e30",
    "author": "Franz Beard",
    "date": "Dec. 13, 2026",
-   "chars": 9955,
    "paid": false
   },
   {
@@ -46,7 +54,6 @@
    "postId": "d9ecfd2b-c348-4982-82b8-4fed13497d91",
    "author": "Franz Beard",
    "date": "Dec. 10, 2026",
-   "chars": 9035,
    "paid": false
   },
   {
@@ -54,7 +61,6 @@
    "postId": "89dd4742-25c0-452c-8059-b2d77d4b4ecd",
    "author": "GatorBait Staff",
    "date": "Dec. 8, 2026",
-   "chars": 2107,
    "paid": false
   },
   {
@@ -62,15 +68,10 @@
    "postId": "94276efe-6e18-41f8-8a7d-30d1456c2a8f",
    "author": "Buddy Martin",
    "date": "Dec. 2, 2026",
-   "chars": 3371,
    "paid": false
   }
  ],
  "photos": {
-  "cover": {
-   "id": "16b519_2b22d9a62d53450781a4d960b046b05c",
-   "frame": "GT-02"
-  },
   "lead": {
    "id": "16b519_8566e7cf675c470f9b53d0f969a66e54",
    "frame": "GT-14"
@@ -103,9 +104,17 @@
    "id": "16b519_eb257c3258bf4166b550f4a935e67cb8",
    "frame": "GT-38"
   },
-  "board": {
-   "id": "16b519_2799fbc6bb7842579acc301319d38d89",
-   "frame": "GT-29"
+  "gal1": {
+   "id": "16b519_c98bc4944c3849019aa84f588fc9fe5d",
+   "frame": "GT-33"
+  },
+  "gal2": {
+   "id": "16b519_eccb8fe3460c4c32a4cd294c793bcfca",
+   "frame": "GT-17"
+  },
+  "gal3": {
+   "id": "16b519_f80f87cc57174ad68f874af2cdfdf7d7",
+   "frame": "GT-26"
   }
  }
 }

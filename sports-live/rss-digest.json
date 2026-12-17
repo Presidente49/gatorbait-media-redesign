@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T07:13:16.214Z",
+ "generatedAt": "2026-12-17T13:14:56.766Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-17T07:13:16.214Z",
+  "checkedAt": "2026-12-17T13:14:56.766Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "LIVE NOW: The Buddy Martin Show with Eddie Gilley, Dr. Pete Indelicato and Paul Wilson Jr.",
-   "link": "https://www.gatorbaitmedia.com/post/buddy-martin-show-playoffs-who-you-got",
-   "publishedAt": "2026-12-17T01:59:21.000Z"
+   "title": "Thoughts of the Day: December 17, 2026",
+   "link": "https://www.gatorbaitmedia.com/post/thoughts-of-the-day-december-17-2026",
+   "publishedAt": "2026-12-17T12:33:03.000Z"
   },
   "problems": []
  },
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 5
   },
   {
    "id": "floridagators",
@@ -49,5 +47,118 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents",
+   "publishedAt": "2026-12-17T12:00:09.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'Only Malachi Toney': Inside Miami's star receiver's startlingly quick recovery",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50798923/malachi-toney-miami-cfp",
+   "publishedAt": "2026-12-17T12:00:02.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
+   "publishedAt": "2026-12-17T11:56:01.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "CFB Player Rank: The top 50 players in the 2026-27 playoff",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50746106/2026-college-football-playoff-top-50-player-rank",
+   "publishedAt": "2026-12-17T11:43:34.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "publishedAt": "2026-12-17T04:01:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2026-12-17T04:01:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Answering questions about Castellanos' eligibility, Texas Tech and the playoff",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50800165/texas-tech-cfp-thomas-castellanos-questions",
+   "publishedAt": "2026-12-17T03:51:51.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Purdue RB Ijeboi to enter transfer portal after breakout season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50802953/purdue-rb-fame-ijeboi-enter-portal-breakout-season",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Heisman runner-up Dampier re-signs with Utah for '27 season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50800449/heisman-finalist-devon-dampier-re-signs-utah-2027",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Cristobal: 'No change' to Miami plan for TTU despite Castellanos uncertainty",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50800359/mario-cristobal-no-change-miami-plan-texas-tech",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Oklahoma CB Guillory suspected of DUI in single-car crash",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "SEC signals end of 'cupcake weekend' with 2027 schedule release",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+   "publishedAt": "2026-12-17T03:51:46.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise",
+   "publishedAt": "2026-12-16T12:21:33.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

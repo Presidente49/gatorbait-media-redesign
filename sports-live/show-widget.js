@@ -1,7 +1,7 @@
 /* GatorBait Buddy Martin Show page. Data: sports-live/buddy-videos.json (YouTube channel feed snapshot). */
 (function () {
   'use strict';
-  var BUILD = '83d52bf3', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/sports-live/buddy-videos.json';
+  var BUILD = '6838a04c', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/sports-live/buddy-videos.json';
   var SNAP = /*SHOW*/{"channelId":"UCtR8b1sKFuwaRjKy5BiXRvA","fetchedAt":"2026-12-17T08:16:37.771Z","videos":[{"id":"Zhc4Xr_QXRY","title":"Gators 2027 Schedule Is Out + Playoff Picks: Who You Got? | The Buddy Martin Show","published":"2026-12-17T02:00:22+00:00"},{"id":"MDrYnQOP5lQ","title":"Florida Bowl Prep, Recruiting & the CFP Debate with Zach Goodall | Florida Gator Lowdown","published":"2026-12-16T19:48:08+00:00"},{"id":"0n0ZvbqReX4","title":"Does It Matter Where the Gators Rank? Philo Returns","published":"2026-12-15T19:43:42+00:00"},{"id":"yZVV38DGG5E","title":"Jake Dickert to Michigan? DJ Lagway Back in the Transfer Portal","published":"2026-12-11T17:19:49+00:00"},{"id":"fJwewHEyy3U","title":"BUDDY MARTIN: \"GOOD OR BAD NEWS?\"","published":"2026-12-10T18:24:19+00:00"},{"id":"iOJ4sfrZpFM","title":"BUDDY MARTIN: \"DEBOER TO MICHIGAN?\"","published":"2026-12-09T16:00:32+00:00"},{"id":"S0-kklrmovU","title":"BUDDY MARTIN: \"PLAYOFF BRACKETS SET\"","published":"2026-12-08T15:11:01+00:00"},{"id":"irT37lq5Eso","title":"BUDDY MARTIN: \u201cTHAT DIDN'T LAST VERY LONG!\u201d","published":"2026-12-04T15:50:17+00:00"},{"id":"kXgcbxZOWUw","title":"JON SUMRALL: \"MONEY MATTERS\"","published":"2026-12-03T15:31:57+00:00"},{"id":"53RkSfGX5Sc","title":"DUKE vs Florida basketball | Florida Gator Lowdown Pregame Special","published":"2026-12-02T15:00:10+00:00"}],"shorts":[{"id":"dVbZGUI0qKE","title":"GATORS SHIFT INTO HIGH GEAR IN ORLANDO \u2014 Florida 92, Georgia Tech 77","published":"2026-12-12T22:35:11+00:00"},{"id":"sNh6CHDxeys","title":"IT WAS JUST ALL FAKE. THERE WAS NO TRUTH IN ANY OF IT | Scott Carter on the Fake Philo Post","published":"2026-12-10T22:42:08+00:00"},{"id":"Mogk9qiQFvE","title":"THEY'RE CITING MY OWN STORY, WHICH IS A RUMOR TO START WITH | Buddy Martin on Rumors Becoming News","published":"2026-12-10T22:41:24+00:00"},{"id":"dcO8YrygwIM","title":"I CALL BULLSHIT ON THAT | Scott Carter Fact-Checks Iowa's $18M NIL Payroll","published":"2026-12-10T22:40:36+00:00"},{"id":"-FqaCUgpIDc","title":"THEY GOT TO PICK THEIR OWN BOWL GAMES? | Buddy Martin on the New College Football","published":"2026-12-10T22:39:58+00:00"},{"id":"06PkFdgXgnc","title":"WHO CARES IF HE LEAVES? | Scott Carter on Meaningless Transfer News","published":"2026-12-10T22:39:05+00:00"},{"id":"OhUmYAcODEw","title":"WHAT DO YOU MEAN, RE-SIGNED? WHERE WERE THEY GOING? | Scott Carter on One-Year Contracts","published":"2026-12-10T22:38:28+00:00"},{"id":"-mYlNx0y3QQ","title":"FLORIDA'S $40M DOESN'T GO NEARLY AS FAR AS GEORGIA'S $40M | Ali Peek Wilbur on NIL Roster Money","published":"2026-12-10T22:37:50+00:00"},{"id":"CdkWxBh65Mk","title":"COLLEGE SPORTS CAN'T EVEN DECIDE WHICH SODA TO SERVE | Ali Peek Wilbur on the Pro Model","published":"2026-12-10T22:37:03+00:00"},{"id":"hnxlHEE8hdw","title":"I DON'T THINK ANY HAVE CHANGED AS DRASTICALLY AS COLLEGE FOOTBALL | Scott Carter on the New Era","published":"2026-12-10T22:36:24+00:00"},{"id":"9PHCTR2VhU8","title":"RYAN DAY SLAPS BUCKEYE STICKERS ON TRAITORS' SHIRTS | Buddy Martin Reads the Onion Headlines","published":"2026-12-10T22:35:40+00:00"}]}/*SHOW-END*/;
   var CH = 'https://www.youtube.com/@TheBuddyMartinShow';
   var LINKS = { live: CH + '/live', sub: CH + '?sub_confirmation=1', channel: CH,
@@ -80,13 +80,13 @@
     styles(); fonts();
     var m = document.getElementById('gbm-showpage');
     if (m && m.getAttribute('data-build') === BUILD) {
-      [].slice.call(m.children).forEach(function (c) { if (c.className === 's-wrap') c.remove(); });
+      [].slice.call(m.children).forEach(function (c) { if (/\bs-wrap\b/.test(c.className)) c.remove(); });
       if (D) m.insertAdjacentHTML('beforeend', render(D, 'body'));
       return;
     }
     if (m) m.remove();
     m = document.createElement('main'); m.id = 'gbm-showpage'; m.setAttribute('data-build', BUILD); m.setAttribute('aria-label', 'The Buddy Martin Show');
-    m.innerHTML = render(D || { videos: [] }, 'hero') + (D ? render(D, 'body') : '');
+    m.innerHTML = render(D || { videos: [] }, 'hero') + (D ? render(D, 'body') : '<div class="s-wrap s-hold" style="min-height:2800px" aria-hidden="true"></div>');
     var anchor = document.getElementById('gbm-mobile-shell-host') || document.getElementById('gbm-site-header');
     if (anchor && anchor.parentNode === document.body) document.body.insertBefore(m, anchor.nextSibling); else document.body.insertBefore(m, document.body.firstChild);
     document.title = 'The Buddy Martin Show: Live Florida Gators Talk | GatorBait Media';
@@ -101,7 +101,7 @@
     setTimeout(snap, 3000);
     fetch(FEED + '?cb=' + Math.floor(Date.now() / 600000), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (D) {
       if (!valid(D) || !onRoute()) return; data = D; mount(D);
-    }).catch(function () { snap(); if (!data) { var m = document.getElementById('gbm-showpage'); if (m && !m.querySelector('.s-wrap')) m.insertAdjacentHTML('beforeend', '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'); } });
+    }).catch(function () { snap(); if (!data) { var m = document.getElementById('gbm-showpage'); if (m && !m.querySelector('.s-wrap:not(.s-hold)')) { [].slice.call(m.querySelectorAll('.s-hold')).forEach(function (x) { x.remove(); }); m.insertAdjacentHTML('beforeend', '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'); } } });
   }
   function sync() { if (onRoute()) { load(); return; } var r = document.getElementById('gbm-showpage'); if (r) r.remove(); window.__GBM_SHOW__.ready = false; }
   window.__GBM_SHOW__ = { sync: sync, ready: false, build: BUILD };

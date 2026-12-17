@@ -80,13 +80,13 @@
     styles(); fonts();
     var m = document.getElementById('gbm-showpage');
     if (m && m.getAttribute('data-build') === BUILD) {
-      [].slice.call(m.children).forEach(function (c) { if (c.className === 's-wrap') c.remove(); });
+      [].slice.call(m.children).forEach(function (c) { if (/\bs-wrap\b/.test(c.className)) c.remove(); });
       if (D) m.insertAdjacentHTML('beforeend', render(D, 'body'));
       return;
     }
     if (m) m.remove();
     m = document.createElement('main'); m.id = 'gbm-showpage'; m.setAttribute('data-build', BUILD); m.setAttribute('aria-label', 'The Buddy Martin Show');
-    m.innerHTML = render(D || { videos: [] }, 'hero') + (D ? render(D, 'body') : '');
+    m.innerHTML = render(D || { videos: [] }, 'hero') + (D ? render(D, 'body') : '<div class="s-wrap s-hold" style="min-height:2800px" aria-hidden="true"></div>');
     var anchor = document.getElementById('gbm-mobile-shell-host') || document.getElementById('gbm-site-header');
     if (anchor && anchor.parentNode === document.body) document.body.insertBefore(m, anchor.nextSibling); else document.body.insertBefore(m, document.body.firstChild);
     document.title = 'The Buddy Martin Show: Live Florida Gators Talk | GatorBait Media';
@@ -101,7 +101,7 @@
     setTimeout(snap, 3000);
     fetch(FEED + '?cb=' + Math.floor(Date.now() / 600000), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (D) {
       if (!valid(D) || !onRoute()) return; data = D; mount(D);
-    }).catch(function () { snap(); if (!data) { var m = document.getElementById('gbm-showpage'); if (m && !m.querySelector('.s-wrap')) m.insertAdjacentHTML('beforeend', '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'); } });
+    }).catch(function () { snap(); if (!data) { var m = document.getElementById('gbm-showpage'); if (m && !m.querySelector('.s-wrap:not(.s-hold)')) { [].slice.call(m.querySelectorAll('.s-hold')).forEach(function (x) { x.remove(); }); m.insertAdjacentHTML('beforeend', '<div class="s-wrap"><p style="padding:30px 0">Watch The Buddy Martin Show on <a href="' + CH + '">YouTube</a>.</p></div>'); } } });
   }
   function sync() { if (onRoute()) { load(); return; } var r = document.getElementById('gbm-showpage'); if (r) r.remove(); window.__GBM_SHOW__.ready = false; }
   window.__GBM_SHOW__ = { sync: sync, ready: false, build: BUILD };

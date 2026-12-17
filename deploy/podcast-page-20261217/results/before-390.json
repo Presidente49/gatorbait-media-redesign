@@ -1,0 +1,74 @@
+[
+ {
+  "run": 0,
+  "swaps": 0,
+  "requests": 204,
+  "kb": 2357,
+  "tiReq": 8,
+  "tiKB": 203,
+  "quietS": null,
+  "ytReq": 1,
+  "ytKB": 0,
+  "gtagReq": 4,
+  "fcp": 4652,
+  "lcp": 4824,
+  "lcpEl": "H1.",
+  "tbtMs": 1533,
+  "cls": 0.0022,
+  "iframes": [
+   "https://www.youtube.com/embed/live_stream?channel=UCtR8b1sKF"
+  ],
+  "ytimgImgs": 9,
+  "overflowPx": 0,
+  "podcastRows": 25,
+  "hero": true
+ },
+ {
+  "run": 1,
+  "swaps": 0,
+  "requests": 204,
+  "kb": 2355,
+  "tiReq": 8,
+  "tiKB": 203,
+  "quietS": null,
+  "ytReq": 1,
+  "ytKB": 0,
+  "gtagReq": 4,
+  "fcp": 4784,
+  "lcp": 4948,
+  "lcpEl": "H1.",
+  "tbtMs": 1143,
+  "cls": 0.0022,
+  "iframes": [
+   "https://www.youtube.com/embed/live_stream?channel=UCtR8b1sKF"
+  ],
+  "ytimgImgs": 9,
+  "overflowPx": 0,
+  "podcastRows": 25,
+  "hero": true
+ },
+ {
+  "run": 2,
+  "swaps": 0,
+  "requests": 203,
+  "kb": 2350,
+  "tiReq": 8,
+  "tiKB": 203,
+  "quietS": null,
+  "ytReq": 1,
+  "ytKB": 0,
+  "gtagReq": 4,
+  "fcp": 4988,
+  "lcp": 5188,
+  "lcpEl": "P.s-lede",
+  "tbtMs": 1491,
+  "cls": 0.0022,
+  "iframes": [
+   "https://www.youtube.com/embed/live_stream?channel=UCtR8b1sKF"
+  ],
+  "ytimgImgs": 9,
+  "overflowPx": 0,
+  "podcastRows": 25,
+  "hero": true
+ }
+]

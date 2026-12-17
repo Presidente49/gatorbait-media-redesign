@@ -1,0 +1,9 @@
+# Loop: Gators Basketball Magazine (from Dec. 17, 2026)
+
+**Hypothesis.** A link-first, data-rich Magazine (scoreboard, next game, trackers, standings, offers, one sign-up) will earn more clicks to posts and more sign-ups than a page of full reprinted columns, and will stay fast (small bundle, no repeated photos).
+**Metric.** After release: (1) GA4 sessions on `/magazine` and clicks on story cards (add `?src=mag-bb` to card links in the next version), (2) sign-ups tagged source "magazine", (3) clicks on the $49 offer buttons, (4) bundle size against its cap. Baseline: not read; first week is the baseline.
+**Pass/fail.** Pass: card clicks per Magazine session at least the level of the Dec. 2 issue's story links, zero reader-found errors in 48 hours, bundle under 248 KB. Review Dec. 24.
+**Change one thing.** 1) card links tagged for GA4; 2) cover without numbers so it does not go stale at tip; 3) move the offer below Next up; 4) Who-You-Got poll if a vote backend exists.
+**Guardrails.** Never touch embed `d205ddd1` or the sale bands; release before the Dec. 18 tip or rebuild; HOLIDAY49 is retired, the code is MEMBER49.
+## Log
+- Dec. 17 (build): lessons applied from the loops: offer buttons land on the page that shows the price and code (Dec. 11); a time never appears without its date (Dec. 13); cloned embeds can re-insert on /magazine, so check the top of the page in a browser after release (Dec. 14); repurposed stories get new display headlines and link to the real post (Nov. 29); every fact has a source and read time (Dec. 13 rule: official box score wins; Chinyelu 9.5 vs 9.6 kept). Misses found while building: FloridaGators.com now blocks plain curl (read with Firecrawl and frozen); ESPN lists FAMU at 00:00Z Dec. 22, which is Mon., Dec. 21 in Eastern time; an empty `pdf.url` resolves to the site root in `safeUrl`, so the builder now omits the block unless the URL is set.

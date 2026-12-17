@@ -1,0 +1,43 @@
+<!-- GBM_GATORS_TODAY_V1 --><style id="gbm-gt-css">
+#gbm-gt{max-width:1180px;margin:0 auto 20px;padding:12px 16px 14px;background:#06142a;color:#fff;border-top:5px solid #fa4616;font-family:Barlow,Arial,sans-serif;box-sizing:border-box}
+#gbm-gt *{box-sizing:border-box}
+#gbm-gt .gt-h{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:800 13px/1 Barlow,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c8d3e3}
+#gbm-gt .gt-h b{background:#fa4616;color:#fff;padding:5px 9px;letter-spacing:.16em}
+#gbm-gt .gt-g{display:grid;grid-template-columns:130px 1fr auto auto;align-items:center;gap:6px 16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.16)}
+#gbm-gt .gt-sp{font:800 12px/1.2 Barlow,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ff9a6b}
+#gbm-gt .gt-t{font:900 20px/1.2 Barlow,Arial,sans-serif;text-transform:uppercase;color:#fff}
+#gbm-gt .gt-t span{display:block;font:600 12px/1.3 Barlow,Arial,sans-serif;letter-spacing:.06em;color:#aebbd0}
+#gbm-gt .gt-s{font:900 26px/1 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gbm-gt .gt-st{display:inline-block;min-width:150px;padding:7px 10px;border:1px solid rgba(255,255,255,.3);font:800 13px/1.2 Barlow,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+#gbm-gt .gt-st[data-s=in]{background:#c8102e;border-color:#c8102e}
+#gbm-gt .gt-st[data-s=post]{background:#fff;border-color:#fff;color:#06142a}
+#gbm-gt .gt-l{display:inline-block;margin-top:5px;font:800 12px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff!important;text-decoration:underline}
+@media(max-width:640px){#gbm-gt .gt-g{grid-template-columns:1fr auto}#gbm-gt .gt-sp{grid-column:1/-1}#gbm-gt .gt-t{font-size:18px}#gbm-gt .gt-s{font-size:24px}#gbm-gt .gt-st{grid-column:1/-1;width:100%}}
+</style>
+<script id="gbm-gt-js">(function(){if(window.__GBM_GT__)return;window.__GBM_GT__=1;
+var B='https://site.web.api.espn.com/apis/site/v2/sports/';
+var FEEDS=[["Men's basketball","basketball/mens-college-basketball","&groups=50"],["Women's basketball","basketball/womens-college-basketball","&groups=50"],["Football","football/college-football","&groups=80"],["Volleyball","volleyball/womens-college-volleyball",""],["Baseball","baseball/college-baseball",""],["Softball","baseball/college-softball",""],["Women's soccer","soccer/usa.ncaa.w.1",""],["Men's soccer","soccer/usa.ncaa.m.1",""],["Lacrosse","lacrosse/womens-college-lacrosse",""]];
+var data={},busy=0;
+function ymd(){var p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());return p.replace(/-/g,'')}
+function home(){return(location.pathname||'/').replace(/\/+$/,'')===''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function pick(e,label){var c=(e.competitions||[])[0];if(!c)return null;var F,O;c.competitors.forEach(function(x){if(x.team&&String(x.team.id)==='57')F=x;else O=x});if(!F||!O)return null;
+var ty=(e.status||{}).type||{},st=ty.state||'pre',lbl;
+if(st==='pre'){lbl=new Date(e.date).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(' AM',' a.m.').replace(' PM',' p.m.')+' ET'}
+else if(st==='in'){lbl=ty.shortDetail||((e.status.displayClock||'')+' '+(e.status.period||''))}
+else lbl=ty.shortDetail||'Final';
+var tv='';try{tv=(c.broadcasts||[]).map(function(b){return(b.names||[]).join(', ')}).filter(Boolean).join(', ')}catch(x){}
+var link='';(e.links||[]).forEach(function(l){if(!link&&l.rel&&l.rel.indexOf('summary')>-1)link=l.href});if(!link)(e.links||[]).forEach(function(l){if(!link&&/gamecast|game\?/.test(l.href||''))link=l.href});if(!link&&e.links&&e.links[0])link=e.links[0].href;
+return{id:e.id,sport:label,st:st,lbl:lbl,date:e.date,opp:O.team.displayName||O.team.name,rank:O.curatedRank&&O.curatedRank.current&&O.curatedRank.current<99?O.curatedRank.current:0,away:F.homeAway==='away',fs:F.score,os:O.score,tv:tv,link:link,venue:(c.venue&&c.venue.fullName)||''}}
+function paint(){if(!home())return;var all=[];Object.keys(data).forEach(function(k){all=all.concat(data[k])});all.sort(function(a,b){return new Date(a.date)-new Date(b.date)});
+var box=document.getElementById('gbm-gt');
+if(!all.length){if(box&&box.parentNode)box.parentNode.removeChild(box);return}
+var h='<p class="gt-h"><b>Gators today</b><span>Live scores, all sports</span></p>';
+all.forEach(function(g){var sc=g.st==='pre'?'':'<div class="gt-s">'+esc(g.fs)+'&ndash;'+esc(g.os)+'</div>';
+h+='<div class="gt-g"><div class="gt-sp">'+esc(g.sport)+'</div><div class="gt-t">Florida '+(g.away?'at':'vs.')+' '+(g.rank?'No. '+g.rank+' ':'')+esc(g.opp)+'<span>'+esc(g.venue)+(g.tv?(g.venue?' &middot; ':'')+esc(g.tv):'')+'</span>'+(g.link?'<a class="gt-l" href="'+esc(g.link)+'" target="_blank" rel="noopener">ESPN Gamecast</a>':'')+'</div>'+sc+'<div class="gt-st" data-s="'+g.st+'">'+esc(g.lbl)+'</div></div>'});
+if(!box){box=document.createElement('section');box.id='gbm-gt';box.setAttribute('aria-label','Florida games today')}
+if(box.getAttribute('data-h')!==h){box.innerHTML=h;box.setAttribute('data-h',h)}
+if(!box.parentNode){var an=document.getElementById('gbm-lsb')||document.getElementById('gbm-live')||document.querySelector('.fp-tunnel')||document.getElementById('gbm-gd');if(an&&an.parentNode){an.parentNode.insertBefore(box,an)}else{var root=document.getElementById('PAGES_CONTAINER')||document.querySelector('main');if(root)root.insertBefore(box,root.firstChild)}}}
+function load(){if(busy||!home())return;busy=1;var d=ymd(),n=FEEDS.length;
+FEEDS.forEach(function(f){fetch(B+f[1]+'/scoreboard?dates='+d+'&limit=400'+f[2]+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){var out=[];if(j&&j.events)j.events.forEach(function(e){var g=pick(e,f[0]);if(g)out.push(g)});data[f[0]]=out},function(){}).then(function(){if(--n===0){busy=0;paint()}})})}
+setInterval(load,20000);setInterval(paint,2000);setTimeout(load,300);document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});})();</script>

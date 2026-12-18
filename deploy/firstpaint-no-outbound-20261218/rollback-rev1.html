@@ -1,0 +1,16 @@
+<!-- GBM first-paint guard v1 (jarvis/uniform-flash2-20261018): font preloads, feed hold, AA button labels, UF accent tokens -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.0/files/barlow-condensed-latin-700-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.0/files/barlow-condensed-latin-800-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5.3.0/files/barlow-latin-700-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51os.woff2">
+<script>(function(){try{if(/^\/gatorbait-media-blogs(\/|$)/.test(location.pathname))document.documentElement.classList.add("gbm-feed-pre")}catch(e){}})();</script>
+<style id="gbm-firstpaint-guard">
+/* Feed pages: hold the native list until the Latest block and the section nav both exist, then show once (2.5 s failsafe). */
+html.gbm-feed-pre:not(:has(#gbm-sn):has(#gbm-lp)) [data-hook=feed-page-root]{visibility:hidden;animation:gbmshow 0s linear 2.5s forwards}
+@keyframes gbmshow{to{visibility:visible}}
+/* One label color on Core Orange: #07122E (5.26:1, AA). */
+html .gbc-b,html .gbc-b *,html a.kr-acct,html a.kr-acct *,html section#pm-cover a.pm-btn,html section#pm-cover a.pm-btn *,html a.sh-cta,html a.sh-cta *,html:not(.gbm-standalone-live) a.gbf-btn,html:not(.gbm-standalone-live) a.gbf-btn *,html [data-hook=plan-cta],html [data-hook=plan-cta] *,html #comp-lii7mqe42 button[data-testid=buttonElement],html #comp-lii7mqe42 button[data-testid=buttonElement] span,html a.gbm-ms-shop,html a.gbm-ms-shop *,html a.gbm-kit-chip.lead{color:#07122E!important;-webkit-text-fill-color:#07122E!important}
+/* UF accent tokens: official #FA4616 for rules, bars, logo accent, chips and orange text that passes AA on navy. */
+html .sh-bar:after,html #gbm-band:after,html body #gbm-footer#gbm-footer:before{background:linear-gradient(90deg,#FA4616,#FA4616 60%,#fa461600)!important;box-shadow:0 0 14px #fa461680!important}
+html .sh-logo b,html .gbm-ms-logo:after,html .gbm-ms-head a:after{color:#FA4616!important;-webkit-text-fill-color:#FA4616!important}
+html .gbm-ms-bars i{background:#FA4616!important}
+html .sh-util .sh-shop,html .gbm-ms-foot a,html #gbm-footer .gbf-map h3,html .pm-final-l{color:#FA4616!important;-webkit-text-fill-color:#FA4616!important}
+html a.gbm-kit-chip.lead{background:#FA4616!important;border-color:#FA4616!important}
+</style>

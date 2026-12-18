@@ -511,6 +511,29 @@ html.gb-light:has(@) #gbm-footer{background:#fff!important;color:#111827!importa
 html.gb-light:has(@) #gbm-footer *{color:#111827!important;border-color:#E1E5EC!important}
 html.gb-light:has(@) #gbm-footer a:hover{color:#0021A5!important}
 html.gb-light:has(@) #gbm-footer .gbf-btn{background:#fa4616!important}
+/* ---- On the Football Beat band ---- */
+@ .gl-fbb{margin:28px 0 0;display:grid;gap:12px}
+@ .gl-fbb-head{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;border-bottom:3px solid var(--o);padding-bottom:6px}
+@ .gl-fbb-head h2{margin:0;font:900 32px/1 var(--dc)!important;text-transform:uppercase;letter-spacing:.02em!important;color:#0B1F4B!important}
+@ .gl-fbb-head a{font:800 15px/1.2 var(--dc);letter-spacing:.06em;text-transform:uppercase;color:var(--ro)!important;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+@ .gl-fbb-head a:hover{text-decoration:underline}
+@ .gl-fbb-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@ .gl-fbc{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;align-items:center;min-width:0;background:#fff;border:1px solid var(--ln);border-left:5px solid var(--o);border-radius:12px;box-shadow:0 6px 18px rgba(11,31,75,.08);padding:12px;text-decoration:none;color:var(--tx)!important}
+@ .gl-fbt{display:block;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#E5E7EB}
+@ .gl-fbt img{display:block;width:100%!important;height:100%!important;object-fit:cover!important}
+@ .gl-fbx{display:block;min-width:0}
+@ .gl-fbh{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font:800 24px/1.1 var(--dc);color:#0B1F4B;overflow-wrap:break-word}
+@ .gl-fbc:hover .gl-fbh{color:var(--ro)}
+@ .gl-fbm{display:block;margin-top:6px;font:600 13px/1.35 Barlow,sans-serif;color:var(--mu)}
+@media(max-width:820px){
+@ .gl-fbb{margin-top:20px;gap:8px}
+@ .gl-fbb-head h2{font-size:26px!important}
+@ .gl-fbb-row{grid-template-columns:minmax(0,1fr);gap:10px}
+@ .gl-fbc{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:10px;min-height:104px;border-radius:10px}
+@ .gl-fbt{aspect-ratio:4/3}
+@ .gl-fbh{font-size:20px}
+}
+@media(max-width:360px){@ .gl-fbb-head h2{font-size:22px!important}@ .gl-fbc{grid-template-columns:92px minmax(0,1fr);gap:10px}@ .gl-fbh{font-size:18px}}
 /* ---- Follow GatorBait module ---- */
 @ .gl-follow{margin:32px 0 0;display:grid;gap:28px}
 @ .gl-fhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;border-bottom:3px solid var(--o);padding-bottom:10px}
@@ -598,7 +621,7 @@ var STALE_BEFORE=1795802400000;
 function loadFeed(){return get('/blog-feed.xml?t='+minute(),1).then(function(x){var d=new DOMParser().parseFromString(x,'text/xml'),out=[];
 [].slice.call(d.querySelectorAll('item')).forEach(function(i){var q=function(k){var n=[].slice.call(i.children).find(function(c){return c.localName===k;});return n?n.textContent.trim():'';},u;
 try{u=new URL(q('link'),location.href);}catch(e){return;}if(!/(^|\.)gatorbaitmedia\.com$/.test(u.hostname)||u.pathname.indexOf('/post/')!==0||!q('title'))return;
-var ts=Date.parse(q('pubDate'))||0,tt=q('title');if(/^(LIVE NOW|HALFTIME|LIVE UPDATES):|\bat halftime\b/i.test(tt)&&(Date.now()-ts>216e5||ts<STALE_BEFORE+18e6))return;if(ts&&ts<STALE_BEFORE&&/preview|scouting|pregame|quick reads|before kickoff|will start|expected to start|soothsayer|oklahoma|vanderbilt|commodores|heartburn|behind the sticks|game time|fourth and the game|florida state|seminoles|areas to watch|two games to change the story|senior day at florida|availability report|game day in|how to beat|keys to the game|kicks off|favorites vs/i.test(tt))return;var en=i.querySelector('enclosure');out.push([ts,q('title'),u.pathname,q('creator'),en?en.getAttribute('url')||'':'',en?en.getAttribute('alt')||'':'',q('credit')||((/\b(?:Photos? (?:by|courtesy)|Graphic:)\s+[^.\r\n]+\.?/i.exec(q('description').replace(/<[^>]*>/g,' '))||[])[0]||''),q('description').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()]);});
+var ts=Date.parse(q('pubDate'))||0,tt=q('title');if(/^(LIVE NOW|HALFTIME|LIVE UPDATES):|\bat halftime\b/i.test(tt)&&(Date.now()-ts>216e5||ts<STALE_BEFORE+18e6))return;if(ts&&ts<STALE_BEFORE&&/preview|scouting|pregame|quick reads|before kickoff|will start|expected to start|soothsayer|oklahoma|vanderbilt|commodores|heartburn|behind the sticks|game time|fourth and the game|florida state|seminoles|areas to watch|two games to change the story|senior day at florida|availability report|game day in|how to beat|keys to the game|kicks off|favorites vs/i.test(tt))return;var en=i.querySelector('enclosure');out.push([ts,q('title'),u.pathname,q('creator'),en?en.getAttribute('url')||'':'',en?en.getAttribute('alt')||'':'',q('credit')||((/\b(?:Photos? (?:by|courtesy)|Graphic:)\s+[^.\r\n]+\.?/i.exec(q('description').replace(/<[^>]*>/g,' '))||[])[0]||''),q('description').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim(),[].slice.call(i.children).filter(function(c){return c.localName==='category';}).map(function(c){return c.textContent.trim();})]);});
 out.sort(function(a,b){return b[0]-a[0];});if(out.length>=3){D.all=out;D.feed=out.slice(0,7);}}).catch(function(){});}
 var CFG='https://presidente49.github.io/gatorbait-media-redesign/sports-live/front-page.config.json';
 function loadCfg(){return get(CFG+'?t='+Math.floor(Date.now()/36e5)).then(function(c){if(c){if(Array.isArray(c.covers))D.covers=c.covers;D.credits=c.credits||{};D.imageAlts=c.imageAlts||{};}}).catch(function(){});}
@@ -688,7 +711,7 @@ ticker(root,tickerItems(root,M));
 var hero=root.querySelector('.bc-hero'),slot=hero&&hero.querySelector('.bc-ps'),ph=band?'':panel(M);
 if(hero)hero.classList.toggle('bc-graphic',graphic(root));
 if(slot&&put(slot,ph,'ps'))hero.classList.toggle('bc-solo',!ph);
-freshRows(root);mobileLead(root);glMore(root);
+glFootball(root);freshRows(root);mobileLead(root);glMore(root);
 var sd=root.querySelector('.bc-sd');if(sd)put(sd,side(root,M),'sd');setTimeout(balance,0);
 var bx=root.querySelector('.bc-nx'),bh=bar(M);if(bx){if(put(bx,bh,'nx'))cdTick();bx.hidden=!bh;var ref=root.querySelector('.sh-reference');if(ref)ref.style.display=bh||D.sb?'none':'';}}
 var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -747,8 +770,8 @@ return front.concat(ordered.filter(function(f){var path=storyPath(f[2]);return!u
 }
 /* Default owner order, Nov. 10: newest-first by first-published date outside an active dated package. No writer or staff grouping.
    (Replaces the Oct. 27 "named writers first" rule.) The current nine are chosen newest-first, then ordered the same way. */
-function homepageStories(records){
-var seen={},t=Date.now(),current=(records||[]).slice().sort(function(a,b){return b[0]-a[0];}).filter(function(f){var h=storyPath(f[2]);if(!f[0]||f[0]>t+DAY||!h||seen[h])return false;seen[h]=true;return true;}).slice(0,9);
+function homepageStories(records,extra){
+var seen={},t=Date.now(),current=(records||[]).slice().sort(function(a,b){return b[0]-a[0];}).filter(function(f){var h=storyPath(f[2]);if(!f[0]||f[0]>t+DAY||!h||seen[h])return false;seen[h]=true;return true;}).slice(0,9+(extra||0));
 return homepagePackageOrder(current,t);
 }
 /* The Rays recap remains a compact brief even when another package story is absent. */
@@ -757,7 +780,7 @@ function freshRows(root){var list=root.querySelector('.bc-rows');if(!list||!D.al
 var lead=root.querySelector('.bc-hero .sh-lead a[href]'),seen={},original={};if(lead)seen[storyPath(lead.href)]=true;
 [].slice.call(root.querySelectorAll('.sh-lead,.sh-support article,.sh-wire-item,.sh-coverage article')).forEach(function(a){var l=a.querySelector('a[href]'),im=a.querySelector('img');if(l&&im)original[storyPath(l.href)]=im.getAttribute('alt')||'';});
 // Lead and rows share one current-story window and editorial order, independent of photo availability.
-var rows=homepageStories(D.all).filter(function(f){var h=storyPath(f[2]);if(seen[h])return false;seen[h]=true;return true;}).slice(0,8);if(!rows.length)return;
+var rows=homepageStories(D.all,FBB.extra).filter(function(f){var h=storyPath(f[2]);if(seen[h]||FBB.skip[h])return false;seen[h]=true;return true;}).slice(0,8);if(!rows.length)return;
 var hasUAA=false,hasHannah=false;var html=rows.map(function(f,i){var id=(/\/media\/([^/~]+)/.exec(f[4])||[])[1],native=COVER_META[id]||{},credit=native.credit||(D.credits||{})[id]||f[6]||'',alt=native.alt||(D.imageAlts||{})[id]||f[5]||original[storyPath(f[2])]||f[1],base=wixPhoto(f[4]),photo=!!base,feature=homepageFeature(f,i),art=/(collage|illustration|graphic)/i.test(alt)||(D.covers||[]).indexOf(id)>=0;
 if(photo){hasUAA=hasUAA||/\bUAA\b/.test(credit);hasHannah=hasHannah||/Hannah White/.test(credit);if(credit&&alt.indexOf(credit)<0)alt+=' '+credit;}
 var compactSet=!feature?' srcset="'+[160,320,480].map(function(w){return esc(base.replace('w_480,h_320','w_'+w+',h_'+w))+' '+w+'w';}).join(', ')+'" sizes="(max-width:820px) 92px, 128px"':'';
@@ -862,10 +885,32 @@ glEmailHtml()+
 '<div class="gl-card gl-more"><div class="gl-chead"><h3>More stories</h3><a href="/gatorbait-media-blogs">All stories <span aria-hidden="true">→</span></a></div><div class="gl-srow"></div></div>';
 bx.insertAdjacentElement('afterend',s);glLoadVids(root);glEmailWire(s);
 var go=function(){s.__near=1;glFbLoad(root);glEager(s);};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){io.disconnect();go();}},{rootMargin:'700px 0px'});io.observe(s.querySelector('.gl-fbframe'));}else setTimeout(go,3000);}
-function glMore(root){var row=root.querySelector('.gl-srow');if(!row||!D.all)return;var shown={};homepageStories(D.all).forEach(function(f){shown[storyPath(f[2])]=1;});
-var rest=D.all.filter(function(f){return!shown[storyPath(f[2])]&&wixPhoto(f[4]);}).slice(0,4);if(rest.length<3)return;
+function glMore(root){var row=root.querySelector('.gl-srow');if(!row||!D.all)return;var shown={};homepageStories(D.all,FBB.extra).forEach(function(f){shown[storyPath(f[2])]=1;});
+var rest=D.all.filter(function(f){return!shown[storyPath(f[2])]&&!FBB.skip[storyPath(f[2])]&&wixPhoto(f[4]);}).slice(0,4);if(rest.length<3)return;
 var html=rest.map(function(f){return'<a class="gl-sc" href="'+esc(f[2])+'"><span class="gl-th"><img src="'+esc(wixPhoto(f[4]))+'" alt="" width="480" height="320" loading="lazy" decoding="async"></span><span class="gl-st">'+esc(f[1])+'</span><span class="gl-sb">'+(homepageAuthor(f[3])?'By '+esc(homepageAuthor(f[3]))+' · ':'')+esc(glDate(f[0]))+'</span></a>';}).join('');
 if(row.__gl===html)return;row.__gl=html;row.innerHTML=html;glEager(root.querySelector('.gl-follow'));[].slice.call(row.querySelectorAll('img')).forEach(function(im){im.addEventListener('error',function(){im.remove();},{once:true});});}
+/* ---- On the Football Beat band (Dec. 1, 2026) ----
+   Two football stories side by side, below the lead and above Follow GatorBait. Never the lead, never a basketball or recruiting
+   story. Picks: newest two feed posts tagged Gator Football and not Gator Basketball or Gator Recruiting, published within 14 days, with a
+   Wix photo. FBB.BAKED (Eddie Gilley and Franz Beard, Dec. 1, authors verified in the live feed) fills a missing pick only while it is
+   under 14 days old, so the band survives a failed or thin feed and the first paint; after that the band hides rather than show old work.
+   Its two stories leave the Latest rundown and More stories (the rundown backfills from the next story) so no story or photo repeats. */
+var FBB={AGE:14*DAY,skip:{},extra:0,BAKED:[
+[Date.parse('2026-12-01T11:15:00Z'),'2026 Gator Football Predictions Exit Interview','/post/2026-gator-football-predictions-exit-interview','Eddie Gilley','https://static.wixstatic.com/media/ae876a_fa65cf1fd5144deeafc5542b2637ed69~mv2.jpg','','','',['Gator Football']],
+[Date.parse('2026-12-01T11:14:00Z'),'Signing Day eve: Florida poised for its highest-ranked class since 2013','/post/signing-day-eve-florida-poised-for-its-highest-ranked-class-since-2013','Franz Beard','https://static.wixstatic.com/media/ae876a_48c4d4e71cab4eda8053ef7d733d14bb~mv2.jpg','','','',['Gator Football']]]};
+function fbPicks(root){var now=Date.now(),seen={},lk=root.querySelector('.bc-hero .sh-lead a[href]'),lp=lk?storyPath(lk.href):'',top=D.all&&homepageStories(D.all)[0];
+if(lp&&lp!=='/')seen[lp]=1;if(top)seen[storyPath(top[2])]=1;
+return(D.all||[]).concat(FBB.BAKED).filter(function(f){var h=storyPath(f[2]),c=f[8]||[];
+if(!f[0]||f[0]>now+DAY||now-f[0]>FBB.AGE||!h||seen[h]||!wixPhoto(f[4])||c.indexOf('Gator Football')<0||c.indexOf('Gator Basketball')>=0||c.indexOf('Gator Recruiting')>=0)return false;seen[h]=1;return true;}).sort(function(a,b){return b[0]-a[0];}).slice(0,2);}
+function glFootball(root){var picks=fbPicks(root),s=root.querySelector('.gl-fbb'),bx=root.querySelector('.bc-nx');FBB.skip={};FBB.extra=0;
+if(picks.length<2){if(s)s.remove();return;}
+var std={};if(D.all)homepageStories(D.all).forEach(function(f){std[storyPath(f[2])]=1;});
+picks.forEach(function(f){var h=storyPath(f[2]);FBB.skip[h]=1;if(std[h])FBB.extra++;});
+if(!bx)return;
+if(!s){s=document.createElement('section');s.className='gl-fbb';s.setAttribute('aria-labelledby','gl-fbb-h');
+s.innerHTML='<div class="gl-fbb-head"><h2 id="gl-fbb-h">On the football beat</h2><a href="/gatorbait-media-blogs/category/gator-football">All football <span aria-hidden="true">→</span></a></div><div class="gl-fbb-row"></div>';bx.insertAdjacentElement('afterend',s);}
+var row=s.querySelector('.gl-fbb-row'),html=picks.map(function(f){var by=homepageAuthor(f[3]);return'<a class="gl-fbc" href="'+esc(f[2])+'"><span class="gl-fbt"><img src="'+esc(wixPhoto(f[4]))+'" alt="" width="480" height="320" loading="lazy" decoding="async"></span><span class="gl-fbx"><span class="gl-fbh">'+esc(f[1])+'</span><span class="gl-fbm">'+(by?'By '+esc(by)+' · ':'')+esc(glDate(f[0]))+'</span></span></a>';}).join('');
+if(row.__gl===html)return;row.__gl=html;row.innerHTML=html;[].slice.call(row.querySelectorAll('img')).forEach(function(im){im.addEventListener('error',function(){im.remove();},{once:true});});}
 function build(){
 var root=document.querySelector(R);if(!root||root.getAttribute('data-bc'))return;
 var main=root.querySelector('#sh-main'),lead=root.querySelector('.sh-lead'),head=root.querySelector('.sh-header'),front=root.querySelector('.sh-front');if(!main||!lead||!front)return;

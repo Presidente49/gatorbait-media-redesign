@@ -23,7 +23,7 @@ Not run: a category page and the GatorBait News category page. The PageSpeed too
 - FCP is 4.4 to 4.5 s on all four pages, so the cost is shared, not page-specific. PageSpeed lists "Render-blocking requests, 790 to 860 ms" on every page.
 - Font loads: Barlow from jsDelivr (fontsource preloads, repeated in 4 embeds and de-duplicated by the browser), two `fonts.gstatic.com` preloads, and one Google Fonts stylesheet (`5a1c5845`).
 - Third-party origins: `cdn.jsdelivr.net` (many loaders), `rawcdn.githack.com` (one), `fonts.googleapis.com`, `fonts.gstatic.com`, `googletagmanager.com` (async), `browser.sentry-cdn.com` (Wix's own, async). ESPN, YouTube and `presidente49.github.io` are fetched only by route-specific code.
-- Heavy embeds near the 15,000 cap: Sports Home `fdc2127a` 14,991, Post wide canvas `a5452619` 14,999, Post template `14a887e3` 14,983, Light Theme `c66d5b7f` 14,823, Header `7fee4de6` 14,815, Home Styles `1255a4cf` 14,900. Eight of them run a `MutationObserver` and five a `setInterval` (`96ef5a04`, `756655cf`, `c4b41f6a`, `79372d76` four, `a689dfef` three, `ca1267d3` and `4ac7e692`).
+- Heavy embeds near the 15,000 cap: Sports Home `fdc2127a` 14,991, Post wide canvas `a5452619` 14,999, Post template `14a887e3` 14,983, Light Theme `c66d5b7f` 14,823, Header `7fee4de6` 14,815, Home Styles `1255a4cf` 14,900. 22 enabled embeds use a `MutationObserver` or `setInterval` (for example `79372d76`, `a689dfef`, `96ef5a04`, `756655cf`, `c4b41f6a`, `ca1267d3`, `4ac7e692`); each is a main-thread cost on every page.
 - Story pages: the post cover is drawn by the Wix rich-content viewer, not an SSR `<img>`; only 450 px related-post thumbnails are in the HTML.
 
 ## Ranked fixes by expected LCP gain

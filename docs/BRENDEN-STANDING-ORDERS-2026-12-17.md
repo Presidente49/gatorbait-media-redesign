@@ -43,3 +43,9 @@ Restream (wrong account), vidIQ (personal channel), Parallel image/web search, F
 
 ## Dec. 17 receipts (for context)
 Magazine live with PDF email gate (PR #788), podcast page speed pass (PR #790, embeds 390d4907 and cc6bc2c2), bounced contacts cleaned, footer cancel link, Buddy's two columns published, retention story and Oyebadejo and playoff-history stories, show thumbnails, recruiting/portal update in progress.
+
+## Gift path, Dec. 18
+- **The gift we promote:** the buyer signs up with the gift person's email, uses MEMBER49 at checkout, and the recipient gets All Access at $49 (renews at $49), live the same day. Walkthrough: `/post/give-gator-fan-all-access-49-gift-how-to`.
+- **Do not push the separate Gift Membership product** (`adfc8f2e`, "Give a Year of GatorBait"). It emails a code later and renews at $99. No band, bar, story, email, social post, thumbnail or Restream/YouTube description links it or says "give a year". Use "Gifting it? Sign up with their email" and link the walkthrough.
+- **Not removed:** the product stays in the store and its orders can still arrive, so the daily gift-order check stays. Hiding it is Brenden's call (Store Products, switch off "Show in online store").
+- What changed Dec. 18 and how to roll it back: `deploy/gift-path-20261218/`.

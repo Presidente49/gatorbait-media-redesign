@@ -9,7 +9,7 @@ When a stream on @TheBuddyMartinShow is live, every page gets a small floating c
 |---|---|---|
 | Worker `live-now` | Cloudflare, free tier, `https://live-now.gatorbaitmedia.workers.dev/live.json` (workers.dev route, one path) | Says whether the channel is live now: `{live, videoId, title, asOf}`. CORS only `https://www.gatorbaitmedia.com`. 30 s cache. Source: `worker/live-now.js`. |
 | KV `live-now-flags` (`8c44384e...`) | Cloudflare, bound as `FLAGS` | Kill switch. |
-| Embed "GBM - Live follow player v1" | Wix, HEAD, ESSENTIAL, loadOnce true, ~2.2 KB | Tiny loader (`embed.tpl.html`): polls the Worker, loads the bundle only when live. |
+| Embed "GBM - Live follow player v1" `cc39ba7c-8c9a-4c1e-8844-d891fdcba7a4` | Wix, HEAD, ESSENTIAL, loadOnce true, 2,210 chars, bundle pinned `03266077402b18b17ad5bf5cfc19178afb08d2a6` | Tiny loader (`embed.tpl.html`): polls the Worker, loads the bundle only when live. |
 | Bundle | `sports-live/live-follow.js`, pinned by commit SHA with SRI, hosts cdn, gcore, fastly | Draws and removes the card. |
 
 ## Detection
@@ -53,3 +53,11 @@ KV namespace `live-now-flags` (via the Cloudflare MCP `execute` tool, `PUT /acco
 - `zero-dom.mjs`: blank page, control vs loader, 10 not-live/error answers, after three simulated polls: node count is control + the loader's own script, zero nodes added after load, no bundle request.
 - `qa.mjs`: real gatorbaitmedia.com pages with the loader injected into the document and the Worker faked: 320/390/430/1366 on `/`, a story, `/magazine`, `/recruiting`, `/about`; sizes, tap targets, fonts, overflow, stacking, X memory, hidden routes, new stream, stream end. `control.mjs`: the same pages without the loader (CLS and console errors baseline). `measure.js`: throttled iPhone profile (4x CPU, 150 ms, 1.6 Mbps), control vs not-live vs live.
 - Results in `results/`. The fixture proxy swaps the document; it is not PageSpeed.
+
+## Measured (Dec. 18, fixture proxy; not PageSpeed)
+
+- Throttled iPhone 13 (4x CPU, 150 ms, 1.6 Mbps), 2 runs each, same document proxy for all three: `/magazine` FCP/LCP control 1.56/10.3-11.7 s, not live 1.54-1.65/11.7-11.9, live 1.61-1.63/11.7-11.8; CLS 0.0149-0.0187 in all three. `/` FCP 1.55 vs 1.54 vs 1.46-1.54, CLS 0.0643-0.0677 in all three. The loader starts after the load event, so it cannot touch FCP/LCP. Cost not live: one 0 KB JSON request. Cost live: +3 requests, about 22 KB (bundle 4 KB, poster 18 KB).
+- CLS A/B (loader off vs on and live, 3 runs each): story 1366 0.0055-0.0096 vs 0.0055-0.0096; `/magazine` 390 0.0044-0.0091 vs 0-0.0099; `/` 1366 0.0307-0.0365 vs 0.0307-0.0309. (A first build moved the card with `bottom`, which counts as layout shift; it now moves with `translate`.)
+- Public site, no fixture (`results/public-check.log`): not live, real Worker: loader present, zero other `gbm-lf` nodes, no bundle request, 390 and 1366 on `/`, `/about`, `/magazine`. `?gblive=1`: card at 390 (374 x 56 pill) and 1366 (340 x 359 card), no horizontal overflow.
+- Force-on through the real Worker and KV (`flag-on`) drew the card from the real pinned bundle (SRI passed) at 390 and 1366; KV reset to auto right after.
+- Not proven here: real-device playback. This container's YouTube requests are intermittently refused ("Video unavailable") when `autoplay=1` is set, while the same player loads with `autoplay=0` and in a hand-made iframe on the real page. Jarvis or Brenden should tap play on a phone during the next live show and report. If playback fails, "Open on YouTube" is on the card.

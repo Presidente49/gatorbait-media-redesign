@@ -72,7 +72,7 @@
         var it = items[i], g = function (n) { var e = it.getElementsByTagName(n)[0]; return e ? e.textContent : ''; };
         var cr = it.getElementsByTagNameNS('http://purl.org/dc/elements/1.1/', 'creator')[0], by = cr ? cr.textContent.trim() : '', link = g('link'), m = /^https?:\/\/(?:www\.)?gatorbaitmedia\.com(\/post\/[^?#\s]+)/.exec(link);
         if (!by || !m) continue;
-        (out[by] = out[by] || []).push({ t: g('title'), p: m[1], d: new Date(g('pubDate')).toISOString() });
+        (out[by] = out[by] || []).push({ t: (function (s) { var a = document.createElement('textarea'); a.innerHTML = s; return a.value; })(g('title')), p: m[1], d: new Date(g('pubDate')).toISOString() });
       }
     } catch (e) { return {}; }
     return out;

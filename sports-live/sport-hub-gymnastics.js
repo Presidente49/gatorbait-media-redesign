@@ -451,11 +451,12 @@
   }
   function loadStories() {
     var nat = nativeStories(), byPath = {};
+    var dec = function (s) { var a = document.createElement('textarea'); a.innerHTML = s; return a.value; };
     return fetch('/blog-feed.xml?gbsh=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
       var x = new DOMParser().parseFromString(t, 'text/xml');
       return [].slice.call(x.querySelectorAll('item')).map(function (i) {
         var g = function (n) { var e = i.getElementsByTagName(n)[0]; return e ? e.textContent : ''; }, en = i.getElementsByTagName('enclosure')[0], cats = [].slice.call(i.getElementsByTagName('category')).map(function (c) { return c.textContent; });
-        return { url: pathOf(g('link')), title: g('title'), by: g('dc:creator'), ts: Date.parse(g('pubDate')), img: en ? en.getAttribute('url') : '', ok: cats.indexOf(CFG.feedCategory) > -1 };
+        return { url: pathOf(g('link')), title: dec(g('title')), by: g('dc:creator'), ts: Date.parse(g('pubDate')), img: en ? en.getAttribute('url') : '', ok: cats.indexOf(CFG.feedCategory) > -1 };
       });
     }).catch(function () { return []; }).then(function (rss) {
       rss.forEach(function (r) { byPath[r.url] = r; });

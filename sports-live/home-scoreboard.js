@@ -94,7 +94,7 @@
   }
 
   function logo(c) {
-    return '<img class="lg" alt="" width="22" height="22" loading="lazy" src="https://a.espncdn.com/i/teamlogos/ncaa/500/' + esc(c.id) + '.png" onerror="this.style.display=\'none\'">';
+    return '<img class="lg" alt="" width="22" height="22" loading="lazy" src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/' + esc(c.id) + '.png&amp;w=44&amp;h=44" onerror="this.style.display=\'none\'">';
   }
   function team(e, c) {
     if (!c) return '';

@@ -1,0 +1,28 @@
+{
+ "phone /": {
+  "n": 3,
+  "lcp": 8528,
+  "cls": 0.048426585206980975,
+  "tbt": 2138,
+  "fcp": 2064,
+  "kb": 4360,
+  "jsKb": 2130,
+  "docKb": 503,
+  "req": 271,
+  "lt": 22,
+  "lcpEl": "div.gs-copy > p.gs-p Every column and story, all season. Use code GATOR49 at chec"
+ },
+ "desktop /": {
+  "n": 3,
+  "lcp": 944,
+  "cls": 0.20672171813789475,
+  "tbt": 243,
+  "fcp": 240,
+  "kb": 3789,
+  "jsKb": 1951,
+  "docKb": 509,
+  "req": 242,
+  "lt": 5,
+  "lcpEl": "a > img https://static.wixstatic.com/media/16b519_e811496799b347839e282cb8f16c662d~mv2.jpg/v1/fit/w_800,h_533,al_c,q_8"
+ }
+}

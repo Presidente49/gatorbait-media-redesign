@@ -9,3 +9,5 @@
 - Dec. 6: moved after the lead story, scales restyle; embed rev 3. Band QC passes after the order swap.
 
 - Dec. 13 weekly read: not measured this sweep (no new tagged data pulled for this loop); carried forward unchanged.
+
+- Dec. 16 transfer check: the Signing Day cover was the largest request on the desktop homepage. Wix served 753,622 bytes as PNG. The same Wix image at 1000 × 562 and quality 80 serves 61,616 bytes as WebP. Home Code revision 77 changes only that output format. The signed-out homepage loads the WebP and retains the edition link, artwork, alt text and credit. Future edition checks should inspect the actual image response type and decoded dimensions. Track reader LCP separately from the 692,006-byte cover saving.

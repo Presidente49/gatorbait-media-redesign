@@ -1,0 +1,25 @@
+[
+ {
+  "w": 390,
+  "route": "/magazine",
+  "notLive": {
+   "loader": true,
+   "ours": [
+    "gbm-lf-loader"
+   ],
+   "card": false
+  },
+  "reqs": [
+   "live-now.gatorbaitmedia.workers.dev/live.json"
+  ],
+  "preview": {
+   "text": "Live now: Preview: The Buddy Martin Show",
+   "pill": true,
+   "rect": [
+    374,
+    56
+   ],
+   "overflow": 0
+  }
+ }
+]

@@ -1023,6 +1023,63 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - New Workers can return error 1042 for about a minute; do not redeploy. ESPN HTML and a gatorbaitmedia.com user agent can 403; default curl works.
 
 
+## Lesson 135: verify who is in a photo before it ships (Dec. 17, 2026)
+- A Wix media photo assumed to be Buddy Martin was Steve Spurrier. It was caught before it went live.
+
+**The rule:** confirm a person's identity from a named source (member profile, official roster page, caption) before using a photo. If it cannot be confirmed, do not use it. Always credit the photo as text.
+
+## Lesson 136: Brenden wants decisions, not questions (Dec. 17, 2026)
+- Repeated questions made him angry. He said "just do it, you're the boss", "all approved" and "autonomously".
+
+**The rule:** decide, act and report in a few plain lines. Stop only for money or anything irreversible. Do not relay his approval as a caveat. Full text: `docs/BRENDEN-STANDING-ORDERS-2026-12-17.md`.
+
+## Lesson 137: people pictures and thumbnails on every story and show post (Dec. 17, 2026)
+- He wants the real people in the story shown (official roster portraits are fine, credited as text) and a thumbnail for every show post. Nothing goes up without art. Rights are his risk.
+
+**The rule:** no house templates and no dead space. Use real credited photos. Put the offer on everything: "All Access Annual is $49 with code MEMBER49 at GatorBaitMedia.com through Dec. 31."
+
+## Lesson 138: never link outside our own site; build our own pages (Dec. 17, 2026)
+- Brenden: "We should never be linking to ESPN ever. We should never link outside of our website." If a link is needed (rosters, schedules, stats), build the page ourselves from ESPN and FloridaGators.com data.
+
+**The rule:** cite sources as plain text with no link. Keep only our own pages, checkout, our own email, our YouTube channel and social profiles. Every category page is a section of a newspaper (news, schedule, roster, stats), all in-house. A repo check guards the rule.
+
+## Lesson 139: magazine speed is mostly the cover race (Dec. 18, 2026)
+- On a throttled phone the Magazine cover arrived at about 25 s because it competed with about 1 MB of hidden gallery images and a 291 KB background. Recompressing the cover, preloading it and serving phones a small background brought it to about 10 s.
+
+**The rule:** measure before and after with the same script (`deploy/magazine-speed-20261218/measure.js`: iPhone emulation, slow 4G, 4x CPU). Find what competes with the first-screen image before shrinking anything else. The Wix baseline dominates the full load time.
+
+## Lesson 140: tooling notes (Dec. 17-18, 2026)
+- Playwright ESM scripts ignore NODE_PATH; write CommonJS (`require`) and launch with `proxy: { server: process.env.HTTPS_PROXY }`.
+- A stale `git worktree` directory or branch name can block a new one; use `git worktree add -B` with a fresh path.
+- A loader pinned to a branch commit stays live until re-pinned; never rebase a branch with a live pin.
+
+## Lesson 141: improve on every task and add agents freely (Dec. 17, 2026)
+- Brenden: "We just wanna be improving every single time on every single task ... if we need to make another agent, that's better ... as agentic as we can."
+
+**The rule:** after each finished task, hand the report to the `gatorbait-learning-desk` agent, which records a new lesson, drafts any missing agent role or guard, and returns a short result. Spawn a new specialist whenever the work is separable. Run independent workers in parallel under one controller and one writer per object.
+
+## Lesson 142: bulk-editing live posts: diff draft vs published first, guard branch-only bundles (Dec. 18, 2026)
+- The no-outbound-links sweep (PR #803, receipt #34 comment 7828053424) removed 1,402 link nodes from 560 posts with UPDATE_PUBLISH. 11 old posts had stale unpublished drafts, and an UPDATE_PUBLISH would have shipped those drafts too, so they were left.
+- `sports-live/magazine-basketball.js` lives only on the #788 branch, so the sweep and the CI guard (`tools/check-no-outbound-links.mjs`) could not reach it.
+
+**The rule:** before any bulk UPDATE_PUBLISH, compare draft to published per post (`hasUnpublishedChanges`) and skip or flag any that differ. Before merging a branch that was open during a sweep, run the sweep tool on it (`tools/no-outbound-links/patch_bundle.py` for #788) and let the CI guard pass.
+
+## Lesson 143: parallel workers each get their own worktree; request blank pages first (Dec. 18, 2026)
+- The rosters (#802), schedules (#801) and basketball/gymnastics (#800) modules were built in parallel in one checkout. Workers flipped branches under each other and one `git add -A` swept in 214 files.
+- Wix runs no embeds on a 404, so each `/florida-*` page must exist as a blank Wix page (Mac Editor) before embed work can be verified.
+
+**The rule:** every worker starts with `git worktree add -B <branch> <fresh path> origin/main` and stages named files only, never `git add -A`. Any task that embeds on a new route begins with a "blank page request" to the Mac Editor session in #34, listing the exact slugs, before the embed is built.
+
+## Lesson 144: when a standing order and a new connector conflict, reconcile in writing (Dec. 18, 2026)
+- START-HERE (Nov. 8) bans Firecrawl; Brenden has since connected it. Workers disagreed on whether it was allowed.
+
+**The rule:** a connected tool does not repeal an owner order by itself and a stale order does not silently block it. Flag the conflict in #34, propose one line for START-HERE marked for Brenden, and until he answers use the order as written. Proposal is in START-HERE under "No paid scraping" (PROPOSED, not final).
+
+## Lesson 145: two triggers for one show post: query for the title before create (Dec. 18, 2026)
+- A one-off trigger and the standing 8:58 routine both fired the same show post; one worker had to reconcile them.
+
+**The rule:** every routine that creates a post queries for the title (and date) across drafts and published first, and updates the existing post instead of creating. Added to `docs/jobs/README.md` as a duplicate-guard line for the routine prompt. When a one-off trigger overlaps a standing routine, delete or pause the one-off.
+
 ## Lesson 146: covers get the pre-publish gate before any publish (Dec. 18, 2026)
 **Trigger:** a repeated photo and clipped heads shipped on live stories (Dec. 18).
 

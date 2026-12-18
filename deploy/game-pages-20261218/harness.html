@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game page harness (local QA only)</title>
+<style>body{margin:0;font-family:Arial,sans-serif}#gbm-site-header{height:94px;background:#10264b;color:#fff;padding:30px 16px;box-sizing:border-box}#SITE_PAGES{padding:40px;background:#eee}</style></head>
+<body><div id="gbm-site-header">Site header stand-in</div><div id="SITE_PAGES">Native Wix page stand-in (the module hides this)</div>
+<script>
+// Local QA only. Serves the repo from /, reads the same data files the CDN serves. Route is /harness, so the module is forced on with the
+// preview switch (?gbmgame=<id>), exactly as the live loader does on any existing page.
+window.__GBM_GAME_CFG__={base:'/',route:'/florida-game',previewParam:'gbmgame'};
+var s=document.createElement('script');s.src='/sports-live/game-widget.js';document.body.appendChild(s);
+</script></body></html>

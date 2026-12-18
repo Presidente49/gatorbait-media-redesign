@@ -2,6 +2,8 @@
 
 The recurring routines each read one file here. The routine prompt is two lines ("read START-HERE, run this file"); the job lives in git, so it can be reviewed and cannot drift across 20 copies.
 
+**Duplicate guard (every routine that creates a post, draft or send):** before create, query Blog drafts and published posts for the same title and date. If one exists, update it and report; do not create a second. A one-off trigger that overlaps a standing routine for the same item is paused or deleted by the worker that notices (Dec. 18 show-post double fire).
+
 | Routine | File | Cadence (ET) |
 | --- | --- | --- |
 | Newsroom desk | `newsroom-desk.md` | hourly, 6:20 a.m. to 11:20 p.m. |

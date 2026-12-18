@@ -1,0 +1,11 @@
+# Rosters section module (Dec. 18, 2026)
+
+Brenden, Dec. 17: GatorBait never links outside its own site, ESPN included; "if we need to link to rosters, build it." Every category page is a section of a newspaper (news, schedule, roster, stats, recruiting), all in-house.
+
+- Module: `sports-live/rosters/roster-section.js` (vanilla JS, ASCII, Barlow only). One shared renderer, one JSON file per sport: `sports-live/rosters/<sport>.json` and square 128 px WebP headshots in `sports-live/rosters/img/<sport>/`.
+- Loader embed (about 2.1 KB, cap 15,000): `node tools/rosters/make-loader.mjs <40-hex merge sha> --out deploy/rosters-20261218/loader.html`. Sets `window.__GBM_ROSTERS__` (pinned sha, SRI for the bundle and each data file, route table), hides the host page while a roster route loads, then adds the module script with `integrity`, trying `cdn.jsdelivr.net`, `gcore.jsdelivr.net`, `fastly.jsdelivr.net` (a fresh commit can 403 on one host).
+- Routes today: `/florida-football-roster` only. A sport joins by adding a route in `tools/rosters/make-loader.mjs` and its data file; the men's/women's basketball and gymnastics section pages belong to `tools/sections`. Schedule and stats modules slot into the same section page the same way (one loader, one JSON per sport).
+- Data: `node tools/rosters/refresh-rosters.mjs [--sport football|mens-basketball|womens-basketball|all]`. FloridaGators.com roster (cached scrape, primary) + ESPN JSON cross-check. Status chips come only from `recruiting/portal.json` (verified, two outlets) and `recruiting/recruits.json` latestMoves (announced returns). Story links come only from `sports-live/rosters/src/story-links.json` (curated, internal paths). Credit line is plain text: "Roster: ESPN / FloridaGators.com, updated <date>"; photos "Photo: Florida Athletics".
+- Tests: `node --test tools/rosters/test-rosters.mjs`; browser QA `NODE_PATH=/opt/node22/lib/node_modules node tools/rosters/qa-rosters.mjs [--shots DIR]` (fixture with the real loader, SRI checked) or `--live` against the site.
+- Weekly sweep: see "Weekly (Mondays): rosters" in `docs/jobs/controller-sweep.md`.
+- Rollback: PATCH the roster loader embed `enabled:false` (the route returns to its native page). Before-state copies of anything patched are in this folder.

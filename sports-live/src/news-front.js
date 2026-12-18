@@ -323,7 +323,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
     (function next() {
       var s = todo.shift(); if (!s || !root) return;
       fetchCat(s.slug).then(function (got) {
-        got = got.filter(function (x) { return x.ts && !L.used[x.key]; }).sort(function (a, b) { return b.ts - a.ts; });
+        got = got.filter(function (x) { return x.ts && !L.used[x.key] && secOf(x) === s.id; }).sort(function (a, b) { return b.ts - a.ts; });
         var cur = L.secs[s.id], add = got.slice(0, Math.max(0, 4 - cur.length));
         if (add.length) {
           add.forEach(function (x) { L.used[x.key] = 1; cur.push(x); });

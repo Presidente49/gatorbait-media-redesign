@@ -1,4 +1,4 @@
-/* GatorBait News front page, build a5ddf26a. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
+/* GatorBait News front page, build 1dbbe914. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
 (function () {
 'use strict';
 var D = document, H = D.documentElement, W = window;
@@ -252,7 +252,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
     (function next() {
       var s = todo.shift(); if (!s || !root) return;
       fetchCat(s.slug).then(function (got) {
-        got = got.filter(function (x) { return x.ts && !L.used[x.key]; }).sort(function (a, b) { return b.ts - a.ts; });
+        got = got.filter(function (x) { return x.ts && !L.used[x.key] && secOf(x) === s.id; }).sort(function (a, b) { return b.ts - a.ts; });
         var cur = L.secs[s.id], add = got.slice(0, Math.max(0, 4 - cur.length));
         if (add.length) {
           add.forEach(function (x) { L.used[x.key] = 1; cur.push(x); });

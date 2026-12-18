@@ -455,7 +455,7 @@ EMBED_KEYS = ('v', 'season', 'record', 'confRecord', 'tiles', 'teamRows', 'lead'
 
 def embed_data(snap):
     d = {k: snap[k] for k in EMBED_KEYS if k in snap}
-    d['src'] = [['ESPN box scores', SRC_ESPN], ['FloridaGators.com', SRC_UF]]
+    d['src'] = [['ESPN box scores'], ['FloridaGators.com']]  # credited as text, never linked
     return d
 
 

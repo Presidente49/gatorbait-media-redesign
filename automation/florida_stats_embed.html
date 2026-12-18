@@ -45,21 +45,21 @@ html:has(#gbm-stats) #SITE_CONTAINER,html:has(#gbm-stats) #masterPage,html:has(#
 </style><script id="gbm-flstats-v1">window.__GBM_FLSTATS__=/*FS*/null/*FS-END*/;
 (function(){
 if(window.__GBM_FLSTATS_UI__)return;window.__GBM_FLSTATS_UI__=1;
-var H=document.documentElement.classList,BOX='https://www.espn.com/college-football/game/_/gameId/',FEED='https://presidente49.github.io/gatorbait-media-redesign/sports-live/florida-stats.json',API='https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=';
+var H=document.documentElement.classList;
 function on(){return /^\/(florida-football-stats|groups)\/?$/.test(location.pathname||'')&&!!window.__GBM_FLSTATS__}
 var T0,D0;function meta(x){var s=window.__GBM_FLSTATS__,d=document.querySelector('meta[name=description]');if(x){if(T0==null)T0=document.title;document.title='Florida Gators Football Stats '+s.season+' | GatorBait Media';if(d){if(D0==null)D0=d.content;d.content='Florida Gators football stats: game-by-game results, team stats and season leaders, updated after every game.'}}else if(T0!=null){document.title=T0;if(d&&D0!=null)d.content=D0;T0=D0=null}}
 function e(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function table(cls,cap,head,rows){return'<div class="fs-x"><table class="'+cls+'"><caption class="fs-sr">'+e(cap)+'</caption><thead><tr>'+head.map(function(h){return'<th scope="col">'+e(h)+'</th>'}).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>'}
 function lines(rows){return rows.map(function(r){return'<tr><th scope="row">'+e(r[0])+'</th>'+r.slice(1).map(function(c){return'<td>'+e(c)+'</td>'}).join('')+'</tr>'})}
 function game(g){var res;
-if(g.r)res='<a href="'+BOX+encodeURIComponent(g.id)+'" target="_blank" rel="noopener" aria-label="'+e((g.r==='W'?'Won ':'Lost ')+g.s+', ESPN box score')+'">'+e(g.r+' '+g.s)+'</a>';
+if(g.r)res='<span aria-label="'+e((g.r==='W'?'Won ':'Lost ')+g.s)+'">'+e(g.r+' '+g.s)+'</span>';
 else if(g.live)res=(g.live<2?'<span class="fs-live">Live</span>':'')+e(g.s)+(g.st?'<small class="fs-st">'+e(g.st)+'</small>':'');
 else res=Date.now()>Date.parse(g.k)?'In progress':e(g.t+(g.tv?' · '+g.tv:''));
 return'<tr'+(g.r||g.live?'':' class="fs-up"')+'><td>'+e(g.d)+'</td><td>'+e(g.o)+(g.n?'<span class="fs-n" title="Neutral site">N</span>':'')+'</td><td>'+res+'</td><td>'+e(g.rec||'')+'</td></tr>'}
 function html(){var S=window.__GBM_FLSTATS__,L=S.lead||{},out=[];
 out.push('<header><p class="fs-kick">Florida football · '+e(S.season)+' season</p><h1 id="fs-h">Florida Gators stats</h1><p class="fs-meta">'+(S.through?'Through '+e(S.through)+' · ':'')+'Updated '+e(S.updatedLabel)+'</p></header>');
 if(S.tiles)out.push('<div class="fs-tiles">'+S.tiles.map(function(t){return'<div class="fs-tile"><span>'+e(t[0])+'</span><b>'+e(t[1])+'</b><small>'+e(t[2])+'</small></div>'}).join('')+'</div>');
-out.push('<div class="fs-row"><section aria-labelledby="fs-g"><h2 id="fs-g">Game by game</h2>'+table('fs-log','Florida schedule and results',['Date','Opponent','Result','Record'],S.games.map(game))+'<p class="fs-note">Kickoff times are Eastern. Each result links to its ESPN box score.</p></section>');
+out.push('<div class="fs-row"><section aria-labelledby="fs-g"><h2 id="fs-g">Game by game</h2>'+table('fs-log','Florida schedule and results',['Date','Opponent','Result','Record'],S.games.map(game))+'<p class="fs-note">Kickoff times are Eastern. Results and totals come from ESPN box scores.</p></section>');
 if(S.teamRows)out.push('<section aria-labelledby="fs-t"><h2 id="fs-t">Team stats</h2>'+table('fs-team','Florida and opponents season team statistics',['','Florida','Opponents'],lines(S.teamRows))+'</section>');
 out.push('</div>');
 if(L.rush){var b=[['pass','Passing',['C-Att','Yds','TD','Int']],['rush','Rushing',['Car','Yds','Avg','TD','Long']],['rec','Receiving',['Rec','Yds','Avg','TD','Long']],['def','Defense',['Tkl','TFL','Sacks','Int','PD']],['kick','Kicking',['FG','Long','XP','Pts']]];
@@ -67,24 +67,14 @@ out.push('<section aria-labelledby="fs-l"><h2 id="fs-l">Season leaders</h2><div 
 var d=L.defBest||{},also=[['SACKS','Sacks'],['TFL','Tackles for loss'],['INT','Interceptions']].filter(function(x){return d[x[0]]}).map(function(x){return x[1]+': '+e(d[x[0]][0])+' ('+e(d[x[0]][1])+')'});
 if(also.length)out.push('<p class="fs-note">Team leaders. '+also.join(' · ')+'</p>');
 out.push('</section>')}
-out.push('<p class="fs-src">Source: '+S.src.map(function(s){return'<a href="'+e(s[1])+'" target="_blank" rel="noopener">'+e(s[0])+'</a>'}).join(' and ')+'. Season totals are the sum of ESPN’s game-by-game box scores and are rechecked automatically after every game; official NCAA figures can differ slightly after stat corrections. Updated '+e(S.updatedLabel)+'.</p>');
+out.push('<p class="fs-src">Source: '+S.src.map(function(s){return e(s[0])}).join(' and ')+'. Season totals are the sum of ESPN’s game-by-game box scores and are rechecked automatically after every game; official NCAA figures can differ slightly after stat corrections. Updated '+e(S.updatedLabel)+'.</p>');
 return'<div class="fs-wrap">'+out.join('')+'</div>'}
 function mount(){if(!on()||document.getElementById('gbm-stats'))return;
 try{var m=document.createElement('main');m.id='gbm-stats';m.setAttribute('aria-labelledby','fs-h');m.innerHTML=html();
 var a=document.getElementById('gbm-mobile-shell-host')||document.getElementById('gbm-site-header');
 if(a&&a.parentNode===document.body)document.body.insertBefore(m,a.nextSibling);else document.body.insertBefore(m,document.body.firstChild);
-meta(1);setTimeout(function(){if(on())meta(1)},2500);pull()}
+meta(1);setTimeout(function(){if(on())meta(1)},2500)}
 catch(err){H.remove('gbm-fs');console.warn('[GatorBait] stats page',err)}}
-/* In a game window, each minute: live score from ESPN, newer checked totals from the Pages feed. */
-function hot(g){var k=Date.parse(g.k),n=Date.now();return!g.r&&g.live!==2&&n>k&&n<k+288e5}
-function get(u){return fetch(u).then(function(r){return r.ok?r.json():0}).catch(function(){})}
-function pull(){if(!on()||!window.fetch)return;var g=window.__GBM_FLSTATS__.games.filter(hot)[0];
-Promise.all([get(FEED+'?b='+Math.floor(Date.now()/6e4)),g&&get(API+g.id)]).then(function(x){var S=window.__GBM_FLSTATS__,d=x[0],c=x[1]&&x[1].header&&x[1].header.competitions[0],w=html(),m=document.getElementById('gbm-stats'),t,u,o;
-if(d&&d.v===S.v&&d.games&&d.src&&d.updated>S.updated)S=window.__GBM_FLSTATS__=d;
-if(c&&(t=c.status.type)&&(t.state==='in'||t.completed)){c.competitors.forEach(function(y){(y.id||y.team.id)==57?u=y.score:o=y.score});
-S.games.forEach(function(y){if(y.id===g.id&&!y.r&&u!=null){y.live=t.completed?2:1;y.s=u+'-'+o;y.st=t.completed?'Final':(t.shortDetail||'').replace(/^\s*\d+:\d+\s*-\s*/,'').replace(/^[1-4](st|nd|rd|th)$/,'$& quarter')}})}
-if(m&&html()!==w)m.innerHTML=html();
-if(!pull.t&&S.games.some(hot))pull.t=setInterval(function(){if(!on()||!window.__GBM_FLSTATS__.games.some(hot)){clearInterval(pull.t);pull.t=0}else if(document.visibilityState==='visible')pull()},6e4)})}
 function sync(){if(on()){H.add('gbm-fs');if(document.body)mount();return}H.remove('gbm-fs');meta(0);var m=document.getElementById('gbm-stats');if(m)m.remove()}
 if(on())H.add('gbm-fs');
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync,{once:true});else sync();

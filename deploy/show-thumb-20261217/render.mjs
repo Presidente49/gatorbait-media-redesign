@@ -5,7 +5,7 @@ const dir = path.dirname(new URL(import.meta.url).pathname);
 const img = process.argv[2], out = process.argv[3];
 const b = await chromium.launch({ proxy: process.env.HTTPS_PROXY ? { server: process.env.HTTPS_PROXY } : undefined });
 const p = await (await b.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1, ignoreHTTPSErrors: true })).newPage();
-await p.goto('file://' + path.join(dir, 'thumb.html') + '?img=' + encodeURIComponent(img), { waitUntil: 'networkidle' });
+await p.goto('file://' + path.join(dir, 'thumb.html') + '?img=' + encodeURIComponent(img) + '&ph=' + encodeURIComponent(process.argv[4] || ''), { waitUntil: 'networkidle' });
 await p.waitForSelector('body[data-ready="1"]'); await p.waitForTimeout(600);
 console.log(await p.evaluate(() => [document.fonts.check('800 100px "Barlow Condensed"'), document.fonts.check('700 20px Barlow')]));
 await p.locator('#t').screenshot({ path: out, type: 'jpeg', quality: 92 });

@@ -1,0 +1,15 @@
+<!-- GBM_SECTIONS_V1 src=1a9dd51be0c70f7f865397d7f6e0e9254f6731dd immutable=1 bundle=sports-live/section-module.js -->
+<style id="gbm-sec-shell">html.gbm-secpre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-sec-loader">(function(){
+if(window.__GBMSEC_LOADER__)return;window.__GBMSEC_LOADER__=1;
+var C={"mens-basketball":{"route":"/florida-mens-basketball-roster","sha":"1a9dd51be0c70f7f865397d7f6e0e9254f6731dd","hosts":["cdn","gcore","fastly"],"dataSri":"sha384-cdotOaVr6l+W4TMZTJj+TeUpqEIgN4aw8IdBqFvH9wgkjr7YsiOVEiSZzt2piBpM"},"womens-basketball":{"route":"/florida-womens-basketball-roster","sha":"1a9dd51be0c70f7f865397d7f6e0e9254f6731dd","hosts":["cdn","gcore","fastly"],"dataSri":"sha384-fgNmGgLfhCDseTPJgTT6nViOLyK30nvZ9fG2krSFfO4Ikzs1uQocuXIyvvWOq7xW"},"womens-gymnastics":{"route":"/florida-gymnastics-roster","sha":"1a9dd51be0c70f7f865397d7f6e0e9254f6731dd","hosts":["cdn","gcore","fastly"],"dataSri":"sha384-6iWXGu7Nt7LezTES+6+T9viPLs5rsOb7fMk1XJto0aLbPD2nxTkUjSG/+6y2Rbvh"}},H=['cdn','gcore','fastly'],loaded=false,D=document.documentElement.classList;
+function on(){var p=(location.pathname||'').replace(/\/$/,'');for(var k in C)if(C[k].route===p)return k;return ''}
+function stop(){clearTimeout(window.__GBMSEC_T__);D.remove('gbm-secpre')}
+function sync(){var k=on();if(!k){stop();if(window.__GBM_SEC__&&window.__GBM_SEC__.sync)window.__GBM_SEC__.sync();return}
+window.__GBM_SEC_CFG__=C;
+if(window.__GBM_SEC__&&window.__GBM_SEC__.ready!==undefined&&window.__GBM_SEC__.sync){window.__GBM_SEC__.sync();return}
+if(loaded)return;loaded=true;D.add('gbm-secpre');window.__GBMSEC_T__=setTimeout(stop,7000);var i=0;
+function get(){var s=document.createElement('script');s.id='gbm-sec-bundle';s.async=true;s.crossOrigin='anonymous';s.integrity='sha384-JtFQ+yg11gk/irzxDLzRlnEHdP3sHcU+CNPwUj/gkwHSnPHxedVKnz2CtRT1yPT7';
+s.src='https://'+H[i]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@1a9dd51be0c70f7f865397d7f6e0e9254f6731dd/sports-live/section-module.js';
+s.onerror=function(){s.remove();i++;if(i<H.length)get();else{loaded=false;stop()}};document.head.appendChild(s)}get()}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

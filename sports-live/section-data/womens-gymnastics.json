@@ -1,0 +1,265 @@
+{
+ "schema": 1,
+ "sport": "womens-gymnastics",
+ "title": "Florida Gymnastics",
+ "kind": "roster",
+ "season": "2027",
+ "asOf": "2026-12-18",
+ "updatedLabel": "Dec. 18, 2026",
+ "hasStats": false,
+ "team": {},
+ "stats": null,
+ "posNames": {
+  "AA": "All-around"
+ },
+ "category": "/gatorbait-media-blogs/categories/gator-gymnastics",
+ "related": [],
+ "sources": {
+  "roster": "FloridaGators.com roster (copied Nov. 3, 2026)",
+  "stats": "",
+  "photos": "Florida Athletics"
+ },
+ "coaches": [
+  {
+   "name": "Jenny Rowland",
+   "title": "Head Coach"
+  },
+  {
+   "name": "Adrian Burde",
+   "title": "Associate Head Coach"
+  },
+  {
+   "name": "Owen Field",
+   "title": "Associate Head Coach / General Manager"
+  },
+  {
+   "name": "Jeremy Miranda",
+   "title": "Assistant Coach"
+  }
+ ],
+ "players": [
+  {
+   "no": "",
+   "name": "Alyssa Arana",
+   "pos": "AA",
+   "cls": "Sr.",
+   "ht": "5'2\"",
+   "wt": "",
+   "home": "Miami, Fla.",
+   "school": "Leyva Gymnastics Academy",
+   "prev": "",
+   "espnId": "",
+   "slug": "alyssa-arana",
+   "img": "img/womens-gymnastics/alyssa-arana.jpg"
+  },
+  {
+   "no": "",
+   "name": "Amelia Disidore",
+   "pos": "AA",
+   "cls": "So.",
+   "ht": "5'5\"",
+   "wt": "",
+   "home": "Overland Park, Kansas",
+   "school": "GAGE",
+   "prev": "",
+   "espnId": "",
+   "slug": "amelia-disidore",
+   "img": "img/womens-gymnastics/amelia-disidore.jpg"
+  },
+  {
+   "no": "",
+   "name": "Anya Pilgrim",
+   "pos": "AA",
+   "cls": "Sr.",
+   "ht": "5'5\"",
+   "wt": "",
+   "home": "Germantown, Md.",
+   "school": "Hill’s Gymnastics",
+   "prev": "",
+   "espnId": "",
+   "slug": "anya-pilgrim",
+   "img": "img/womens-gymnastics/anya-pilgrim.jpg"
+  },
+  {
+   "no": "",
+   "name": "Carsyn Coleman",
+   "pos": "AA",
+   "cls": "Fr.",
+   "ht": "5'2\"",
+   "wt": "",
+   "home": "Corona, Calif.",
+   "school": "Gymnastics Olympica USA",
+   "prev": "",
+   "espnId": "",
+   "slug": "carsyn-coleman",
+   "img": "img/womens-gymnastics/carsyn-coleman.jpg"
+  },
+  {
+   "no": "",
+   "name": "Danie Ferris",
+   "pos": "AA",
+   "cls": "Sr.",
+   "ht": "5'5\"",
+   "wt": "",
+   "home": "Palm Coast, Fla.",
+   "school": "Florida Elite",
+   "prev": "",
+   "espnId": "",
+   "slug": "danie-ferris",
+   "img": "img/womens-gymnastics/danie-ferris.jpg"
+  },
+  {
+   "no": "",
+   "name": "Ella Fine",
+   "pos": "AA",
+   "cls": "Fr.",
+   "ht": "5'2\"",
+   "wt": "",
+   "home": "Thomasville, N.C.",
+   "school": "High Points Academy",
+   "prev": "",
+   "espnId": "",
+   "slug": "ella-fine",
+   "img": "img/womens-gymnastics/ella-fine.jpg"
+  },
+  {
+   "no": "",
+   "name": "Gabby Disidore",
+   "pos": "AA",
+   "cls": "Sr.",
+   "ht": "5'6\"",
+   "wt": "",
+   "home": "Overland Park, Kansas",
+   "school": "GAGE",
+   "prev": "",
+   "espnId": "",
+   "slug": "gabby-disidore",
+   "img": "img/womens-gymnastics/gabby-disidore.jpg"
+  },
+  {
+   "no": "",
+   "name": "Jayla Booker",
+   "pos": "AA",
+   "cls": "So.",
+   "ht": "5'5\"",
+   "wt": "",
+   "home": "Coral Springs, Fla.",
+   "school": "American Twisters",
+   "prev": "",
+   "espnId": "",
+   "slug": "jayla-booker",
+   "img": "img/womens-gymnastics/jayla-booker.jpg"
+  },
+  {
+   "no": "",
+   "name": "Jocelyn Sasson",
+   "pos": "AA",
+   "cls": "So.",
+   "ht": "5'0\"",
+   "wt": "",
+   "home": "Clermont, Fla.",
+   "school": "Brandy Johnson's Global Gymnastics",
+   "prev": "",
+   "espnId": "",
+   "slug": "jocelyn-sasson",
+   "img": "img/womens-gymnastics/jocelyn-sasson.jpg"
+  },
+  {
+   "no": "",
+   "name": "Kayla DiCello",
+   "pos": "AA",
+   "cls": "Sr.",
+   "ht": "5'4\"",
+   "wt": "",
+   "home": "Boyds, Md.",
+   "school": "Hill's Gymnastics",
+   "prev": "",
+   "espnId": "",
+   "slug": "kayla-dicello",
+   "img": "img/womens-gymnastics/kayla-dicello.jpg",
+   "stories": [
+    {
+     "href": "/post/florida-gymnastics-kayla-dicello-wins-gold-at-pan-am-games",
+     "text": "Oct. 24, 2023"
+    }
+   ]
+  },
+  {
+   "no": "",
+   "name": "Kieryn Finnell",
+   "pos": "AA",
+   "cls": "Fr.",
+   "ht": "5'4\"",
+   "wt": "",
+   "home": "Pittsford, N.Y.",
+   "school": "Rochestern Gymnastics Academy",
+   "prev": "",
+   "espnId": "",
+   "slug": "kieryn-finnell",
+   "img": "img/womens-gymnastics/kieryn-finnell.jpg"
+  },
+  {
+   "no": "",
+   "name": "Maddy Dorbin",
+   "pos": "AA",
+   "cls": "So.",
+   "ht": "5'2\"",
+   "wt": "",
+   "home": "Lilburn, Ga.",
+   "school": "Georgia Elite",
+   "prev": "",
+   "espnId": "",
+   "slug": "maddy-dorbin",
+   "img": "img/womens-gymnastics/maddy-dorbin.jpg"
+  },
+  {
+   "no": "",
+   "name": "Simone Rose",
+   "pos": "AA",
+   "cls": "Fr.",
+   "ht": "5'0\"",
+   "wt": "",
+   "home": "Sammamish, Wash.",
+   "school": "Pacific Reign Gymnastics",
+   "prev": "",
+   "espnId": "",
+   "slug": "simone-rose",
+   "img": "img/womens-gymnastics/simone-rose.jpg"
+  },
+  {
+   "no": "",
+   "name": "Skye Blakely",
+   "pos": "AA",
+   "cls": "Jr.",
+   "ht": "5'4\"",
+   "wt": "",
+   "home": "Frisco, Texas",
+   "school": "WOGA",
+   "prev": "",
+   "espnId": "",
+   "slug": "skye-blakely",
+   "img": "img/womens-gymnastics/skye-blakely.jpg",
+   "stories": [
+    {
+     "href": "/post/four-medals-one-golden-week-florida-skye-blakely",
+     "text": "Nov. 3, 2026"
+    }
+   ]
+  },
+  {
+   "no": "",
+   "name": "Taylor Clark",
+   "pos": "AA",
+   "cls": "Jr.",
+   "ht": "5'2\"",
+   "wt": "",
+   "home": "Orange Park, Fla.",
+   "school": "",
+   "prev": "",
+   "espnId": "",
+   "slug": "taylor-clark",
+   "img": "img/womens-gymnastics/taylor-clark.jpg"
+  }
+ ],
+ "former": []
+}

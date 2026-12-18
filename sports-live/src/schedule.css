@@ -1,0 +1,63 @@
+html:has(#gbm-schedpage) #SITE_PAGES{display:none!important}
+html:has(#gbm-schedpage) #SITE_CONTAINER,html:has(#gbm-schedpage) #masterPage,html:has(#gbm-schedpage) #PAGES_CONTAINER,html:has(#gbm-schedpage) #SITE_PAGES_TRANSITION_GROUP{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+#gbm-schedpage{--navy:#10264b;--or:#fa4616;--or-ink:#b93a0e;--line:#e3e7ee;--soft:#f6f7fa;--mute:#4b5a73;--win:#17653a;--loss:#a8261d;position:relative;z-index:3;background:#fff;color:var(--navy);font:400 16px/1.45 Barlow,Arial,sans-serif;-webkit-text-size-adjust:100%}
+#gbm-schedpage *{box-sizing:border-box;font-family:Barlow,Arial,sans-serif}
+#gbm-schedpage a{color:var(--navy)}
+#gbm-schedpage button:focus-visible,#gbm-schedpage a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+#gbm-schedpage .s-wrap{max-width:980px;margin:0 auto;padding:0 16px 40px;overflow-wrap:anywhere}
+#gbm-schedpage .s-hero{border-top:6px solid var(--or);padding:22px 0 12px}
+#gbm-schedpage .s-kick{font-weight:700;font-size:13px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;color:var(--or-ink)}
+#gbm-schedpage h1{margin:6px 0 12px;font-weight:800;font-size:clamp(30px,8vw,52px);line-height:1;text-transform:uppercase;letter-spacing:-.005em;color:var(--navy)}
+#gbm-schedpage .s-promo{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;background:var(--navy);color:#fff;padding:10px 14px;font-size:15px;line-height:1.35;border-left:5px solid var(--or)}
+#gbm-schedpage .s-promo a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:24px}
+#gbm-schedpage .s-promo b{color:#ffd9c9}
+#gbm-schedpage .s-sports{display:flex;gap:8px;margin:12px 0 0;flex-wrap:wrap}
+#gbm-schedpage .s-sports button,#gbm-schedpage .s-seg button{min-height:44px;padding:0 16px;border:1px solid #c7cfdb;background:#fff;color:var(--navy);font-weight:700;font-size:16px;cursor:pointer;border-radius:0}
+#gbm-schedpage .s-sports button[aria-selected=true],#gbm-schedpage .s-seg button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+#gbm-schedpage .s-rec{display:flex;gap:6px 22px;flex-wrap:wrap;margin:14px 0 0;font-size:18px;color:var(--mute)}
+#gbm-schedpage .s-rec b{color:var(--navy);font-weight:800;font-size:22px}
+#gbm-schedpage .s-nextcard{margin:14px 0 6px;padding:16px 16px 14px;border:1px solid var(--line);border-top:4px solid var(--or);background:#fffaf6}
+#gbm-schedpage .s-nk{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--or-ink)}
+#gbm-schedpage .s-nt{margin:2px 0;font-weight:800;font-size:clamp(24px,6.5vw,34px);line-height:1.1;text-transform:uppercase}
+#gbm-schedpage .s-nd{font-weight:600;font-size:17px}
+#gbm-schedpage .s-ns{font-size:15px;color:var(--mute);margin-top:2px}
+#gbm-schedpage .s-cd{margin-top:10px;font-size:16px;color:var(--mute)}
+#gbm-schedpage .s-cd b{display:inline-block;min-width:8.5ch;font-weight:800;font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}
+#gbm-schedpage .s-seg{display:flex;margin:14px 0 0;border-bottom:3px solid var(--navy)}
+#gbm-schedpage .s-seg button{flex:1 1 0;border-bottom:0}
+#gbm-schedpage .s-list{list-style:none;margin:0;padding:0}
+#gbm-schedpage .s-row{display:grid;grid-template-columns:62px minmax(0,1fr) auto;grid-template-areas:"date opp res" "date meta res";gap:2px 12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
+#gbm-schedpage .s-row.s-next{background:#fffaf6;margin:0 -16px;padding-left:16px;padding-right:16px;border-left:4px solid var(--or)}
+#gbm-schedpage .s-bye{color:var(--mute)}
+#gbm-schedpage .s-date{grid-area:date;display:flex;flex-direction:column;line-height:1.15}
+#gbm-schedpage .s-dow{font-size:13px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+#gbm-schedpage .s-md{font-size:17px;font-weight:800}
+#gbm-schedpage .s-opp{grid-area:opp;font-size:18px;line-height:1.2;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
+#gbm-schedpage .s-opp b{font-weight:800}
+#gbm-schedpage .s-rk{font-weight:700;color:var(--or-ink);font-size:15px}
+#gbm-schedpage .s-tag{font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;border:1px solid #c7cfdb;color:var(--mute);white-space:nowrap}
+#gbm-schedpage .s-meta{grid-area:meta;display:flex;flex-direction:column;font-size:15px;color:var(--mute);line-height:1.35}
+#gbm-schedpage .s-when{font-weight:600;color:var(--navy)}
+#gbm-schedpage .s-res{grid-area:res;display:flex;flex-direction:column;align-items:flex-end;gap:2px;min-width:74px;text-align:right}
+#gbm-schedpage .s-wl{display:inline-block;min-width:30px;padding:2px 8px;text-align:center;font-weight:800;font-size:16px;color:#fff;background:var(--navy)}
+#gbm-schedpage .s-wl.s-W{background:var(--win)}
+#gbm-schedpage .s-wl.s-L{background:var(--loss)}
+#gbm-schedpage .s-wl.s-live{background:var(--or-ink)}
+#gbm-schedpage .s-score{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gbm-schedpage .s-score i{font-style:normal;font-weight:600;font-size:13px;color:var(--mute)}
+#gbm-schedpage .s-recap{display:inline-flex;align-items:center;min-height:32px;font-weight:700;font-size:15px}
+#gbm-schedpage .s-up,#gbm-schedpage .s-pp{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+#gbm-schedpage .s-next .s-up{color:var(--or-ink)}
+#gbm-schedpage .s-empty{padding:24px 0;color:var(--mute)}
+#gbm-schedpage .s-src{margin:22px 0 0;font-size:14px;line-height:1.5;color:var(--mute)}
+@media (min-width:768px){
+#gbm-schedpage .s-wrap{padding:0 24px 56px}
+#gbm-schedpage .s-row{grid-template-columns:112px minmax(0,1.2fr) minmax(0,1.5fr) 150px;grid-template-areas:"date opp meta res";gap:12px 16px;align-items:center;padding:14px 0}
+#gbm-schedpage .s-row.s-next{margin:0 -24px;padding-left:24px;padding-right:24px}
+#gbm-schedpage .s-md{font-size:18px}
+#gbm-schedpage .s-date{flex-direction:row;gap:8px;align-items:baseline}
+#gbm-schedpage .s-res{flex-direction:row;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap}
+#gbm-schedpage .s-seg button{flex:0 0 auto;min-width:140px}
+}
+@media (max-width:359px){#gbm-schedpage .s-row{grid-template-columns:54px minmax(0,1fr) auto;gap:2px 8px}#gbm-schedpage .s-opp{font-size:17px}#gbm-schedpage .s-sports button{padding:0 12px}}
+@media (prefers-reduced-motion:reduce){#gbm-schedpage *{transition:none!important;animation:none!important}}

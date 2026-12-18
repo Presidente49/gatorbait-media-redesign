@@ -1,0 +1,629 @@
+{
+ "schema": 1,
+ "sport": "mens-basketball",
+ "title": "Florida Men’s Basketball",
+ "kind": "basketball",
+ "season": "2026-27",
+ "asOf": "2026-12-18",
+ "updatedLabel": "Dec. 18, 2026",
+ "hasStats": true,
+ "team": {
+  "record": "9-2",
+  "standing": "1st in SEC",
+  "coach": "Todd Golden",
+  "ppg": 81.3,
+  "oppg": 68.3,
+  "apRank": 7,
+  "apDate": "2026-12-14"
+ },
+ "stats": {
+  "through": "2026-12-12",
+  "games": 11,
+  "source": "ESPN box scores, final games only"
+ },
+ "posNames": {
+  "G": "Guard",
+  "F": "Forward",
+  "C": "Center",
+  "F/C": "Forward/Center"
+ },
+ "category": "/gatorbait-media-blogs/categories/gator-basketball",
+ "related": [
+  {
+   "label": "Women’s basketball roster",
+   "href": "/florida-womens-basketball-roster"
+  }
+ ],
+ "sources": {
+  "roster": "FloridaGators.com roster (copied Nov. 3, 2026), checked against ESPN on Dec. 18, 2026",
+  "stats": "ESPN box scores",
+  "photos": "Florida Athletics"
+ },
+ "coaches": [
+  {
+   "name": "Todd Golden",
+   "title": "Head Coach"
+  },
+  {
+   "name": "Carlin Hartman",
+   "title": "Associate Head Coach"
+  },
+  {
+   "name": "Korey McCray",
+   "title": "Associate Head Coach"
+  },
+  {
+   "name": "Dave Klatsky",
+   "title": "Assistant Coach"
+  },
+  {
+   "name": "Taurean Green",
+   "title": "Assistant Coach, Player Development"
+  },
+  {
+   "name": "Jonathan Safir",
+   "title": "Assistant Coach"
+  }
+ ],
+ "players": [
+  {
+   "no": "0",
+   "name": "Boogie Fland",
+   "pos": "G",
+   "cls": "Jr.",
+   "ht": "6'3\"",
+   "wt": "190",
+   "home": "Bronx, N.Y.",
+   "school": "Archbishop Stepinac HS",
+   "prev": "Arkansas",
+   "espnId": "5238195",
+   "stats": {
+    "gp": 5,
+    "gs": 5,
+    "mpg": 25.2,
+    "ppg": 6.8,
+    "rpg": 2.2,
+    "apg": 3,
+    "spg": 1.4,
+    "bpg": 0.2,
+    "topg": 2,
+    "fgp": 41.7,
+    "tpp": 42.9,
+    "ftp": 57.9,
+    "fg": "10-24",
+    "tp": "3-7",
+    "ft": "11-19",
+    "pts": 34,
+    "reb": 11,
+    "ast": 15,
+    "hi": 14
+   },
+   "slug": "boogie-fland",
+   "img": "img/mens-basketball/boogie-fland.jpg",
+   "stories": [
+    {
+     "href": "/post/gator-hoops-what-s-next-the-return-of-boogie-fland-could-inspire-todd-s-rebuild",
+     "text": "March 28, 2026"
+    }
+   ]
+  },
+  {
+   "no": "1",
+   "name": "Denzel Aberdeen",
+   "pos": "G",
+   "cls": "5th",
+   "ht": "6'5\"",
+   "wt": "190",
+   "home": "Orlando, Fla.",
+   "school": "Dr. Phillips",
+   "prev": "Kentucky",
+   "espnId": "5105527",
+   "stats": {
+    "gp": 11,
+    "gs": 11,
+    "mpg": 29.6,
+    "ppg": 11.5,
+    "rpg": 1.8,
+    "apg": 2.2,
+    "spg": 0.6,
+    "bpg": 0.2,
+    "topg": 1.4,
+    "fgp": 45.3,
+    "tpp": 45.1,
+    "ftp": 81,
+    "fg": "43-95",
+    "tp": "23-51",
+    "ft": "17-21",
+    "pts": 126,
+    "reb": 20,
+    "ast": 24,
+    "hi": 26
+   },
+   "slug": "denzel-aberdeen",
+   "img": "img/mens-basketball/denzel-aberdeen.jpg",
+   "stories": [
+    {
+     "href": "/post/denzel-aberdeen-florida-temporary-injunction-2026",
+     "text": "Oct. 19, 2026"
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "name": "AJ Brown",
+   "pos": "G",
+   "cls": "Sr.",
+   "ht": "6'4\"",
+   "wt": "210",
+   "home": "Orlando, Fla.",
+   "school": "Orlando Christian Prep",
+   "prev": "Ohio",
+   "espnId": "5108014",
+   "stats": {
+    "gp": 6,
+    "gs": 0,
+    "mpg": 4.5,
+    "ppg": 1.8,
+    "rpg": 0.3,
+    "apg": 0.2,
+    "spg": 0,
+    "bpg": 0.2,
+    "topg": 0.3,
+    "fgp": 57.1,
+    "tpp": 40,
+    "ftp": 100,
+    "fg": "4-7",
+    "tp": "2-5",
+    "ft": "1-1",
+    "pts": 11,
+    "reb": 2,
+    "ast": 1,
+    "hi": 6
+   },
+   "slug": "aj-brown",
+   "img": "img/mens-basketball/aj-brown.jpg",
+   "stories": [
+    {
+     "href": "/post/the-reload-continues-with-the-addition-of-transfer-aj-brown",
+     "text": "April 26, 2025"
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "name": "Alex Lloyd",
+   "pos": "G",
+   "cls": "So.",
+   "ht": "6'3\"",
+   "wt": "185",
+   "home": "Miami, Fla.",
+   "school": "Westminster Academy",
+   "prev": "",
+   "espnId": "5041948",
+   "stats": {
+    "gp": 8,
+    "gs": 1,
+    "mpg": 15.3,
+    "ppg": 7.4,
+    "rpg": 0.9,
+    "apg": 1.8,
+    "spg": 0.6,
+    "bpg": 0.3,
+    "topg": 0.6,
+    "fgp": 56.8,
+    "tpp": 45,
+    "ftp": 72.7,
+    "fg": "21-37",
+    "tp": "9-20",
+    "ft": "8-11",
+    "pts": 59,
+    "reb": 7,
+    "ast": 14,
+    "hi": 14
+   },
+   "slug": "alex-lloyd",
+   "img": "img/mens-basketball/alex-lloyd.jpg",
+   "stories": [
+    {
+     "href": "/post/given-a-start-alex-lloyd-showed-he-belonged-against-merrimack",
+     "text": "Nov. 14, 2026"
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "name": "Urban Klavzar",
+   "pos": "G",
+   "cls": "Sr.",
+   "ht": "6'1\"",
+   "wt": "185",
+   "home": "Domzale, Slovenia",
+   "school": "Real Madrid",
+   "prev": "",
+   "espnId": "5238200",
+   "stats": {
+    "gp": 11,
+    "gs": 5,
+    "mpg": 25.2,
+    "ppg": 13,
+    "rpg": 1.4,
+    "apg": 1,
+    "spg": 0.7,
+    "bpg": 0,
+    "topg": 1,
+    "fgp": 43.6,
+    "tpp": 40.8,
+    "ftp": 92.9,
+    "fg": "44-101",
+    "tp": "29-71",
+    "ft": "26-28",
+    "pts": 143,
+    "reb": 15,
+    "ast": 11,
+    "hi": 24
+   },
+   "slug": "urban-klavzar",
+   "img": "img/mens-basketball/urban-klavzar.jpg"
+  },
+  {
+   "no": "8",
+   "name": "Alex Kovatchev",
+   "pos": "G",
+   "cls": "Sr.",
+   "ht": "6'5\"",
+   "wt": "195",
+   "home": "Perth, Australia",
+   "school": "Woodvale Secondary",
+   "prev": "Sacramento State",
+   "espnId": "5175405",
+   "stats": {
+    "gp": 3,
+    "gs": 0,
+    "mpg": 3.7,
+    "ppg": 2.3,
+    "rpg": 0.7,
+    "apg": 0.3,
+    "spg": 0,
+    "bpg": 0,
+    "topg": 1,
+    "fgp": 50,
+    "tpp": 66.7,
+    "ftp": 50,
+    "fg": "2-4",
+    "tp": "2-3",
+    "ft": "1-2",
+    "pts": 7,
+    "reb": 2,
+    "ast": 1,
+    "hi": 6
+   },
+   "slug": "alex-kovatchev",
+   "img": "img/mens-basketball/alex-kovatchev.jpg"
+  },
+  {
+   "no": "9",
+   "name": "Rueben Chinyelu",
+   "pos": "C",
+   "cls": "Sr.",
+   "ht": "6'10\"",
+   "wt": "265",
+   "home": "Enugwu-Agidi, Nigeria",
+   "school": "Stade Malien (BAL)",
+   "prev": "Washington State",
+   "espnId": "5174971",
+   "stats": {
+    "gp": 11,
+    "gs": 11,
+    "mpg": 25.6,
+    "ppg": 11,
+    "rpg": 9.6,
+    "apg": 1.8,
+    "spg": 0.5,
+    "bpg": 0.6,
+    "topg": 2.2,
+    "fgp": 69.7,
+    "tpp": 100,
+    "ftp": 68.3,
+    "fg": "46-66",
+    "tp": "1-1",
+    "ft": "28-41",
+    "pts": 121,
+    "reb": 106,
+    "ast": 20,
+    "hi": 25
+   },
+   "slug": "rueben-chinyelu",
+   "img": "img/mens-basketball/rueben-chinyelu.jpg",
+   "stories": [
+    {
+     "href": "/post/rueben-chinyelu-national-defensive-player-of-the-year-will-he-be-back-for-one-more-season",
+     "text": "April 2, 2026"
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "name": "Thomas Haugh",
+   "pos": "F",
+   "cls": "Sr.",
+   "ht": "6'9\"",
+   "wt": "215",
+   "home": "New Oxford, Pa.",
+   "school": "Perkiomen School",
+   "prev": "",
+   "espnId": "5080489",
+   "stats": {
+    "gp": 11,
+    "gs": 11,
+    "mpg": 33.6,
+    "ppg": 15.4,
+    "rpg": 6.9,
+    "apg": 2.5,
+    "spg": 0.7,
+    "bpg": 0.5,
+    "topg": 1.5,
+    "fgp": 51,
+    "tpp": 46.9,
+    "ftp": 72.7,
+    "fg": "53-104",
+    "tp": "23-49",
+    "ft": "40-55",
+    "pts": 169,
+    "reb": 76,
+    "ast": 28,
+    "hi": 22
+   },
+   "slug": "thomas-haugh",
+   "img": "img/mens-basketball/thomas-haugh.jpg",
+   "stories": [
+    {
+     "href": "/post/no-1-florida-beats-west-virginia-85-72-as-thomas-haugh-scores-22",
+     "text": "Nov. 19, 2026"
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "name": "CJ Ingram",
+   "pos": "G",
+   "cls": "So.",
+   "ht": "6'6\"",
+   "wt": "205",
+   "home": "Hawthorne, Fla.",
+   "school": "Montverde Academy",
+   "prev": "",
+   "espnId": "5217184",
+   "slug": "cj-ingram",
+   "img": "img/mens-basketball/cj-ingram.jpg",
+   "stories": [
+    {
+     "href": "/post/todd-golden-lands-a-big-fish-cj-ingram-commits-to-the-gators",
+     "text": "Aug. 13, 2024"
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "name": "Viktor Mikic",
+   "pos": "C",
+   "cls": "Jr.",
+   "ht": "6'11\"",
+   "wt": "260",
+   "home": "Beograd, Serbia",
+   "school": "Hamilton Heights (Tenn.)",
+   "prev": "",
+   "espnId": "5238201",
+   "stats": {
+    "gp": 3,
+    "gs": 0,
+    "mpg": 3.7,
+    "ppg": 0.7,
+    "rpg": 1.7,
+    "apg": 0.3,
+    "spg": 0,
+    "bpg": 0,
+    "topg": 1.3,
+    "fgp": 0,
+    "tpp": 0,
+    "ftp": 50,
+    "fg": "0-2",
+    "tp": "0-1",
+    "ft": "2-4",
+    "pts": 2,
+    "reb": 5,
+    "ast": 1,
+    "hi": 2
+   },
+   "slug": "viktor-mikic",
+   "img": "img/mens-basketball/viktor-mikic.jpg"
+  },
+  {
+   "no": "13",
+   "name": "Jones Lay",
+   "pos": "C",
+   "cls": "Fr.",
+   "ht": "6'11\"",
+   "wt": "240",
+   "home": "Tabor City, N.C.",
+   "school": "Moravian Prep",
+   "prev": "",
+   "espnId": "5309289",
+   "stats": {
+    "gp": 7,
+    "gs": 0,
+    "mpg": 10.1,
+    "ppg": 2.6,
+    "rpg": 2.6,
+    "apg": 0.1,
+    "spg": 0.1,
+    "bpg": 0.7,
+    "topg": 0.9,
+    "fgp": 72.7,
+    "tpp": 0,
+    "ftp": 50,
+    "fg": "8-11",
+    "tp": "0-1",
+    "ft": "2-4",
+    "pts": 18,
+    "reb": 18,
+    "ast": 1,
+    "hi": 6
+   },
+   "slug": "jones-lay",
+   "img": "img/mens-basketball/jones-lay.jpg"
+  },
+  {
+   "no": "19",
+   "name": "Domen Petrovic",
+   "pos": "F",
+   "cls": "Jr.",
+   "ht": "6'9\"",
+   "wt": "230",
+   "home": "Ajdovscina, Slovenia",
+   "school": "GGD Sencur",
+   "prev": "",
+   "espnId": "5454824",
+   "stats": {
+    "gp": 8,
+    "gs": 0,
+    "mpg": 9.1,
+    "ppg": 1.9,
+    "rpg": 1.6,
+    "apg": 0.9,
+    "spg": 0,
+    "bpg": 0.1,
+    "topg": 0.4,
+    "fgp": 31.6,
+    "tpp": 21.4,
+    "ftp": null,
+    "fg": "6-19",
+    "tp": "3-14",
+    "ft": "0-0",
+    "pts": 15,
+    "reb": 13,
+    "ast": 7,
+    "hi": 6
+   },
+   "slug": "domen-petrovic",
+   "img": "img/mens-basketball/domen-petrovic.jpg"
+  },
+  {
+   "no": "20",
+   "name": "Isaiah Brown",
+   "pos": "G",
+   "cls": "Jr.",
+   "ht": "6'4\"",
+   "wt": "210",
+   "home": "Orlando, Fla.",
+   "school": "Orlando Christian Prep",
+   "prev": "",
+   "espnId": "5144372",
+   "stats": {
+    "gp": 11,
+    "gs": 0,
+    "mpg": 13.6,
+    "ppg": 4.2,
+    "rpg": 1.9,
+    "apg": 0.2,
+    "spg": 0.4,
+    "bpg": 0.3,
+    "topg": 0.1,
+    "fgp": 54.5,
+    "tpp": 35.7,
+    "ftp": 50,
+    "fg": "18-33",
+    "tp": "5-14",
+    "ft": "5-10",
+    "pts": 46,
+    "reb": 21,
+    "ast": 2,
+    "hi": 9
+   },
+   "slug": "isaiah-brown",
+   "img": "img/mens-basketball/isaiah-brown.jpg",
+   "stories": [
+    {
+     "href": "/post/gators-add-2024-3-star-sg-isaiah-brown",
+     "text": "May 21, 2023"
+    }
+   ]
+  },
+  {
+   "no": "21",
+   "name": "Alex Condon",
+   "pos": "F/C",
+   "cls": "Sr.",
+   "ht": "7'0\"",
+   "wt": "236",
+   "home": "Perth, Australia",
+   "school": "BA Centre of Excellence-NBA Global Academy",
+   "prev": "",
+   "espnId": "5174657",
+   "stats": {
+    "gp": 11,
+    "gs": 11,
+    "mpg": 30.1,
+    "ppg": 12.2,
+    "rpg": 7.8,
+    "apg": 4.5,
+    "spg": 0.9,
+    "bpg": 1.5,
+    "topg": 2.9,
+    "fgp": 51.6,
+    "tpp": 33.3,
+    "ftp": 59.6,
+    "fg": "47-91",
+    "tp": "6-18",
+    "ft": "34-57",
+    "pts": 134,
+    "reb": 86,
+    "ast": 50,
+    "hi": 19
+   },
+   "slug": "alex-condon",
+   "img": "img/mens-basketball/alex-condon.jpg",
+   "stories": [
+    {
+     "href": "/post/a-domino-falls-in-florida-s-favor-alex-condon-returns-for-his-senior-season",
+     "text": "April 16, 2026"
+    }
+   ]
+  },
+  {
+   "no": "25",
+   "name": "Arturas Butajevas",
+   "pos": "F",
+   "cls": "Fr.",
+   "ht": "6'10\"",
+   "wt": "235",
+   "home": "Klaipeda, Lithuania",
+   "school": "Unicaja Malaga",
+   "prev": "",
+   "espnId": "5454825",
+   "stats": {
+    "gp": 5,
+    "gs": 0,
+    "mpg": 4.6,
+    "ppg": 1.8,
+    "rpg": 2.8,
+    "apg": 0.6,
+    "spg": 0,
+    "bpg": 0,
+    "topg": 0.6,
+    "fgp": 27.3,
+    "tpp": 0,
+    "ftp": 75,
+    "fg": "3-11",
+    "tp": "0-2",
+    "ft": "3-4",
+    "pts": 9,
+    "reb": 14,
+    "ast": 3,
+    "hi": 4
+   },
+   "slug": "arturas-butajevas",
+   "img": "img/mens-basketball/arturas-butajevas.jpg"
+  }
+ ],
+ "former": []
+}

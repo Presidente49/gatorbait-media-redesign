@@ -5,7 +5,7 @@ import json, pathlib, re, subprocess
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 d = json.loads((ROOT / 'sports-live/magazine-issue-basketball.json').read_text())
-sha = re.search(r'basketball-20261215/web/cover-1024\.jpg', d['cover']['image']['src']) and re.search(r'@([0-9a-f]{40})/', d['cover']['image']['src']).group(1)
+sha = re.search(r'basketball-20261215/web/cover-1024\.(?:jpg|webp)', d['cover']['image']['src']) and re.search(r'@([0-9a-f]{40})/', d['cover']['image']['src']).group(1)
 IMG = 'https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@%s/assets/creative/basketball-20261215/web/share-1200x675.jpg' % sha
 U = '?utm_source=email&utm_medium=magazine_teaser&utm_campaign=basketball_20261217'
 S = 'https://www.gatorbaitmedia.com'

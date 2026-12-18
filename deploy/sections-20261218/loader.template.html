@@ -1,0 +1,15 @@
+<!-- GBM_SECTIONS_V1 src=__SHA__ immutable=1 bundle=sports-live/section-module.js -->
+<style id="gbm-sec-shell">html.gbm-secpre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-sec-loader">(function(){
+if(window.__GBMSEC_LOADER__)return;window.__GBMSEC_LOADER__=1;
+var C=__CFG__,H=['cdn','gcore','fastly'],loaded=false,D=document.documentElement.classList;
+function on(){var p=(location.pathname||'').replace(/\/$/,'');for(var k in C)if(C[k].route===p)return k;return ''}
+function stop(){clearTimeout(window.__GBMSEC_T__);D.remove('gbm-secpre')}
+function sync(){var k=on();if(!k){stop();if(window.__GBM_SEC__&&window.__GBM_SEC__.sync)window.__GBM_SEC__.sync();return}
+window.__GBM_SEC_CFG__=C;
+if(window.__GBM_SEC__&&window.__GBM_SEC__.ready!==undefined&&window.__GBM_SEC__.sync){window.__GBM_SEC__.sync();return}
+if(loaded)return;loaded=true;D.add('gbm-secpre');window.__GBMSEC_T__=setTimeout(stop,7000);var i=0;
+function get(){var s=document.createElement('script');s.id='gbm-sec-bundle';s.async=true;s.crossOrigin='anonymous';s.integrity='__BSRI__';
+s.src='https://'+H[i]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/sports-live/section-module.js';
+s.onerror=function(){s.remove();i++;if(i<H.length)get();else{loaded=false;stop()}};document.head.appendChild(s)}get()}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

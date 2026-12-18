@@ -1,0 +1,64 @@
+{
+ "ranAt": "2026-12-18T01:59:31.782Z",
+ "report": [
+  {
+   "sport": "mens-basketball",
+   "players": 15,
+   "stats": 14,
+   "photos": 15,
+   "stories": 9,
+   "diffs": 1,
+   "unmatched": 0
+  },
+  {
+   "sport": "womens-basketball",
+   "players": 10,
+   "stats": 10,
+   "photos": 10,
+   "stories": 0,
+   "diffs": 3,
+   "unmatched": 0
+  },
+  {
+   "sport": "womens-gymnastics",
+   "players": 15,
+   "stats": 0,
+   "photos": 15,
+   "stories": 2,
+   "diffs": 0,
+   "unmatched": 0
+  },
+  {
+   "sport": "volleyball",
+   "gap": "no roster source: sports-live/hub-data/volleyball-roster.json missing and ESPN has no usable volleyball roster"
+  },
+  {
+   "sport": "soccer",
+   "gap": "no roster source: sports-live/hub-data/womens-soccer-roster.json missing and ESPN has no usable soccer roster"
+  },
+  {
+   "sport": "softball",
+   "gap": "no roster source: sports-live/hub-data/softball-roster.json missing and ESPN has no usable softball roster"
+  },
+  {
+   "sport": "baseball",
+   "gap": "no roster source: sports-live/hub-data/baseball-roster.json missing and ESPN has no usable baseball roster"
+  },
+  {
+   "sport": "swimming-diving",
+   "gap": "no roster source: sports-live/hub-data/swimming-diving-roster.json missing and ESPN has no usable swimming & diving roster"
+  },
+  {
+   "sport": "track-field",
+   "gap": "no roster source: sports-live/hub-data/track-field-roster.json missing and ESPN has no usable track & field roster"
+  },
+  {
+   "sport": "tennis",
+   "gap": "no roster source: sports-live/hub-data/tennis-roster.json missing and ESPN has no usable tennis roster"
+  },
+  {
+   "sport": "golf",
+   "gap": "no roster source: sports-live/hub-data/golf-roster.json missing and ESPN has no usable golf roster"
+  }
+ ]
+}

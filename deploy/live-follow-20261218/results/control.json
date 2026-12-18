@@ -1,0 +1,112 @@
+[
+ {
+  "w": 390,
+  "route": "/",
+  "cls": 0.0509,
+  "errKinds": [
+   "Failed to load resource: the server responded with",
+   "Access to fetch at 'https://www.youtube.com/feeds/",
+   "Failed to load resource: net::ERR_FAILED",
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 390,
+  "route": "/post/florida-won-both-halves-at-florida-state",
+  "cls": 0.0084,
+  "errKinds": [
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: the server responded with",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 390,
+  "route": "/magazine",
+  "cls": 0.0088,
+  "errKinds": [
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 390,
+  "route": "/recruiting",
+  "cls": 0,
+  "errKinds": [
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 390,
+  "route": "/about",
+  "cls": 0,
+  "errKinds": [
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 1366,
+  "route": "/",
+  "cls": 0.0307,
+  "errKinds": [
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_FAILED",
+   "ReferenceError: wixTagManager is not defined",
+   "Failed to load resource: the server responded with",
+   "loadAndRegisterComponent -> Component loader for t",
+   "Access to fetch at 'https://www.youtube.com/feeds/",
+   "\n\t\t\t\t\t\tWidget with widgetId: c8e6cca8-3a46-4dd5-8a",
+   "OOI component c8e6cca8-3a46-4dd5-8ae4-9a809e2d2939",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 1366,
+  "route": "/post/florida-won-both-halves-at-florida-state",
+  "cls": 0.0096,
+  "errKinds": [
+   "ReferenceError: wixTagManager is not defined",
+   "Failed to load resource: the server responded with",
+   "Receiving patch before init {type: PATCH, patchNum",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 1366,
+  "route": "/magazine",
+  "cls": 0.0558,
+  "errKinds": [
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_FAILED",
+   "ReferenceError: wixTagManager is not defined",
+   "Failed to load resource: the server responded with",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 1366,
+  "route": "/recruiting",
+  "cls": 0.845,
+  "errKinds": [
+   "Access to script at 'https://fpnjvu-c5ea78abc3cf09",
+   "Failed to load resource: net::ERR_FAILED",
+   "ReferenceError: wixTagManager is not defined",
+   "Failed to load resource: the server responded with",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ },
+ {
+  "w": 1366,
+  "route": "/about",
+  "cls": 0.0014,
+  "errKinds": [
+   "ReferenceError: wixTagManager is not defined",
+   "Failed to load resource: the server responded with",
+   "Failed to load resource: net::ERR_CERT_COMMON_NAME"
+  ]
+ }
+]

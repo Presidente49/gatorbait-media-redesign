@@ -1,0 +1,19 @@
+<!-- GBM_LIVE_FOLLOW_V1 src=ffffffffffffffffffffffffffffffffffffffff bundle=sports-live/live-follow.js worker=live-now.gatorbaitmedia.workers.dev route=all loadOnce=true -->
+<script id="gbm-lf-loader">(function(){
+if(window.__GBMLF_LOADER__)return;window.__GBMLF_LOADER__=1;
+var API='https://live-now.gatorbaitmedia.workers.dev/live.json',EVERY=60000,bad=0,busy=false,loading=false,t=0,lastAt=0,ID=/^[\w-]{11}$/;
+function q(k){try{return new URLSearchParams(location.search).get(k)}catch(e){return null}}
+function ok(j){return !!(j&&j.live===true&&typeof j.videoId==='string'&&ID.test(j.videoId))}
+function load(){if(loading)return;loading=true;var H=['cdn','gcore','fastly'],n=0;(function add(){var s=document.createElement('script');s.id='gbm-lf-bundle';s.async=true;s.integrity='sha256-iIDQgSuwLFUu677OLeaFWuTE6NpQ1bky3U+zn8g0WQ0=';s.crossOrigin='anonymous';s.src='https://'+H[n]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@ffffffffffffffffffffffffffffffffffffffff/sports-live/live-follow.js';s.onerror=function(){s.remove();if(++n<H.length)add();else loading=false};document.head.appendChild(s)})()}
+function apply(p){if(window.__GBM_LF__&&window.__GBM_LF__.ready){window.__GBM_LF__.update(p)}else if(p){window.__GBM_LF_PENDING__=p;load()}}
+function poll(){if(busy||document.hidden)return;busy=true;lastAt=Date.now();
+fetch(API,{credentials:'omit',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){bad=0;apply(ok(j)?j:null)}).catch(function(){if(++bad>=3)apply(null)}).then(function(){busy=false})}
+function start(){
+var g=q('gblive');
+if(g==='1'){apply({live:true,videoId:'4mtQLup8NdY',title:'Preview: The Buddy Martin Show',preview:true});return}
+if(g==='0'){try{Object.keys(sessionStorage).forEach(function(k){if(k.indexOf('gbmlf:x:')===0)sessionStorage.removeItem(k)})}catch(e){}}
+poll();t=setInterval(poll,EVERY);
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastAt>20000)poll()})}
+function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(start,{timeout:4000})}
+if(document.readyState==='complete')idle();else window.addEventListener('load',idle,{once:true});
+})();</script>

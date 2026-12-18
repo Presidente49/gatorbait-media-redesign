@@ -9,7 +9,7 @@ function itemNode(h) {
   const tag = n => [...h.matchAll(new RegExp('<' + n + '(?: [^>]*)?>([\\s\\S]*?)</' + n + '>', 'g'))].map(m => ({ textContent: un(m[1]), getAttribute: () => '' }));
   return { getElementsByTagName: n => n === 'enclosure' ? [{ getAttribute: () => (h.match(/enclosure url="([^"]+)"/) || [])[1] }] : tag(n), getElementsByTagNameNS: (ns, n) => tag('dc:' + n) };
 }
-function el(tag) { return { tag, style: {}, children: [], attrs: {}, id: '', className: '', classList: { add() {}, remove() {} }, setAttribute(k, v) { this.attrs[k] = v; }, removeAttribute() {}, appendChild(c) { this.children.push(c); c.parentNode = this; }, insertBefore(c) { c.parentNode = this; this.inserted = c; }, querySelector() { return null; }, querySelectorAll() { return []; }, insertAdjacentHTML() {}, set innerHTML(v) { this._h = v; }, get innerHTML() { return this._h; } }; }
+function el(tag) { return { tag, style: {}, children: [], attrs: {}, id: '', className: '', classList: { add() {}, remove() {} }, setAttribute(k, v) { this.attrs[k] = v; }, removeAttribute() {}, hasAttribute() { return false; }, appendChild(c) { this.children.push(c); c.parentNode = this; }, insertBefore(c) { c.parentNode = this; this.inserted = c; }, querySelector() { return null; }, querySelectorAll() { return []; }, insertAdjacentHTML() {}, set innerHTML(v) { this._h = v; }, get innerHTML() { return this._h; } }; }
 const fr = el('div'); fr.parentNode = el('div');
 const head = el('head'); const created = [];
 const doc = { head, createElement: t => { const e = el(t); created.push(e); return e; }, getElementById: () => null, querySelector: s => /feed-page-root/.test(s) ? fr : null, fonts: null };

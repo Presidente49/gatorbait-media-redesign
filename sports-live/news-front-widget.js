@@ -1,4 +1,4 @@
-/* GatorBait News front page, build 95899340. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
+/* GatorBait News front page, build 26d4d3e3. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
 (function () {
 'use strict';
 var D = document, H = D.documentElement, W = window;
@@ -247,6 +247,22 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
       }).catch(function () {}).then(function () { setTimeout(next, 600); });
     })();
   }
+  function place() {
+    var fr = feedRoot(); if (!fr || !fr.parentNode || !root) return false;
+    if (root.parentNode !== fr.parentNode || root.nextSibling !== fr) fr.parentNode.insertBefore(root, fr);
+    if (!fr.hasAttribute('inert')) { fr.setAttribute('inert', ''); fr.setAttribute('aria-hidden', 'true'); }
+    return true;
+  }
+  // Wix re-renders the page container while it hydrates and can drop a node added by script: put the front page back for 14 s.
+  function keep() {
+    if (!W.MutationObserver || !D.body) return;
+    var t0 = Date.now(), mo = new MutationObserver(function () {
+      if (Date.now() - t0 > 14000) return mo.disconnect();
+      if (root && !W.__GBM_NF_FAIL__ && (!root.isConnected || root.nextSibling !== feedRoot())) place();
+    });
+    mo.observe(D.body, { childList: true, subtree: true });
+    setTimeout(function () { mo.disconnect(); }, 14000);
+  }
   function start() {
     var st = D.createElement('style'); st.id = 'gbm-nf-style'; st.textContent = CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '');
     if (!D.getElementById('gbm-nf-style')) (D.head || H).appendChild(st);
@@ -266,10 +282,9 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
       setVw();
       root = D.createElement('section'); root.id = 'gbm-nf'; root.setAttribute('aria-label', 'GatorBait News front page');
       root.innerHTML = bodyHtml(items);
-      fr.parentNode.insertBefore(root, fr);
-      fr.setAttribute('inert', ''); fr.setAttribute('aria-hidden', 'true');
+      place();
       var j = D.createElement('script'); j.type = 'application/ld+json'; j.id = 'gbm-nf-ld'; j.textContent = ld(items); (D.head || H).appendChild(j);
-      H.classList.add('gbm-np-on'); H.classList.remove('gbm-np-pre');
+      H.classList.add('gbm-np-on'); H.classList.remove('gbm-np-pre'); keep();
       W.__GBM_NP_OK__ = 1; W.__GBM_NF_OK__ = 1; W.__GBM_NF_FALL__ = null;
       setTimeout(function () { topUp(items); }, 1500);
     }).catch(function (e) { fail(e && e.message || e); });

@@ -47,3 +47,25 @@ G. Connect Search Console so we can see News and Discover numbers (needs Brenden
 
 ## Not allowed
 No clickbait headlines, no misleading dates, no hidden or crawler-only text, no copying other outlets, no unlabeled promotion dressed as news.
+
+
+## Titles, keywords and in-house links (Dec. 18, 2026, Brenden)
+- **Page title** 60 characters or fewer, main keyword first, brand last. The GatorBait News page: "Florida Gators News Today: GatorBait News" (41).
+- **Meta description** 120 to 160 characters and it names football, basketball, recruiting, the transfer portal and The Buddy Martin Show. Set on the Wix category (`description` plus `seoData`), not in an embed. GatorBait News: 144 characters.
+- **Headings.** One h1 per page, the page name ("GatorBait News"). Section headings are real h2 and carry the search term: Florida Gators Football News, Gators Basketball, Gators Recruiting and Transfer Portal, The Buddy Martin Show, Gators Columns, More Gators News. Story titles are h3.
+- **Keyword set** (use the same words everywhere, never stuffed): Florida Gators, UF, Gator football, Gator basketball, recruiting, transfer portal, SEC. Image alt text is the headline (it carries the player and team names) plus "(photo: GatorBait Media)".
+- **Everything stays on gatorbaitmedia.com.** Every link goes to our stories, our category pages or our own tools. Each section ends with "More in [section]" to our category page. The "Gators Tools" row links only to pages that returned 200 on Dec. 18: /florida-football-roster, /schedule, /groups (football stats), /gatorbait-media-blogs/categories/gator-recruiting (recruiting tracker), /the-buddy-martin-show, /magazine, /search, /pricing-plans. Pending (404 today, do not link until built): a scores or live scoreboard page, a dedicated football schedule page, a basketball roster, a separate portal tracker, game pages. Source credits stay plain text. Run `node tools/check-no-outbound-links.mjs <files>` on every embed or bundle before it ships.
+
+## Google News readiness: GatorBait News page (Dec. 18, 2026, live embed `29d559b0` rev 16)
+Checked on the live page with curl on the raw HTML and a rendered-DOM read (Firecrawl, no browser). Evidence is counts only.
+
+| # | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Story links are real `<a href>` to our /post/ URLs | PARTIAL | curl without JavaScript: 10 distinct own `/post/` anchors from the native Wix list (kept in the DOM, clipped, never removed; it lists the GatorBait News category itself). The sectioned layout is built by script from `/blog-feed.xml`: the rendered DOM has 23 story links, each `<h3><a href>` with the headline as the text. Googlebot renders script; the RSS feed is the feed we give Google. A fully static version needs a Wix-side change (not possible from an embed). |
+| 2 | JSON-LD CollectionPage + ItemList + BreadcrumbList, one canonical, indexable | PASS (rendered) | Rendered DOM: `@graph` of CollectionPage, BreadcrumbList, ItemList (23 items: position, url, name, `datePublished` ISO, image 1200 wide, author). Added by script, so curl without script shows only NewsMediaOrganization. Canonical `https://www.gatorbaitmedia.com/gatorbait-media-blogs/categories/gatorbait-news`, robots `index, max-image-preview:large`, no noindex, no redirect (curl). |
+| 3 | Card has `<time datetime>`, byline, thumbnail with alt, width, height; lead >= 1200 px | PASS | Rendered DOM: 23 `<time datetime>`, 23 images all with width, height and alt; lead requested at w_1600 (source file size is Wix's). |
+| 4 | h2 sections, h3 titles, `<section>`, `<nav>`, no text in images | PASS | Rendered DOM: 8 h2, 23 h3, 6 sections, 2 navs (section chips, Gators Tools). |
+| 5 | One h1 | PASS (rendered), PARTIAL (curl) | Rendered DOM: 1 h1. Server HTML still carries the native page h1 and the site-wide logo h1; the widget turns both into divs on this route after load. Fix at the source is a Wix Editor job. |
+| 6 | Paid stories: teaser only, normal link | PASS | Cards use the feed excerpt only; stories whose excerpt says All Access get an "All Access" label; nothing hidden. |
+| 7 | No layout shift, lazy images, LCP image preloaded | PASS (by design, not lab-measured) | 22 of 23 images `loading=lazy`, lead `fetchpriority=high` plus a preload link added when the feed arrives; every image has width and height; skeleton holds the space. Lab CLS and LCP not measured (no browser). |
+| 8 | URL unchanged, RSS is the feed | PASS | Same URL; `/blog-feed.xml` returns 20 items, 200. |

@@ -1079,3 +1079,55 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - A one-off trigger and the standing 8:58 routine both fired the same show post; one worker had to reconcile them.
 
 **The rule:** every routine that creates a post queries for the title (and date) across drafts and published first, and updates the existing post instead of creating. Added to `docs/jobs/README.md` as a duplicate-guard line for the routine prompt. When a one-off trigger overlaps a standing routine, delete or pause the one-off.
+
+## Lesson 146: covers get the pre-publish gate before any publish (Dec. 18, 2026)
+**Trigger:** a repeated photo and clipped heads shipped on live stories (Dec. 18).
+
+**The rule:** run the pre-publish cover/SEO gate (PR #815, `tools/cover-gate`) before any publish.
+- Check the cover at 16:9, 1:1 and 4:5; heads must have room in all three.
+- A game story gets a photo of that game.
+- No photo already used on a recent story.
+
+**Check:** the gate output is pasted in the #34 receipt before the publish call.
+
+## Lesson 147: set the story order at publish time, not afterward (Dec. 18, 2026)
+**Trigger:** stories published Dec. 18 sat above the columnist lead on the front page.
+
+**The rule:** apply the `firstPublishedDate` rule in the same step as the publish. Do not leave it for a cleanup pass.
+
+**Check:** read the front page after the publish; the columnist lead is still first.
+
+## Lesson 148: paywall text must match the gate, and be tested logged out (Dec. 18, 2026)
+**Trigger:** a Wix plan-gated post showed the Site Fixer card text to every visitor.
+
+**The rule:** the card text says what the gate does (All Access only). After any gating change, test logged out for leaks in page source, og tags, JSON-LD, the feed and the sitemap.
+
+**Check:** all five surfaces show only the teaser, with no gated body text.
+
+## Lesson 149: gift path is one path, swapped in place (Dec. 18, 2026)
+**Trigger:** gift promo was stacked at the top of pages.
+
+**The rule:** do not stack promo at the top of a page; swap the existing block in place. There is one gift path: sign up with the recipient's email and MEMBER49. Never point to the separate gift product.
+
+**Check:** the page has no new top block, and every gift link or line names MEMBER49 only.
+
+## Lesson 150: Google News status and what to add (Dec. 18, 2026)
+**Trigger:** the ask to get listed in Google News.
+
+**The rule:** we already appear in Google News search. Discover and Top Stories need `max-image-preview:large`, `isAccessibleForFree` markup on gated posts, and editorial standards and corrections pages. Publisher Center needs Brenden's Google login; a worker cannot apply.
+
+**Check:** the rendered page carries each item, and the Publisher Center step is listed as Brenden's.
+
+## Lesson 151: explainers are checked against live status at publish (Dec. 18, 2026)
+**Trigger:** the oversight explainer depended on legislation still moving.
+
+**The rule:** at publish, verify the live legislative status. Attribute secondhand lines. Cut what a primary source cannot confirm. Schedule an update after each pending vote.
+
+**Check:** every status claim has a dated source; an update task exists for each pending vote.
+
+## Lesson 152: have a fallback photo plan before scraping (Dec. 18, 2026)
+**Trigger:** the classifier blocked a worker from scraping floridagators.com.
+
+**The rule:** do not depend on one scrape. Plan the fallback first: the media bin, then Chris Spears frames. Do not try to get around the block.
+
+**Check:** the task names its photo source and its fallback before work starts.

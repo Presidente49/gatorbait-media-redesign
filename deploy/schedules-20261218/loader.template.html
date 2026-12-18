@@ -1,17 +1,17 @@
 <!-- GBM_SCHEDULE_V1 pin=__SHA__ immutable=1 bundle=sports-live/schedule-widget.js routes=/florida-football-schedule,/florida-basketball-schedule,/florida-baseball-schedule -->
 <style id="gbm-sched-shell">html.gbm-spre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-sched-loader">(function(){
-if(window.__GBMS_LOADER__)return;window.__GBMS_LOADER__=1;
+if(window.__GBMSCH_LOADER__)return;window.__GBMSCH_LOADER__=1;
 var SHA='__SHA__',REPO='Presidente49/gatorbait-media-redesign',HOSTS=['cdn','fastly','gcore'],BUNDLE_INT='__BUNDLE_INT__',
 ROUTES={'/florida-football-schedule':['football'],'/florida-basketball-schedule':['mens-basketball','womens-basketball'],'/florida-baseball-schedule':['baseball']},
 INT=__DATA_INT__,H=document.documentElement.classList,loaded=false,tried=0;
 function base(i){return 'https://'+HOSTS[i]+'.jsdelivr.net/gh/'+REPO+'@'+SHA+'/'}
 window.__GBM_SCHED_CFG__={sha:SHA,hosts:HOSTS.map(function(h,i){return base(i).replace(SHA+'/','')}),int:INT,routes:ROUTES};
 function key(){var p=(location.pathname||'').replace(/\/+$/,'')||'/';return ROUTES[p]||window.__GBM_SCHED_FORCE__}
-function stop(){clearTimeout(window.__GBMS_T__);H.remove('gbm-spre')}
+function stop(){clearTimeout(window.__GBMSCH_T__);H.remove('gbm-spre')}
 function add(){var s=document.createElement('script');s.async=true;s.src=base(tried)+'sports-live/schedule-widget.js';s.integrity=BUNDLE_INT;s.crossOrigin='anonymous';
 s.onerror=function(){s.remove();if(++tried<HOSTS.length)add();else{loaded=false;tried=0;stop()}};s.onload=function(){setTimeout(stop,300)};document.head.appendChild(s)}
 function sync(){if(!key()){stop();if(window.__GBM_SCHED__)window.__GBM_SCHED__.sync();return}
 if(window.__GBM_SCHED__&&window.__GBM_SCHED__.ready){stop();window.__GBM_SCHED__.sync();return}
-if(loaded){if(window.__GBM_SCHED__)window.__GBM_SCHED__.sync();return}loaded=true;H.add('gbm-spre');window.__GBMS_T__=setTimeout(stop,7000);add()}
+if(loaded){if(window.__GBM_SCHED__)window.__GBM_SCHED__.sync();return}loaded=true;H.add('gbm-spre');window.__GBMSCH_T__=setTimeout(stop,7000);add()}
 sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
 })();</script>

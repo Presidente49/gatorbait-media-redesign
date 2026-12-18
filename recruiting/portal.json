@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-18",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed.",
+    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing.",
     "windows": [
       {
         "sport": "football",
@@ -150,6 +150,13 @@
         "readDate": "2026-12-16",
         "ok": true,
         "result": "No 2026-27 portal move announced in the team news reviewed."
+      },
+      {
+        "label": "TWO·DEEP (re-read Dec. 18)",
+        "url": "https://www.thetwodeep.com/college/florida/portal",
+        "readDate": "2026-12-18",
+        "ok": true,
+        "result": "Ten outgoing announcements; page updated Dec. 17, 3:10 p.m. ET. No new Florida entry."
       }
     ]
   },

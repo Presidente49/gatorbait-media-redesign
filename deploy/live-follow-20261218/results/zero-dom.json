@@ -1,0 +1,72 @@
+[
+ {
+  "case": "live:false",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "flag-off",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "503 could not tell",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "network failure",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "garbage json",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "html 200",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "live:true no id",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "live:true bad id",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "live:\"true\" string",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ },
+ {
+  "case": "empty object",
+  "workerCalls": 2,
+  "nodesVsControl": 1,
+  "bundleRequests": 0,
+  "ourNodes": 1
+ }
+]

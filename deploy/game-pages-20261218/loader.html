@@ -1,0 +1,17 @@
+<!-- GBM_GAME_V1 pin=d1cd2a91c932012eac863932b1518e600157d277 immutable=1 bundle=sports-live/game-widget.js routes=/florida-game(?g=<espn game id>) preview=?gbmgame=<espn game id> -->
+<style id="gbm-game-shell">html.gbm-gpre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-game-loader">(function(){
+if(window.__GBMGAME_LOADER__)return;window.__GBMGAME_LOADER__=1;
+var SHA='d1cd2a91c932012eac863932b1518e600157d277',REPO='Presidente49/gatorbait-media-redesign',HOSTS=['cdn','gcore','fastly'],BUNDLE_INT='sha384-06gNQBwZDGVrG3H+G/smSUPe0v5O3fvK+mJ8LtEbGG2sBBD0Uep1YMtdODBPev2j',ROUTE='/florida-game',PV='gbmgame',
+INT={"index":"sha384-tdE0/X55je+MMjojCLIgrNyuPTqP5qCOsWdD6g3Ken/cWvcrWYLjUBNgUj/sKmeo"},H=document.documentElement.classList,loaded=false,tried=0;
+function base(i){return 'https://'+HOSTS[i]+'.jsdelivr.net/gh/'+REPO+'@'+SHA+'/'}
+window.__GBM_GAME_CFG__={sha:SHA,hosts:HOSTS.map(function(h,i){return base(i).replace(SHA+'/','')}),int:INT,route:ROUTE,previewParam:PV};
+function on(){var p=(location.pathname||'').replace(/\/+$/,'')||'/';return p===ROUTE||new RegExp('[?&]'+PV+'=\\d{6,12}(&|$)').test(location.search||'')}
+function stop(){clearTimeout(window.__GBMGAME_T__);H.remove('gbm-gpre')}
+function add(){var s=document.createElement('script');s.async=true;s.src=base(tried)+'sports-live/game-widget.js';s.integrity=BUNDLE_INT;s.crossOrigin='anonymous';
+s.onerror=function(){s.remove();if(++tried<HOSTS.length)add();else{loaded=false;tried=0;stop()}};s.onload=function(){setTimeout(stop,300)};document.head.appendChild(s)}
+function sync(){if(!on()){stop();if(window.__GBM_GAME__)window.__GBM_GAME__.sync();return}
+if(window.__GBM_GAME__&&window.__GBM_GAME__.ready){stop();window.__GBM_GAME__.sync();return}
+if(loaded){if(window.__GBM_GAME__)window.__GBM_GAME__.sync();return}loaded=true;H.add('gbm-gpre');window.__GBMGAME_T__=setTimeout(stop,7000);add()}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+var lp=location.pathname+location.search;setInterval(function(){var c=location.pathname+location.search;if(c!==lp){lp=c;sync()}},700);
+})();</script>

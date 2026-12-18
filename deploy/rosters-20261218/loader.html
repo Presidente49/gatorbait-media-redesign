@@ -1,0 +1,15 @@
+<!-- GBM_ROSTERS_V1 sha=03e4b5176f322c98335677096f30a615dfaaa51f routes=/florida-football-roster -->
+<style id="gbm-rs-shell">html.gbm-rspre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-rs-loader">(function(){
+if(window.__GBM_RSL__)return;window.__GBM_RSL__=1;
+var C=window.__GBM_ROSTERS__={"sha":"03e4b5176f322c98335677096f30a615dfaaa51f","hosts":["cdn.jsdelivr.net","gcore.jsdelivr.net","fastly.jsdelivr.net"],"routes":[{"re":"^/florida-football-roster/?$","sport":"football"}],"nav":[["football","Football","/florida-football-roster"]],"promoUntil":"2027-01-01T05:00:00Z","sri":{"football":"sha384-eC8UGtwFxqAR9wEQXNjuaLRHTd7KxjPh5bRsXBqGP13Zs1tBSfuBZ0Umf20fNO0z"}},B="sha384-qh/bk73bCERqxh3/c8OWndrJV04cUushlZvjEBlO0spitjDiicZj5eOiEHEhSHIB",H=document.documentElement,st=0,busy=0;
+function on(){var p=(location.pathname||'').replace(/\/+$/,'')||'/';for(var i=0;i<C.routes.length;i++){if(new RegExp(C.routes[i].re).test(p))return 1}return 0}
+function stop(){H.classList.remove('gbm-rspre')}
+function add(i){if(i>=C.hosts.length){busy=0;stop();return}
+var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.integrity=B;s.src='https://'+C.hosts[i]+'/gh/Presidente49/gatorbait-media-redesign@'+C.sha+'/sports-live/rosters/roster-section.js';
+s.onerror=function(){s.remove();add(i+1)};document.head.appendChild(s)}
+function sync(){if(!on()){stop();if(window.__GBM_RS__&&window.__GBM_RS__.sync)window.__GBM_RS__.sync();return}
+if(window.__GBM_RS__&&window.__GBM_RS__.booted){window.__GBM_RS__.sync();return}
+if(busy)return;busy=1;H.classList.add('gbm-rspre');setTimeout(stop,7000);add(0)}
+var lp=location.pathname;setInterval(function(){if(location.pathname!==lp){lp=location.pathname;sync()}},400);
+window.addEventListener('popstate',sync);sync();
+})();</script>

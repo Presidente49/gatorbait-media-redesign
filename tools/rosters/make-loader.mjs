@@ -3,7 +3,7 @@
 //   node tools/rosters/make-loader.mjs <40-hex-commit-sha> [--out deploy/rosters-20261218/loader.html] [--routes-only-test]
 // The loader is small (well under the 15,000-character Wix embed cap): it sets window.__GBM_ROSTERS__ (pinned sha, SRI for each data file,
 // route table, host list), hides the host page while a roster route loads, then adds the module script with an integrity attribute,
-// trying fastly.jsdelivr.net, then gcore, then cdn.jsdelivr.net. Data files are fetched by the module with the same integrity values.
+// trying cdn.jsdelivr.net, then gcore, then fastly (whichever serves a fresh commit). Data files are fetched by the module with the same integrity values.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -15,7 +15,7 @@ export const ROUTES = [
   { re: '^/florida-football-roster/?$', sport: 'football' },
 ];
 export const NAV = [['football', 'Football', '/florida-football-roster']];
-export const HOSTS = ['fastly.jsdelivr.net', 'gcore.jsdelivr.net', 'cdn.jsdelivr.net'];
+export const HOSTS = ['cdn.jsdelivr.net', 'gcore.jsdelivr.net', 'fastly.jsdelivr.net'];
 export const sri = (file) => 'sha384-' + crypto.createHash('sha384').update(fs.readFileSync(path.join(ROOT, file))).digest('base64');
 
 export function loaderHtml(sha) {

@@ -45,7 +45,7 @@ test('loader embed is small, pinned, and carries SRI', () => {
   assert.ok(html.includes(sri('sports-live/rosters/roster-section.js')));
   assert.ok(html.includes(sri('sports-live/rosters/football.json')));
   assert.ok(html.includes('"sha":"' + SHA + '"') && html.includes('gatorbait-media-redesign@'), 'commit pin');
-  assert.ok(/fastly\.jsdelivr\.net/.test(html) && /gcore\.jsdelivr\.net/.test(html));
+  assert.ok(/cdn\.jsdelivr\.net/.test(html) && /gcore\.jsdelivr\.net/.test(html));
   assert.ok(new RegExp(ROUTES[0].re).test('/florida-football-roster') && !new RegExp(ROUTES[0].re).test('/roster'), 'route is the football roster page only');
   assert.throws(() => loaderHtml('main'), /40-hex/);
 });

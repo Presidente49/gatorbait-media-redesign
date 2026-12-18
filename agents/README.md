@@ -13,6 +13,7 @@ These are reusable bounded worker definitions under the existing controller. The
 | gatorbait-recruiting-desk | Recruiting, portal and NIL under the two-outlet rule | [Team roster](../docs/team/TEAM.md) |
 | gatorbait-design-desk | Codex briefs and QC of returned art | [Team roster](../docs/team/TEAM.md) |
 | gatorbait-muse-handoff | Art briefs and provenance, exact-item social packets and honest delivery states under Jarvis (Muse seat retired for new work) | [Muse handoff](gatorbait-muse-handoff.md) |
+| gatorbait-learning-desk | After every task: lessons, checklist fixes, new agent roles, guards | [Learning desk](../.claude/agents/gatorbait-learning-desk.md) |
 
 Project Codex definitions live in `.codex/agents/*.toml` and Claude definitions in `.claude/agents/*.md`. Both load these portable briefs and canonical skills. Models, reasoning effort, provider permissions and connections inherit from the parent; definitions grant no additional access. Hosts must load/discover the updated project before use. This commit does not prove any running agent or automated intake.
 

@@ -1052,3 +1052,8 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - Playwright ESM scripts ignore NODE_PATH; write CommonJS (`require`) and launch with `proxy: { server: process.env.HTTPS_PROXY }`.
 - A stale `git worktree` directory or branch name can block a new one; use `git worktree add -B` with a fresh path.
 - A loader pinned to a branch commit stays live until re-pinned; never rebase a branch with a live pin.
+
+## Lesson 141: improve on every task and add agents freely (Dec. 17, 2026)
+- Brenden: "We just wanna be improving every single time on every single task ... if we need to make another agent, that's better ... as agentic as we can."
+
+**The rule:** after each finished task, hand the report to the `gatorbait-learning-desk` agent, which records a new lesson, drafts any missing agent role or guard, and returns a short result. Spawn a new specialist whenever the work is separable. Run independent workers in parallel under one controller and one writer per object.

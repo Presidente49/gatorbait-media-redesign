@@ -6,8 +6,10 @@
    Compact by design below the board: it sits above the Recruiting section's story list, so the summaries show and every list is a closed <details>. */
 (function () {
   'use strict';
-  var BUILD = '__BUILD__', FEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json';
-  var PFEED = 'https://presidente49.github.io/gatorbait-media-redesign/recruiting/portal.json';
+  /* Data files come from our own commit-pinned jsDelivr copy, the same pin this bundle was loaded from (nothing loads from a third-party host). With no pin to read, the inlined snapshot below stands. */
+  var PIN = ((document.currentScript && document.currentScript.src || '').match(/\/gh\/Presidente49\/gatorbait-media-redesign@([0-9a-f]{40})\//) || [])[1] || '';
+  var BUILD = '__BUILD__', DATA = PIN ? 'https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@' + PIN + '/recruiting/' : '';
+  var FEED = DATA && DATA + 'recruits.json', PFEED = DATA && DATA + 'portal.json';
   var SNAP = /*RECRUITS*/null/*RECRUITS-END*/;
   var PSNAP = /*PORTAL*/null/*PORTAL-END*/;
   /* Keys that never travel to this bundle. The build reads this same pattern to make both snapshots. `bio` and `photo` are the Signee Board's
@@ -444,14 +446,14 @@
   function feed() {
     if (feedP || CFG.feed === '') return feedP;
     var p = window.__GBM_RECRUIT_FEED__;
-    if (!p && window.fetch) p = fetch((CFG.feed || FEED) + '?b=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : null; });
+    if (!p && window.fetch && (CFG.feed || FEED)) p = fetch(CFG.feed || FEED).then(function (r) { return r.ok ? r.json() : null; });
     if (p) feedP = Promise.resolve(p).then(accept, function () {});
     return feedP;
   }
   function pfeed() {
     if (portalP || CFG.portalFeed === '') return portalP;
     var p = window.__GBM_PORTAL_FEED__;
-    if (!p && window.fetch) p = fetch((CFG.portalFeed || PFEED) + '?b=' + Math.floor(Date.now() / 3e5)).then(function (r) { return r.ok ? r.json() : null; });
+    if (!p && window.fetch && (CFG.portalFeed || PFEED)) p = fetch(CFG.portalFeed || PFEED).then(function (r) { return r.ok ? r.json() : null; });
     if (p) portalP = Promise.resolve(p).then(acceptP, function () {});
     return portalP;
   }

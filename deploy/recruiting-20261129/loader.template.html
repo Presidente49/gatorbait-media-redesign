@@ -8,7 +8,7 @@ function sync(){if(!on()){stop();return}
 if(window.__GBM_RECRUIT__||loaded)return;
 loaded=true;H.add('gbm-rtpre');window.__GBMRT_T__=setTimeout(stop,7000);
 window.__GBM_RECRUIT_CFG__={keep:true};
-try{window.__GBM_RECRUIT_FEED__=fetch('https://presidente49.github.io/gatorbait-media-redesign/recruiting/recruits.json?b='+Math.floor(Date.now()/3e5)).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}catch(e){}
+try{window.__GBM_RECRUIT_FEED__=fetch('https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__SHA__/recruiting/recruits.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})}catch(e){}
 window.__GBM_BOARD_P__=new Promise(function(r){var b=document.createElement('script');b.id='gbm-recruit-board-bundle';b.async=true;b.src=B+'recruiting-board.js';b.onload=function(){r(1)};b.onerror=function(){r(0)};document.head.appendChild(b)});
 var s=document.createElement('script');s.id='gbm-recruit-bundle';s.async=true;s.src=B+'recruiting-tracker.js';s.onerror=function(){loaded=false;stop()};s.onload=function(){setTimeout(stop,1500)};document.head.appendChild(s)}
 sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);

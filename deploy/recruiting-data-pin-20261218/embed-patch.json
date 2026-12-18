@@ -1,0 +1,8 @@
+{
+ "embed": "334a3a8d-779b-4a77-bc5d-9b0f03b2ff10",
+ "revisionBefore": "21",
+ "revisionAfter": "22",
+ "category": "ESSENTIAL",
+ "old": "function data(file){return fetch('https://presidente49.github.io/gatorbait-media-redesign/recruiting/'+file+'.json?b='+Math.floor(Date.now()/3e5)).then(",
+ "new": "function data(file){return fetch('https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@470e8503d2d50af1cef39124b85009cc6b22e556/recruiting/'+file+'.json').then("
+}

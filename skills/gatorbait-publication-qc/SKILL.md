@@ -27,6 +27,10 @@ Resolve missing current identities with read-only discovery. Never reuse remembe
 4. Keep every title, author, image, alt and destination attached to the same story. Do not borrow the next article's image as a fallback or apply the current article's headline as alt text to unrelated recommendations. If a story has no verified image, report it honestly.
 5. Preserve the current editorial order without changing publication dates. Rays/secondary baseball stays compact supporting coverage under the current owner direction, even if another feature is absent. The broader landing-page redesign remains a separate deferred discussion.
 
+## Pre-publish cover and SEO gate (Dec. 18, 2026)
+
+Before a story is called ready, and again on every posted-story check, run the nine-line gate in [docs/team/PIPELINE.md](../../docs/team/PIPELINE.md#pre-publish-cover-and-seo-gate-dec-18-2026) and `python3 tools/cover-gate/cover_gate.py <slug>` (read-only). The checks that most often fail, from Dec. 18: a cover from another game of the same team (the Dec. 14 press-conference frame on the Dec. 17 recap), the same photograph under a new media id inside the newest 22 covers, a portrait photo whose 16:9 crop lands on the chin, a meta description over 160 characters because the excerpt is a full paragraph, and a SEO title over 60 characters. Return each as a finding with the smallest fix: an in-place `UPDATE_PUBLISH` of the cover on the existing post, never a new post, a re-date or a replayed email. Heads must be inspected by eye at the card, the Latest strip, the post hero and the 1:1 and 4:5 share crops; a face detector is an aid, not proof.
+
 ## Verify media and the complete article
 
 - Read the native saved custom cover, matching hero, `media.displayed: true`, original dimensions and media-manager `READY` status. Temporary links and a body photograph do not establish a native feed cover.

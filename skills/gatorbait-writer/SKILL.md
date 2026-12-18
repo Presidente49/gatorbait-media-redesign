@@ -78,6 +78,10 @@ Quick-check scope for trusted writers (Oct. 19 clarification): score, core box-s
 - No outside link nodes in stories: cite sources as plain text (Brenden, Dec. 17; CI guard `tools/check-no-outbound-links.mjs`).
 - A post with `hasUnpublishedChanges` is being edited by someone in the Editor: read the published version, flag, do not re-save over it.
 
+### Pre-publish cover and SEO gate (required before Step 7)
+
+Run the full gate in [docs/team/PIPELINE.md](../../docs/team/PIPELINE.md#pre-publish-cover-and-seo-gate-dec-18-2026) and, after the first publish, `python3 tools/cover-gate/cover_gate.py <slug>`. In short: the cover is from this game and this subject; it is not among the newest 22 covers (same photo, any crop); the head has room at the 16:9 card, Latest strip, post page and 1:1 and 4:5 share crops (pre-crop tall photos to 16:9); alt text names who, game, date and credit; `media` has id, size and `displayed`; `og:image` is set; SEO title 60 characters or fewer, description and excerpt 120 to 160, slug, 3 to 5 tags; `NewsArticle` data present; the publish date is the real one. The copy desk fills the gate in the filing; "I did not check" is a FAIL.
+
 ## Step 7: Publishing and approval (current routing)
 
 - **Writer filings** (Buddy Martin, Franz Beard, Loren Meadows, Eddie Gilley, Carlton Reese, Chris Spears; email or Writer Portal): copy desk, then publish under that writer's byline and member without asking (Brenden, Nov. 2, 2026).

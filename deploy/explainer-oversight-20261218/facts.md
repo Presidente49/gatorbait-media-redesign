@@ -15,7 +15,7 @@ Status key: C = confirmed (done, on a primary record), P = proposed or pending, 
 - **Internal links used:** /post/florida-gators-2027-returning-players (read live Dec. 18, published Dec. 17); /post/recruiting-notebook-tight-end-heze-kent-re-signs-with-florida-for-2027 (slug supplied by the controller; not opened by the writer; confirm it is live before publish).
 - **Pull-quote candidates (on the record, read today):**
   1. "The House voted today to protect the great American tradition of college sports. The Protect College Sports Act puts student athletes first by establishing clear, national rules that will preserve scholarships and roster spots for future generations of Americans to earn an education and play the sports they love." Sen. Ted Cruz, R-Texas, Senate Commerce Committee release after House passage (commerce.senate.gov).
-  2. "The coaching buyout limitation and the international athlete cap \"needs a little bit more airing and adjusting.\"" Sen. Maria Cantwell, D-Wash., to Yahoo Sports, Dec. 16. Use only the exact words inside the quote marks: needs a little bit more airing and adjusting.
+  2. The coaching buyout limit and the international cap "needs a little bit more airing and adjusting." Sen. Maria Cantwell, D-Wash., to Yahoo Sports, Dec. 16. Run it as a partial quote with that attribution; the words inside the quote marks are exact.
   3. "From 4-8 to 8-4 shows growth. We have not arrived, we've nowhere near arrived." Jon Sumrall after the Nov. 27 win at Florida State, WRUF (wruf.com, Dec. 12 tracker).
 
 ## Claim table

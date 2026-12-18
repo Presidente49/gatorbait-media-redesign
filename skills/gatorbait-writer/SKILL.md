@@ -75,6 +75,7 @@ Quick-check scope for trusted writers (Oct. 19 clarification): score, core box-s
 - Dates: Florida beat Texas on Saturday, Oct. 17 in Austin (not Oct. 18).
 - Quote marks mismatched or stray; one-letter stray paragraphs; blank paragraphs.
 - Profanity in a column: flag it to Brenden; do not edit the writer's voice.
+- No outside link nodes in stories: cite sources as plain text (Brenden, Dec. 17; CI guard `tools/check-no-outbound-links.mjs`).
 - A post with `hasUnpublishedChanges` is being edited by someone in the Editor: read the published version, flag, do not re-save over it.
 
 ## Step 7: Publishing and approval (current routing)

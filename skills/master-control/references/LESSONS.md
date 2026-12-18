@@ -1057,3 +1057,25 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 - Brenden: "We just wanna be improving every single time on every single task ... if we need to make another agent, that's better ... as agentic as we can."
 
 **The rule:** after each finished task, hand the report to the `gatorbait-learning-desk` agent, which records a new lesson, drafts any missing agent role or guard, and returns a short result. Spawn a new specialist whenever the work is separable. Run independent workers in parallel under one controller and one writer per object.
+
+## Lesson 142: bulk-editing live posts: diff draft vs published first, guard branch-only bundles (Dec. 18, 2026)
+- The no-outbound-links sweep (PR #803, receipt #34 comment 7828053424) removed 1,402 link nodes from 560 posts with UPDATE_PUBLISH. 11 old posts had stale unpublished drafts, and an UPDATE_PUBLISH would have shipped those drafts too, so they were left.
+- `sports-live/magazine-basketball.js` lives only on the #788 branch, so the sweep and the CI guard (`tools/check-no-outbound-links.mjs`) could not reach it.
+
+**The rule:** before any bulk UPDATE_PUBLISH, compare draft to published per post (`hasUnpublishedChanges`) and skip or flag any that differ. Before merging a branch that was open during a sweep, run the sweep tool on it (`tools/no-outbound-links/patch_bundle.py` for #788) and let the CI guard pass.
+
+## Lesson 143: parallel workers each get their own worktree; request blank pages first (Dec. 18, 2026)
+- The rosters (#802), schedules (#801) and basketball/gymnastics (#800) modules were built in parallel in one checkout. Workers flipped branches under each other and one `git add -A` swept in 214 files.
+- Wix runs no embeds on a 404, so each `/florida-*` page must exist as a blank Wix page (Mac Editor) before embed work can be verified.
+
+**The rule:** every worker starts with `git worktree add -B <branch> <fresh path> origin/main` and stages named files only, never `git add -A`. Any task that embeds on a new route begins with a "blank page request" to the Mac Editor session in #34, listing the exact slugs, before the embed is built.
+
+## Lesson 144: when a standing order and a new connector conflict, reconcile in writing (Dec. 18, 2026)
+- START-HERE (Nov. 8) bans Firecrawl; Brenden has since connected it. Workers disagreed on whether it was allowed.
+
+**The rule:** a connected tool does not repeal an owner order by itself and a stale order does not silently block it. Flag the conflict in #34, propose one line for START-HERE marked for Brenden, and until he answers use the order as written. Proposal is in START-HERE under "No paid scraping" (PROPOSED, not final).
+
+## Lesson 145: two triggers for one show post: query for the title before create (Dec. 18, 2026)
+- A one-off trigger and the standing 8:58 routine both fired the same show post; one worker had to reconcile them.
+
+**The rule:** every routine that creates a post queries for the title (and date) across drafts and published first, and updates the existing post instead of creating. Added to `docs/jobs/README.md` as a duplicate-guard line for the routine prompt. When a one-off trigger overlaps a standing routine, delete or pause the one-off.

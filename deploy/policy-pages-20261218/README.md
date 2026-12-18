@@ -17,3 +17,8 @@ Embed that emits NewsMediaOrganization JSON-LD (read live, likely 5a43ae83 or th
 
 ## Rollback
 Pages: delete the two pages in the Editor (or restore the starred Site History version) and publish; add no redirects. Schema: PATCH the saved pre-change embed copy back.
+
+## Live (Dec. 18, 2026, worker)
+- Pages were blank Wix routes (no Editor text, no embed bound). Content is rendered by ONE new embed `ca8aa097-f784-4d63-9aca-2b001f835845` "GBM - Policy Pages v1 (/editorial-standards, /corrections)": HEAD, ESSENTIAL, loadOnce false, 4,629 chars, source `embed.html` (generated from the two text files; route-gated to the two paths in its own JS). Rollback: disable it (re-send ESSENTIAL).
+- Org JSON-LD embed `5a43ae83` rev 39 to 40: correctionsPolicy and actionableFeedbackPolicy -> /corrections; ethicsPolicy, verificationFactCheckingPolicy, publishingPrinciples -> /editorial-standards. Rollback: set those five values back to https://www.gatorbaitmedia.com/policies (rev 39 values), re-GET revision first.
+- Footer: not changed. The footer's only policy slot is "Policies" (/policies); no slot swap was made.

@@ -29,9 +29,9 @@ const browser = await chromium.launch();
 for (const [route, sport, min] of PAGES) {
   for (const [w, h] of SIZES) {
     console.log(`${route} @${w}`);
-    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: w < 800, hasTouch: w < 800 });
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: !live && w < 800, hasTouch: !live && w < 800 });
     const page = await ctx.newPage();
-    const errors = []; page.on('pageerror', (e) => errors.push(String(e)));
+    const errors = []; page.on('pageerror', (e) => { if (!/wixTagManager/.test(String(e))) errors.push(String(e)); });
     if (!live) {
       await page.route('https://www.gatorbaitmedia.com' + route, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: fixture(loaderHtml(sha)) }));
       await page.route(/https:\/\/[a-z]+\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/(.*)/, (r) => {

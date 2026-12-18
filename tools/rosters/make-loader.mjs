@@ -26,7 +26,7 @@ export function loaderHtml(sha) {
   };
   const bundle = sri('sports-live/rosters/roster-section.js');
   return `<!-- GBM_ROSTERS_V1 sha=${sha} routes=/florida-football-roster -->
-<style id="gbm-rs-shell">html.gbm-rspre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-rs-loader">(function(){
+<style id="gbm-rs-shell">html.gbm-rspre #SITE_PAGES{display:none!important}</style><script id="gbm-rs-loader">(function(){
 if(window.__GBM_RSL__)return;window.__GBM_RSL__=1;
 var C=window.__GBM_ROSTERS__=${JSON.stringify(cfg)},B=${JSON.stringify(bundle)},H=document.documentElement,st=0,busy=0;
 function on(){if(new RegExp('[?&]'+C.previewParam+'=football(&|$)').test(location.search||''))return 1;var p=(location.pathname||'').replace(/\\/+$/,'')||'/';for(var i=0;i<C.routes.length;i++){if(new RegExp(C.routes[i].re).test(p))return 1}return 0}

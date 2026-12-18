@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T13:12:03.432Z",
+ "generatedAt": "2026-12-18T14:13:28.444Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-18T13:12:03.432Z",
+  "checkedAt": "2026-12-18T14:13:28.444Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 4
   },
   {
    "id": "floridagators",
@@ -49,5 +47,111 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Kirk Ferentz gets his moment in the sun",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50809981/kirk-ferentz-iowa-hawkeyes-playoff",
+   "publishedAt": "2026-12-18T13:16:22.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Connelly: Breaking down the keys to victory for the CFP's first-round games",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+   "publishedAt": "2026-12-18T13:14:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "What's ahead in a powerhouse-packed FCS semifinals",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50811570/fcs-football-semifinals-preview",
+   "publishedAt": "2026-12-18T13:14:43.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "publishedAt": "2026-12-18T05:26:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Transfers, court orders and flashes of QB brilliance: A Thomas Castellanos timeline",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
+   "publishedAt": "2026-12-18T05:26:45.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Michigan's Dickert backs revised bill, hopes he's last coach to bolt in-season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+   "publishedAt": "2026-12-18T03:25:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Kiffin says Leavitt will be LSU's QB in Liberty Bowl, names Cox, Judge co-OCs",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50812689/kiffin-says-leavitt-lsu-qb-bowl-game-names-ocs",
+   "publishedAt": "2026-12-18T03:25:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Freeze tells UL Monroe he won't take coaching job",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50810375/sources-hugh-freeze-passes-possible-return-ul-monroe",
+   "publishedAt": "2026-12-18T03:25:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Washington QB Williams agrees to return next season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50812048/washington-qb-demond-williams-jr-return-27",
+   "publishedAt": "2026-12-18T03:25:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "👀 Thirty QBs to watch this transfer portal season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50783366/transfer-portal-30-qbs",
+   "publishedAt": "2026-12-18T03:25:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Miami hiring Oregon State OC Dahlen to replace Dawson",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50813411/sources-miami-hiring-oregon-state-oc-mitch-dahlen",
+   "publishedAt": "2026-12-18T03:25:36.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Youngstown State QB Brungard wins 2nd straight Walter Payton Award",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50814733/youngstown-state-qb-beau-brungard-walter-payton-award",
+   "publishedAt": "2026-12-18T03:25:36.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents",
+   "publishedAt": "2026-12-18T03:23:15.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "What do the winner of 'Survivor 51' and Eastern Kentucky football have in common?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nfl/story/_/id/50810643/sharonda-caleb-cox-survivor-51-eastern-kentucky",
+   "publishedAt": "2026-12-17T19:04:37.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise",
+   "publishedAt": "2026-12-16T12:21:33.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

@@ -1,0 +1,70 @@
+{
+ "note": "Each edit is [old, new]. Roll back by replacing every `new` with its `old` (each occurs once) at the then-current revision, category ESSENTIAL re-sent. fp = djb2 (h=5381; h=((h<<5)+h+code)|0; hex of h>>>0).",
+ "inline": {
+  "756655cf-06e2-451e-afcf-6a5606959cbc": {
+   "name": "GBM - Florida Football Stats v1",
+   "revFrom": 7,
+   "revTo": 8,
+   "lenBefore": 14885,
+   "lenAfter": 14561,
+   "fpBefore": "99a20f60",
+   "fpAfter": "c7d310e3",
+   "edits": [
+    [
+     "if(g.r)res='<a href=\"'+BOX+encodeURIComponent(g.id)+'\" target=\"_blank\" rel=\"noopener\" aria-label=\"'+e((g.r==='W'?'Won ':'Lost ')+g.s+', ESPN box score')+'\">'+e(g.r+' '+g.s)+'</a>';",
+     "if(g.r)res='<span aria-label=\"'+e((g.r==='W'?'Won ':'Lost ')+g.s)+'\">'+e(g.r+' '+g.s)+'</span>';"
+    ],
+    [
+     "Each result links to its ESPN box score.",
+     "Results and totals come from ESPN box scores."
+    ],
+    [
+     "S.src.map(function(s){return'<a href=\"'+e(s[1])+'\" target=\"_blank\" rel=\"noopener\">'+e(s[0])+'</a>'}).join(' and ')",
+     "S.src.map(function(s){return e(s[0])}).join(' and ')"
+    ],
+    [
+     "BOX='https://www.espn.com/college-football/game/_/gameId/',FEED=",
+     "FEED="
+    ],
+    [
+     "[\"ESPN box scores\",\"https://www.espn.com/college-football/team/stats/_/id/57/florida-gators\"],[\"FloridaGators.com\",\"https://floridagators.com/sports/football/stats\"]",
+     "[\"ESPN box scores\"],[\"FloridaGators.com\"]"
+    ]
+   ]
+  },
+  "79372d76-8460-47bc-83c4-bd025e3a8c7f": {
+   "name": "GBM - Show Live Strip v1",
+   "revFrom": 11,
+   "revTo": 12,
+   "lenBefore": 8612,
+   "lenAfter": 8537,
+   "fpBefore": "e80a2db3",
+   "fpAfter": "8c3a0a88",
+   "edits": [
+    [
+     "a.href='https://www.espn.com/'+(LS.sp==='basketball'?'mens-college-basketball':'college-football')+'/game/_/gameId/'+LS.id;a.target='_blank';a.rel='noopener';",
+     "a.href='/gatorbait-media-blogs/categories/'+(LS.sp==='basketball'?'gator-basketball':'gator-football');"
+    ],
+    [
+     "var u='https://www.espn.com/'+(LS.sp==='basketball'?'mens-college-basketball':'college-football')+'/game/_/gameId/'+LS.id,t=",
+     "var u='/gatorbait-media-blogs/categories/'+(LS.sp==='basketball'?'gator-basketball':'gator-football'),t="
+    ]
+   ]
+  },
+  "f8b950c9-47ce-4390-976f-85a0f040f0c6": {
+   "name": "GBM - Universal Utility Footer v13 (no address)",
+   "revFrom": 44,
+   "revTo": 45,
+   "lenBefore": 8278,
+   "lenAfter": 8203,
+   "fpBefore": "5367f742",
+   "fpAfter": "175accf8",
+   "edits": [
+    [
+     "[\"Scores &amp; Schedule\",\"https://floridagators.com/sports/football/schedule\"],[\"Roster\",\"https://floridagators.com/sports/football/roster\"]",
+     "[\"Scores &amp; Schedule\",t+\"gator-football\"],[\"Roster\",\"/roster\"]"
+    ]
+   ]
+  }
+ }
+}

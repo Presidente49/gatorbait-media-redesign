@@ -31,7 +31,7 @@
 
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function safeUrl(value) {
-    try { var u = new URL(String(value), 'https://www.gatorbaitmedia.com'); if (u.protocol !== 'https:') return ''; return /^(www\.)?(gatorbaitmedia\.com|floridagators\.com|ncaa\.com|heisman\.com|secsports\.com|ufl\.edu)$/.test(u.hostname) ? u.href : ''; } catch (_) { return ''; }
+    try { var u = new URL(String(value), 'https://www.gatorbaitmedia.com'); if (u.protocol !== 'https:') return ''; return /^(www\.)?(gatorbaitmedia\.com)$/.test(u.hostname) ? u.href : ''; } catch (_) { return ''; }
   }
   function call(path, body) {
     if (typeof window.__GBM_ASK_TRANSPORT__ === 'function') return Promise.resolve(window.__GBM_ASK_TRANSPORT__(path, body));

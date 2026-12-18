@@ -44,6 +44,15 @@ Restream (wrong account), vidIQ (personal channel), Parallel image/web search, F
 ## Dec. 17 receipts (for context)
 Magazine live with PDF email gate (PR #788), podcast page speed pass (PR #790, embeds 390d4907 and cc6bc2c2), bounced contacts cleaned, footer cancel link, Buddy's two columns published, retention story and Oyebadejo and playoff-history stories, show thumbnails, recruiting/portal update in progress.
 
+## No outbound links, ever (Brenden, Dec. 17, evening)
+Brenden: "We should never be linking to ESPN ever. We should never link outside of our website."
+- **Rule.** No public link on gatorbaitmedia.com sends a reader to ESPN or any other outside site (FloridaGators.com, SI, On3, Rivals, 247, Heavy, news outlets, anything). Applies to stories, embeds, bundles, data pages, menus and the footer.
+- **Keep.** Our own pages; Wix checkout, pricing-plan, member, login and payment links; `mailto:` to our own addresses; our own YouTube channel (@thebuddymartinshow) and official social profiles; our podcast listings; the PayPal and Venmo handles already in use; share buttons (share intents).
+- **Sources are credited as text.** "Source: ESPN", "per FloridaGators.com", with no link. Stats still come from ESPN and FloridaGators.com (Dec. 13 order); only the clickable link goes. Keep the URL in the receipt or the data file if you need the trail, not on the page.
+- **Where a link was the way to get content** (box score, roster, schedule, standings, stats, recruit page), point it at the GatorBait page that already shows it (stats page, roster page, recruiting tracker, sport hubs) or list the gap in #34 as a page to rebuild on our own site. Do not leave a dead link and do not send the reader away.
+- **Guard.** `tools/check-no-outbound-links.mjs` (CI: `.github/workflows/no-outbound-links.yml`) fails a PR that adds an outside link to a public bundle, embed copy or release copy. Before any embed write, run it on the HTML you are about to send (`node tools/check-no-outbound-links.mjs <file>`). For the live site, export the custom-embeds list to JSON and run it with `--embeds-json`. New and edited stories: no outside link nodes (the writer and copy-desk checklists carry the same line).
+- **Done Dec. 18.** 12 embeds, nine bundles (pins), 560 published posts (1,402 link nodes); ledger and rollback in `deploy/no-outbound-links-20261218/`.
+
 ## Gift path, Dec. 18
 - **The gift we promote:** the buyer signs up with the gift person's email, uses MEMBER49 at checkout, and the recipient gets All Access at $49 (renews at $49), live the same day. Walkthrough: `/post/give-gator-fan-all-access-49-gift-how-to`.
 - **Do not push the separate Gift Membership product** (`adfc8f2e`, "Give a Year of GatorBait"). It emails a code later and renews at $99. No band, bar, story, email, social post, thumbnail or Restream/YouTube description links it or says "give a year". Use "Gifting it? Sign up with their email" and link the walkthrough.

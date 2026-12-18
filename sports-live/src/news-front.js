@@ -310,7 +310,7 @@ position:relative;display:block;width:var(--np-vw,100vw);max-width:100vw;margin:
         if (c.done) return buf;
         buf += dec.decode(c.value, { stream: true });
         var m = RE_ROOT.exec(buf);
-        if ((m && RE_PAG.test(buf.slice(m.index))) || buf.length > 1800000) { try { rd.cancel(); } catch (e) {} return buf; }
+        if ((m && RE_PAG.test(buf.slice(m.index))) || buf.length > 3300000) { try { rd.cancel(); } catch (e) {} return buf; }
         return pump();
       }); })();
     }).then(nativeFromHtml);

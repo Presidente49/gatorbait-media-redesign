@@ -21,28 +21,29 @@
 
   var CSS = '' +
     '#gbm-lf,#gbm-lf *{box-sizing:border-box;font-family:Barlow,sans-serif;-webkit-text-size-adjust:100%}' +
-    '#gbm-lf{position:fixed;z-index:2147481000;right:16px;bottom:calc(16px + var(--lf-b,0px));width:340px;max-width:calc(100vw - 32px);background:#0a1a3f;color:#fff;border-top:4px solid #fa4616;border-radius:10px;box-shadow:0 10px 32px rgba(0,0,0,.4);overflow:hidden;transform:translateY(12px);opacity:0;transition:transform .2s ease,opacity .2s ease}' +
+    '#gbm-lf{position:fixed;color:#fff;z-index:2147481000;right:16px;bottom:16px;translate:0 calc(-1 * var(--lf-b,0px));width:340px;max-width:calc(100vw - 32px);background:#0a1a3f;color:#fff;border-top:4px solid #fa4616;border-radius:10px;box-shadow:0 10px 32px rgba(0,0,0,.4);overflow:hidden;transform:translateY(12px);opacity:0;transition:transform .2s ease,opacity .2s ease}' +
     '#gbm-lf.lf-on{transform:none;opacity:1}' +
     '#gbm-lf .lf-row{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 4px 0 12px}' +
     '#gbm-lf .lf-dot{flex:0 0 auto;width:10px;height:10px;border-radius:50%;background:#fa4616;box-shadow:0 0 0 0 rgba(250,70,22,.7);animation:lfp 1.6s infinite}' +
     '@keyframes lfp{70%{box-shadow:0 0 0 8px rgba(250,70,22,0)}100%{box-shadow:0 0 0 0 rgba(250,70,22,0)}}' +
-    '#gbm-lf .lf-t{flex:1 1 auto;min-width:0;margin:0;font:700 16px/1.2 Barlow,sans-serif;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
-    '#gbm-lf .lf-t b{color:#ff8a5c;font-weight:800;letter-spacing:.06em;text-transform:uppercase}' +
+    '#gbm-lf .lf-t{flex:1 1 auto;min-width:0;margin:0;font:700 16px/1.2 Barlow,sans-serif;color:#fff!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    '#gbm-lf .lf-t b{color:#ff8a5c!important;font-weight:800;letter-spacing:.06em;text-transform:uppercase}' +
     '#gbm-lf button,#gbm-lf a.lf-yt{font:700 16px/1 Barlow,sans-serif;cursor:pointer}' +
-    '#gbm-lf .lf-x{flex:0 0 auto;width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#fff;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center}' +
-    '#gbm-lf .lf-go{flex:0 0 auto;min-width:64px;height:44px;padding:0 14px;border:0;border-radius:8px;background:#fa4616;color:#0a1a3f}' +
+    '#gbm-lf .lf-x{flex:0 0 auto;width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#fff!important;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center}' +
+    '#gbm-lf .lf-go{flex:0 0 auto;min-width:64px;height:44px;padding:0 14px;border:0;border-radius:8px;background:#fa4616;color:#0a1a3f!important}' +
     '#gbm-lf .lf-body{padding:0 12px 12px}' +
     '#gbm-lf .lf-v{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#000 center/cover no-repeat;border:0;border-radius:6px;overflow:hidden;padding:0}' +
+    '#gbm-lf .lf-pb{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;background:transparent}' +
     '#gbm-lf .lf-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
     '#gbm-lf .lf-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(250,70,22,.95);display:flex;align-items:center;justify-content:center}' +
     '#gbm-lf .lf-play:after{content:"";margin-left:5px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff}' +
     '#gbm-lf .lf-sub{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}' +
-    '#gbm-lf a.lf-yt{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:underline;text-underline-offset:3px}' +
-    '#gbm-lf .lf-p{margin:0;padding:10px 12px;background:#06122e;color:#e6ecff;font:500 15px/1.35 Barlow,sans-serif;border-top:1px solid rgba(255,255,255,.12)}' +
+    '#gbm-lf a.lf-yt{display:inline-flex;align-items:center;min-height:44px;color:#fff!important;text-decoration:underline;text-underline-offset:3px}' +
+    '#gbm-lf .lf-p{margin:0;padding:10px 12px;background:#06122e;color:#e6ecff!important;font:500 15px/1.35 Barlow,sans-serif;border-top:1px solid rgba(255,255,255,.12)}' +
     '#gbm-lf :focus-visible{outline:3px solid #fff;outline-offset:2px}' +
     '#gbm-lf .lf-sr{font-size:16px;position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}' +
     '#gbm-lf.lf-pill .lf-body,#gbm-lf.lf-pill .lf-p{display:none}' +
-    '@media(max-width:719px){#gbm-lf{left:8px;right:8px;width:auto;max-width:none;bottom:calc(8px + env(safe-area-inset-bottom,0px) + var(--lf-b,0px))}}' +
+    '@media(max-width:719px){#gbm-lf{left:8px;right:8px;width:auto;max-width:none;bottom:calc(8px + env(safe-area-inset-bottom,0px))}}' +
     '@media(prefers-reduced-motion:reduce){#gbm-lf{transition:none;transform:none}#gbm-lf .lf-dot{animation:none}}';
 
   function thumb(id) { return 'https://i.ytimg.com/vi/' + id + '/mqdefault.jpg'; }
@@ -54,18 +55,18 @@
     var t = title(p);
     root.innerHTML =
       '<div class="lf-sr" role="status" aria-live="polite"></div>' +
-      '<div class="lf-row"><span class="lf-dot" aria-hidden="true"></span><p class="lf-t"><b>Live now</b>: ' + esc(t) + '</p>' +
+      '<div class="lf-row"><span class="lf-dot" aria-hidden="true"></span><div class="lf-t"><b>Live now</b>: ' + esc(t) + '</div>' +
       '<button type="button" class="lf-go" aria-expanded="false" aria-controls="gbm-lf-body">Watch</button>' +
       '<button type="button" class="lf-x" aria-label="Close live player">\u00d7</button></div>' +
-      '<div class="lf-body" id="gbm-lf-body"><button type="button" class="lf-v" aria-label="Play live stream: ' + esc(t) + '" style="background-image:url(' + thumb(p.videoId) + ')"><span class="lf-play" aria-hidden="true"></span></button>' +
+      '<div class="lf-body" id="gbm-lf-body"><div class="lf-v" style="background-image:url(' + thumb(p.videoId) + ')"><button type="button" class="lf-pb" aria-label="Play live stream: ' + esc(t) + '"><span class="lf-play" aria-hidden="true"></span></button></div>' +
       '<div class="lf-sub"><a class="lf-yt" href="https://www.youtube.com/watch?v=' + p.videoId + '" target="_blank" rel="noopener">Open on YouTube</a></div></div>' +
-      (promoOn() ? '<p class="lf-p">' + esc(PROMO) + '</p>' : '');
+      (promoOn() ? '<div class="lf-p">' + esc(PROMO) + '</div>' : '');
     document.body.appendChild(root);
     open = !phone() || store('gbmlf:open') === '1'; playing = false;
     layout();
     root.querySelector('.lf-x').addEventListener('click', close);
     root.querySelector('.lf-go').addEventListener('click', function () { if (phone() && !open) { open = true; store('gbmlf:open', '1'); layout(); return; } play(); });
-    root.querySelector('.lf-v').addEventListener('click', play);
+    root.querySelector('.lf-pb').addEventListener('click', play);
     root.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
     window.requestAnimationFrame(function () { if (root) root.classList.add('lf-on'); });
     setTimeout(function () { var s = root && root.querySelector('.lf-sr'); if (s) s.textContent = 'Live now: ' + t + '. The Buddy Martin Show is live.'; }, 400);
@@ -82,11 +83,11 @@
   function play() {
     if (playing || !root || !cur) return; playing = true;
     var v = root.querySelector('.lf-v');
-    var f = document.createElement('iframe');
+    var f = document.createElement('iframe');   // every attribute before src, or the player starts without them
+    f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen'); f.setAttribute('allowfullscreen', '');
+    f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); f.title = 'Live: ' + title(cur);
     f.src = 'https://www.youtube-nocookie.com/embed/' + cur.videoId + '?autoplay=1&playsinline=1&rel=0&modestbranding=1';
-    f.title = 'Live: ' + title(cur); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.setAttribute('allowfullscreen', '');
-    v.removeAttribute('style'); v.style.background = '#000'; v.innerHTML = ''; v.appendChild(f); v.removeAttribute('aria-label'); v.setAttribute('role', 'group');
-    v.removeEventListener('click', play);
+    v.style.backgroundImage = 'none'; v.style.background = '#000'; v.innerHTML = ''; v.appendChild(f);
   }
 
   // Stack above anything fixed to the bottom of the screen (sale bar, cookie banner, sign-up sheet).

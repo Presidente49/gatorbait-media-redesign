@@ -1047,7 +1047,7 @@
    * Photos are exact crops chosen here (Wix fill with a focal point), so no face is cut. The cover art may also be a commit-pinned repo file (jsDelivr), allow-listed below.
    * This edition carries none of the ids and classes the Duke Game Center embed mounts on (build-magazine.mjs refuses them here). */
   var BK_REPO_IMG = /^https:\/\/(?:cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/creative\/[A-Za-z0-9._\/-]+\.(?:jpg|webp|png)$/;
-  function bkExt(u) { u = text(u, 400); return /^https:\/\/(?:www\.)?(?:espn\.com|floridagators\.com|youtube\.com|gatorbait2026\.itemorder\.com|247sports\.com|ncaa\.org)\//.test(u) ? u : ''; }
+  function bkExt(u) { u = text(u, 400); return /^https:\/\/(?:www\.)?(?:youtube\.com|gatorbait2026\.itemorder\.com)\//.test(u) ? u : ''; }
   function bkHref(u) { return safeUrl(u) || bkExt(u); }
   function bkFill(img, ratio, widths, main, sizes, eager) {
     var file = media(img); if (!file) return '';

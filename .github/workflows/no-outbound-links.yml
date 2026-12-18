@@ -1,0 +1,44 @@
+name: No outbound links
+
+# Brenden, Dec. 17, 2026: nothing on gatorbaitmedia.com links to ESPN or any other outside site.
+# Fails when a public bundle, embed copy or release copy carries an outside link (rules R1 to R3 in
+# tools/check-no-outbound-links.mjs). To check the live embeds too, export the custom-embeds list to JSON
+# and run: node tools/check-no-outbound-links.mjs --embeds-json embeds.json
+
+on:
+  pull_request:
+    paths:
+      - 'sports-live/**'
+      - 'automation/**'
+      - 'deploy/**'
+      - 'tools/check-no-outbound-links.*'
+      - 'tools/no-outbound-links/**'
+      - '.github/workflows/no-outbound-links.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'sports-live/**'
+      - 'automation/**'
+      - 'deploy/**'
+      - 'tools/check-no-outbound-links.*'
+      - 'tools/no-outbound-links/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  no-outbound-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check public sources for outside links
+        run: node tools/check-no-outbound-links.mjs
+      - name: Check the guard itself
+        run: node --test tools/check-no-outbound-links.test.mjs

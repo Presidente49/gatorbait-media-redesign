@@ -93,6 +93,15 @@ Brenden, Dec. 13: "You don't have to use just ESPN, like we know what we're talk
 3. **When two sources disagree,** prefer the official box score, say which one was used in the receipt, and leave the number out only if neither can be confirmed.
 4. **Unchanged:** never Gator Country; the recruiting and portal rule (the player's own announcement, the school, or two named outlets); nothing from memory; minors get football facts only.
 
+## No outbound links — owner standing order, Dec. 17, 2026
+
+Brenden, Dec. 17: "We should never be linking to ESPN ever. We should never link outside of our website."
+
+1. **No public link on gatorbaitmedia.com goes to ESPN or any other outside site**, in stories, embeds, bundles, data pages, menus or the footer. Keep: our pages, Wix checkout and member links, `mailto:` to our own addresses, our YouTube channel and official social profiles, our podcast listings, the payment handles already in use, share buttons.
+2. **Credit sources as plain text** ("Source: ESPN", "per FloridaGators.com"). Stats still come from ESPN and FloridaGators.com (Dec. 13 order); only the link goes.
+3. **Where a link was the way to get content** (box score, roster, schedule, stats, recruit page), point it at the GatorBait page that already shows it, or list the gap in #34 as a page to rebuild on our own site.
+4. **The guard is `tools/check-no-outbound-links.mjs`** (CI: `no-outbound-links.yml`). Run it on any embed HTML before a write. Detail and receipts: `docs/BRENDEN-STANDING-ORDERS-2026-12-17.md`, `deploy/no-outbound-links-20261218/README.md`.
+
 ## Cover photo order — owner standing order, Dec. 13, 2026
 
 Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for every post from now on:

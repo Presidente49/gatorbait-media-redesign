@@ -88,6 +88,13 @@ def narrow_helpers(text):
         "function link(u, label) { u = url(u); return u ? '<a href=\"' + esc(u) + '\"' + (/gatorbaitmedia\\.com/.test(u) ? '' : ' target=\"_blank\" rel=\"noopener\"') + '>' + esc(label) + '</a>' : esc(label); }",
         "function link(u, label) { u = url(u); return u && /^https:\\/\\/(?:www\\.)?gatorbaitmedia\\.com(?:[\\/?#]|$)/.test(u) ? '<a href=\"' + esc(u) + '\">' + esc(label) + '</a>' : esc(label); }")
     n += new != text; text = new
+    # magazine basketball: bkExt allow-list (ESPN, FloridaGators.com, 247, NCAA) keeps only our YouTube and checkout
+    new = text.replace("(?:espn\\.com|floridagators\\.com|youtube\\.com|gatorbait2026\\.itemorder\\.com|247sports\\.com|ncaa\\.org)",
+                       "(?:youtube\\.com|gatorbait2026\\.itemorder\\.com)")
+    n += new != text; text = new
+    # Ask GatorBait link allow-list (fan-modules, src/ask-gatorbait): our own site only
+    new = text.replace("(gatorbaitmedia\\.com|floridagators\\.com|ncaa\\.com|heisman\\.com|secsports\\.com|ufl\\.edu)", "(gatorbaitmedia\\.com)")
+    n += new != text; text = new
     # home scoreboard: Gamecast on ESPN
     new = re.sub(
         r"\n    if \(/\^https:\\/\\/www\\\.espn\\\.com\\//\.test\(e\.link \|\| ''\)\) links \+= '<a href=\"' \+ esc\(e\.link\) \+ '\" target=\"_blank\" rel=\"noopener\">Gamecast on ESPN</a>';",
@@ -129,7 +136,7 @@ if __name__ == '__main__':
     import os
     # Magazine bundles and their src fragments only ever render our own links once the helper is narrowed:
     # no run-time backstop there (the fragments are also run in a bare vm by the topic-guard test).
-    nb = bool(re.search(r'magazine|news-paper|homepage\.js|recruiting-board', os.path.basename(src)))
+    nb = bool(re.search(r'magazine|news-paper|homepage\.js|recruiting-board|ask-gatorbait|fan-modules', os.path.basename(src)))
     out, steps = patch(open(src, encoding='utf-8').read(), backstop=not nb)
     open(dst, 'w', encoding='utf-8').write(out)
     print(dst, steps)

@@ -1,0 +1,35 @@
+{
+  "note": "Rollback: apply each pair backwards (new -> old) with a guarded PATCH at the then-current revision, ESSENTIAL re-sent, loadOnce and position unchanged. No site publish. Revisions are before -> after.",
+  "newPath": "/post/give-gator-fan-all-access-49-gift-how-to",
+  "embeds": [
+    {
+      "id": "ded7c5e3-73d2-42ce-a03a-1afe6d969093",
+      "name": "GBM - Holiday sale band v1",
+      "revision": "3 -> 4",
+      "chars": "8538 -> 8537",
+      "pairs": [
+        {"old": "ACCT='/product-page/give-a-year-of-gatorbait-gift-membership'", "new": "ACCT='/post/give-gator-fan-all-access-49-gift-how-to'"},
+        {"old": ">Give a Year of GatorBait, $49</a>", "new": ">Gifting it? Sign up with their email</a>"}
+      ]
+    },
+    {
+      "id": "f967b6b5-b090-4fdd-967c-7d83c60b2953",
+      "name": "GBM - Holiday sale bar v1",
+      "revision": "4 -> 5",
+      "chars": "4720 -> 4705",
+      "pairs": [
+        {"old": "GIFT='/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=bar&utm_campaign=holiday_gift'", "new": "GIFT='/post/give-gator-fan-all-access-49-gift-how-to?utm_source=site&utm_medium=bar&utm_campaign=holiday_gift'"},
+        {"old": ">Give a year as a gift</a>", "new": ">How to gift it</a>"}
+      ]
+    },
+    {
+      "id": "78528a4b-6bf4-4642-9a76-5c05226a270f",
+      "name": "GBM - Pricing Terms Note v1",
+      "revision": "22 -> 23",
+      "chars": "12973 -> 13030",
+      "pairs": [
+        {"old": "href=\"/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=plans&utm_campaign=holiday_gift\">Give a Year of GatorBait, $49</a>", "new": "href=\"/post/give-gator-fan-all-access-49-gift-how-to?utm_source=site&utm_medium=plans&utm_campaign=holiday_gift\">Giving All Access? Sign up with your gift person&rsquo;s email, then use MEMBER49 at checkout.</a>"}
+      ]
+    }
+  ]
+}

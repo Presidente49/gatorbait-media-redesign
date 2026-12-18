@@ -8,3 +8,4 @@
 ## Log
 
 - Dec. 14: not measured yet (opened today). First read Dec. 15: paid gift orders, codes sent, band clicks.
+- Dec. 18: the gift link moved off the Gift Membership product to the MEMBER49 path (sign up with the gift person's email, MEMBER49 at checkout, $49 renewing at $49, live the same day). Band, bottom bar, Subscribe page note and Magazine card now link the how-to post. "Gift link placement" and the gift-orders metric above now measure the old product only. Details: `deploy/gift-path-20261218/`.

@@ -49,7 +49,7 @@ if not marker:
 new_marker = '<!-- GBM_MAGAZINE_2026_V1 gators-basketball 2026-12-17 src=%s immutable=1 bundle=%s -->' % (sha, BUNDLE)
 h = h.replace(marker.group(0), new_marker)
 base = 'https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@'
-src_re = re.compile(re.escape(base) + r'[0-9a-f]{40}/sports-live/magazine-[a-z0-9-]+\.js')
+src_re = re.compile(r'https://(?:cdn|fastly|gcore)\.jsdelivr\.net/gh/Presidente49/gatorbait-media-redesign@' + r'[0-9a-f]{40}/sports-live/magazine-[a-z0-9-]+\.js')
 if len(src_re.findall(h)) != 1:
     sys.exit('ERROR: expected exactly one loader script URL')
 path = '/gh/Presidente49/gatorbait-media-redesign@%s/%s' % (sha, BUNDLE)

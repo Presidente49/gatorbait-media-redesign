@@ -1,0 +1,120 @@
+{
+ "read": "Dec. 17, 12:51 p.m. ET",
+ "readISO": "2026-12-17T12:51:55.497842-05:00",
+ "floridagatorsRead": "Dec. 17, 2026, 12:09 p.m. ET",
+ "warnings": [
+  "SOURCE CONFLICT: Rueben Chinyelu Rebounds ESPN 9.6 vs FloridaGators.com box scores 9.5 (104 in 11 games)"
+ ],
+ "espn": [
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/schedule",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/roster",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/rankings",
+  "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/types/2/teams/57/leaders",
+  "https://site.api.espn.com/apis/v2/sports/basketball/mens-college-basketball/standings?group=23&season=2027",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2253",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/57",
+  "https://site.web.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams/57/schedule"
+ ],
+ "floridagators": [
+  "https://floridagators.com/sports/mens-basketball/schedule",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/miami/boxscore/28036",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/jacksonville/boxscore/28103",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/florida-state/boxscore/28104",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/merrimack/boxscore/28105",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/notre-dame/boxscore/28025",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/houston/boxscore/28032",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/west-virginia/boxscore/28033",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/milwaukee/boxscore/28106",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/duke/boxscore/28040",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/vermont/boxscore/28107",
+  "https://floridagators.com/sports/mens-basketball/stats/2026-27/georgia-tech/boxscore/28108"
+ ],
+ "recruitingData": {
+  "recruits.json basketball asOf": "2026-12-02",
+  "portal.json asOf": "2026-12-16"
+ },
+ "posts": [
+  {
+   "slug": "orlando-magic-no-9-gators-pull-away-from-georgia-tech-92-77",
+   "postId": "132684db-af2f-4c70-8e55-dd425b738787",
+   "author": "GatorBait Staff",
+   "date": "Dec. 12, 2026",
+   "paid": false
+  },
+  {
+   "slug": "eight-minute-barrage-shows-gators-how-good-they-can-be",
+   "postId": "5255b7f9-4db9-40d6-b492-38db56216e30",
+   "author": "Franz Beard",
+   "date": "Dec. 13, 2026",
+   "paid": false
+  },
+  {
+   "slug": "golden-we-re-further-along-than-we-were-last-year",
+   "postId": "d9ecfd2b-c348-4982-82b8-4fed13497d91",
+   "author": "Franz Beard",
+   "date": "Dec. 10, 2026",
+   "paid": false
+  },
+  {
+   "slug": "florida-is-8-2-and-no-9-what-10-games-say-about-the-gators",
+   "postId": "89dd4742-25c0-452c-8059-b2d77d4b4ecd",
+   "author": "GatorBait Staff",
+   "date": "Dec. 8, 2026",
+   "paid": false
+  },
+  {
+   "slug": "let-s-hope-it-s-another-89-years-before-duke-comes-back-to-gainesville",
+   "postId": "94276efe-6e18-41f8-8a7d-30d1456c2a8f",
+   "author": "Buddy Martin",
+   "date": "Dec. 2, 2026",
+   "paid": false
+  }
+ ],
+ "photos": {
+  "lead": {
+   "id": "16b519_8566e7cf675c470f9b53d0f969a66e54",
+   "frame": "GT-14"
+  },
+  "barrage": {
+   "id": "16b519_918e97ed9c8a4dedb5d2a29e6eaf275b",
+   "frame": "GT-18"
+  },
+  "golden": {
+   "id": "16b519_17dffc892fbf4c15b84e8617d71cc3bb",
+   "frame": "GT-13"
+  },
+  "season": {
+   "id": "16b519_71280387583b4fa3b2173e4d948e4166",
+   "frame": "GT-12"
+  },
+  "buddy": {
+   "id": "d3cfa5_63a0aa1341f543128a37892e6ed81ac0",
+   "frame": "DUKE-12"
+  },
+  "haugh": {
+   "id": "16b519_c37714d89b5d442dad11cf1927b79281",
+   "frame": "GT-15"
+  },
+  "chinyelu": {
+   "id": "16b519_737e71d9998a48fdb6dc3acf1a5a5400",
+   "frame": "GT-32"
+  },
+  "condon": {
+   "id": "16b519_eb257c3258bf4166b550f4a935e67cb8",
+   "frame": "GT-38"
+  },
+  "gal1": {
+   "id": "16b519_c98bc4944c3849019aa84f588fc9fe5d",
+   "frame": "GT-33"
+  },
+  "gal2": {
+   "id": "16b519_eccb8fe3460c4c32a4cd294c793bcfca",
+   "frame": "GT-17"
+  },
+  "gal3": {
+   "id": "16b519_f80f87cc57174ad68f874af2cdfdf7d7",
+   "frame": "GT-26"
+  }
+ }
+}

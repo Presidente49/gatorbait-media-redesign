@@ -1,0 +1,14 @@
+{
+  "readOnlyGet": "GET https://www.wixapis.com/embeds/v1/custom-embeds/1dd74333-ee02-40da-9c93-cf8fd787c129",
+  "readAt": "Dec. 17, 2026, about 12:25 p.m. ET (this build session)",
+  "revision": "204",
+  "name": "GBM - Magazine Live Issue v9 (rotating edition: Florida-FSU postgame)",
+  "enabled": true,
+  "loadOnce": false,
+  "position": "HEAD",
+  "category": "ESSENTIAL",
+  "htmlChars": 9296,
+  "liveEdition": "National Signing Day (data-issue 2026-12-02-signing-day), pinned 3c478e6c6137974c790a8862c1daac129aeb8e57, bundle sports-live/magazine-signing.js",
+  "decemberSixteenCard": "The same embed carries the Dec. 16 See Spot Run card (script id gbm-current-magazine) in front of the loader. It reads the Signing Day root to place itself; on any other issue it inserts the card at the top of the page and sets the page title.",
+  "note": "1dd74333-rev204.html is the live HTML as served on the public /magazine page at the read time (JSON-decoded from the page source), which matches the Wix GET for revision 204 in structure and marker. It is a reference copy only. Jarvis must GET the embed again immediately before the write, save that exact string as the real rollback, and abort if the revision is no longer 204 and was not expected."
+}

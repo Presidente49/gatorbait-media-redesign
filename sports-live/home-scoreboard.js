@@ -235,10 +235,12 @@
 
   function ensure() {
     if (!onHome()) { if (S.root && S.root.parentNode) S.root.parentNode.removeChild(S.root); return; }
-    var main = document.getElementById('sh-main');
-    if (!main || !main.parentNode) return;
-    if (!visible()) { if (S.root && S.root.parentNode) S.root.parentNode.removeChild(S.root); reserveOff(1); return; }
-    reserveOff(0);
+    var slot = document.getElementById('gbm-score-slot');
+    if (!slot) return;
+    if (!visible()) {
+      if (S.root && S.root.parentNode) S.root.remove();
+      return;
+    }
     if (!S.root) {
       S.root = document.createElement('section');
       S.root.id = ID;
@@ -252,17 +254,8 @@
         paint();
       });
     }
-    if (!S.root.isConnected || S.root.nextElementSibling !== main) {
-      var y0 = window.pageYOffset || 0, was = main.getBoundingClientRect().top;
-      main.parentNode.insertBefore(S.root, main);
-      paint();
-      var moved = main.getBoundingClientRect().top - was;
-      if (plain()) saveH(room(main));
-      if (y0 > 40 && moved > 0) window.scrollBy(0, moved);
-      return;
-    }
+    if (S.root.parentNode !== slot) slot.appendChild(S.root);
     paint();
-    if (plain()) saveH(room(main));
   }
 
   function remember(events) {

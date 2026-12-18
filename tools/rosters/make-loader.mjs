@@ -21,7 +21,7 @@ export const sri = (file) => 'sha384-' + crypto.createHash('sha384').update(fs.r
 export function loaderHtml(sha) {
   if (!/^[0-9a-f]{40}$/.test(sha)) throw new Error('need a full 40-hex commit sha');
   const cfg = {
-    sha, hosts: HOSTS, routes: ROUTES, nav: NAV, promoUntil: '2027-01-01T05:00:00Z',
+    sha, hosts: HOSTS, routes: ROUTES, nav: NAV, previewParam: 'gbmroster', promoUntil: '2027-01-01T05:00:00Z',
     sri: { football: sri('sports-live/rosters/football.json') },
   };
   const bundle = sri('sports-live/rosters/roster-section.js');
@@ -29,7 +29,7 @@ export function loaderHtml(sha) {
 <style id="gbm-rs-shell">html.gbm-rspre #SITE_PAGES{visibility:hidden!important}</style><script id="gbm-rs-loader">(function(){
 if(window.__GBM_RSL__)return;window.__GBM_RSL__=1;
 var C=window.__GBM_ROSTERS__=${JSON.stringify(cfg)},B=${JSON.stringify(bundle)},H=document.documentElement,st=0,busy=0;
-function on(){var p=(location.pathname||'').replace(/\\/+$/,'')||'/';for(var i=0;i<C.routes.length;i++){if(new RegExp(C.routes[i].re).test(p))return 1}return 0}
+function on(){if(new RegExp('[?&]'+C.previewParam+'=football(&|$)').test(location.search||''))return 1;var p=(location.pathname||'').replace(/\\/+$/,'')||'/';for(var i=0;i<C.routes.length;i++){if(new RegExp(C.routes[i].re).test(p))return 1}return 0}
 function stop(){H.classList.remove('gbm-rspre')}
 function add(i){if(i>=C.hosts.length){busy=0;stop();return}
 var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.integrity=B;s.src='https://'+C.hosts[i]+'/gh/Presidente49/gatorbait-media-redesign@'+C.sha+'/sports-live/rosters/roster-section.js';
@@ -37,7 +37,7 @@ s.onerror=function(){s.remove();add(i+1)};document.head.appendChild(s)}
 function sync(){if(!on()){stop();if(window.__GBM_RS__&&window.__GBM_RS__.sync)window.__GBM_RS__.sync();return}
 if(window.__GBM_RS__&&window.__GBM_RS__.booted){window.__GBM_RS__.sync();return}
 if(busy)return;busy=1;H.classList.add('gbm-rspre');setTimeout(stop,7000);add(0)}
-var lp=location.pathname;setInterval(function(){if(location.pathname!==lp){lp=location.pathname;sync()}},400);
+var lp=location.pathname+location.search;setInterval(function(){var c=location.pathname+location.search;if(c!==lp){lp=c;sync()}},400);
 window.addEventListener('popstate',sync);sync();
 })();</script>
 `;

@@ -17,7 +17,9 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function routeSport() {
-    var p = (location.pathname || '').replace(/\/+$/, '') || '/', r = CFG.routes || [];
+    var r = CFG.routes || [], pv = CFG.previewParam && new RegExp('[?&]' + CFG.previewParam + '=([a-z-]+)(&|$)').exec(location.search || '');
+    if (pv && /^(football|mens-basketball|womens-basketball)$/.test(pv[1])) return pv[1];
+    var p = (location.pathname || '').replace(/\/+$/, '') || '/';
     for (var i = 0; i < r.length; i++) { try { if (new RegExp(r[i].re).test(p)) return r[i].sport; } catch (e) { } }
     return '';
   }
@@ -164,8 +166,8 @@
       var m = document.createElement('main'); m.id = 'gbm-rs'; m.innerHTML = '<div class="w"><p class="err">The roster is taking a moment to load. Refresh in a minute.</p></div>'; document.body.insertBefore(m, document.body.firstChild); document.documentElement.classList.remove('gbm-rspre'); S.sport = '';
     });
   };
-  var lastPath = location.pathname;
-  setInterval(function () { if (location.pathname !== lastPath) { lastPath = location.pathname; API.sync(); } }, 400);
+  var lastPath = location.pathname + location.search;
+  setInterval(function () { var c = location.pathname + location.search; if (c !== lastPath) { lastPath = c; API.sync(); } }, 400);
   window.addEventListener('popstate', API.sync);
   API.sync();
 })();

@@ -2,7 +2,7 @@
 // Browser QA for the roster section. Two modes:
 //   fixture (default): serves a stand-in Wix page at https://www.gatorbaitmedia.com/<route> that carries the REAL loader embed, routes the
 //     jsDelivr requests to files in this checkout (so SRI is really checked), and runs the checks at 320 / 390 / 430 / 1366.
-//   live: node tools/rosters/qa-rosters.mjs --live [https://www.gatorbaitmedia.com] : opens each roster route on the real site.
+//   live: node tools/rosters/qa-rosters.mjs --live [origin] [--path /policies] : opens the roster route on the real site, or (with --path) an existing page with ?gbmroster=football.
 // Usage: NODE_PATH=/opt/node22/lib/node_modules node tools/rosters/qa-rosters.mjs [--shots DIR] [--live [origin]] [--sha <40hex>]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -42,7 +42,7 @@ for (const [route, sport, min] of PAGES) {
       await page.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
     }
     await page.addInitScript(() => { window.__cls = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); });
-    await page.goto((live ? origin : 'https://www.gatorbaitmedia.com') + route + (live ? '?cb=' + Date.now() : ''), { waitUntil: 'load' });
+    const lp = opt('path'); await page.goto(live ? origin + (lp ? lp + '?gbmroster=football&cb=' : route + '?cb=') + Date.now() : 'https://www.gatorbaitmedia.com' + route, { waitUntil: 'load' });
     await page.waitForSelector('#gbm-rs tbody tr, #gbm-rs .cards .card', { timeout: 20000 }).catch(() => { });
     await page.waitForTimeout(1200);
     const r = await page.evaluate(() => {

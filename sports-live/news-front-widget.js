@@ -1,4 +1,4 @@
-/* GatorBait News front page, build f21a3596. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
+/* GatorBait News front page, build 90f274dd. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
 (function () {
 'use strict';
 var D = document, H = D.documentElement, W = window;
@@ -158,7 +158,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
   var L = null; // layout: { lead, top, secs: {id: [items]} }
   function layout(items) {
     var used = {}, take = function (x) { used[x.key] = 1; return x; };
-    items = items.filter(function (x) { return !/\bMEMBER49\b|all access for \$49|gift guide/i.test(x.title + ' ' + (x.desc || '')); });
+    items = items.filter(function (x) { return !/\bMEMBER49\b|all access for \$49|gift guide/i.test(x.title); });
     var lead = items.filter(isIssue)[0] || items.filter(function (x) { return hasCat(x, /^gatorbait news$/i); })[0] || items[0];
     if (!lead) return null;
     take(lead);
@@ -203,6 +203,16 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
     var fr = feedRoot(); if (fr) { fr.removeAttribute('inert'); fr.removeAttribute('aria-hidden'); }
     H.classList.remove('gbm-np-pre', 'gbm-np-on');
     if (typeof W.__GBM_NF_FALL__ === 'function') { var f = W.__GBM_NF_FALL__; W.__GBM_NF_FALL__ = null; f(); }
+  }
+  // One h1 per page: the masthead above. The native Wix title (clipped, inert) and the header logo become plain divs on this route.
+  function oneH1() {
+    var hs = D.querySelectorAll('h1');
+    for (var i = 0; i < hs.length; i++) {
+      var h = hs[i]; if (root && root.contains(h)) continue;
+      var d = D.createElement('div'); d.className = h.className; d.setAttribute('style', h.getAttribute('style') || '');
+      while (h.firstChild) d.appendChild(h.firstChild);
+      h.parentNode.replaceChild(d, h);
+    }
   }
   function setVw() { var w = H.clientWidth; if (w > 300) H.style.setProperty('--np-vw', w + 'px'); }
   function fonts() {
@@ -264,7 +274,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
     if (!W.MutationObserver || !D.body) return;
     var t0 = Date.now(), mo = new MutationObserver(function () {
       if (Date.now() - t0 > 14000) return mo.disconnect();
-      if (root && !W.__GBM_NF_FAIL__ && (!root.isConnected || root.nextSibling !== feedRoot())) place();
+      if (root && !W.__GBM_NF_FAIL__) { if (!root.isConnected || root.nextSibling !== feedRoot()) place(); oneH1(); }
     });
     mo.observe(D.body, { childList: true, subtree: true });
     setTimeout(function () { mo.disconnect(); }, 14000);
@@ -290,7 +300,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
       root.innerHTML = bodyHtml(items);
       place();
       var j = D.createElement('script'); j.type = 'application/ld+json'; j.id = 'gbm-nf-ld'; j.textContent = ld(items); (D.head || H).appendChild(j);
-      H.classList.add('gbm-np-on'); H.classList.remove('gbm-np-pre'); keep();
+      H.classList.add('gbm-np-on'); H.classList.remove('gbm-np-pre'); oneH1(); keep();
       W.__GBM_NP_OK__ = 1; W.__GBM_NF_OK__ = 1; W.__GBM_NF_FALL__ = null;
       setTimeout(function () { topUp(items); }, 700);
     }).catch(function (e) { fail(e && e.message || e); });

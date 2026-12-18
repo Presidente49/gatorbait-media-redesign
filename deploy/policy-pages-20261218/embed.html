@@ -1,0 +1,30 @@
+<!-- GBM_POLICY_PAGES_V1 routes=/editorial-standards,/corrections source=deploy/policy-pages-20261218 --><style id="gbm-policy-css">
+html.gbm-pp #SITE_PAGES{display:none!important}
+html.gbm-pp:not(:has(#gbm-policy)) #gbm-footer{visibility:hidden}
+html:has(#gbm-policy) #BACKGROUND_GROUP{display:none!important}
+html:has(#gbm-policy) #SITE_CONTAINER,html:has(#gbm-policy) #masterPage,html:has(#gbm-policy) #PAGES_CONTAINER,html:has(#gbm-policy) #SITE_PAGES_TRANSITION_GROUP{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+#gbm-policy,#gbm-policy *{box-sizing:border-box}
+#gbm-policy{position:relative;z-index:3;background:#fffdf9;color:#10233f;font:400 17px/1.6 Barlow,Arial,sans-serif;padding:28px 0 8px}
+#gbm-policy .pp-wrap{max-width:720px;margin:auto;padding:0 16px 48px}
+#gbm-policy h1,#gbm-policy h2,#gbm-policy p{margin:0;font-family:Barlow,Arial,sans-serif}
+#gbm-policy h1{font-weight:800;font-size:36px;line-height:1.1;letter-spacing:-.02em;color:#11274a;margin-bottom:14px}
+#gbm-policy h2{font-weight:700;font-size:22px;line-height:1.25;color:#11274a;margin:28px 0 8px}
+#gbm-policy p{font-weight:400;font-size:17px;line-height:1.6;margin:0 0 12px;overflow-wrap:anywhere}
+#gbm-policy a{color:#0021a5;text-decoration:underline;text-underline-offset:3px}
+#gbm-policy a:focus-visible{outline:3px solid #e84b10;outline-offset:3px}
+@media(max-width:600px){#gbm-policy{padding-top:18px}#gbm-policy h1{font-size:28px}#gbm-policy h2{font-size:20px}}
+</style><script id="gbm-policy-v1">(function(){
+if(window.__GBM_PP__)return;window.__GBM_PP__=1;
+var H=document.documentElement.classList,P={"/editorial-standards": "<h1>Editorial Standards<\/h1>\n<p>GatorBait Media covers University of Florida athletics. This page explains how we report, label and credit our work.<\/p>\n<h2>Sourcing<\/h2>\n<p>Reporting is attributed to named sources or official releases. Scores, schedules, stats and records come from primary sources such as FloridaGators.com, ESPN, the SEC and NCAA, and official box scores. When a source is secondhand, we say so.<\/p>\n<p>Roster, recruiting and transfer portal items are held until the school, the athlete or a family member confirms them, or two independent outlets report them. We attribute what coaches and players say to them by name.<\/p>\n<h2>Opinion and commentary<\/h2>\n<p>Columns and commentary are labeled as such. Opinion is not news reporting, and we do not present it as news.<\/p>\n<h2>Photo credit<\/h2>\n<p>Photos carry credit to the photographer or the source.<\/p>\n<h2>Sponsored content<\/h2>\n<p>Sponsored or promotional content is labeled at the top. Staff do not accept payment for coverage.<\/p>\n<h2>Subscriber stories<\/h2>\n<p>Some stories require an All Access subscription. Every reader, and every search engine, sees the same preview of those stories.<\/p>\n<h2>Ownership<\/h2>\n<p>GatorBait Media is owned by Buddy Martin and Brenden Martin.<\/p>\n<h2>Errors and feedback<\/h2>\n<p>See our <a href=\"/corrections\">corrections policy<\/a>. To report an error or send feedback, email brenden@gatorbaitmedia.com.<\/p>", "/corrections": "<h1>Corrections<\/h1>\n<p>If we get something wrong, we fix it quickly.<\/p>\n<h2>How we correct<\/h2>\n<p>We add a note at the top or bottom of the story saying what changed and when. The story keeps its original publish date and shows an Updated stamp. We do not quietly rewrite a published fact.<\/p>\n<h2>Report an error<\/h2>\n<p>Email brenden@gatorbaitmedia.com with the story link and what looks wrong. We will review it and correct the story if needed.<\/p>\n<p>Read our <a href=\"/editorial-standards\">editorial standards<\/a>.<\/p>"};
+function key(){var p=(location.pathname||'').replace(/\/+$/,'');return P[p]?p:''}
+function mount(){var k=key();if(!k||document.getElementById('gbm-policy'))return;
+try{var m=document.createElement('main');m.id='gbm-policy';m.innerHTML='<div class="pp-wrap">'+P[k]+'</div>';
+var a=document.getElementById('gbm-mobile-shell-host')||document.getElementById('gbm-site-header');
+if(a&&a.parentNode===document.body)document.body.insertBefore(m,a.nextSibling);else document.body.insertBefore(m,document.body.firstChild)}
+catch(err){H.remove('gbm-pp')}}
+function sync(){if(key()){H.add('gbm-pp');if(document.body)mount();return}
+H.remove('gbm-pp');var m=document.getElementById('gbm-policy');if(m)m.remove()}
+if(key())H.add('gbm-pp');
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync,{once:true});else sync();
+window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

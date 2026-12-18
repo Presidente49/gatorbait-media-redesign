@@ -96,7 +96,7 @@
   }
   function view(D, S, now) {
     var games = S.games, nxt = nextGame(games, now), r = record(games), played = r.w + r.l + r.t;
-    var v = state.view || (games.some(function (g) { return g.st === 'pre' && isGame(g); }) ? 'up' : 'res');
+    var v = state.view || (games.some(function (g) { return g.st !== 'post' && isGame(g) && g !== nxt && !pending(g, now); }) ? 'up' : 'res');
     var list = games.filter(function (g) { return v === 'all' ? true : v === 'res' ? (g.st === 'post' || g.st === 'in' || pending(g, now)) : (g.st !== 'post' && !pending(g, now) && g !== nxt); });
     if (v === 'res') list = list.slice().reverse();
     var h = '<div class="s-nextcard">';
@@ -108,7 +108,7 @@
     var tabs = '<div class="s-seg" role="tablist" aria-label="Show games">';
     [['up', 'Upcoming'], ['res', 'Results'], ['all', 'All']].forEach(function (x) { tabs += '<button type="button" role="tab" data-v="' + x[0] + '" aria-selected="' + (v === x[0]) + '">' + x[1] + '</button>'; });
     tabs += '</div>';
-    var rows = list.length ? '<ol class="s-list">' + list.map(function (g) { return rowHtml(g, nxt, now, D); }).join('') + '</ol>' : '<p class="s-empty">Nothing to show here yet.</p>';
+    var rows = list.length ? '<ol class="s-list">' + list.map(function (g) { return rowHtml(g, nxt, now, D); }).join('') + '</ol>' : '<p class="s-empty">Nothing more on this schedule yet. Dates are added as they are announced.</p>';
     var sum = played ? '<div class="s-rec"><span><b>' + rec(r.w, r.l, r.t) + '</b> overall</span>' + (r.cn ? '<span><b>' + rec(r.cw, r.cl, r.ct) + '</b> ' + esc(D.conf || 'conference') + '</span>' : '') + '</div>' : '';
     return { h: sum + h + tabs + rows, v: v, nxt: nxt };
   }

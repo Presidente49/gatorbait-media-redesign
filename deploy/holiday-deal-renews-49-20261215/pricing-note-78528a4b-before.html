@@ -1,0 +1,102 @@
+<style id="gbm-plan-terms-css">
+#gbm-plan-terms{box-sizing:border-box;display:block;width:100%;max-width:760px;flex:0 0 100%;grid-column:1/-1;margin:28px auto 40px;padding:18px 22px 16px;background:#fffdf9;border:1px solid #c5c9ce;border-top:4px solid #fa4616;color:#11274a;font:16px/1.55 Barlow,Arial,Helvetica,sans-serif;text-align:left}
+#gbm-plan-terms *{box-sizing:border-box}
+#gbm-plan-terms h2{margin:0 0 8px;font:800 18px/1.2 Barlow,Arial,Helvetica,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#11274a}
+#gbm-plan-terms ul{margin:0 0 12px;padding:0 0 0 20px;list-style:disc}
+#gbm-plan-terms li{margin:4px 0;color:#11274a}
+#gbm-plan-terms p{margin:0;font-size:15px;color:#4b5666}
+#gbm-plan-terms a{color:#0021a5;text-decoration:underline;font-weight:700}
+#gbm-plan-terms a:focus-visible{outline:3px solid #fa4616;outline-offset:2px}
+@media(max-width:600px){#gbm-plan-terms{margin:44px 0 32px;padding:16px}}
+#gbm-plan-benefits{box-sizing:border-box;width:100%;max-width:760px;flex:0 0 100%;grid-column:1/-1;margin:20px auto 26px;padding:18px 22px;border-left:4px solid #fa4616;background:#f3f6fb;color:#11274a;font:16px/1.55 Barlow,Arial,sans-serif;text-align:left}
+#gbm-plan-benefits h2{margin:0 0 8px;font:700 26px/1.15 "Barlow Condensed",Barlow,Arial,sans-serif;color:#11274a}
+#gbm-plan-benefits p{margin:8px 0}
+@media(max-width:600px){#gbm-plan-benefits{padding:16px;margin:16px 0 20px}}
+#gbm-plan-holiday{box-sizing:border-box;width:100%;max-width:760px;flex:0 0 100%;grid-column:1/-1;margin:20px auto 22px;padding:16px 20px;background:#0021a5;border-left:6px solid #fa4616;color:#fff;font:600 18px/1.4 Barlow,Arial,sans-serif;text-align:left}
+#gbm-plan-holiday *{box-sizing:border-box}
+#gbm-plan-holiday p{margin:0 0 10px;color:#fff;-webkit-text-fill-color:#fff;font:600 18px/1.4 Barlow,Arial,sans-serif}
+#gbm-plan-holiday b{font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+#gbm-plan-holiday .hp-c{display:inline-block;padding:0 8px;background:#fff;color:#0021a5;-webkit-text-fill-color:#0021a5;font-weight:800;letter-spacing:.06em}
+#gbm-plan-holiday button{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#fa4616;color:#08143a;-webkit-text-fill-color:#08143a;font:800 15px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#gbm-plan-holiday button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:600px){#gbm-plan-holiday{margin:16px 0 18px;padding:14px 16px}#gbm-plan-holiday p{font-size:17px}}
+html #gbm-plan-holiday{background:#0021a5!important;border-left:6px solid #fa4616!important;color:#fff!important;max-width:min(760px,100%)!important}
+html #gbm-plan-holiday p,html #gbm-plan-holiday b{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html #gbm-plan-holiday .hp-c{background:#fff!important;color:#0021a5!important;-webkit-text-fill-color:#0021a5!important;margin:0 2px}
+html #gbm-plan-holiday button{background:#fa4616!important;color:#08143a!important;-webkit-text-fill-color:#08143a!important;border:0!important;border-radius:8px!important}
+</style>
+<script>
+(function(){
+'use strict';
+if(window.__GBM_PLAN_NOTES__){window.__GBM_PLAN_NOTES__.sync();return;}
+var BENEFITS_ID='gbm-plan-benefits',TERMS_ID='gbm-plan-terms',HOLIDAY_ID='gbm-plan-holiday';
+var H_START=Date.UTC(2026,11,10,5,0,0),H_END=Date.UTC(2027,0,1,4,59,59);
+function holidayLive(){var n=Date.now();return n>=H_START&&n<=H_END;}
+var CTA=/^(try for free|start free trial|start trial|select|select plan|choose|choose plan|get started|buy now|subscribe|sign up free)$/i;
+var observer=null,deadline=0,frame=0;
+function onPlanPage(){return /^\/pricing-plans(?:\/subscribe)?\/?$/.test(location.pathname||'');}
+function norm(s){return String(s||'').replace(/\s+/g,' ').trim();}
+function lca(a,b){var s=[];for(var n=a;n;n=n.parentElement)s.push(n);for(var m=b;m;m=m.parentElement)if(s.indexOf(m)!==-1)return m;return null;}
+function selectedCtas(root){
+var out=[];
+root.querySelectorAll('[data-hook="plan-title"]').forEach(function(title){
+var tt=norm(title.textContent),free=/^free reader access$/i.test(tt);if(!free&&!/^(all access|magazine) (annual|monthly)$/i.test(tt))return;var want=free?'Sign up free':'Join now';
+for(var card=title.parentElement;card&&card!==root;card=card.parentElement){
+var buttons=card.querySelectorAll('button[data-hook="plan-cta"]');
+if(!buttons.length)continue;
+if(card.querySelectorAll('[data-hook="plan-title"]').length!==1)return;
+buttons.forEach(function(button){if(!CTA.test(norm(button.textContent)))return;button.querySelectorAll('span').forEach(function(span){if(!span.children.length&&CTA.test(norm(span.textContent))&&span.textContent!==want)span.textContent=want;});if(/^all access/i.test(tt))out.push(button);});
+return;
+}
+});
+return out;
+}
+function buildTerms(){
+var el=document.createElement('section');el.id=TERMS_ID;el.setAttribute('aria-labelledby','gbm-plan-terms-h');
+el.innerHTML='<h2 id="gbm-plan-terms-h">How billing works</h2><p style="margin:0 0 10px">Your membership pays for GatorBait reporting, columns, recruiting coverage, live shows and podcasts.</p><ul><li><strong>Charged when you sign up.</strong> There is no free trial. Your card is charged for the plan you choose: All Access is $99 per year'+(holidayLive()?' ($49 for your first year with code HOLIDAY49, through Dec. 31)':'')+' or $9.99 per month; Magazine is $49.99 per year or $4.99 per month.</li><li>Your plan renews automatically each billing period at the price shown, until you cancel.</li><li>Cancel anytime in <a href="/account/my-subscriptions">My Account &rarr; My Subscriptions</a>. Canceling stops the next renewal charge.</li></ul><p>Full subscription, cancellation and refund terms are in our <a href="/policies#subscriptions">Policies</a>. Billing question? <a href="/contact">Contact us</a>.</p>';
+return el;
+}
+function buildHoliday(){
+var el=document.createElement('section');el.id=HOLIDAY_ID;el.setAttribute('aria-label','Holiday sale');
+el.innerHTML='<p><b>Holiday sale:</b> $49 your first year of All Access Annual with code <span class="hp-c">HOLIDAY49</span> (then $99 a year). This is not the Magazine plan. Enter the code at checkout under "Enter a promo code". Ends Dec. 31.<br><a class="hp-g" href="/product-page/give-a-year-of-gatorbait-gift-membership?utm_source=site&utm_medium=plans&utm_campaign=holiday_gift">Give a Year of GatorBait, $49</a></p><button type="button" id="gbm-plan-holiday-copy">Copy code</button>';
+var b=el.querySelector('button');b.addEventListener('click',function(){var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy code';},2000);};try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('HOLIDAY49').then(done,function(){});return;}}catch(e){}
+try{var t=document.createElement('textarea');t.value='HOLIDAY49';document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done();}catch(e){}});
+var S=function(n,o){for(var k in o)n.style.setProperty(k,o[k],'important');};
+S(el,{'background':'#0021a5','color':'#fff','border-left':'6px solid #fa4616'});
+S(el.querySelector('p'),{'color':'#fff','-webkit-text-fill-color':'#fff','font-family':'Barlow,Arial,sans-serif'});
+S(el.querySelector('.hp-g'),{'color':'#fff','-webkit-text-fill-color':'#fff','text-decoration':'underline','font-weight':'700','display':'inline-block','margin-top':'6px'});
+S(el.querySelector('b'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
+S(el.querySelector('.hp-c'),{'background':'#fff','color':'#0021a5','-webkit-text-fill-color':'#0021a5'});
+S(b,{'background':'#fa4616','color':'#08143a','-webkit-text-fill-color':'#08143a','border':'0','border-radius':'8px','font-family':'Barlow,Arial,sans-serif'});
+return el;
+}
+function buildBenefits(){
+var el=document.createElement('section');el.id=BENEFITS_ID;el.setAttribute('aria-labelledby','gbm-plan-benefits-h');
+el.innerHTML='<h2 id="gbm-plan-benefits-h">Support independent Gator coverage</h2><p>Your membership supports GatorBait reporting and columns, recruiting coverage, live shows and podcasts.</p><p><strong>All Access is $99 per year or $9.99 per month, charged when you sign up.</strong> Annual billing saves $20.88 compared with 12 monthly payments.</p><p>Your selected plan renews automatically until canceled. See the billing details below.</p>';
+return el;
+}
+function install(){
+if(!onPlanPage())return;
+var root=document.getElementById('PAGES_CONTAINER')||document.querySelector('main')||document.body;if(!root)return;
+// Exact native Editor placeholder confirmed on this pricing page. Keep future real copy visible.
+var placeholder=root.querySelector('#comp-musf2gox');
+if(placeholder&&norm(placeholder.textContent)==="I'm a paragraph. Click here to add your own text and edit me. It's easy.")placeholder.style.display='none';
+var ctas=selectedCtas(root);if(ctas.length<2)return;
+if(document.getElementById(TERMS_ID))return;
+var box=ctas.reduce(function(acc,b){return acc?lca(acc,b):b;},null);if(!box||!box.parentElement||box===root)return;
+var stale=document.getElementById(BENEFITS_ID);if(stale)stale.remove();
+if(holidayLive()&&!document.getElementById(HOLIDAY_ID))box.parentElement.insertBefore(buildHoliday(),box);
+box.parentElement.insertBefore(buildTerms(),box.nextSibling);
+}
+function stop(){if(observer)observer.disconnect();observer=null;clearTimeout(deadline);deadline=0;if(frame)cancelAnimationFrame(frame);frame=0;}
+function sync(){
+stop();if(!onPlanPage()){[BENEFITS_ID,TERMS_ID,HOLIDAY_ID].forEach(function(id){var el=document.getElementById(id);if(el)el.remove();});return;}
+observer=new MutationObserver(function(){if(frame)return;frame=requestAnimationFrame(function(){frame=0;install();});});
+observer.observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+install();deadline=setTimeout(stop,30000);
+}
+window.__GBM_PLAN_NOTES__={sync:sync};
+window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync,{once:true});else sync();
+})();
+</script>

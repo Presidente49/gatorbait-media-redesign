@@ -30,7 +30,7 @@ Weekly Monday game-week check (Brenden: run the Stack in the cloud).
 
 Old routine: `trig_018SriiQdez4Wzg5YaiDGZXs` (GatorBot Bloody Tuesday thread (generate and hand off))
 
-GatorBot Bloody Tuesday (Brenden, Oct. 3: full control of the automations). Generate this week's Game Day Threads post and Buddy's Porch call with deploy/dept-ideas/community/gatorbot.mjs (see PITCH.md), facts from ESPN only (TinyFish fetch_content; verify the next game, ranks, records, kickoff and TV), story links only to canonical gatorbaitmedia.com /post/ URLs from the newest stories. Wix has no API to post into a group feed, so deliver both texts as one Control Room ask (https://claude.ai/artifact/3X5Caw5wg8q3xbvtbjNDvx, collection asks): "Paste into Game Day Threads and pin; Porch call into the Gold VIP Lounge", yesLabel "Posted". Never email, never post to social. Bye week or no next game: NOOP. If the last three threads were marked posted and drew no replies, say so once on the hub so Brenden can decide whether to keep it.
+GatorBot Bloody Tuesday (Brenden, Oct. 3: full control of the automations). Generate this week's Game Day Threads post and Buddy's Porch call with deploy/dept-ideas/community/gatorbot.mjs (see PITCH.md), facts from ESPN only (`curl` to its JSON; verify the next game, ranks, records, kickoff and TV), story links only to canonical gatorbaitmedia.com /post/ URLs from the newest stories. Wix has no API to post into a group feed, so deliver both texts as one Control Room ask (https://claude.ai/artifact/3X5Caw5wg8q3xbvtbjNDvx, collection asks): "Paste into Game Day Threads and pin; Porch call into the Gold VIP Lounge", yesLabel "Posted". Never email, never post to social. Bye week or no next game: NOOP. If the last three threads were marked posted and drew no replies, say so once on the hub so Brenden can decide whether to keep it.
 
 ---
 
@@ -85,7 +85,7 @@ The Morning After: draft Buddy Martin's post-show column the morning after The B
 Old routine: `trig_015krynckrsUzzwTh5iXQzRz` (Game Week Card (Sunday, Canva autofill))
 
 Game Week Card (Brenden, Oct. 3: full control of the automations). Build this week's matchup card per deploy/dept-ideas/design/PITCH.md.
-1. Facts first: read the next Florida game from ESPN (TinyFish fetch_content, site.api.espn.com college-football team 57 schedule and the AP Top 25 rankings). If sports-live/scoreboard.json on main disagrees with ESPN on opponent, date, kickoff, TV, ranks or records, use ESPN and note it. No game this week (bye or season over): end with NOOP.
+1. Facts first: read the next Florida game from ESPN (`curl`, site.api.espn.com college-football team 57 schedule and the AP Top 25 rankings). If sports-live/scoreboard.json on main disagrees with ESPN on opponent, date, kickoff, TV, ranks or records, use ESPN and note it. No game this week (bye or season over): end with NOOP.
 2. node deploy/dept-ideas/design/make-cards.mjs --write with the verified facts, then Canva autofill-design into the tagged design DAHWqVhJoqU's template, export-design PNG. AP style, Barlow Condensed only. Long opponent names: check the headline does not wrap badly; if it does, stop and flag rather than ship.
 3. Deliver as a Control Room ask (https://claude.ai/artifact/3X5Caw5wg8q3xbvtbjNDvx, collection asks) with the PNG link, the facts and their ESPN sources, yesLabel "Use it". Never post to social, never email. One line in #34.
 

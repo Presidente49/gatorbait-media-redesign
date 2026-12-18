@@ -45,7 +45,7 @@ Owner clarification, Oct. 19: trusted professional writer filings get a quick ch
 
 After any publish or cover change: run refresh-newsroom-feed, rebuild the front page snapshot and deploy by pointer PR (Lesson 87). Lesson 86 timed-pinning direction is retired: never pin or reorder stories; strictly chronological (Lesson 104). Use distinct credited covers, Chris Spears' folder first (Lesson 88). Embed clips as native players (Lesson 89). After each game patch the Up next box in embed 14a887e3 (Lesson 91). If an approval stalls a publish, tell Brenden at once (Lesson 85).
 
-Magazine and watches (Oct. 11): read the live embed before any deploy plan (Lesson 92); one reminder chain per job (Lesson 93); use Firecrawl when TinyFish is empty (Lesson 94); postgame magazine recipe and poll-ranking hold (Lesson 95).
+Magazine and watches (Oct. 11): read the live embed before any deploy plan (Lesson 92); one reminder chain per job (Lesson 93); no Firecrawl and no TinyFish, read with `curl`, WebSearch and WebFetch (Lesson 135, which replaces Lesson 94); postgame magazine recipe and poll-ranking hold (Lesson 95).
 
 ## Lessons added Nov. 28 (LESSONS 115-127)
 

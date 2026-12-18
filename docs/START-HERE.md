@@ -140,6 +140,8 @@ All final artwork still comes from **regular ChatGPT Pro, normal Chat mode**. Mu
 
 Do not use **Firecrawl** (Brenden: "I'm not paying"), and keep avoiding TinyFish. Read the web with Exa fetch, WebSearch, WebFetch, `curl` (ESPN's JSON at site.api.espn.com and sports.core.api.espn.com is reachable), the Wix and GitHub connectors and Playwright Chromium. College Football Data (free key in the environment settings) is an approved third stats source after ESPN and FloridaGators.com. See [Tools and connectors](TOOLS-AND-CONNECTORS.md) for what is connected and what to avoid.
 
+> Dec. 15, 2026: still in force. The desk used Firecrawl and Parallel Search in error from Dec. 10 to Dec. 15, after Exa dropped out of the session (Lesson 135). Both are stopped. Parallel Search is not on the list above, so it waits for Brenden's yes. For live screenshots, the pre-installed Playwright Chromium reaches www.gatorbaitmedia.com through the session proxy: `node tools/qa/live-shot.cjs <url> <width> <out.png>`.
+
 ## Regular browser and AP Mode — owner direction, Oct. 29, 2026
 
 > Archived Dec. 8, 2026: the Nov. 29 note here is superseded by the Dec. 6 Codex AP Mode art route (see Superseded rules at the end of this file). TinyFish stays off.

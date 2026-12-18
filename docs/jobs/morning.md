@@ -30,10 +30,10 @@ Morning news sweep. Brenden, Sept. 28: "Why don't we look at the news the first 
 The playbook file never merged to main and is not needed; this is the whole procedure:
 1. **Know what we have.** List Wix Blog posts from the last 48 hours, plus open drafts, and the holds in #34.
 2. **Sweep** every Gators sport, recruiting, and SEC news with a Florida angle, since the last sweep. Stop at about 15 fetches.
-   - ESPN team news JSON through TinyFish fetch_content: football at https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?team=57&limit=15, men's basketball at the same path with basketball/mens-college-basketball, and other sports when in season.
+   - ESPN team news JSON with `curl`: football at https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?team=57&limit=15, men's basketball at the same path with basketball/mens-college-basketball, and other sports when in season.
    - UF releases in Gmail (from:gators.ufl.edu OR from:floridagators.com newer_than:1d). floridagators.com blocks the fetcher.
    - Gators Wire headlines.
-   - A TinyFish search for "Florida Gators" over the last 24 hours.
+   - A WebSearch for "Florida Gators" over the last 24 hours.
 3. **For each item:**
    - We have it and it changed: update the post in place (Lesson 36).
    - Confirmed and we don't have it: write and PUBLISH a GatorBait story in house voice. "Confirmed" means an official source or two independent credible outlets. Attribute every fact, invent no quotes, use a credited photo or a type-led graphic, add tags and the category, and run the copy desk.

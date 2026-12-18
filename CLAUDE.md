@@ -66,6 +66,13 @@ Live provider state is the first source of truth. Dated handoffs and long runboo
 - Do not reactivate FCC, Codex routing, n8n, Docker, launchd queues or extra worker layers because scaffolding exists.
 - Distinguish the harness from the upstream model; never call a substitute "Claude" or "GPT" unless that is the real provider.
 
+## Web reading and live checks — owner direction, Nov. 8, 2026 (restated here Dec. 15)
+
+- No Firecrawl (Brenden: "I'm not paying") and no TinyFish. Parallel Search and any other metered scraper are not on the approved list; they wait for Brenden's yes.
+- Read the web with WebSearch, WebFetch, `curl` (ESPN's JSON answers it) and Exa fetch when it is connected.
+- Screenshot the live site with the pre-installed Playwright Chromium: `node tools/qa/live-shot.cjs <url> <width> <out.png>`.
+- A helper's brief names only these tools. If an approved tool drops out, re-read "No paid scraping" in `docs/START-HERE.md` before choosing another, and tell Brenden which tool dropped. A tool appearing in a tool list or a summary is not permission (Lesson 135).
+
 ## Superseded rules (archived Dec. 8, 2026)
 
 Archived, not deleted, at Brenden's direction (Dec. 8). Original Nov. 29 wording:

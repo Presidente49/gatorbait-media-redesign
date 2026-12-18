@@ -49,3 +49,10 @@ Magazine live with PDF email gate (PR #788), podcast page speed pass (PR #790, e
 - **Order:** every buyer who got All Access Annual at $49 (Black Friday, Cyber Weekend, MEMBER49, GATOR49) renews at $49 a year. If Wix ever charges $99 at renewal, honor $49 (credit or coupon) without argument and tell Brenden.
 - Pages and emails may say "renews at $49 a year until canceled" for these buyers. No more checking each case; the Wix support question is optional.
 - The Dec. 2027 renewal check-in stays; its job is to confirm the first renewals charge $49.
+
+## No refunds, all sales are final (Brenden, Dec. 18, 2026)
+- Brenden: "I don't wanna issue any refunds. All sales are final."
+- **Order:** do not offer, promise or issue refunds. If a member asks for one, tell Brenden; do not answer it yourself. A member who bought two plans and has not asked for money back keeps both; do not cancel or refund on their behalf.
+- Fix problems with access, account email or a free plan (VIP/comp) instead, never with money back.
+- Keep it easy for people: tell each member which email their account is under and how to sign in.
+- No member names, emails or order ids in this public repo.

@@ -1,4 +1,4 @@
-/* GatorBait News front page, build 26d4d3e3. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
+/* GatorBait News front page, build f21a3596. BUILT FILE: edit sports-live/src/news-front.js, then run node sports-live/build-news-front.mjs */
 (function () {
 'use strict';
 var D = document, H = D.documentElement, W = window;
@@ -111,10 +111,15 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
     return 'more';
   }
   function paid(x) { return /all access members|members get the rest|for all access members/i.test(x.desc || ''); }
+  function isIssue(x) { return /^gatorbait news:/i.test(x.title); }
   function label(x) {
-    var s = SEC.filter(function (z) { return z.id === secOf(x); })[0];
-    if (hasCat(x, /^gatorbait news$/i)) return ['GatorBait News', '/gatorbait-media-blogs/categories/gatorbait-news'];
-    return [s ? s.s : 'News', s && s.slug ? '/gatorbait-media-blogs/categories/' + s.slug : '/gatorbait-media-blogs'];
+    if (isIssue(x)) return ['GatorBait News', '/gatorbait-media-blogs/categories/gatorbait-news'];
+    var id = secOf(x), s = SEC.filter(function (z) { return z.id === id; })[0];
+    if (id === 'more') {
+      var c = x.cats.filter(function (n) { return !/^(gatorbait news|featured article|archive \d{4})$/i.test(n); })[0];
+      return [c ? c.replace(/\s+-\s+Blogs?$/i, '') : 'Gators News', '/gatorbait-media-blogs'];
+    }
+    return [s.s, s.slug ? '/gatorbait-media-blogs/categories/' + s.slug : '/gatorbait-media-blogs'];
   }
   function lockHtml(x) { return paid(x) ? '<span class="nf-lock"><svg viewBox="0 0 9 10" aria-hidden="true"><path d="M2 4V3a2.5 2.5 0 015 0v1h1v6H1V4h1zm1.2 0h2.6V3a1.3 1.3 0 00-2.6 0v1z"/></svg>All Access</span>' : ''; }
   function meta(x) {
@@ -153,7 +158,8 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
   var L = null; // layout: { lead, top, secs: {id: [items]} }
   function layout(items) {
     var used = {}, take = function (x) { used[x.key] = 1; return x; };
-    var lead = items.filter(function (x) { return hasCat(x, /^gatorbait news$/i); })[0] || items[0];
+    items = items.filter(function (x) { return !/\bMEMBER49\b|all access for \$49|gift guide/i.test(x.title + ' ' + (x.desc || '')); });
+    var lead = items.filter(isIssue)[0] || items.filter(function (x) { return hasCat(x, /^gatorbait news$/i); })[0] || items[0];
     if (!lead) return null;
     take(lead);
     var top = items.filter(function (x) { return !used[x.key]; }).slice(0, 4).map(take);
@@ -231,7 +237,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
   // Thin sections get filled from their own category page, one at a time, after first paint, on a good connection only.
   function topUp(all) {
     var c = navigator.connection || {};
-    if (c.saveData || /(^|-)(2g|3g)$/.test(c.effectiveType || '')) return;
+    if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')) return;
     var todo = SEC.filter(function (s) { return s.slug && s.id !== 'columns' && L.secs[s.id].length > 0 && L.secs[s.id].length < 3; }).slice(0, 3);
     (function next() {
       var s = todo.shift(); if (!s || !root) return;
@@ -267,7 +273,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
     var st = D.createElement('style'); st.id = 'gbm-nf-style'; st.textContent = CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '');
     if (!D.getElementById('gbm-nf-style')) (D.head || H).appendChild(st);
     var rss = getRss().then(parseRss).catch(function () { return []; });
-    rss.then(function (a) { if (a[0]) preloadLead(a.filter(function (x) { return hasCat(x, /^gatorbait news$/i); })[0] || a[0]); });
+    rss.then(function (a) { if (a[0]) preloadLead(a.filter(isIssue)[0] || a[0]); });
     Promise.all([fonts(), new Promise(waitRoot), rss]).then(function (res) {
       if (W.__GBM_NF_FAIL__) return;
       var fr = res[1], feed = res[2], items = feed.slice();
@@ -286,7 +292,7 @@ if (!W.__GBM_NF__ && location.pathname.replace(/\/+$/, '') === PAGE) {
       var j = D.createElement('script'); j.type = 'application/ld+json'; j.id = 'gbm-nf-ld'; j.textContent = ld(items); (D.head || H).appendChild(j);
       H.classList.add('gbm-np-on'); H.classList.remove('gbm-np-pre'); keep();
       W.__GBM_NP_OK__ = 1; W.__GBM_NF_OK__ = 1; W.__GBM_NF_FALL__ = null;
-      setTimeout(function () { topUp(items); }, 1500);
+      setTimeout(function () { topUp(items); }, 700);
     }).catch(function (e) { fail(e && e.message || e); });
   }
   W.addEventListener('resize', function () { if (root) setVw(); });

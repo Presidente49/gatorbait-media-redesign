@@ -79,7 +79,7 @@
 
   function anc(id) { return CFG.anchors ? '<span class="s-anc" id="' + id + '"></span>' : ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function safeUrl(u) { return /^https:\/\/(floridagators\.com|www\.espn\.com|www\.gatorbaitmedia\.com|dxbhsrqyrr690\.cloudfront\.net|a\.espncdn\.com)\//.test(u || '') ? u : ''; }
+  function safeUrl(u) { return /^https:\/\/(?:www\.)?gatorbaitmedia\.com\//.test(u || '') ? u : ''; }
   function onRoute() { return ROUTE.test(location.pathname || ''); }
   var MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'], WD = ['Sun.', 'Mon.', 'Tue.', 'Wed.', 'Thu.', 'Fri.', 'Sat.'], WDL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var ETF = null;
@@ -208,7 +208,7 @@
     return '<section class="s-sec" id="' + ROOT + '-stats" aria-labelledby="' + ROOT + '-h-stats">' + anc('stats') + '<h2 class="s-h" id="' + ROOT + '-h-stats">' + esc(CFG.statsHeading) + '</h2><p class="s-sub">' + g + (g === 1 ? ' game' : ' games') + ' counted, through ' + esc(MON[p.m] + ' ' + p.d) + ' ' + esc(last.home === 'away' ? 'at' : 'vs.') + ' ' + esc(last.opp) + '. ' + (b.source ? 'Statistics: <a href="' + esc(b.sourceUrl) + '">' + esc(b.source) + '</a>, updated ' + esc(b.updatedLabel || '') + '.' : 'Final box scores from ESPN only; averages update as each game ends.') + '</p>' + stale +
       '<ul class="s-tiles">' + tl + '</ul><div class="s-statgrid"><div class="s-lt"><h3>Team, Florida vs. opponents</h3><table class="s-tm"><thead><tr><th>Per game</th><th class="n">Florida</th><th class="n">Opp.</th></tr></thead><tbody>' + trs + '</tbody></table></div>' +
       '<div class="s-lt s-pl"><h3>Players, per game</h3><div class="s-scroll"><table><thead><tr><th>Player</th><th class="n">GP</th>' + (hasGs ? '<th class="n">GS</th>' : '') + '<th class="n">MIN</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">STL</th><th class="n">BLK</th><th class="n">FG%</th><th class="n">3P%</th><th class="n">FT%</th></tr></thead><tbody>' + prs + '</tbody></table></div></div></div>' +
-      '<p class="s-src">' + (b.source ? 'Statistics: <a href="' + esc(b.sourceUrl) + '">FloridaGators.com</a>. Averages and percentages are computed from the official totals. Box scores: ' + b.games.filter(function (x) { return x.box; }).map(function (x) { return '<a href="' + esc(x.box) + '">' + esc(x.opp) + '</a>'; }).join(', ') + '.' : 'Source: <a href="https://www.espn.com/womens-college-basketball/team/stats/_/id/57/florida-gators">ESPN box scores</a>, compiled by GatorBait Media from final games. Percentages are totals made over attempted.') + '</p></section>';
+      '<p class="s-src">' + (b.source ? 'Statistics: <a href="' + esc(b.sourceUrl) + '">FloridaGators.com</a>. Averages and percentages are computed from the official totals. Box scores: ' + b.games.filter(function (x) { return x.box; }).map(function (x) { return '<a href="' + esc(x.box) + '">' + esc(x.opp) + '</a>'; }).join(', ') + '.' : 'Source: ESPN box scores, compiled by GatorBait Media from final games. Percentages are totals made over attempted.') + '</p></section>';
   }
   function statsSec(d) {
     if (d.bb) return bbStatsSec(d);
@@ -247,7 +247,7 @@
     return '<section class="s-sec" id="' + ROOT + '-roster" aria-labelledby="' + ROOT + '-h-roster">' + anc('roster') + '<h2 class="s-h" id="' + ROOT + '-h-roster">' + esc(CFG.rosterHeading) + '</h2>' + coaches + '<p class="s-sub">' + d.roster.length + ' players, copied from <a href="' + esc(CFG.rosterUrl) + '">the official roster on FloridaGators.com</a>' + (d.rosterUpdated ? ', pulled ' + esc(d.rosterUpdated) : '') + '.' + (CFG.rosterLink ? ' For injury and availability detail see the <a href="' + esc(CFG.rosterLink) + '">Gators roster page</a>.' : '') + '</p>' +
       '<div class="s-filter"><div class="s-chips" role="group" aria-label="Filter roster by position">' + chips + '</div><label class="s-find"><span>Find a player</span><input type="search" id="' + ROOT + '-q" placeholder="Name, hometown or school" value="' + esc(RQ) + '" autocomplete="off"></label></div>' +
       '<div class="s-clip' + (d.roster.length > (CFG.rosterClip || 999) ? ' on' : '') + '" id="' + ROOT + '-clip"><table class="ros' + (d.roster.some(function (p) { return p.wt; }) ? '' : ' nowt') + '"><caption>' + esc(CFG.title) + ' roster</caption><thead><tr><th class="ph"><span class="vh">Photo</span></th><th class="no">No.</th><th>Name</th><th class="ps">Pos.</th><th class="cl">Class</th><th class="ht">Ht.</th><th class="wt">Wt.</th><th class="hm">Hometown / ' + esc(CFG.schoolHead) + '</th><th class="pv">Previous school</th></tr></thead><tbody id="' + ROOT + '-rb">' + rosterRows(d) + '</tbody></table></div>' + (d.roster.length > (CFG.rosterClip || 999) ? '<button type="button" class="s-more" data-more="1" aria-expanded="false" aria-controls="' + ROOT + '-clip">Show all ' + d.roster.length + ' players</button>' : '') +
-      '<p class="s-src s-credit">Headshots and roster data: <a href="' + esc(CFG.rosterUrl) + '">FloridaGators.com</a>. Photos courtesy UAA (University Athletic Association) and the photographers credited there; images load from FloridaGators.com and are not re-hosted. See the official <a href="https://floridagators.com/galleries">Florida Gators photo galleries</a>.</p></section>';
+      '<p class="s-src s-credit">Headshots and roster data: <a href="' + esc(CFG.rosterUrl) + '">FloridaGators.com</a>. Photos courtesy UAA (University Athletic Association) and the photographers credited there; images load from FloridaGators.com and are not re-hosted. See the official Florida Gators photo galleries.</p></section>';
   }
   function availSec(d) {
     if (!d.status) return '';
@@ -505,4 +505,46 @@
   document.addEventListener('click', onClick); document.addEventListener('input', onInput); window.addEventListener('resize', setVw);
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   start();
+})();
+/*GBM-NO-OUTBOUND*/
+(function () {
+  if (window.__GBM_NOOUT__) return; window.__GBM_NOOUT__ = 1;
+  var OWN = /^(?:[a-z0-9-]+\.)*(?:gatorbaitmedia\.com|wix\.com|wixapps\.net|wixsite\.com|itemorder\.com|wixforms\.com|paypal\.com)$/i;
+  function keep(href) {
+    var u;
+    try { u = new URL(href, location.href); } catch (e) { return true; }
+    if (u.protocol === 'mailto:' || u.protocol === 'tel:' || u.protocol === 'sms:') return true;
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return true;
+    var h = u.hostname.toLowerCase(), p = u.pathname.toLowerCase();
+    if (OWN.test(h)) return true;
+    if (h === 'www.youtube.com' || h === 'youtube.com' || h === 'm.youtube.com' || h === 'youtu.be' || h === 'music.youtube.com') return true;
+    if (/^(?:www\.)?(?:facebook|instagram|x|twitter)\.com$/.test(h)) return /^\/(?:gatorbaitmedia|thebuddymartinshow|buddymartinshow|sharer|intent|share|dialog)/.test(p);
+    if (h === 'podcasts.apple.com') return p.indexOf('1321645302') > -1 || p.indexOf('buddy-martin') > -1;
+    if (h === 'soundcloud.com') return p.indexOf('the_buddy_martin_show') > -1;
+    if (h === 'venmo.com') return p.indexOf('/u/buddyshow') === 0;
+    return false;
+  }
+  function fix(root) {
+    var a = (root || document).querySelectorAll('a[href]'), i, n, s, k, c;
+    for (i = 0; i < a.length; i++) {
+      n = a[i];
+      if (keep(n.getAttribute('href'))) continue;
+      s = document.createElement('span');
+      if (n.className) s.className = n.className;
+      if (n.id) s.id = n.id;
+      if (n.getAttribute('style')) s.setAttribute('style', n.getAttribute('style'));
+      if (n.getAttribute('aria-label')) s.setAttribute('aria-label', n.getAttribute('aria-label'));
+      s.setAttribute('data-gbm-unlinked', '1');
+      while ((c = n.firstChild)) s.appendChild(c);
+      if (n.parentNode) n.parentNode.replaceChild(s, n);
+    }
+  }
+  var t = 0;
+  function later() { if (t) return; t = setTimeout(function () { t = 0; fix(document); }, 30); }
+  fix(document);
+  try { new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) { }
+  document.addEventListener('click', function (ev) {
+    var n = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (n && !keep(n.getAttribute('href'))) { ev.preventDefault(); ev.stopPropagation(); }
+  }, true);
 })();

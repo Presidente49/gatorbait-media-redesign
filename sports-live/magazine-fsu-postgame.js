@@ -1034,7 +1034,7 @@
     return '<a class="pg-pdf" href="' + esc(safeUrl(P.url)) + '"><b>' + esc(text(P.label, 50)) + '</b>' + (text(P.note, 120) ? '<span>' + esc(text(P.note, 120)) + '</span>' : '') + '</a>';
   }
   function pgReferenceUrl(u) {
-    return safeUrl(u) || (/^https:\/\/(?:floridagators\.com|seminoles\.com)\//.test(u || '') ? u : '');
+    return safeUrl(u);
   }
   function pgFoot(D) {
     var R = obj(D.reference), links = R ? list(R.links, 5).map(obj).filter(function (l) { return l && pgReferenceUrl(l.url) && text(l.label, 40); }) : [];

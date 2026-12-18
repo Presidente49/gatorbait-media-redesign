@@ -40,7 +40,7 @@
   function size(r) { var h = height(r.height), w = has(r.weight) ? String(r.weight) : ''; return h && w ? h + ', ' + w : h || (w ? w + ' pounds' : ''); }
   function town(r) { var s = has(r.state) ? (ST[r.state] || r.state) : ''; return has(r.city) ? r.city + (s ? ', ' + s : '') : s; }
   function host(u) { try { var h = new URL(u).hostname.replace(/^www\./, ''); for (var i = 0; i < HOSTS.length; i++) if (HOSTS[i][0].test(h)) return HOSTS[i][1]; return h; } catch (e) { return ''; } }
-  function link(u, label) { u = url(u); return u ? '<a href="' + esc(u) + '"' + (/gatorbaitmedia\.com/.test(u) ? '' : ' target="_blank" rel="noopener"') + '>' + esc(label) + '</a>' : esc(label); }
+  function link(u, label) { u = url(u); return u && /^https:\/\/(?:www\.)?gatorbaitmedia\.com(?:[\/?#]|$)/.test(u) ? '<a href="' + esc(u) + '">' + esc(label) + '</a>' : esc(label); }
   function count(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
   function slim(k, v) { return v === null || DROP.test(k) ? undefined : v; }
   function onRoute() { return !!CFG.force || ROUTE.test(location.pathname || ''); }
@@ -474,4 +474,46 @@
   window.__GBM_RECRUIT__ = { sync: sync, ready: false, build: BUILD, board: late };
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   if (document.body) sync(); else document.addEventListener('DOMContentLoaded', sync, { once: true });
+})();
+/*GBM-NO-OUTBOUND*/
+(function () {
+  if (window.__GBM_NOOUT__) return; window.__GBM_NOOUT__ = 1;
+  var OWN = /^(?:[a-z0-9-]+\.)*(?:gatorbaitmedia\.com|wix\.com|wixapps\.net|wixsite\.com|itemorder\.com|wixforms\.com|paypal\.com)$/i;
+  function keep(href) {
+    var u;
+    try { u = new URL(href, location.href); } catch (e) { return true; }
+    if (u.protocol === 'mailto:' || u.protocol === 'tel:' || u.protocol === 'sms:') return true;
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return true;
+    var h = u.hostname.toLowerCase(), p = u.pathname.toLowerCase();
+    if (OWN.test(h)) return true;
+    if (h === 'www.youtube.com' || h === 'youtube.com' || h === 'm.youtube.com' || h === 'youtu.be' || h === 'music.youtube.com') return true;
+    if (/^(?:www\.)?(?:facebook|instagram|x|twitter)\.com$/.test(h)) return /^\/(?:gatorbaitmedia|thebuddymartinshow|buddymartinshow|sharer|intent|share|dialog)/.test(p);
+    if (h === 'podcasts.apple.com') return p.indexOf('1321645302') > -1 || p.indexOf('buddy-martin') > -1;
+    if (h === 'soundcloud.com') return p.indexOf('the_buddy_martin_show') > -1;
+    if (h === 'venmo.com') return p.indexOf('/u/buddyshow') === 0;
+    return false;
+  }
+  function fix(root) {
+    var a = (root || document).querySelectorAll('a[href]'), i, n, s, k, c;
+    for (i = 0; i < a.length; i++) {
+      n = a[i];
+      if (keep(n.getAttribute('href'))) continue;
+      s = document.createElement('span');
+      if (n.className) s.className = n.className;
+      if (n.id) s.id = n.id;
+      if (n.getAttribute('style')) s.setAttribute('style', n.getAttribute('style'));
+      if (n.getAttribute('aria-label')) s.setAttribute('aria-label', n.getAttribute('aria-label'));
+      s.setAttribute('data-gbm-unlinked', '1');
+      while ((c = n.firstChild)) s.appendChild(c);
+      if (n.parentNode) n.parentNode.replaceChild(s, n);
+    }
+  }
+  var t = 0;
+  function later() { if (t) return; t = setTimeout(function () { t = 0; fix(document); }, 30); }
+  fix(document);
+  try { new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) { }
+  document.addEventListener('click', function (ev) {
+    var n = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (n && !keep(n.getAttribute('href'))) { ev.preventDefault(); ev.stopPropagation(); }
+  }, true);
 })();

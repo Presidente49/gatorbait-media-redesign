@@ -12,7 +12,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function onRoute() { return ROUTE.test(location.pathname || ''); }
   function groupOf(pos) { for (var g in GROUPS) if (GROUPS[g].indexOf(pos) > -1) return g; return 'Other'; }
-  function safeUrl(u) { return /^https:\/\/(floridagators\.com|www\.floridagators\.com|www\.secsports\.com|secsports\.com)\//.test(u || '') ? u : ''; }
+  function safeUrl(u) { return /^https:\/\/(?:www\.)?gatorbaitmedia\.com\//.test(u || '') ? u : ''; }
   function num(n) { var v = parseInt(n, 10); return isNaN(v) ? 999 : v; }
   function htIn(h) { var m = /^(\d+)-(\d+)$/.exec(h || ''); return m ? (+m[1]) * 12 + (+m[2]) : 0; }
   function initials(n) { return String(n || '').split(/\s+/).map(function (w) { return w[0] || ''; }).join('').slice(0, 2).toUpperCase(); }
@@ -113,7 +113,7 @@
 
   function render(D) {
     var n = D.players.length, tabs = ['All', 'Offense', 'Defense', 'Specialists'].map(function (g) { return '<button type="button" class="r-tab" data-group="' + g + '" aria-pressed="' + (state.group === g) + '">' + g + '</button>'; }).join('');
-    return '<div class="r-wrap"><header class="r-hero"><p class="r-kick"><span class="r-live"><i></i>Live roster</span>Florida football</p><h1>' + esc(D.season || 2026) + ' Roster</h1><p class="r-meta"><b>' + n + ' players.</b> Updated ' + esc(D.updatedLabel || '') + '. Roster and headshots from <a href="https://floridagators.com/sports/football/roster" target="_blank" rel="noopener">FloridaGators.com</a>. Injury status from UF and the SEC availability report.</p></header>' + availBlock(D) +
+    return '<div class="r-wrap"><header class="r-hero"><p class="r-kick"><span class="r-live"><i></i>Live roster</span>Florida football</p><h1>' + esc(D.season || 2026) + ' Roster</h1><p class="r-meta"><b>' + n + ' players.</b> Updated ' + esc(D.updatedLabel || '') + '. Roster and headshots from FloridaGators.com. Injury status from UF and the SEC availability report.</p></header>' + availBlock(D) +
       '<div class="r-ctl"><div class="r-row"><input class="r-search" type="search" placeholder="Search name, number, position, hometown" aria-label="Search the roster" value="' + esc(state.q) + '"><select class="r-sortsel" aria-label="Sort players"><option value="no">Sort: number</option><option value="name">Sort: last name</option><option value="pos">Sort: position</option><option value="yr">Sort: class</option><option value="ht">Sort: height</option><option value="wt">Sort: weight</option><option value="home">Sort: hometown</option></select><button type="button" class="r-tab r-viewsel" data-view="1" aria-pressed="false">Card view</button><button type="button" class="r-tab" data-statusonly="1" aria-pressed="' + state.statusOnly + '">Injured / limited</button></div><div class="r-tabs r-groups">' + tabs + '</div><div class="r-tabs r-poss">' + posChips(D) + '</div></div>' +
       '<p class="r-count" aria-live="polite"></p><div class="r-list"></div><footer class="r-foot">Roster data, class years, heights, weights and headshots: FloridaGators.com and UAA Communications. Injury and availability status: Florida coaches and players at media sessions, the SEC availability report and FloridaGators.com. GatorBait Media is independent. Spotted a mistake? <a href="mailto:info@gatorbaitmedia.com">Tell us</a>.</footer></div>';
   }
@@ -156,10 +156,52 @@
     fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (D) {
       if (!valid(D) || !onRoute()) return; if (state.data && state.data.updated === D.updated && document.getElementById('gbm-rosterpage')) return;
       state.data = D; var keep = { q: state.q }; mount(D); state.q = keep.q;
-    }).catch(function () { if (!document.getElementById('gbm-rosterpage')) { var m = document.createElement('main'); m.id = 'gbm-rosterpage'; m.innerHTML = '<div class="r-wrap"><p class="r-err">The roster did not load. See the <a href="https://floridagators.com/sports/football/roster">official roster on FloridaGators.com</a>.</p></div>'; styles(); document.body.insertBefore(m, document.body.firstChild); } });
+    }).catch(function () { if (!document.getElementById('gbm-rosterpage')) { var m = document.createElement('main'); m.id = 'gbm-rosterpage'; m.innerHTML = '<div class="r-wrap"><p class="r-err">The roster did not load. See the official roster on FloridaGators.com.</p></div>'; styles(); document.body.insertBefore(m, document.body.firstChild); } });
   }
   function sync() { if (onRoute()) { load(); return; } var r = document.getElementById('gbm-rosterpage'); if (r) r.remove(); window.__GBM_ROSTER__.ready = false; }
   window.__GBM_ROSTER__ = { sync: sync, ready: false, build: BUILD };
   window.addEventListener('popstate', sync); window.addEventListener('gbmroutechange', sync);
   load(); [600, 1800, 4000].forEach(function (ms) { setTimeout(function () { if (onRoute() && !document.getElementById('gbm-rosterpage')) load(); }, ms); });
+})();
+/*GBM-NO-OUTBOUND*/
+(function () {
+  if (window.__GBM_NOOUT__) return; window.__GBM_NOOUT__ = 1;
+  var OWN = /^(?:[a-z0-9-]+\.)*(?:gatorbaitmedia\.com|wix\.com|wixapps\.net|wixsite\.com|itemorder\.com|wixforms\.com|paypal\.com)$/i;
+  function keep(href) {
+    var u;
+    try { u = new URL(href, location.href); } catch (e) { return true; }
+    if (u.protocol === 'mailto:' || u.protocol === 'tel:' || u.protocol === 'sms:') return true;
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return true;
+    var h = u.hostname.toLowerCase(), p = u.pathname.toLowerCase();
+    if (OWN.test(h)) return true;
+    if (h === 'www.youtube.com' || h === 'youtube.com' || h === 'm.youtube.com' || h === 'youtu.be' || h === 'music.youtube.com') return true;
+    if (/^(?:www\.)?(?:facebook|instagram|x|twitter)\.com$/.test(h)) return /^\/(?:gatorbaitmedia|thebuddymartinshow|buddymartinshow|sharer|intent|share|dialog)/.test(p);
+    if (h === 'podcasts.apple.com') return p.indexOf('1321645302') > -1 || p.indexOf('buddy-martin') > -1;
+    if (h === 'soundcloud.com') return p.indexOf('the_buddy_martin_show') > -1;
+    if (h === 'venmo.com') return p.indexOf('/u/buddyshow') === 0;
+    return false;
+  }
+  function fix(root) {
+    var a = (root || document).querySelectorAll('a[href]'), i, n, s, k, c;
+    for (i = 0; i < a.length; i++) {
+      n = a[i];
+      if (keep(n.getAttribute('href'))) continue;
+      s = document.createElement('span');
+      if (n.className) s.className = n.className;
+      if (n.id) s.id = n.id;
+      if (n.getAttribute('style')) s.setAttribute('style', n.getAttribute('style'));
+      if (n.getAttribute('aria-label')) s.setAttribute('aria-label', n.getAttribute('aria-label'));
+      s.setAttribute('data-gbm-unlinked', '1');
+      while ((c = n.firstChild)) s.appendChild(c);
+      if (n.parentNode) n.parentNode.replaceChild(s, n);
+    }
+  }
+  var t = 0;
+  function later() { if (t) return; t = setTimeout(function () { t = 0; fix(document); }, 30); }
+  fix(document);
+  try { new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) { }
+  document.addEventListener('click', function (ev) {
+    var n = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (n && !keep(n.getAttribute('href'))) { ev.preventDefault(); ev.stopPropagation(); }
+  }, true);
 })();

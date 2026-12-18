@@ -1,0 +1,327 @@
+{
+ "_notes": "The desk's words and photo picks. Numbers are never typed here: build_issue.py reads them from ESPN and cross-checks FloridaGators.com box scores.",
+ "issue": {
+  "number": "Gators Basketball",
+  "name": "Season so far",
+  "date": "Tuesday, Dec. 15, 2026",
+  "week": "Florida is 9-2 and No. 7 in the AP poll",
+  "tagline": "Independent Florida Gators coverage",
+  "pageTitle": "GatorBait Magazine | Gators Basketball | Dec. 15, 2026"
+ },
+ "cover": {
+  "kicker": "GatorBait Magazine",
+  "date": "Dec. 15, 2026",
+  "line": "Gators",
+  "h1": "Basketball",
+  "headline": "Gators Basketball: the season so far",
+  "dek": "Every result, the full columns from Franz Beard, Buddy Martin and our staff, the team leaders, the schedule ahead and the roster. Florida is 9-2 as SEC play nears.",
+  "cta": "Read the season so far",
+  "ctaUrl": "#bk-stories",
+  "cta2": "See the schedule ahead",
+  "cta2Url": "#bk-ahead",
+  "imageNote": "INTERIM: Chris Spears frame GT-02 shown whole. Replace cover.image with the Codex cover (see COVER-BRIEF.md) when it is uploaded."
+ },
+ "photos": {
+  "cover": {
+   "id": "16b519_2b22d9a62d53450781a4d960b046b05c",
+   "ext": "jpg",
+   "width": 2000,
+   "height": 3000,
+   "alt": "Florida guard Denzel Aberdeen (No. 1) dribbles upcourt against Georgia Tech on Dec. 12 in Orlando.",
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-02"
+  },
+  "lead": {
+   "id": "16b519_8566e7cf675c470f9b53d0f969a66e54",
+   "ext": "jpg",
+   "width": 2494,
+   "height": 3000,
+   "alt": "Florida guard Denzel Aberdeen (No. 1) dribbles past a Georgia Tech defender on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.42
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-14"
+  },
+  "barrage": {
+   "id": "16b519_918e97ed9c8a4dedb5d2a29e6eaf275b",
+   "ext": "jpg",
+   "width": 2593,
+   "height": 3000,
+   "alt": "Florida guard Urban Klavzar (No. 7) dribbles against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.36
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-18"
+  },
+  "golden": {
+   "id": "16b519_17dffc892fbf4c15b84e8617d71cc3bb",
+   "ext": "jpg",
+   "width": 2108,
+   "height": 3000,
+   "alt": "A Florida coach watches from the sideline during the Georgia Tech game on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.3
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-13"
+  },
+  "season": {
+   "id": "16b519_71280387583b4fa3b2173e4d948e4166",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 1920,
+   "alt": "Florida forward Alex Condon (No. 21) with the ball against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.45
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-12"
+  },
+  "buddy": {
+   "id": "d3cfa5_63a0aa1341f543128a37892e6ed81ac0",
+   "ext": "jpg",
+   "width": 914,
+   "height": 1024,
+   "alt": "Florida forward Thomas Haugh (No. 10) drives against Duke on Dec. 1 in Gainesville.",
+   "fp": [
+    0.5,
+    0.45
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "DUKE-12"
+  },
+  "haugh": {
+   "id": "16b519_c37714d89b5d442dad11cf1927b79281",
+   "ext": "jpg",
+   "width": 2022,
+   "height": 3000,
+   "alt": "Florida forward Thomas Haugh (No. 10) sets to shoot against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.28
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-15"
+  },
+  "chinyelu": {
+   "id": "16b519_737e71d9998a48fdb6dc3acf1a5a5400",
+   "ext": "jpg",
+   "width": 2285,
+   "height": 3000,
+   "alt": "Florida center Rueben Chinyelu (No. 9) runs the floor against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.4
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-32"
+  },
+  "condon": {
+   "id": "16b519_eb257c3258bf4166b550f4a935e67cb8",
+   "ext": "jpg",
+   "width": 2449,
+   "height": 3000,
+   "alt": "Florida forward Alex Condon (No. 21) plays defense against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.38
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-38"
+  },
+  "board": {
+   "id": "16b519_2799fbc6bb7842579acc301319d38d89",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 1773,
+   "alt": "The Hall of Fame Series video board at the Kia Center in Orlando shows Georgia Tech and Florida.",
+   "fp": [
+    0.5,
+    0.4
+   ],
+   "credit": "Photo by Chris Spears / GatorBait",
+   "frame": "GT-29"
+  }
+ },
+ "stories": [
+  {
+   "slug": "orlando-magic-no-9-gators-pull-away-from-georgia-tech-92-77",
+   "photo": "lead",
+   "dek": "Orlando native Denzel Aberdeen scored 17 points and was named MVP as No. 9 Florida beat Georgia Tech 92-77 in the Hall of Fame Series at the Kia Center.",
+   "caption": "Denzel Aberdeen against Georgia Tech."
+  },
+  {
+   "slug": "eight-minute-barrage-shows-gators-how-good-they-can-be",
+   "photo": "barrage",
+   "dek": "Florida's eight-minute second-half barrage buried Georgia Tech 92-77 in Orlando, Todd Golden on consistency and effort, bench sparks from Urban Klavzar and Isaiah Brown, game notes, plus Elsewhere in the SEC and Sunday's SEC slate.",
+   "caption": "Urban Klavzar against Georgia Tech."
+  },
+  {
+   "slug": "golden-we-re-further-along-than-we-were-last-year",
+   "photo": "golden",
+   "dek": "Todd Golden says Florida is further along than last year at 8-2, on the Fland injury, the bench lift, and Saturday's Georgia Tech matchup in Orlando.",
+   "caption": "A Florida coach on the sideline in Orlando."
+  },
+  {
+   "slug": "florida-is-8-2-and-no-9-what-10-games-say-about-the-gators",
+   "photo": "season",
+   "dek": "Florida basketball is 8-2 and ranked No. 9 in the AP poll. The Gators' wins have come by an average of 18.6 points. Here is what the first 10 games show and what comes next.",
+   "caption": "Alex Condon against Georgia Tech.",
+   "note": "Written through 10 games, before the Georgia Tech game. Original Dec. 8 text."
+  },
+  {
+   "slug": "let-s-hope-it-s-another-89-years-before-duke-comes-back-to-gainesville",
+   "photo": "buddy",
+   "dek": "Buddy Martin on Duke's 74-63 win at Florida: no Boogie Fland, 15 turnovers and a Gators team that needs more firepower.",
+   "caption": "Thomas Haugh against Duke on Dec. 1."
+  }
+ ],
+ "more": [
+  [
+   "Franz Beard",
+   "Intense Gators find a consistent groove against Vermont",
+   "Dec. 7",
+   "/post/intense-gators-find-a-consistent-groove-against-vermont",
+   "Todd Golden coached his reserves like it was the national championship at the final media timeout, and No. 3 Florida held Vermont to 47 points in an 87-47 win."
+  ],
+  [
+   "Franz Beard",
+   "Golden trying to solidify his perimeter rotation",
+   "Dec. 6",
+   "/post/golden-trying-to-solidify-his-perimeter-rotation",
+   "With Boogie Fland resting his injured shoulder, Todd Golden uses Vermont and the four games that follow to find at least two more perimeter players he can count on before SEC play opens."
+  ],
+  [
+   "Franz Beard",
+   "Tough choice, tough result for Golden, Gators vs. Duke",
+   "Dec. 2",
+   "/post/tough-choice-tough-result-for-golden-gators-vs-duke",
+   "Todd Golden chose the big picture, holding Boogie Fland out against Duke, and Cayden Boozer made the Gators pay in a 74-63 loss at the O-Dome."
+  ],
+  [
+   "Franz Beard",
+   "The wait is over: No. 3 Gators host Duke tonight",
+   "Dec. 1",
+   "/post/the-wait-is-over-no-3-gators-host-duke-tonight",
+   "Todd Golden says the Gators don't need Duke to validate them, but he wants the win. Franz Beard on Boogie Fland's status, the frontcourt fight and tonight's 9:30 p.m. ET tip."
+  ],
+  [
+   "Buddy Martin",
+   "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves",
+   "Dec. 1",
+   "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
+   "Thomas Haugh and the Florida basketball team handed out pizza to students camped four days for the Duke game, Buddy Martin writes, and he sets the record straight on the line."
+  ],
+  [
+   "Franz Beard",
+   "The big question for Florida-Duke: Where is the defense?",
+   "Nov. 30",
+   "/post/the-big-question-for-florida-duke-where-is-the-defense",
+   "Franz Beard asks where the defense is as No. 3 Florida hosts No. 13 Duke in the SEC-ACC Challenge, with Boogie Fland's health key to the Gators' perimeter defense."
+  ],
+  [
+   "Franz Beard",
+   "A win is a win, but No. 3 Gators lacked intensity against Milwaukee",
+   "Nov. 25",
+   "/post/florida-gators-milwaukee-basketball-recap-chinyelu",
+   "Rueben Chinyelu scored 25 points and grabbed 16 rebounds as No. 3 Florida beat Milwaukee 76-67. Franz Beard reports on Todd Golden's concerns ahead of Duke."
+  ],
+  [
+   "Franz Beard",
+   "Boogie will rest as No. 3 Gators host Milwaukee",
+   "Nov. 24",
+   "/post/boogie-will-rest-as-no-3-gators-host-milwaukee",
+   "Boogie Fland will sit out Tuesday night's game against Milwaukee, and Urban Klavzar will start again. Franz Beard has the preview, the lineups and the SEC schedule."
+  ],
+  [
+   "Franz Beard",
+   "Opportunity knocks, Gators answer against West Virginia",
+   "Nov. 19",
+   "/post/opportunity-knocks-gators-answer-against-west-virginia",
+   "Without Boogie Fland and with Rueben Chinyelu in foul trouble, Todd Golden went 10 deep in Las Vegas and found some answers in an 85-72 win over West Virginia."
+  ],
+  [
+   "Franz Beard",
+   "The Gators scored enough points but couldn't defend the paint",
+   "Nov. 19",
+   "/post/the-gators-scored-enough-points-but-couldn-t-defend-the-paint",
+   "Points were not the problem Wednesday night in Las Vegas. The No. 1-ranked Florida Gators put 76 on the scoreboard by hitting 50 percent of their shots from the field (27-54) and 57.7 percent of their three-points attempts (15-26), more than enough to win a basketball game, particularly against a Houston team that lives and dies by its physical defense."
+  ],
+  [
+   "Franz Beard",
+   "When Boogie Went Down, Klavzar Became Florida's Next Man Up",
+   "Nov. 18",
+   "/post/when-boogie-went-down-klavzar-became-florida-s-next-man-up",
+   "Urban Klavzar scored a career-high 24 points after Boogie Fland left with a reaggravated shoulder, and No. 1 Florida held off Notre Dame 86-78."
+  ],
+  [
+   "Buddy Martin",
+   "Gator Hoops: It's Not Always Easy Being the Hunted",
+   "Nov. 17",
+   "/post/gator-hoops-it-s-not-always-easy-being-the-hunted",
+   "Florida took Notre Dame's best shot in Las Vegas and won anyway. Now comes Houston, which has had two years to think about the last time it saw the Gators."
+  ]
+ ],
+ "leaders": {
+  "points": {
+   "photo": "haugh"
+  },
+  "rebounds": {
+   "photo": "chinyelu"
+  },
+  "assists": {
+   "photo": "condon"
+  }
+ },
+ "resultsPhoto": "board",
+ "promo": {
+  "label": "From GatorBait",
+  "cards": [
+   {
+    "id": "holiday",
+    "kicker": "Holiday sale",
+    "title": "All Access is $49 your first year",
+    "text": "Use code HOLIDAY49. All Access renews at $99 a year. The sale ends Dec. 31.",
+    "cta": "See All Access",
+    "url": "/pricing-plans",
+    "fine": "Code HOLIDAY49. $49 for the first year, then $99 a year. Ends Dec. 31."
+   },
+   {
+    "id": "support",
+    "kicker": "Keep GatorBait alive",
+    "title": "Family-run Gators coverage since 1979",
+    "text": "GatorBait is independent and family-run. A gift of any size keeps the GatorBait name alive. Details are on the pricing page.",
+    "cta": "See the pricing page",
+    "url": "/pricing-plans",
+    "fine": ""
+   }
+  ]
+ },
+ "reference": {
+  "label": "Reference desk",
+  "links": [
+   {
+    "label": "All current stories",
+    "url": "/gatorbait-media-blogs"
+   },
+   {
+    "label": "The GatorBait Board",
+    "url": "/group/the-gatorbait-board/discussion"
+   },
+   {
+    "label": "Official Florida roster",
+    "url": "https://floridagators.com/sports/mens-basketball/roster"
+   },
+   {
+    "label": "Florida basketball schedule",
+    "url": "https://floridagators.com/sports/mens-basketball/schedule"
+   }
+  ]
+ }
+}

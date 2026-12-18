@@ -23,6 +23,11 @@
 .r b{font:800 88px/1 "Barlow Condensed";text-transform:uppercase;text-shadow:0 5px 0 #0a1f55}
 .r i{font:800 60px/1 "Barlow Condensed";font-style:normal;color:#fa4616}
 .un{margin-top:44px;font:700 38px/1.1 Barlow;color:#ffffffc8}
+.faces{position:absolute;right:90px;top:150px;width:640px;display:grid;grid-template-columns:1fr 1fr;gap:26px 26px}
+.f{text-align:center}
+#t .f img{position:static;inset:auto;transform:none;width:290px;height:290px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:6px solid #fa4616;background:#0a1f55;box-shadow:0 10px 30px #0008;display:block;margin:0 auto}
+.f b{display:block;margin-top:10px;font:800 44px/1 "Barlow Condensed";text-transform:uppercase;text-shadow:0 4px 0 #0a1f55}
+.back{grid-column:1/3;text-align:center;font:800 40px/1 "Barlow Condensed";letter-spacing:.06em;color:#ffd9c7;background:#ffffff14;padding:12px 0 8px;text-transform:uppercase}
 .shade{display:none;position:absolute;inset:0;background:linear-gradient(90deg,#040d24f2 0%,#071a45e6 36%,#0a2260a0 58%,#0a226018 100%),linear-gradient(0deg,#040d24ee 0%,#040d2400 38%)}
 .top{position:absolute;left:84px;top:62px;display:flex;align-items:center;gap:22px;font:800 40px/1 "Barlow Condensed";letter-spacing:.14em;text-transform:uppercase}
 .top i{width:10px;height:44px;background:#fa4616;display:block}
@@ -41,7 +46,7 @@ h1 em{font-style:normal;color:#fa4616;text-shadow:0 8px 0 #7a1d05,0 16px 34px #0
 .cr{display:none;position:absolute;right:30px;bottom:158px;font:700 22px/1 Barlow,Arial;color:#ffffffb0;text-shadow:0 1px 4px #000}
 </style></head><body><div id="t">
 <div class="bg"></div><img id="ph" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.28;mix-blend-mode:luminosity">
-<div class="panel2"><div class="tag2">Breaking · Returning</div><div class="r"><b>Brendan Bett</b><i>DL</i></div><div class="r"><b>Aaron Chiles</b><i>LB</i></div><div class="r"><b>Ty Jackson</b><i>LB</i></div><div class="un">Still unknown: LB Myles Graham</div></div>
+<div class="faces"><div class="f"><img id="f1" alt=""><b>Buddy Martin</b></div><div class="f"><img id="f2" alt=""><b>Franz Beard</b></div><div class="f"><img id="f3" alt=""><b>Loren Meadows</b></div><div class="f"><img id="f4" alt=""><b>Ben Troupe</b></div></div>
 <div class="top"><i></i>The Buddy Martin Show</div>
 <h1>Not so much<br>who they’re after,<br><em>who they kept?</em></h1>
 <div class="q">Breaking: DL Brendan Bett is coming back. <b>Who else is staying? Who you got?</b></div>
@@ -50,5 +55,5 @@ h1 em{font-style:normal;color:#fa4616;text-shadow:0 8px 0 #7a1d05,0 16px 34px #0
 <div class="cr">Photo: Chris Spears</div>
 </div>
 <script>
-var q=new URLSearchParams(location.search);var ph=document.getElementById('ph');function ok(){document.fonts.ready.then(function(){document.body.setAttribute('data-ready','1')})}if(ph&&q.get('ph')){ph.src=q.get('ph');ph.complete?ok():(ph.onload=ok,ph.onerror=ok)}else ok();
+var q=new URLSearchParams(location.search);var imgs=['f1','f2','f3','f4'].map(function(i){return document.getElementById(i)}).filter(Boolean);var pending=imgs.length+1;function ok(){if(--pending>0)return;document.fonts.ready.then(function(){document.body.setAttribute('data-ready','1')})}var ph=document.getElementById('ph');if(ph&&q.get('ph')){ph.src=q.get('ph');ph.complete?ok():(ph.onload=ok,ph.onerror=ok)}else ok();imgs.forEach(function(im,i){var u=q.get('f'+(i+1));if(!u){ok();return}im.src=u;im.complete?ok():(im.onload=ok,im.onerror=ok)});
 </script></body></html>

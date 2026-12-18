@@ -1,0 +1,134 @@
+{
+  "feed": "https://www.gatorbaitmedia.com/blog-feed.xml",
+  "feedBuildDate": "Wed, 16 Dec 2026 14:28:02 GMT",
+  "stories": [
+    {
+      "title": "Morning Column: Save the dates. Florida's 2027 SEC schedule arrives Wednesday",
+      "url": "https://www.gatorbaitmedia.com/post/morning-column-florida-2027-sec-schedule-release",
+      "published": "Wed, 16 Dec 2026 14:26:52 GMT",
+      "creator": "GatorBait Staff",
+      "images": []
+    },
+    {
+      "title": "Recruiting Notebook: Tight end Evan Chieca re-signs with Florida for 2027",
+      "url": "https://www.gatorbaitmedia.com/post/recruiting-notebook-tight-end-evan-chieca-re-signs-with-florida-for-2027",
+      "published": "Wed, 16 Dec 2026 13:15:18 GMT",
+      "creator": "GatorBait Staff",
+      "images": []
+    },
+    {
+      "title": "LIVE NOW: Florida Gator Lowdown with host Loren Meadows",
+      "url": "https://www.gatorbaitmedia.com/post/live-now-the-buddy-martin-show-4",
+      "published": "Wed, 16 Dec 2026 02:00:11 GMT",
+      "creator": "GatorBait Staff",
+      "images": []
+    },
+    {
+      "title": "24 Teams, One Cash Register: The Coaches Are Right, Probably.",
+      "url": "https://www.gatorbaitmedia.com/post/24-teams-one-cash-register-the-coaches-are-right-probably",
+      "published": "Tue, 15 Dec 2026 16:21:01 GMT",
+      "creator": "Buddy Martin",
+      "images": []
+    },
+    {
+      "title": "Florida Gators Women's Basketball Dominates Bethune-Cookman in 77-52 Victory",
+      "url": "https://www.gatorbaitmedia.com/post/florida-gators-women-s-basketball-dominates-bethune-cookman-in-77-52-victory",
+      "published": "Tue, 15 Dec 2026 12:33:33 GMT",
+      "creator": "Loren Meadows",
+      "images": []
+    },
+    {
+      "title": "Eight-minute barrage shows Gators how good they can be",
+      "url": "https://www.gatorbaitmedia.com/post/eight-minute-barrage-shows-gators-how-good-they-can-be",
+      "published": "Sun, 13 Dec 2026 10:24:24 GMT",
+      "creator": "Franz Beard",
+      "images": []
+    }
+  ],
+  "brand": "GatorBait redesign source gazette-preview/gatorbait-logo.webp",
+  "magazine": "Current live custom embed GBM_HOME_MAG_EDITION_V4 references d3cfa5_2c5d7640f71947eba93c2e28383b033f~mv2.jpg, Dec 2 edition",
+  "links": [
+    [
+      "https://www.gatorbaitmedia.com/",
+      200,
+      "https://www.gatorbaitmedia.com/"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/magazine",
+      200,
+      "https://www.gatorbaitmedia.com/magazine"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/24-teams-one-cash-register-the-coaches-are-right-probably",
+      200,
+      "https://www.gatorbaitmedia.com/post/24-teams-one-cash-register-the-coaches-are-right-probably"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/eight-minute-barrage-shows-gators-how-good-they-can-be",
+      200,
+      "https://www.gatorbaitmedia.com/post/eight-minute-barrage-shows-gators-how-good-they-can-be"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/florida-gators-women-s-basketball-dominates-bethune-cookman-in-77-52-victory",
+      200,
+      "https://www.gatorbaitmedia.com/post/florida-gators-women-s-basketball-dominates-bethune-cookman-in-77-52-victory"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/live-now-the-buddy-martin-show-4",
+      200,
+      "https://www.gatorbaitmedia.com/post/live-now-the-buddy-martin-show-4"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/morning-column-florida-2027-sec-schedule-release",
+      200,
+      "https://www.gatorbaitmedia.com/post/morning-column-florida-2027-sec-schedule-release"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/post/recruiting-notebook-tight-end-evan-chieca-re-signs-with-florida-for-2027",
+      200,
+      "https://www.gatorbaitmedia.com/post/recruiting-notebook-tight-end-evan-chieca-re-signs-with-florida-for-2027"
+    ],
+    [
+      "https://www.gatorbaitmedia.com/pricing-plans/subscribe",
+      200,
+      "https://www.gatorbaitmedia.com/pricing-plans/subscribe"
+    ]
+  ],
+  "assets": {
+    "logo.webp": {
+      "source": "https://github.com/Presidente49/gatorbait-media-redesign/blob/241e10e39444340ac6dcc4079d9c4a1f8b9f8129/gazette-preview/gatorbait-logo.webp",
+      "matchesRepositoryBytes": true,
+      "sha256": "80d0f28359e2d0c8551ae9f271a7254a14d34f82a240851397fcbb5e0cb94768"
+    },
+    "body.ttf": {
+      "source": "https://github.com/Presidente49/gatorbait-media-redesign/blob/241e10e39444340ac6dcc4079d9c4a1f8b9f8129/magazine/swamp-night/assets/fonts/Barlow-Regular.ttf",
+      "matchesRepositoryBytes": true,
+      "sha256": "95aa02c7c43096e0dd44d787ba6216864a67157e402adab59b35572e0c1577ea"
+    },
+    "display.ttf": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-ExtraBold.ttf",
+      "matchesRepositoryBytes": true,
+      "sha256": "724c9c25952d5f4a2d87185d9767aa006144c5f0d944dc05bf7d5d603551c260"
+    },
+    "lead.jpg": {
+      "source": "https://static.wixstatic.com/media/16b519_94b847cc920241059c516073dfd4e2b1~mv2.jpg",
+      "treatment": "Size-optimized Wix photograph or graphic; browser CSS crops the story photographs.",
+      "sha256": "b43c2df44362fd63637d0b85a77e216dbee89f690ac00ec5bdd1a0704a503c91"
+    },
+    "notebook.jpg": {
+      "source": "https://static.wixstatic.com/media/16b519_da635d82dc744581bfb4482e1c373683~mv2.jpg",
+      "treatment": "Size-optimized Wix photograph or graphic; browser CSS crops the story photographs.",
+      "sha256": "18f620341f8bfd1fa98408e5815fd18d9bf56d35710e7c89451dd28d6dcc0a58"
+    },
+    "show.jpg": {
+      "source": "https://static.wixstatic.com/media/d3cfa5_359ce873a8f54261934a1016ee5b1805~mv2.jpg",
+      "treatment": "Size-optimized Wix photograph or graphic; browser CSS crops the story photographs.",
+      "sha256": "a1662dc494afc9170d01c3ea8a27ec993b424bcb4b8846776145c52a183152a2"
+    },
+    "magazine.jpg": {
+      "source": "https://static.wixstatic.com/media/d3cfa5_2c5d7640f71947eba93c2e28383b033f~mv2.jpg",
+      "treatment": "Size-optimized Wix photograph or graphic; browser CSS crops the story photographs.",
+      "sha256": "80dfc9b5c30fc0e7a945c62f855e9ca4853914a285e933b1d9b2002110cc71fe"
+    }
+  }
+}

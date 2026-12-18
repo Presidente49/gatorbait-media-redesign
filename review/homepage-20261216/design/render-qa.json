@@ -1,0 +1,28 @@
+{
+  "desktop": {
+    "width": 1366,
+    "pageWidth": 1351,
+    "height": 1672,
+    "images": [
+      900,
+      1100,
+      450,
+      400,
+      450
+    ],
+    "brokenAnchors": 0
+  },
+  "mobile": {
+    "width": 390,
+    "pageWidth": 375,
+    "height": 2358,
+    "images": [
+      900,
+      1100,
+      450,
+      400,
+      450
+    ],
+    "brokenAnchors": 0
+  }
+}

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-19T19:41:25.462Z",
+ "generatedAt": "2026-12-19T20:01:59.663Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Get Big News on Star WR Amid Transfer Portal Concerns",
+   "outlet": "Heavy.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREhSVjhEUWVLWXF0RVZidl9fczlhbzBpVnpCclFYMzJhOG1raTdwNWtzdG5NQzVoMjNUeWJRS2JhV2RXLWY5VDJRLXpaUG5waUh1TzZfZktUN0s5Tk9TLUk0bmp5c0dCb0dUcm1ITjgxX1VvZEI1TjEwbmRfZ0pCZjdsczBYUFY2TmgxbllMUVRVQmpZMWdPaGlhdldUenM?oc=5",
+   "publishedAt": "2026-12-19T19:46:45.000Z",
+   "firstSeenAt": "2026-12-19T20:01:59.663Z",
+   "confirmation": "tip",
+   "summary": "Heavy.com (via Google News): \"Gators Get Big News on Star WR Amid Transfer Portal Concerns\" (2:46 p.m. Dec. 19). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1002,6 +1014,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Get Big News on Star WR Amid Transfer Portal Concerns",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREhSVjhEUWVLWXF0RVZidl9fczlhbzBpVnpCclFYMzJhOG1raTdwNWtzdG5NQzVoMjNUeWJRS2JhV2RXLWY5VDJRLXpaUG5waUh1TzZfZktUN0s5Tk9TLUk0bmp5c0dCb0dUcm1ITjgxX1VvZEI1TjEwbmRfZ0pCZjdsczBYUFY2TmgxbllMUVRVQmpZMWdPaGlhdldUenM?oc=5",
+   "publishedAt": "2026-12-19T19:46:45.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators 2027 outgoing transfer tracker",
    "outlet": "247Sports",
    "via": "Google News",
@@ -1056,7 +1081,7 @@
  ],
  "counts": {
   "portal_entry_out": 72,
-  "portal_commit_in": 6,
+  "portal_commit_in": 7,
   "portal_target": 4
  }
 }

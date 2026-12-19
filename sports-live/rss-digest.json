@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T13:11:26.714Z",
+ "generatedAt": "2026-12-19T14:11:34.107Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-19T13:11:26.714Z",
+  "checkedAt": "2026-12-19T14:11:34.107Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 6
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,118 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Court denies NCAA emergency request; Texas Tech QB Castellanos can play in CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Wake Forest closing in on Fresno State's Entz; announcement imminent",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Tulsa coach Lamb lands extension after interest from Wake Forest",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50823624/tulsa-football-coach-tre-lamb-agrees-contract-extension",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Louisiana-Monroe hires Missouri offensive coordinator Lindsey as coach",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Russell tosses 4 TDs as Tide put bow on season with Gasparilla Bowl win",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Oregon State QB Atkinson to explore transfer after OC's exit for Miami",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50822695/oregon-state-qb-braden-atkinson-plans-enter-college-football-transfer-portal",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "👀 Thirty QBs to watch this transfer portal season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50783366/transfer-portal-30-qbs",
-   "publishedAt": "2026-12-19T06:39:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
-   "publishedAt": "2026-12-19T06:39:18.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFP first-round megapreview: What you need to know for all of Saturday's games",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-   "publishedAt": "2026-12-19T05:37:36.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "College Football Playoff 2026: Quarterfinal first look",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-   "publishedAt": "2026-12-19T05:37:36.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Breaking down each first-round College Football Playoff game",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
-   "publishedAt": "2026-12-19T05:36:44.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Picking MVPs for every bowl game: Alabama rolls past Cincinnati",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "publishedAt": "2026-12-19T04:55:11.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Morgan Wallen, Ashton Kutcher make charity wager for Iowa-Tennessee",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee",
-   "publishedAt": "2026-12-19T04:48:07.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "What do the winner of 'Survivor 51' and Eastern Kentucky football have in common?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/nfl/story/_/id/50810643/sharonda-caleb-cox-survivor-51-eastern-kentucky",
-   "publishedAt": "2026-12-19T04:48:06.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise",
-   "publishedAt": "2026-12-19T01:22:30.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

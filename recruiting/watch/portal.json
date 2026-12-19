@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-19T18:41:27.705Z",
+ "generatedAt": "2026-12-19T19:01:54.897Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Fletcher Westphal",
+   "title": "Florida junior OT Fletcher Westphal plans to enter NCAA Transfer Portal",
+   "outlet": "247Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1hLLXpBZS0wR05lZFdITWFqWDVpenJpb1NfUjI1T0VGLXhrSmt5WDVNc3pyV0s5MVlLOERtREJxeTFicXBuNXNOZ1NxWmZVdDMtcGVxWE1fcHpNZk56dmRIRUlVT1RHME43eDBOcjhhMWFZODJyb1RWeHNVSFdQSmJ4eFBjRm10R295QUQ5UEFtcW03Q3UxSkR5S01qcDhVbldkMWljZEd2OHQ2SmFhbjBUY2pPRjFLTVZCUFg5N1IyT3BBb3FxeWZEUU8?oc=5",
+   "publishedAt": "2026-12-19T18:55:33.000Z",
+   "firstSeenAt": "2026-12-19T19:01:54.897Z",
+   "confirmation": "tip",
+   "summary": "247Sports (via Google News): \"Florida junior OT Fletcher Westphal plans to enter NCAA Transfer Portal\" (1:55 p.m. Dec. 19). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -990,6 +1002,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida junior OT Fletcher Westphal plans to enter NCAA Transfer Portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1hLLXpBZS0wR05lZFdITWFqWDVpenJpb1NfUjI1T0VGLXhrSmt5WDVNc3pyV0s5MVlLOERtREJxeTFicXBuNXNOZ1NxWmZVdDMtcGVxWE1fcHpNZk56dmRIRUlVT1RHME43eDBOcjhhMWFZODJyb1RWeHNVSFdQSmJ4eFBjRm10R295QUQ5UEFtcW03Q3UxSkR5S01qcDhVbldkMWljZEd2OHQ2SmFhbjBUY2pPRjFLTVZCUFg5N1IyT3BBb3FxeWZEUU8?oc=5",
+   "publishedAt": "2026-12-19T18:55:33.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Fletcher Westphal",
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators OL Fletcher Westphal plans to enter the transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -1017,7 +1042,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 71,
+  "portal_entry_out": 72,
   "portal_commit_in": 6,
   "portal_target": 4
  }

@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 18 at 7:37 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 18 at 7:47 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -27,41 +27,39 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 - **10:41 a.m.** · NEW HEADLINE · **DK Kalu** · tip: 247Sports (via Google News): "Florida senior defensive lineman DK Kalu re-signs with Gators for 2027 season" (10:35 a.m. Dec. 18). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN29UVmxoMlVGbDNLbnRKTWpxVUdHUVpueEZ6RVBZY2R2aHo4REtvU1JNcUg4WkxUQW15ZG93emlvV3NacHlTbUZpLVRtRkJrV2hDbF9hbTUydW9pLUNKNkdyWUJSb1hnVWVtZEFUN2JuWVhIZGZYTDd2NG5JalpPVEp3eUpPanR5SFlVYXotYmFJM09JVVh2QUJVQkJBRHZRZGJQcjlQWHBpcUdjbUUteHNRc2R2LUVwY2NlbUVhUUdaQ1RSdndkLXVJVGFwU1dQeHc?oc=5)
 - **10:41 a.m.** · NEW HEADLINE · tip: 247Sports (via Google News): "Florida kicker Patrick Durkin re-signs with Gators for 2027 season" (10:31 a.m. Dec. 18). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1hOWkE0M0pGazZISGdPa0NEQW9aWWRfZ3JzM0FUVVJfV1AycmdsNlV0Q3k4aUN3ZVRJRElTekJGQzBGVVdEQVF0UElTMm80akFLOXJndDA1ZWp2TGpmQVZxVVNTSWJjblFRc0REaTBLdUV1RGJFbnVtOGRNQnN2WGtTZ1dWUFRjejBQQm05N2JHc2txZGYwemlyVG9scjZ3WklrRjZ3TWN6akxxWUVIeW5XNVRCc2p4c2VtOGFaOU9XMmt2Y1ZRbHpRTXlhQzlqcVY4TEVPa2pEUnBmV0pBbnYxc29jOVk?oc=5)
 - **9:25 p.m.** Dec. 17 · NEW HEADLINE · tip: On3 (via Google News): "Florida has re-signed 13 players in addition to FV announcements" (3:21 p.m. Dec. 17). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjZUYlRqbVpycURzWGRQenZON2tXZmdRMkVzaEx1d3g5eWFkRXg0cmNLeXRaTTlFdTZxejU0Y2REVEFEQ3VHdGNFMmtMTWlWUXQtMHNJd0ozR0pJSWVsd2hxQkNBYkNQTmhVSGk5YmRQMHNKdFJFR3BfMWxQcWlQU3lkY2hYR0FBRmNSRVlFWHRuTFFjSHdWRFNJSi1YdHBhZWFzcjFqWDJNbWVrZGExTUt3?oc=5)
-- **7:38 p.m.** Dec. 17 · NEW HEADLINE · tip: On3 (via Google News): "Tight end Heze Kent re-signs with Florida Gators" (7:36 p.m. Dec. 17). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1NqOHM4OGVadkRzdDVtMlVEblctVl92T24xQTlkenNTSXZzdWdVLVhUeU1jVk80Y1RDNndPdmxWeHlIcjVleEVBT01GNnBmajFYZVNwRkg0LUdzOUlPY3BhbzY2eHk1UlBJMGhIN0dydi04Uk5EdktfSXk0ekhYaWtpYTlNQkJKcnhpTnViTnRuVFp0WW1FcXZEQQ?oc=5)
-- **7:38 p.m.** Dec. 17 · NEW HEADLINE · **Heze Kent** · tip: 247Sports (via Google News): "Florida TE Heze Kent re-signs with the Gators for 2027 season" (7:34 p.m. Dec. 17). A tip: read the story and confirm with a named source. [247Sports (via Google News)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVTQ5YjVrQ2R1djJPamk2eDNsenlSSU1rQkNRZUNsWWwzM2hMSzhsV1NhOHRGeGNabWdoTXRsMWFxVElwVXYwTlRqLWhyeXJZMUt1dnZPOEI5WTBXWnZiMjF1R0RlczBySUxWak1kSmlxZUc5X1dMOUo0R0Q0aXJITEVuVnl0TmlSa0l1THpIWnl1Q25EdXdrV05rSjBIbW9VTkg1aTVKR29uSmRQV3BfUGpyYXNvMDZXdXFBcGxLVGxENGp6a2laUm1xTDRYN3ZIREZfdDVyVU0?oc=5)
 
 ## Desk check: the services against recruits.json
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 7:37 p.m.) | 27 commits at the last good read, Dec. 18 6:01 p.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 7:37 p.m.) | 3 commits at the last good read, Dec. 18 8:22 a.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 7:47 p.m.) | 27 commits at the last good read, Dec. 18 6:01 p.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 7:47 p.m.) | 3 commits at the last good read, Dec. 18 8:22 a.m.; not loading now |
 
-- 247Sports Composite class rank (2027): No. 6 at the last good read.
+- 247Sports Composite class rank (2027): No. 6.
 - 247Sports class rank (2027): No. 11 at the last good read.
 
 ## Sources this run
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 18 7:37 p.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 18 7:37 p.m. |
-| ESPN Florida 2027 class page (commit dates) | loaded | 27 | Dec. 18 7:37 p.m. |
-| ESPN Florida 2028 class page (commit dates) | loaded | 3 | Dec. 18 7:37 p.m. |
-| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 18 6:01 p.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 18 7:47 p.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 18 7:47 p.m. |
+| ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 18 7:37 p.m. |
+| ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 18 7:37 p.m. |
+| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 18 6:01 p.m. |
 | 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | Dec. 18 8:22 a.m. |
-| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 18 6:41 p.m. |
-| 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 18 5:41 p.m. |
+| 247Sports Composite 2027 team rankings | loaded | 50 | Dec. 18 7:47 p.m. |
+| 247Sports 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 18 5:41 p.m. |
 | 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 18 2:01 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 18 7:37 p.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 18 7:37 p.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 18 7:37 p.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 18 7:47 p.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 18 7:47 p.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 18 7:47 p.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | not loaded: HTTP 503 |  | Dec. 18 7:03 p.m. |
-| Google News search: Florida Gators recruiting (tips only) | not loaded: HTTP 503 |  | Dec. 18 7:03 p.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 30 | Dec. 18 7:47 p.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 40 | Dec. 18 7:47 p.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

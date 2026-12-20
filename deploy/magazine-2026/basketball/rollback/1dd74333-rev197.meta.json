@@ -1,0 +1,12 @@
+{
+  "readOnlyGet": "GET https://www.wixapis.com/embeds/v1/custom-embeds/1dd74333-ee02-40da-9c93-cf8fd787c129",
+  "readAt": "Dec. 13, 2026, evening ET (this build session)",
+  "revision": "197",
+  "name": "GBM - Magazine Live Issue v9 (rotating edition: Florida-FSU postgame)",
+  "enabled": true,
+  "loadOnce": false,
+  "position": "HEAD",
+  "category": "ESSENTIAL",
+  "liveEdition": "signing-day florida-2027, pinned 3c478e6c6137974c790a8862c1daac129aeb8e57, bundle sports-live/magazine-signing.js",
+  "note": "The GET returned no scope or pageFilter field. 1dd74333-rev197.html is that loader written out for rollback; it is the repository's standard loader shape with the two pins and the bundle name above. Jarvis must GET the embed again immediately before the write and save the exact live HTML as the real rollback (the file here only names what was live when this was prepared)."
+}

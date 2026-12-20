@@ -1,0 +1,1012 @@
+{
+  "id": "2026-12-13-gators-basketball",
+  "layout": "pregame",
+  "edition": "basketball",
+  "liveFeed": false,
+  "issue": {
+    "number": "Gators Basketball",
+    "name": "Season so far",
+    "date": "Tuesday, Dec. 15, 2026",
+    "week": "Florida is 9-2 and No. 7 in the AP poll",
+    "tagline": "Independent Florida Gators coverage",
+    "pageTitle": "GatorBait Magazine | Gators Basketball | Dec. 15, 2026"
+  },
+  "asOf": "Records, scores, schedule, leaders and roster: ESPN, read Dec. 15, 2:09 p.m. ET. Results and player lines checked against the official FloridaGators.com box scores. AP and Coaches polls: ESPN rankings, week 6 (updated Dec. 14, 4:25 p.m. ET). Times Eastern. Columns are published on gatorbaitmedia.com and run here in full with their original bylines and dates.",
+  "cover": {
+    "kicker": "GatorBait Magazine",
+    "date": "Dec. 15, 2026",
+    "line": "Gators",
+    "h1": "Basketball",
+    "headline": "Gators Basketball: the season so far",
+    "dek": "Every result, the full columns from Franz Beard, Buddy Martin and our staff, the team leaders, the schedule ahead and the roster. Florida is 9-2 as SEC play nears.",
+    "cta": "Read the season so far",
+    "ctaUrl": "#bk-stories",
+    "cta2": "See the schedule ahead",
+    "cta2Url": "#bk-ahead",
+    "imageNote": "INTERIM: Chris Spears frame GT-02 shown whole. Replace cover.image with the Codex cover (see COVER-BRIEF.md) when it is uploaded.",
+    "url": "/magazine",
+    "image": {
+      "id": "16b519_2b22d9a62d53450781a4d960b046b05c",
+      "ext": "jpg",
+      "width": 2000,
+      "height": 3000,
+      "alt": "Florida guard Denzel Aberdeen (No. 1) dribbles upcourt against Georgia Tech on Dec. 12 in Orlando.",
+      "credit": "Photo by Chris Spears / GatorBait"
+    },
+    "chips": [
+      [
+        "Record",
+        "9-2"
+      ],
+      [
+        "AP poll",
+        "No. 7"
+      ],
+      [
+        "Last game",
+        "W 92-77 vs. Georgia Tech"
+      ],
+      [
+        "Next game",
+        "Fri., Dec. 18, 6 p.m. ET, ESPNU"
+      ]
+    ]
+  },
+  "record": {
+    "label": "The season so far",
+    "note": "Florida is 9-2 after 11 games. SEC play opens Jan. 2 at Texas.",
+    "tiles": [
+      [
+        "9-2",
+        "Overall record"
+      ],
+      [
+        "4-1",
+        "At home"
+      ],
+      [
+        "1-0",
+        "On the road"
+      ],
+      [
+        "4-1",
+        "Neutral sites"
+      ],
+      [
+        "81.3",
+        "Points scored per game"
+      ],
+      [
+        "68.3",
+        "Points allowed per game"
+      ],
+      [
+        "+13.0",
+        "Average margin"
+      ],
+      [
+        "W2",
+        "Current streak"
+      ]
+    ],
+    "lines": [
+      "ESPN lists Florida No. 7 in the AP poll and No. 6 in the Coaches Poll (week 6, Dec. 7).",
+      "ESPN's standings line reads \"1st in SEC\". No SEC game has been played, so it is a placeholder until Jan. 2.",
+      "Home and road records are ESPN's; neutral-site games are the rest of the record."
+    ],
+    "source": "Source: ESPN team record and schedule, read Dec. 15, 2:09 p.m. ET; every score matches the FloridaGators.com box score. Per-game averages are computed from the scores in the table below."
+  },
+  "results": {
+    "label": "Every result",
+    "note": "All 11 games, in order. High scorer is from the official FloridaGators.com box score.",
+    "cols": [
+      "Date",
+      "Opponent",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Nov. 2",
+        "vs.",
+        "No. 14 Miami",
+        "W",
+        "77-67",
+        "Haugh 19",
+        "ESPNEWS",
+        "Orion180 Tipoff Classic",
+        "Tampa, Fla.",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/miami/boxscore/28036"
+      ],
+      [
+        "Nov. 5",
+        "",
+        "Jacksonville",
+        "W",
+        "88-57",
+        "Chinyelu 21",
+        "SECN+",
+        "",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/jacksonville/boxscore/28103"
+      ],
+      [
+        "Nov. 10",
+        "at",
+        "Florida State",
+        "W",
+        "81-72",
+        "Haugh 21",
+        "ESPN2",
+        "",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/florida-state/boxscore/28104"
+      ],
+      [
+        "Nov. 13",
+        "",
+        "Merrimack",
+        "W",
+        "83-54",
+        "Condon 16",
+        "SEC Network",
+        "",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/merrimack/boxscore/28105"
+      ],
+      [
+        "Nov. 17",
+        "vs.",
+        "Notre Dame",
+        "W",
+        "86-78",
+        "Klavzar 24",
+        "ESPN",
+        "Players Era 8",
+        "Las Vegas, Nev.",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/notre-dame/boxscore/28025"
+      ],
+      [
+        "Nov. 18",
+        "vs.",
+        "No. 8 Houston",
+        "L",
+        "86-76",
+        "Aberdeen 26",
+        "ESPN",
+        "Players Era 8",
+        "Las Vegas, Nev.",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/houston/boxscore/28032"
+      ],
+      [
+        "Nov. 19",
+        "vs.",
+        "West Virginia",
+        "W",
+        "85-72",
+        "Haugh 22",
+        "ESPN",
+        "Players Era 8 - Third Place Game",
+        "Las Vegas, Nev.",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/west-virginia/boxscore/28033"
+      ],
+      [
+        "Nov. 24",
+        "",
+        "Milwaukee",
+        "W",
+        "76-67",
+        "Chinyelu 25",
+        "SECN+",
+        "",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/milwaukee/boxscore/28106"
+      ],
+      [
+        "Dec. 1",
+        "",
+        "No. 13 Duke",
+        "L",
+        "74-63",
+        "Chinyelu 16",
+        "ESPN",
+        "SEC/ACC Men's Challenge",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/duke/boxscore/28040"
+      ],
+      [
+        "Dec. 6",
+        "",
+        "Vermont",
+        "W",
+        "87-47",
+        "Klavzar 20",
+        "SEC Network",
+        "",
+        "",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/vermont/boxscore/28107"
+      ],
+      [
+        "Dec. 12",
+        "vs.",
+        "Georgia Tech",
+        "W",
+        "92-77",
+        "Klavzar 18",
+        "ESPNU",
+        "Hall of Fame Series - Orlando",
+        "Orlando, Fla.",
+        "https://floridagators.com/sports/mens-basketball/stats/2026-27/georgia-tech/boxscore/28108"
+      ]
+    ],
+    "photo": {
+      "id": "16b519_2799fbc6bb7842579acc301319d38d89",
+      "ext": "jpg",
+      "width": 3000,
+      "height": 1773,
+      "alt": "The Hall of Fame Series video board at the Kia Center in Orlando shows Georgia Tech and Florida.",
+      "fp": [
+        0.5,
+        0.4
+      ],
+      "credit": "Photo by Chris Spears / GatorBait"
+    },
+    "source": "Source: ESPN schedule (scores, networks, event names), read Dec. 15, 2:09 p.m. ET; high scorers and score checks from the official FloridaGators.com box scores. Opponent ranks are the AP rank ESPN shows for that game. Regular-season games only; the Oct. 18 exhibition against Baylor is not in the record."
+  },
+  "stories": {
+    "label": "The columns",
+    "note": "Full text, as published. Franz Beard, Buddy Martin and the GatorBait staff, newest game coverage first.",
+    "jump": "Columns",
+    "items": [
+      {
+        "postId": "132684db-af2f-4c70-8e55-dd425b738787",
+        "kicker": "Georgia Tech recap",
+        "title": "Aberdeen Comes Home: No. 9 Florida rolls past Georgia Tech in Orlando",
+        "dek": "Orlando native Denzel Aberdeen scored 17 points and was named MVP as No. 9 Florida beat Georgia Tech 92-77 in the Hall of Fame Series at the Kia Center.",
+        "author": "GatorBait Staff",
+        "date": "Dec. 12, 2026",
+        "html": "<p>ORLANDO — Denzel Aberdeen came home and ran the show.</p><p>The Orlando native, making his fifth straight start at point guard, finished with 17 points on 6-of-8 shooting and was named the game's Most Valuable Player as No. 9 Florida pulled away from Georgia Tech for a 92-77 win Saturday at the Kia Center in the Hall of Fame Series. The Gators improved to 9-2. Georgia Tech fell to 7-5.</p><h3>The run that broke it open</h3><p>Florida led 45-38 at the break, then scored the first 10 points of the second half on three straight 3-pointers, the first by Aberdeen and the next two by Urban Klavzar, one of them a four-point play. A seven-point lead was 17 in the first 1:43 of the half, according to FloridaGators.com.</p><p>Klavzar made all five of his 3-point attempts after halftime and led Florida with 18 points on 6-of-10 shooting. Florida shot 65% in the second half, including 8 of 11 from 3-point range, and finished 30 of 56 from the floor and 12 of 24 from deep. The lead grew as large as 22.</p><p>Alex Lloyd came off the bench for 14 points and four 3-pointers and led the Gators with six assists, according to ESPN's box score. Thomas Haugh had 15 points and eight rebounds, and Rueben Chinyelu controlled the glass with 12 rebounds to go with four assists.</p><p>Georgia Tech shot 51% but committed 15 turnovers, and Florida turned them into 29 points. The Gators also grabbed 14 offensive rebounds, won the boards 34-25 and had 21 assists on 30 baskets. Georgia Tech's only lead was by one point.</p><h3>A homecoming</h3><p>Aberdeen, Isaiah Brown and AJ Brown all won state high school titles in Orlando, Aberdeen at Dr. Phillips and the Browns at Orlando Christian Prep. It was Florida's first game at the Kia Center since the 2017 NCAA Tournament and the first meeting between the old SEC rivals in 39 years. Georgia Tech still leads the series, 24-21.</p><h3>The tempo test</h3><p>Georgia Tech came to Orlando averaging 84 points a game with one of the fastest offenses in the country, the matchup Franz Beard laid out in Saturday's Thoughts of the Day. The Yellow Jackets finished with 77.</p><p>Coach Todd Golden had said earlier in the week that the plan was to \"make them operate a little slower offensively than they want to.\" Florida's 92 points were 12 above its own season average of 80.</p><h3>What's next</h3><p>Florida again played without Boogie Fland (shoulder).</p><p>Florida plays Grand Canyon at 6 p.m. ET on Dec. 18 at VyStar Veterans Memorial Arena in Jacksonville. ESPNU has the broadcast.</p><p><em>Editor's note: More to come, with full postgame analysis from Franz Beard and Buddy Martin.</em></p>",
+        "url": "/post/orlando-magic-no-9-gators-pull-away-from-georgia-tech-92-77",
+        "image": {
+          "id": "16b519_8566e7cf675c470f9b53d0f969a66e54",
+          "ext": "jpg",
+          "width": 2494,
+          "height": 3000,
+          "alt": "Florida guard Denzel Aberdeen (No. 1) dribbles past a Georgia Tech defender on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.42
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        },
+        "caption": "Denzel Aberdeen against Georgia Tech.",
+        "note": "",
+        "continue": "Read the original article"
+      },
+      {
+        "postId": "5255b7f9-4db9-40d6-b492-38db56216e30",
+        "kicker": "Franz Beard",
+        "title": "Eight-minute barrage shows Gators how good they can be",
+        "dek": "Florida's eight-minute second-half barrage buried Georgia Tech 92-77 in Orlando, Todd Golden on consistency and effort, bench sparks from Urban Klavzar and Isaiah Brown, game notes, plus Elsewhere in the SEC and Sunday's SEC slate.",
+        "author": "Franz Beard",
+        "date": "Dec. 13, 2026",
+        "html": "<p>ORLANDO – It took approximately eight minutes Saturday afternoon at the Kia Center for ninth-ranked Florida to show what happens when the Gators play with maximum sustained effort at both ends of the court. After a half in which the Georgia Tech Yellow Jackets were an annoying presence that just wouldn't go away, the Gators came out of the locker room with the kind of focus and intensity that Todd Golden knows it is going to take to make a serious run at a championship.</p><p>It began with a barrage of three-pointers that expanded Florida's lead from seven to 17 points. A corner three from Denzel Aberdeen got it started. Forty seconds later, Urban Klavzar launched from another area code and found the bottom of the net. Knocked to the floor as he released the shot from the right wing, Klavzar sank the free throw. Just like that the Gators' 45-38 halftime lead expanded to 52-38 and things were just starting to heat up.</p><p>A steal by Rueben Chinyelu at the other end of the floor, an outlet pass to Tommy Haugh who put the ball on the deck to start a fast break, a jump stop and a special delivery to Klavzar resulted in a transition three and a time out by Georgia Tech. The Yellow Jackets were in desperate need of a tourniquet and only 1:43 had elapsed.</p><p>Florida 55, Georgia Tech 38. For all practical purposes this game was over and there was still 18:17 remaining on the clock. Five more Georgia Tech turnovers would follow as well as threes by Aberdeen and Alex Lloyd. Alex Condon's free throw with 12:13 left in the game gave the Gators a 68-48 lead. Whatever hopes Georgia Tech had harbored when the second half had begun eight minutes earlier lay in a crushed, exhausted heap.</p><p>The remainder of the game was mere formality. A flurry of foul calls, a combination of the real and phantom variety helped prolong the inevitable. A lead that swelled to 22 points was whittled down 15 as Golden pulled his starters and finished the game with five who spent the majority of the afternoon keeping a seat warm on the bench.</p><p>It was that first eight minutes of the second half that convinced Golden that the only thing missing from his team is consistency.</p><p>\"I thought we did a great job at the beginning of the second half, coming out, playing really well,\" Golden said after the Gators improved to 9-2 with a 92-77 win over Georgia Tech at the Kia Center. \"That was something we haven't done consistently enough.\"</p><p>It is those flirtations with hair on fire effort that should chills up and down the spines of opposing coaches. The Gators have yet to have that come to Jesus moment when they decide it is time to unleash the inner beast. The first eight minutes of Saturday's second half was adequate warning that the Gators can inflict huge amounts of pain in a very short time.</p><p>The only thing missing now is to sustain the intensity for a full 40 minutes. Offensively, the Gators have the front line that can bludgeon opponents into submission but when the guys on the perimeter get the spacing right and start knocking down shots, the Gators are a nightmare to defend. Florida is ranked No. 2 in offensive efficiency by the kenpom.com analytics and this is in spite of too many empty possessions that end with turnovers. Fewer turnovers will lead to more opportunities to score.</p><p>What has been missing is that same intensity on the offensive end carried over to defense where Florida is only 33rd nationally per kenpom.com analytics. The Gators did a better job of forcing turnovers – Tech's 15 were converted into 29 points – and the Jackets found it difficult to score inside (24 points in the paint). What troubled the Gators was their inability to get defensive close outs on visiting teams'  shooters. Georgia Tech shot 40 percent from three. The overall three-point percentage for opponents (32.5 percent) is good but the Gators have allowed three opponents to hit 10 threes in a game. Duke was able to hit critical threes in the second half  but managed only 36.5 percent for the game.</p><p>Once again it comes down to the Gators' ability to sustain the defensive intensity on a consistent basis. In the Gators' two losses, both Houston and Duke got just about any shot they wanted in the paint. The emergence of Jones Lay as a fourth big in the rotation will help defend the interior. Against Georgia Tech, the 7-foot freshman had five points, three rebounds and a blocked shot in less than 14 minutes on the floor.</p><p>\"I think Jones coming on has been a huge thing for us, because with the ferocity that Condo and Rueb play with, there's gonna be some games where they pick up some fouls and then you go to the bench,\" Golden said. \"Prior to him coming on, I feel like we weren't physical or had enough size when that happened. He's given us a big lift, kind of eating some of those minutes and providing a good place for us to turn when that happens.</p><p>\"I felt foul trouble affected Condo (four fouls) a little bit today. I didn't love the whistle Rueben got. For him to get five fouls and only have three fouls drawn in that game is frustrating, but we got to play through it. And again, Jones being able to give us around fifteen good minutes today speaks to our depth and speaks to our ability to keep getting better over the course of the year.\"</p><p>Isaiah Brown also provided a spark off the bench with two spectacular baseline drives that finished with power dunks on the offensive end, and a blocked three on the perimeter when he elevated and swatted the ball away.</p><p>The ingredients for greatness are there. It's a matter of playing at a very high level on both ends of the court for a full 40 minutes. The Gators haven't played a complete game yet. They have spurts like the one that began the second half against Georgia Tech, but need to play an entire game with that kind of ferocity and they have to eliminate the empty possessions that happen when the ball is turned over.</p><p>Golden sees the Gators making progress in all those areas.</p><p>\"I think we're gonna be fine,\" Golden said. \"I thought we did a good job against Vermont valuing the ball. I thought we did tonight, for the most part. Our second half wasn't good enough that way. Defensively, we need to keep getting better. And as I told the team, we could be satisfied and happy with a 15-point win against a really good coach and a first-year program, but for us, we want to be great.</p><p>\"We want to have a little better effort in terms of the final score. Now, granted, we were up 22 when we kinda took our starters out in the last couple minutes, but we just want to keep incrementally getting better, and I think we are on the right track.\"</p><p>Game notes: The Gators shot 53.5 percent overall from the field and an even 50 percent (12-24) from three … Klavzar, who led the Gators in scoring, hit 5-7 from three as he scored all 18 of his points in the second half … Playing before home town fans, Aberdeen had 17 points, four assists, three steals and a blocked shot … Alex Lloyd continued his improved play with 14 points that included 4-6 three-point shooting and four assists … Haugh had a solid game with 15 points, eight rebounds, four assists and two steals.</p><h3>ELSEWHERE IN THE SEC</h3><p>No. 3 Texas (11-0) 85, No. 16 Miami (9-3) 80, OT: David Punch hit a three-pointer with 2:39 left in overtime to put Texas ahead for good. Punch saved his best game of the season for the matchup with the Hurricanes, finishing with 20 points, 11 rebounds, four assists, one steal and two blocked shots. Elyjah Freeman chipped in with 20 points for the Longhorns, who made 7-16 of their threes. Marcus Spears Jr. had a chance to win the game in regulation but he missed the second of two free throws with six seconds remaining.</p><p>Alabama (7-4) 90, No. 7 St. John's (10-2) 83: Aden Holloway scored 30 points and Amari Allen 25 as Alabama rebounded from its loss to Houston by taking down No. 7 St. John's, which got a 40-point effort from former Auburn standout Keyshawn Hall.</p><p>No. 10 Vanderbilt (11-0) 109, West Georgia (4-7) 59: Tyler Tanner led five Vanderbilt players in double figures with 21 points. Tanner also had four rebounds, six assists and five steals for the Commodores who remained unbeaten.</p><p>Kentucky (8-3) 68, No. 18 Louisville (7-4) 66: Zoom Diallo's jump shot with four seconds remaining gave Kentucky its win over Louisville. Louisville had a chance to win the game but Adrian Wooley missed a three at the buzzer. Diallo and Milan Momcilovic led Kentucky with 18 points each.</p><p>No. 21 Ole Miss (9-1) 85, UL-Monroe (2-11) 58: Corey Stephenson's 20 points, four rebounds and five assists led Ole Miss to an easy win over UL-Monroe. The Rebels forced 19 turnovers.</p><p>No. 24 Nebraska (10-1) 83, Missouri (7-4) 75, OT: Jason Crowe Jr. had a reverse hat trick with 0.3 seconds remaining which sent the game into overtime tied at 69-69. In overtime Nebraska dominated and won going away. It was Missouri's third consecutive loss against a ranked opponent.</p><p>Oklahoma (7-4) 79, Oklahoma State (8-3) 75: Oklahoma trailed by eight points with four minutes to go but rallied to beat Oklahoma State behind Pop Isaacs, who nailed a pair of critical threes during a 13-0 run that led the Sooners to the win.</p><p>Texas A&amp;M (10-1) 95, Florida State (8-3) 90: The Aggies forced 22 Florida State turnovers to earn their 10th win of the season. Five Aggies scored in double figures led by PJ Haggerty who finished with 21 points.</p><p>South Carolina (9-1) 76: Youngstown State (6-5) 67: South Carolina was outscored 56-41 from the field but got the win by making 35-42 free throws. Youngstown State got to the foul line only 16 times.</p><p>Marquette (8-4) 73, Mississippi State (7-4) 59: Mississippi State had a bad shooting night, making only 3-23 from the three-point line and just 4-12 from the foul line.</p><h3>SUNDAY IN THE SEC</h3><p>Alabama A&amp;M (5-3) at Georgia (7-2), 2 p.m., SEC Network+</p><p>No. 17 LSU vs. No. 1 Houston (10-0), in Houston; 3:30 p.m., ESPN</p><p>Alabama State (3-5) at Auburn (6-3), 4 p.m., SEC Network+</p><p>UT-Arlington (6-3) at Arkansas (6-3), 5 p.m., SEC Network+</p>",
+        "url": "/post/eight-minute-barrage-shows-gators-how-good-they-can-be",
+        "image": {
+          "id": "16b519_918e97ed9c8a4dedb5d2a29e6eaf275b",
+          "ext": "jpg",
+          "width": 2593,
+          "height": 3000,
+          "alt": "Florida guard Urban Klavzar (No. 7) dribbles against Georgia Tech on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.36
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        },
+        "caption": "Urban Klavzar against Georgia Tech.",
+        "note": "",
+        "continue": "Read the original article"
+      },
+      {
+        "postId": "d9ecfd2b-c348-4982-82b8-4fed13497d91",
+        "kicker": "Franz Beard",
+        "title": "Golden: \"We're further along than we were last year\"",
+        "dek": "Todd Golden says Florida is further along than last year at 8-2, on the Fland injury, the bench lift, and Saturday's Georgia Tech matchup in Orlando.",
+        "author": "Franz Beard",
+        "date": "Dec. 10, 2026",
+        "html": "<p>Todd Golden isn't one to dwell on the past, but it does provide an adequate measuring stick for Florida's 8-2 start. A year ago, the Gators were 6-4 with losses to Arizona, TCU, Duke and UConn. Arizona and UConn went on to make it to the Final Four while Duke made the Elite Eight and TCU made it to the second round of the NCAA Tournament. Ten games into a new season, the Gators' only losses are to No. 1 Houston and No. 6 Duke. In both those games, Florida led at the half, but faded down the stretch.</p><p>Whereas the inner competitive fire that drives Golden is blast furnace hot over the way the Gators lost the Houston and Duke games, both losses have identified areas that will have to improve for the Gators to be at their best when it counts the most.</p><p>\"We're further along than we were last year,\" Golden said on a Zoom call Wednesday to promote Saturday's matchup with Georgia Tech (7-4) in Orlando (Kia Center, noon, ESPNU). \"We're further along than we were last year. I think we have a really good runway also in terms of what we need to do to get better and that's the main key at this point in the year.\"</p><p>The regular season is only third of the way complete. Beginning with Georgia Tech there are four games remaining prior to the beginning of Southeastern Conference play Jan. 2 against third-ranked Texas in Austin. The SEC schedule is an 18-game grinder that wears down and wears out teams that aren't built to sustain momentum.</p><p>Just as the pre-conference games prep the Gators for the SEC portion of the schedule, the conference gauntlet preps for the lose and go home phase. There are no second chances at either the SEC or NCAA Tournaments which is why it is important to build momentum gradually rather than rise too rapidly only to burn out.</p><p>\"I don't think any coach in America would want to be peaking right now,\" Golden said. \"It's pretty hard to sustain that over the course of the next three to four months, but you also don't want to be a program that feels like you're playing really well and might not have the ceiling or the capability to achieve what you want as the season goes on.\"</p><p>In losing to Houston, the Gators were overwhelmed by Houston's relentless attacks that dominated the paint at both ends of the court. In losing to Duke, the Gators didn't shoot the ball well and gave up way too much penetration by the Blue Devils' guards into the paint. In both games, the Gators turned the ball over far too many times.</p><p>Some, but not all, of the turnover issues and defensive problems are the direct result of a shoulder injury suffered by Boogie Fland in the Notre Dame game. He played through the pain against Houston but it was clear from the opening whistle that the injury would factor at both ends of the floor. He missed the Duke game altogether.</p><p>In assessing the two losses, a healthy Fland would have given the Gators a far better chance to win.</p><p>\"Houston's especially probably playing as well as anybody,\" Golden said. \"Duke has as high a ceiling about as anybody and we have a clear understanding that we gotta play better to beat the best opponents on our schedule and we gotta get healthy. I think Boog being out has affected our push offensively and our pressure defensively.\"</p><p>There is a silver lining to Fland's absence, which is expected to continue until the Gators face Texas. Golden has been forced to use more of his bench, which is beginning to emerge as a real presence. Freshman big man Jones Lay and sophomore guard Alex Lloyd have become an integral part of the rotation. When Fland returns to the starting lineup Urban Klavzar, last year's SEC Sixth Man of the Year, returns to his instant offense role off the bench along with Isaiah Brown. When Domen Petrovic and CJ Ingram get healthy Golden will have a bench that is as deep and talented as any the Gators will see. He's also seeing signs of readiness from freshman big Arturas Butajevas.</p><p>\"Going into the year we knew we would need a lift from those guys,\" Golden said. \"We felt great about our top seven and knew that we needed eight, nine and 10 to kind of break out and give us some depth.\"</p><p>Lay is taking on the role Micah Handlogten filled the last two seasons, coming off the bench to inject energy, rebounding and defense. Lloyd has serious offensive skills and is beginning to play with the kind of defensive energy that Golden requires. Lloyd can play either with the ball in his hands at the point or on the perimeter.</p><p>\"I think both of those guys are really good examples of our program and guys coming in and doing their job and working hard to kind of earn that opportunity and when they get it, being confident because of that work to go out and play well … Both Alex and Jones specifically have given us huge lifts throughout the course of the year, and I think they're only going to get better and better. And as Isaiah continues to play well with those guys and a couple of our other pieces, we're finally developing the depth that I think we need to make a run.\"</p><p>Saturday opponent Georgia Tech is a young, aggressive team that plays four freshmen extensively. The Yellow Jackets don't have a signature win but they have played well until the final minutes against future UF opponents Georgia and Mississippi State. Tech plays at a furious pace and averages more than 84 points per game.</p><p>After playing so many teams in the pre-conference schedule that try to milk the clock to limit Florida offensive possessions, Golden can expect the Yellow Jackets to try to make this game a track meet.</p><p>\"Georgia Tech really emphasizes getting up and down and playing fast,\" Golden said. \"I think a big key will be transition defense, obviously making sure we're balanced after we shoot the ball offensively and put pressure on the glass. Allso make sure we get back in transition and load up and make them operate against a set defense. I think that'll be the biggest key. And also valuing the ball, making them guard for a majority of the shot clock and not allowing them to get steals and runouts, that'll lead to easier and quicker baskets for them in transition.\"</p><p>kenpom.com analytics top 25: 1. Illinois 9-1; 2. Houston 11-0; 3. Vanderbilt 10-0; 4. Kansas 9-1; 5. Duke 8-2; 6. FLORIDA 8-2; 7. Arizona 8-2; 8. Texas 10-0; 9. Miami 9-2; 10. Indiana 11-0; 11. St. John's 10-1; 12. Virginia 10-1; 13. West Virginia 8-2; 14. Nebraska 9-1; 15. Michigan State 9-1; 16. UConn 6-3; 17. Iowa State 6-3; 18. Ole Miss 8-1; 19. Utah State 8-1; 20. Texas Tech 8-1; 21. Gonzaga 7-3; 22. Auburn 6-3; 23. UCLA 9-1; 24. Texas A&amp;M 9-1; 25. Oklahoma State 8-2; SEC and other notable teams: 31. Tennessee 8-2; 32. LSU 10-0; 33. Alabama 6-4; 39. Arkansas 7-3; 45. Missouri 7-3; 46. Kentucky 7-3; 48. Florida State 8-2; 60. Georgia 7-3; 70. Mississippi State 7-3; 77. South Carolina 8-1; 91. Oklahoma 6-4; 94. South Florida 6-3; 127. Florida Atlantic 6-3; 201. Bethune Cookman 1-9; 210. Florida International 6-3; 220. Florida Gulf Coast 4-7; 247. Jacksonville 3-7; 291. North Florida 6-5; 301. Stetson 3-7; 334. West Florida 4-7; 363. Florida A&amp;M 0-10</p><p>NCAA NET RANKINGS TOP 25: 1. Illinois 9-1; 2. Houston 11-0; 3. Vanderbilt 10-0; 4. Kansas 9-1; 5. Utah State 9-1; 6. Texas 10-0; 7. Indiana 11-0; 8. West Virginia 8-2; 9. St. John's 10-1; 10. FLORIDA 8-2; 11. Arizona 8-2; 12. Texas Tech 8-1; 13. Southern Cal 10-1; 14. Duke 8-2; 15. UCLA 9-1; 16. Miami 9-2; 17. Ole Miss 8-1; 19. Oklahoma State 8-2; 20. LSU 10-0; 21. Texas A&amp;M 9-1; 22. Nebraska 9-1; 23. Marquette 7-4; 24. UConn 6-3; 25. Cincinnati 9-1. SEC and other notable teams: 26. Auburn 6-3; 36. Tennessee 8-2; 42. Kentucky 7-3; 44. South Carolina 8-1; 48. Mississippi State 7-3; 51. Missouri 7-3; 58. Florida State 8-2; 61. Alabama 6-4; 73. Georgia 7-3; 87. UCF 7-3; 91. South Florida 7-3; 109. Oklahoma 6-4; 221. Florida Gulf Coast 2-7; 225. Florida International 5-3; 234. Bethune Cookman 0-9; 292. Jacksonville 1-8; 293. West Florida 1-7; 311. Stetson 0-7; 364. Florida A&amp;M 0-10</p><h3>FRIDAY IN THE SEC</h3><p>No. 11 Tennessee (8-2) at Purdue (4-6), 8 p.m., Fox</p><h3>SATURDAY IN THE SEC</h3><p>Georgia Tech (6-4) vs. No. 3 FLORIDA (8-2), in Orlando; noon, ESPNU</p><p>West Georgia (4-6) at No. 12 Vanderbilt (10-0), 2 p.m., SEC Network</p><p>UL-Monroe (2-10) vs. No. 23 Ole Miss (7-1), in Southaven, MS; 2 p.m., SEC Network+</p><p>Oklahoma State (8-2) vs. Oklahoma (5-4), in Oklahoma City; 2:30 p.m., ESPN2</p><p>Florida State (8-2) at Texas A&amp;M (9-1), in Houston; 3 p.m., ESPNU</p><p>No. 15 St. John's (9-1) at No. 24 Alabama (6-3), in Birmingham; 3:30 p.m., ESPN</p><p>No. 7 Louisville (7-3) at Kentucky (6-3), 4 p.m., ABC</p><p>Youngstown State (6-4) at South Carolina (8-1), 4 p.m., SEC Network+</p><p>No. 20 Miami (9-2) vs. No. 5 Texas (9-0), in Houston; 5:30 p.m., ESPNU</p><p>Mississippi State (6-3) at Marquette (6-4), 6:30 p.m., FS1</p><p>Missouri (7-3) at No. 18 Nebraska (8-1), in Kansas City; 7 p.m., ESPNU</p><h3>SUNDAY IN THE SEC</h3><p>Alabama A&amp;M (5-3) at Georgia (7-2), 2 p.m., SEC Network+</p><p>No. 17 LSU vs. No. 1 Houston (10-0), in Houston; 3:30 p.m., ESPN</p><p>Alabama State (3-5) at Auburn (6-3), 4 p.m., SEC Network+</p><p>UT-Arlington (6-3) at Arkansas (6-3), 5 p.m., SEC Network+</p>",
+        "url": "/post/golden-we-re-further-along-than-we-were-last-year",
+        "image": {
+          "id": "16b519_17dffc892fbf4c15b84e8617d71cc3bb",
+          "ext": "jpg",
+          "width": 2108,
+          "height": 3000,
+          "alt": "A Florida coach watches from the sideline during the Georgia Tech game on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.3
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        },
+        "caption": "A Florida coach on the sideline in Orlando.",
+        "note": "",
+        "continue": "Read the original article"
+      },
+      {
+        "postId": "89dd4742-25c0-452c-8059-b2d77d4b4ecd",
+        "kicker": "Season check",
+        "title": "Florida is 8-2 and No. 9: What 10 games say about the Gators",
+        "dek": "Florida basketball is 8-2 and ranked No. 9 in the AP poll. The Gators' wins have come by an average of 18.6 points. Here is what the first 10 games show and what comes next.",
+        "author": "GatorBait Staff",
+        "date": "Dec. 8, 2026",
+        "html": "<p>Florida basketball is 8-2 and ranked No. 9 in this week's Associated Press poll and No. 6 in the Coaches Poll, per ESPN. The Gators dropped six spots in the AP poll after a 1-1 week that included a loss to Duke. Ten games in, the numbers say the Gators are better than that slide suggests, and they also show where the margin gets thin.</p><h3>The team numbers</h3><p>Florida is scoring 80.2 points a game and allowing 67.4, a margin of 12.8 points, per ESPN's team statistics and the game results. The Gators shoot 50.1 percent from the field and 40.3 percent from three-point range. They average 40.0 rebounds, 15.7 assists and 4.8 steals against 12.9 turnovers.</p><h3>Eight wins, big margins</h3><p>Florida's eight wins have come by an average of 18.6 points. The largest were Vermont (87-47), Jacksonville (88-57) and Merrimack (83-54). Three wins came by nine points or fewer: Notre Dame (86-78), Florida State (81-72) and Milwaukee (76-67).</p><h3>The two losses</h3><p>Both losses were by 10 or 11 points. Houston beat Florida 86-76 on Nov. 18 at Michelob ULTRA Arena, and Duke won 74-63 at Tower Hill Arena on Dec. 1. Houston is now No. 1 in the AP poll at 10-0.</p><p>Coach Todd Golden has pointed to the Duke game as a stepping stone. \"I don't think we played our best in either of those two [losses],\" he said at his Friday press conference, as reported by Franz Beard. Read Franz's full piece: <a href=\"/post/golden-trying-to-solidify-his-perimeter-rotation\">Golden trying to solidify his perimeter rotation</a></p><h3>What comes next</h3><p>Georgia Tech on Saturday, Dec. 12, noon ET on ESPNU at the Kia Center in Orlando.</p><p>Grand Canyon on Friday, Dec. 18, 6 p.m. ET on ESPNU in Jacksonville.</p><p>Florida A&amp;M on Monday, Dec. 21, and Long Island University on Tuesday, Dec. 29, both at Tower Hill Arena.</p><p>SEC play opens Saturday, Jan. 2, at Texas. The Longhorns are No. 3 in the AP poll at 9-0, and Florida plays them again Feb. 6.</p><p>As Franz reported Dec. 6, guard Boogie Fland is resting an injured shoulder, and Golden has been working to settle his perimeter rotation through the nonconference games. That is the number to watch over the next four games.</p><p>More from GatorBait: <a href=\"/gatorbait-media-blogs/categories/gator-basketball\">Florida basketball</a> · <a href=\"/gatorbait-media-blogs\">latest Gators news</a> · <a href=\"/the-buddy-martin-show\">The Buddy Martin Show</a></p>",
+        "url": "/post/florida-is-8-2-and-no-9-what-10-games-say-about-the-gators",
+        "image": {
+          "id": "16b519_71280387583b4fa3b2173e4d948e4166",
+          "ext": "jpg",
+          "width": 3000,
+          "height": 1920,
+          "alt": "Florida forward Alex Condon (No. 21) with the ball against Georgia Tech on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.45
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        },
+        "caption": "Alex Condon against Georgia Tech.",
+        "note": "Written through 10 games, before the Georgia Tech game. Original Dec. 8 text.",
+        "continue": "Read the original article"
+      },
+      {
+        "postId": "94276efe-6e18-41f8-8a7d-30d1456c2a8f",
+        "kicker": "Buddy Martin",
+        "title": "Let's Hope It's Another 89 Years Before Duke Comes Back to Gainesville",
+        "dek": "Buddy Martin on Duke's 74-63 win at Florida: no Boogie Fland, 15 turnovers and a Gators team that needs more firepower.",
+        "author": "Buddy Martin",
+        "date": "Dec. 2, 2026",
+        "html": "<p>The Florida Gators made history Tuesday night, and not the kind you hang in the rafters.</p><p>Duke 74, Florida 63. It was a punch in the gut, and by the second half the Gators were standing there with two black eyes, wondering who turned out the lights.</p><p>Nobody in orange and blue was laughing. Most were looking for the exits.</p><p>Where were the scorers? Thomas Haugh and Urban Klavzar turned in something close to an oh-fer, which is a tough way to run an offense when you're supposed to be the third-best team in the country.</p><p>Then there was the empty space where Boogie Fland should have been. His defense was missed all night, and the Gators looked like a family reunion with half the relatives stuck at the airport.</p><p>Duke was smart, tough and gritty, which is what you say about a team that just took your lunch money and your lunch box. Cayden Boozer was unstoppable. Patrick Ngongba was dunking on the Gator bigs like he was filming a highlight reel for his mother.</p><p>Rueben Chinyelu had a decent game, even while flirting with his fifth foul all second half, and Alex Condon was very good. But on a night Florida needed everybody, it got a few good individuals and no team. That's not what a champion looks like.</p><p>This was bitter medicine. Maybe it makes them better down the road. Right now it hurts. Todd Golden has to find more firepower from his shooters, because a rim that looks the size of a thimble is no way to win a ballgame.</p><p>I couldn't track all of it from my seat, so let me go to the bullpen. Our own <a href=\"/post/tough-choice-tough-result-for-golden-gators-vs-duke\">Franz Beard</a> explained it as well as anybody:</p><p>Fland's absence shifted Denzel Aberdeen from the wing to the point and put Klavzar in the starting lineup. Aberdeen scored seven points on 2-of-8 shooting, 1-of-4 from three. Defensively, he couldn't keep Boozer out of the lane. Klavzar scored four points and went 0-for-7 from deep, though he did a good job on Duke's John Blackwell, holding him to 11 points and 2-of-7 from three.</p><p>Nobody is trying to run Golden out of town. But somebody ought to answer for the second-half collapse and 15 turnovers. Duke's tenacious defense forced those giveaways, then found a formula that worked: attack the paint, and keep attacking it.</p><p>Here's some of the reaction on X, where the fans are always measured and calm:</p><p>\"Can always count on Florida basketball fans to overreact. Duke is actually really good. Boogie Fland is injured. CJ Ingram is injured. It's early December. You can be disappointed about the loss, sure. But don't have an existential crisis. You're better than that.\"</p><p>Another: \"This is no time to spit the bit. When, and if, Boogie gets back, the defensive guard play is bound to be more tournament-tough. The sum of the parts will make Golden's team stronger over the long haul.\"</p><p>I'll agree with some of the Tweeter-Xers, the FlaBB Hour among them, that a loss in that environment stings.</p><p>Now the good news, such as it is.</p><p>At 7-2, Florida is ahead of last year's pace, when the Gators were 5-4 after nine games. Golden's teams have always trended up as the season goes along. He now has time to find rotations that defend and spacing that makes the offense look less like a sidewalk fistfight.</p><p>The to-do list is short: get Boogie healthy, and get Chinyelu going on offense.</p><p>And as much as I hate to admit it, Golden may have been outcoached. He won't be the last guy Jon Scheyer, only 39, does that to. This night belonged to him.</p>",
+        "url": "/post/let-s-hope-it-s-another-89-years-before-duke-comes-back-to-gainesville",
+        "image": {
+          "id": "d3cfa5_63a0aa1341f543128a37892e6ed81ac0",
+          "ext": "jpg",
+          "width": 914,
+          "height": 1024,
+          "alt": "Florida forward Thomas Haugh (No. 10) drives against Duke on Dec. 1 in Gainesville.",
+          "fp": [
+            0.5,
+            0.45
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        },
+        "caption": "Thomas Haugh against Duke on Dec. 1.",
+        "note": "",
+        "continue": "Read the original article"
+      }
+    ]
+  },
+  "more": {
+    "label": "More from Franz Beard and Buddy Martin",
+    "note": "Recent basketball columns, one link each.",
+    "items": [
+      {
+        "author": "Franz Beard",
+        "title": "Intense Gators find a consistent groove against Vermont",
+        "date": "Dec. 7",
+        "url": "/post/intense-gators-find-a-consistent-groove-against-vermont",
+        "excerpt": "Todd Golden coached his reserves like it was the national championship at the final media timeout, and No. 3 Florida held Vermont to 47 points in an 87-47 win."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "Golden trying to solidify his perimeter rotation",
+        "date": "Dec. 6",
+        "url": "/post/golden-trying-to-solidify-his-perimeter-rotation",
+        "excerpt": "With Boogie Fland resting his injured shoulder, Todd Golden uses Vermont and the four games that follow to find at least two more perimeter players he can count on before SEC play opens."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "Tough choice, tough result for Golden, Gators vs. Duke",
+        "date": "Dec. 2",
+        "url": "/post/tough-choice-tough-result-for-golden-gators-vs-duke",
+        "excerpt": "Todd Golden chose the big picture, holding Boogie Fland out against Duke, and Cayden Boozer made the Gators pay in a 74-63 loss at the O-Dome."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "The wait is over: No. 3 Gators host Duke tonight",
+        "date": "Dec. 1",
+        "url": "/post/the-wait-is-over-no-3-gators-host-duke-tonight",
+        "excerpt": "Todd Golden says the Gators don't need Duke to validate them, but he wants the win. Franz Beard on Boogie Fland's status, the frontcourt fight and tonight's 9:30 p.m. ET tip."
+      },
+      {
+        "author": "Buddy Martin",
+        "title": "Free Pizza for Diligent Camper-Fans Was Like Fishes and Loaves",
+        "date": "Dec. 1",
+        "url": "/post/free-pizza-for-diligent-camper-fans-was-like-fishes-and-loaves",
+        "excerpt": "Thomas Haugh and the Florida basketball team handed out pizza to students camped four days for the Duke game, Buddy Martin writes, and he sets the record straight on the line."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "The big question for Florida-Duke: Where is the defense?",
+        "date": "Nov. 30",
+        "url": "/post/the-big-question-for-florida-duke-where-is-the-defense",
+        "excerpt": "Franz Beard asks where the defense is as No. 3 Florida hosts No. 13 Duke in the SEC-ACC Challenge, with Boogie Fland's health key to the Gators' perimeter defense."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "A win is a win, but No. 3 Gators lacked intensity against Milwaukee",
+        "date": "Nov. 25",
+        "url": "/post/florida-gators-milwaukee-basketball-recap-chinyelu",
+        "excerpt": "Rueben Chinyelu scored 25 points and grabbed 16 rebounds as No. 3 Florida beat Milwaukee 76-67. Franz Beard reports on Todd Golden's concerns ahead of Duke."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "Boogie will rest as No. 3 Gators host Milwaukee",
+        "date": "Nov. 24",
+        "url": "/post/boogie-will-rest-as-no-3-gators-host-milwaukee",
+        "excerpt": "Boogie Fland will sit out Tuesday night's game against Milwaukee, and Urban Klavzar will start again. Franz Beard has the preview, the lineups and the SEC schedule."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "Opportunity knocks, Gators answer against West Virginia",
+        "date": "Nov. 19",
+        "url": "/post/opportunity-knocks-gators-answer-against-west-virginia",
+        "excerpt": "Without Boogie Fland and with Rueben Chinyelu in foul trouble, Todd Golden went 10 deep in Las Vegas and found some answers in an 85-72 win over West Virginia."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "The Gators scored enough points but couldn't defend the paint",
+        "date": "Nov. 19",
+        "url": "/post/the-gators-scored-enough-points-but-couldn-t-defend-the-paint",
+        "excerpt": "Points were not the problem Wednesday night in Las Vegas. The No. 1-ranked Florida Gators put 76 on the scoreboard by hitting 50 percent of their shots from the field (27-54) and 57.7 percent of their three-points attempts (15-26), more than enough to win a basketball game, particularly against a Houston team that lives and dies by its physical defense."
+      },
+      {
+        "author": "Franz Beard",
+        "title": "When Boogie Went Down, Klavzar Became Florida's Next Man Up",
+        "date": "Nov. 18",
+        "url": "/post/when-boogie-went-down-klavzar-became-florida-s-next-man-up",
+        "excerpt": "Urban Klavzar scored a career-high 24 points after Boogie Fland left with a reaggravated shoulder, and No. 1 Florida held off Notre Dame 86-78."
+      },
+      {
+        "author": "Buddy Martin",
+        "title": "Gator Hoops: It's Not Always Easy Being the Hunted",
+        "date": "Nov. 17",
+        "url": "/post/gator-hoops-it-s-not-always-easy-being-the-hunted",
+        "excerpt": "Florida took Notre Dame's best shot in Las Vegas and won anyway. Now comes Houston, which has had two years to think about the last time it saw the Gators."
+      }
+    ]
+  },
+  "leaders": {
+    "label": "Team leaders",
+    "note": "Points, rebounds and assists per game through 11 games.",
+    "cards": [
+      {
+        "k": "Points",
+        "value": "15.4",
+        "unit": "per game",
+        "name": "Thomas Haugh",
+        "meta": "Forward · Sr. · 6-9 · No. 10",
+        "line": "169 points in 11 games. 33.5 minutes a game, the most on the team.",
+        "note": "",
+        "image": {
+          "id": "16b519_c37714d89b5d442dad11cf1927b79281",
+          "ext": "jpg",
+          "width": 2022,
+          "height": 3000,
+          "alt": "Florida forward Thomas Haugh (No. 10) sets to shoot against Georgia Tech on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.28
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        }
+      },
+      {
+        "k": "Rebounds",
+        "value": "9.5",
+        "unit": "per game",
+        "name": "Rueben Chinyelu",
+        "meta": "Center · Sr. · 6-10 · No. 9",
+        "line": "104 rebounds in 11 games. 11.0 points a game and 3 double-doubles.",
+        "note": "FloridaGators.com box scores total 104 in 11 games (9.5). ESPN lists 9.6. The official box score is used.",
+        "image": {
+          "id": "16b519_737e71d9998a48fdb6dc3acf1a5a5400",
+          "ext": "jpg",
+          "width": 2285,
+          "height": 3000,
+          "alt": "Florida center Rueben Chinyelu (No. 9) runs the floor against Georgia Tech on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.4
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        }
+      },
+      {
+        "k": "Assists",
+        "value": "4.5",
+        "unit": "per game",
+        "name": "Alex Condon",
+        "meta": "Forward · Sr. · 6-11 · No. 21",
+        "line": "50 assists in 11 games. 12.2 points and 7.8 rebounds a game, 3 double-doubles.",
+        "note": "",
+        "image": {
+          "id": "16b519_eb257c3258bf4166b550f4a935e67cb8",
+          "ext": "jpg",
+          "width": 2449,
+          "height": 3000,
+          "alt": "Florida forward Alex Condon (No. 21) plays defense against Georgia Tech on Dec. 12 in Orlando.",
+          "fp": [
+            0.5,
+            0.38
+          ],
+          "credit": "Photo by Chris Spears / GatorBait"
+        }
+      }
+    ],
+    "more": [
+      [
+        "3-pointers made",
+        "Urban Klavzar",
+        "2.6",
+        "per game"
+      ],
+      [
+        "Blocks",
+        "Alex Condon",
+        "1.5",
+        "per game"
+      ],
+      [
+        "Steals",
+        "Alex Condon",
+        "0.9",
+        "per game"
+      ]
+    ],
+    "source": "Source: ESPN season leaders (sports.core.api.espn.com), read Dec. 15, 2:09 p.m. ET, checked player by player against the official FloridaGators.com box scores. Where they differ, the box score is shown and the card says so."
+  },
+  "ahead": {
+    "label": "Schedule ahead",
+    "note": "21 games remain: 3 before SEC play and 18 in the SEC, as ESPN lists them.",
+    "groups": [
+      {
+        "name": "Before SEC play",
+        "rows": [
+          [
+            "Fri., Dec. 18",
+            "vs.",
+            "Grand Canyon",
+            "6 p.m. ET",
+            "ESPNU",
+            "VyStar Veterans Memorial Arena, Jacksonville, Fla.",
+            "nc",
+            "Jacksonville Hoops Showdown"
+          ],
+          [
+            "Mon., Dec. 21",
+            "",
+            "Florida A&M",
+            "7 p.m. ET",
+            "SEC Network",
+            "",
+            "nc",
+            ""
+          ],
+          [
+            "Tue., Dec. 29",
+            "",
+            "Long Island University",
+            "6 p.m. ET",
+            "SEC Network",
+            "",
+            "nc",
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "SEC schedule",
+        "rows": [
+          [
+            "Sat., Jan. 2",
+            "at",
+            "No. 2 Texas",
+            "6 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Wed., Jan. 6",
+            "",
+            "Oklahoma",
+            "9 p.m. ET",
+            "ESPN2",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Jan. 9",
+            "",
+            "No. 8 Vanderbilt",
+            "11 a.m. ET",
+            "ESPN",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Wed., Jan. 13",
+            "at",
+            "Mississippi State",
+            "9 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Jan. 16",
+            "at",
+            "Alabama",
+            "1 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Wed., Jan. 20",
+            "",
+            "No. 23 Texas A&M",
+            "7 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Jan. 23",
+            "at",
+            "Georgia",
+            "4 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Jan. 30",
+            "at",
+            "No. 25 Tennessee",
+            "Time to be announced",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Tue., Feb. 2",
+            "",
+            "South Carolina",
+            "Time to be announced",
+            "SEC Network",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Feb. 6",
+            "",
+            "No. 2 Texas",
+            "12 p.m. ET",
+            "ESPN",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Tue., Feb. 9",
+            "at",
+            "Auburn",
+            "7 p.m. ET",
+            "ESPN2",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Feb. 13",
+            "",
+            "Missouri",
+            "12 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Wed., Feb. 17",
+            "at",
+            "No. 5 LSU",
+            "8 p.m. ET",
+            "SEC Network",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Feb. 20",
+            "",
+            "Georgia",
+            "8:30 p.m. ET",
+            "SEC Network",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Wed., Feb. 24",
+            "",
+            "No. 20 Ole Miss",
+            "9 p.m. ET",
+            "TV to be announced",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., Feb. 27",
+            "at",
+            "Arkansas",
+            "3 p.m. ET",
+            "ABC",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Tue., March 2",
+            "at",
+            "South Carolina",
+            "8 p.m. ET",
+            "SEC Network",
+            "",
+            "sec",
+            ""
+          ],
+          [
+            "Sat., March 6",
+            "",
+            "Kentucky",
+            "Time to be announced",
+            "ESPN",
+            "",
+            "sec",
+            ""
+          ]
+        ]
+      }
+    ],
+    "source": "Source: ESPN team schedule, read Dec. 15, 2:09 p.m. ET. Times Eastern. A time or network marked to be announced was not set when ESPN was read. Opponent ranks are the AP rank ESPN shows today."
+  },
+  "teamRosters": {
+    "label": "The roster",
+    "note": "Every player ESPN lists, with head coach Todd Golden. A roster listing does not establish game-day availability.",
+    "navLabel": "In this issue",
+    "cols": [
+      "No.",
+      "Name",
+      "Pos.",
+      "Cl.",
+      "Ht.",
+      "Wt.",
+      "Hometown"
+    ],
+    "teams": [
+      {
+        "name": "Florida",
+        "jump": "Roster",
+        "groups": [
+          [
+            "Guards",
+            [
+              [
+                "0",
+                "Boogie Fland",
+                "G",
+                "Jr.",
+                "6-3",
+                185,
+                "Bronx, N.Y."
+              ],
+              [
+                "1",
+                "Denzel Aberdeen",
+                "G",
+                "Sr.",
+                "6-5",
+                190,
+                "Orlando, Fla."
+              ],
+              [
+                "3",
+                "AJ Brown",
+                "G",
+                "Sr.",
+                "6-4",
+                210,
+                "Orlando, Fla."
+              ],
+              [
+                "4",
+                "Alex Lloyd",
+                "G",
+                "So.",
+                "6-3",
+                185,
+                "Miami, Fla."
+              ],
+              [
+                "7",
+                "Urban Klavzar",
+                "G",
+                "Sr.",
+                "6-1",
+                185,
+                "Domzale, Slovenia"
+              ],
+              [
+                "8",
+                "Alex Kovatchev",
+                "G",
+                "Sr.",
+                "6-5",
+                195,
+                "Perth, Australia"
+              ],
+              [
+                "11",
+                "CJ Ingram",
+                "G",
+                "So.",
+                "6-6",
+                205,
+                "Hawthorne, Fla."
+              ],
+              [
+                "20",
+                "Isaiah Brown",
+                "G",
+                "Jr.",
+                "6-4",
+                210,
+                "Orlando, Fla."
+              ]
+            ]
+          ],
+          [
+            "Forwards",
+            [
+              [
+                "10",
+                "Thomas Haugh",
+                "F",
+                "Sr.",
+                "6-9",
+                215,
+                "New Oxford, Pa."
+              ],
+              [
+                "19",
+                "Domen Petrovic",
+                "F",
+                "Jr.",
+                "6-9",
+                230,
+                "Ajdovscina, Slovenia"
+              ],
+              [
+                "21",
+                "Alex Condon",
+                "F",
+                "Sr.",
+                "6-11",
+                236,
+                "Perth, Australia"
+              ],
+              [
+                "25",
+                "Arturas Butajevas",
+                "F",
+                "Fr.",
+                "6-10",
+                235,
+                "Klaipeda, Lithuania"
+              ]
+            ]
+          ],
+          [
+            "Centers",
+            [
+              [
+                "9",
+                "Rueben Chinyelu",
+                "C",
+                "Sr.",
+                "6-10",
+                265,
+                "Enugwu-Agidi, Nigeria"
+              ],
+              [
+                "12",
+                "Viktor Mikic",
+                "C",
+                "Jr.",
+                "6-11",
+                260,
+                "Beograd, Serbia"
+              ],
+              [
+                "13",
+                "Jones Lay",
+                "C",
+                "Fr.",
+                "6-11",
+                240,
+                "Tabor City, N.C."
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    "source": "Source: ESPN team roster, read Dec. 15, 2:09 p.m. ET. Heights, weights and classes as ESPN lists them."
+  },
+  "promo": {
+    "label": "From GatorBait",
+    "cards": [
+      {
+        "id": "holiday",
+        "kicker": "Holiday sale",
+        "title": "All Access is $49 your first year",
+        "text": "Use code HOLIDAY49. All Access renews at $99 a year. The sale ends Dec. 31.",
+        "cta": "See All Access",
+        "url": "/pricing-plans",
+        "fine": "Code HOLIDAY49. $49 for the first year, then $99 a year. Ends Dec. 31."
+      },
+      {
+        "id": "support",
+        "kicker": "Keep GatorBait alive",
+        "title": "Family-run Gators coverage since 1979",
+        "text": "GatorBait is independent and family-run. A gift of any size keeps the GatorBait name alive. Details are on the pricing page.",
+        "cta": "See the pricing page",
+        "url": "/pricing-plans",
+        "fine": ""
+      }
+    ]
+  },
+  "reference": {
+    "label": "Reference desk",
+    "links": [
+      {
+        "label": "All current stories",
+        "url": "/gatorbait-media-blogs"
+      },
+      {
+        "label": "The GatorBait Board",
+        "url": "/group/the-gatorbait-board/discussion"
+      },
+      {
+        "label": "Official Florida roster",
+        "url": "https://floridagators.com/sports/mens-basketball/roster"
+      },
+      {
+        "label": "Florida basketball schedule",
+        "url": "https://floridagators.com/sports/mens-basketball/schedule"
+      }
+    ],
+    "next": "Next: vs. Grand Canyon, Fri., Dec. 18, 6 p.m. ET, ESPNU."
+  }
+}

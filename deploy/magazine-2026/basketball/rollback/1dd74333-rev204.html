@@ -1,0 +1,67 @@
+<style>
+#gbm-dec16-current{position:relative;z-index:3;box-sizing:border-box;background:#f9f4e8;color:#10223e;padding:clamp(18px,3vw,42px);border-top:5px solid #f4511e}
+#gbm-dec16-current .dec16-grid{max-width:940px;margin:auto;display:grid;grid-template-columns:minmax(98px,155px) 1fr;align-items:center;gap:clamp(16px,4vw,55px)}
+#gbm-dec16-current img{display:block;width:100%;height:auto;box-shadow:4px 6px 0 #daceb5}
+#gbm-dec16-current h1{margin:5px 0;color:#10223e;font:800 clamp(29px,5vw,66px)/1 Barlow,Arial,sans-serif}
+#gbm-dec16-current p{margin:7px 0 12px;color:#223750;font:400 16px/1.4 Barlow,Arial,sans-serif}
+#gbm-dec16-current small,#gbm-dec16-archive{font:700 13px/1.4 Barlow,Arial,sans-serif;letter-spacing:.045em}
+#gbm-dec16-current a{display:inline-block;border-radius:3px;background:#142d51;color:#fff!important;padding:11px 16px;font:700 16px/1.4 Barlow,Arial,sans-serif;text-decoration:none}
+#gbm-dec16-current a:focus-visible{outline:3px solid #ec571e;outline-offset:3px}
+#gbm-magazine-page #gbm-dec16-archive{padding:12px 4vw;background:#15233a;color:#fff;margin:0}
+@media(max-width:550px){#gbm-dec16-current .dec16-grid{grid-template-columns:86px minmax(0,1fr);gap:16px}#gbm-dec16-current p{font-size:14px}#gbm-dec16-current small{font-size:11px}}
+@media print{#gbm-dec16-current,#gbm-dec16-archive{display:none}}
+
+#gbm-magazine-page.pg[data-issue="2026-12-02-signing-day"]{--sd-img:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_600,h_920,al_r,q_70,enc_jpg/bg.jpg)}
+@media (min-width:700px){#gbm-magazine-page.pg[data-issue="2026-12-02-signing-day"]{--sd-img:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1280,h_720,q_70,enc_jpg/bg.jpg)}}
+@media (min-width:1400px){#gbm-magazine-page.pg[data-issue="2026-12-02-signing-day"]{--sd-img:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1920,h_1080,q_70,enc_jpg/bg.jpg)}}
+#gbm-magazine-page.pg .sd-cover #sd-h1{margin:8px 0 0;font:800 clamp(40px,12.6vw,56px)/.9 var(--mz-cond);letter-spacing:-.012em;text-transform:uppercase}
+@media(min-width:1000px){#gbm-magazine-page.pg .sd-cover #sd-h1{font-size:clamp(64px,5.6vw,96px)}}
+</style>
+<script id="gbm-current-magazine">
+(function(){
+var html="<section id=\"gbm-dec16-current\" aria-labelledby=\"gbm-dec16-title\"><div class=\"dec16-grid\"><img width=\"928\" height=\"1200\" alt=\"December 16 GatorBait Magazine cover\" fetchpriority=\"high\" loading=\"eager\" sizes=\"(max-width:550px) 86px, 155px\" srcset=\"https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_96,h_124,al_c,q_82,enc_webp/cover.webp 96w, https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_160,h_207,al_c,q_82,enc_webp/cover.webp 160w, https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_320,h_414,al_c,q_82,enc_webp/cover.webp 320w\" src=\"https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_160,h_207,al_c,q_82,enc_webp/cover.webp\"><div><small>GATORBAIT MAGAZINE · DECEMBER 16, 2026 · SCHEDULE EDITION</small><h1 id=\"gbm-dec16-title\">See Spot Run</h1><p>Buddy Martin leads with “See Spot Run.” Inside, Florida’s complete 2027 football schedule, followed by Franz Beard and the noon sports report.</p><a href=\"/post/new-edition-gatorbait-magazine\">Download / Print PDF</a><p>Members edition · 13 pages</p></div></div></section>", archiveLabel="FROM THE ARCHIVE · DECEMBER 2, 2026 · NATIONAL SIGNING DAY", title="GatorBait Magazine | See Spot Run | December 16 Schedule Edition";
+var image="https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_160,h_207,al_c,q_82,enc_webp/cover.webp", srcset="https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_96,h_124,al_c,q_82,enc_webp/cover.webp 96w, https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_160,h_207,al_c,q_82,enc_webp/cover.webp 160w, https://static.wixstatic.com/media/d3cfa5_d695204c98004667a953569b6f6514f9~mv2.jpg/v1/fill/w_320,h_414,al_c,q_82,enc_webp/cover.webp 320w", sizes="(max-width:550px) 86px, 155px", observer=null;
+function on(){return /^\/magazine\/?$/.test(location.pathname)}
+function sync(){
+ var current=document.getElementById('gbm-dec16-current');
+ if(!on()){if(current)current.remove();if(observer){observer.disconnect();observer=null}return}
+ if(!document.getElementById('gbm-current-cover-preload')){
+  var link=document.createElement('link');link.id='gbm-current-cover-preload';link.rel='preload';link.as='image';link.imageSizes=sizes;link.imageSrcset=srcset;link.href=image;link.fetchPriority='high';document.head.appendChild(link);
+ }
+ if(!document.getElementById('gbm-archive-image-preload')){var bg=document.createElement('link');bg.id='gbm-archive-image-preload';bg.rel='preload';bg.as='image';bg.href=matchMedia('(min-width:1400px)').matches?'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1920,h_1080,q_70,enc_jpg/bg.jpg':matchMedia('(min-width:700px)').matches?'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1280,h_720,q_70,enc_jpg/bg.jpg':'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_600,h_920,al_r,q_70,enc_jpg/bg.jpg';document.head.appendChild(bg)}
+ if(!document.body){
+  if(!observer){observer=new MutationObserver(function(){if(document.body){observer.disconnect();observer=null;sync()}});observer.observe(document.documentElement,{childList:true})}
+  return;
+ }
+ var root=document.querySelector('#gbm-magazine-page[data-issue="2026-12-02-signing-day"]');
+ if(!current){var template=document.createElement('template');template.innerHTML=html;current=template.content.firstElementChild}
+ if(root&&root.querySelector('.pg-wrap.sd')){
+  if(current.parentNode!==root)root.prepend(current);
+  var previous=root.querySelector('.sd-cover h1#sd-h1');
+  if(previous){var heading=document.createElement('h2');heading.id=previous.id;heading.className='sd-wg';heading.textContent=previous.textContent;previous.replaceWith(heading)}
+  root.setAttribute('aria-label','GatorBait Magazine');
+  if(!document.getElementById('gbm-dec16-archive')){var label=document.createElement('p');label.id='gbm-dec16-archive';label.textContent=archiveLabel;current.after(label)}
+ }else if(!current.isConnected){
+  var anchor=document.getElementById('gbm-mobile-shell-host')||document.getElementById('gbm-site-header');
+  if(anchor&&anchor.parentNode===document.body)anchor.after(current);else document.body.prepend(current);
+ }
+ document.title=title;
+}
+sync();document.addEventListener('gbm:magazine-edition',sync);document.addEventListener('DOMContentLoaded',sync,{once:true});window.addEventListener('gbmroutechange',sync);window.addEventListener('popstate',sync);window.addEventListener('pageshow',sync);
+})();</script>
+<!-- GBM_MAGAZINE_2026_V1 signing-day florida-2027 src=3c478e6c6137974c790a8862c1daac129aeb8e57 immutable=1 bundle=sports-live/magazine-signing.js --><style id="gbm-magazine-2026-shell">
+
+.gbm-magazine-live #SITE_PAGES,html:has(#gbm-magazine-page) #SITE_PAGES,.gbm-magazine-live #pageBackground_nh0hy{display:none!important}
+.gbm-magazine-live #SITE_CONTAINER,.gbm-magazine-live #masterPage,.gbm-magazine-live #PAGES_CONTAINER,.gbm-magazine-live #SITE_PAGES_TRANSITION_GROUP{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+html.gbm-pre #SITE_PAGES{visibility:hidden!important}
+</style><script id="gbm-magazine-2026-loader">(function(){
+if(window.__GBMM_2026_LOADER__)return;window.__GBMM_2026_LOADER__=1;
+var loaded=false,failed=false,H=document.documentElement.classList;
+function on(){return /^\/magazine\/?$/.test(location.pathname||'')}
+function stop(){clearTimeout(window.__GBMM_PRE_T__);H.remove('gbm-pre')}
+function fallback(){if(document.getElementById('gbm-magazine-page')){stop();return}if(window.__GBM_MAG26__&&!window.__GBM_MAG26__.failed&&document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(fallback,0)},{once:true});return}failed=true;stop();H.remove('gbm-mq','gbm-magazine-live');var s=document.getElementById('gbm-mag26-bundle');if(s)s.remove();window.__GBM_MAG26__={sync:function(){},ready:false,failed:true};}
+function sync(){if(!on()){stop();H.remove('gbm-mq','gbm-magazine-live');if(window.__GBM_MAG26__)window.__GBM_MAG26__.sync();return;}
+if(failed)return;if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready){stop();window.__GBM_MAG26__.sync();return;}if(loaded)return;loaded=true;H.add('gbm-pre');window.__GBMM_PRE_T__=setTimeout(fallback,8000);
+var s=document.createElement('script');s.id='gbm-mag26-bundle';s.async=true;s.src='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@3c478e6c6137974c790a8862c1daac129aeb8e57/sports-live/magazine-signing.js';s.onerror=fallback;s.onload=function(){if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready)stop();};document.head.appendChild(s);}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

@@ -1,0 +1,391 @@
+{
+ "_notes": "The desk's words, links and photo picks. Numbers are never typed here: build_issue.py reads them from ESPN, FloridaGators.com (frozen reads), recruiting/*.json and the live site. No article text lives in the issue (owner direction, Dec. 17): stories are link cards.",
+ "issue": {
+  "number": "Gators Basketball",
+  "name": "No. 7, 9-2: the run into conference play",
+  "date": "Thursday, Dec. 17, 2026",
+  "week": "Florida is 9-2 and No. 7 in the AP poll",
+  "tagline": "Independent Florida Gators coverage",
+  "pageTitle": "GatorBait Magazine | Gators Basketball | Dec. 17, 2026"
+ },
+ "cover": {
+  "kicker": "GatorBait Magazine",
+  "date": "Dec. 17, 2026",
+  "line": "Gators",
+  "h1": "Basketball",
+  "headline": "Gators Basketball: the run into conference play",
+  "dek": "No. 7 Florida is 9-2 and a day from Grand Canyon. Every result, the leaders, the recruiting and portal trackers, the SEC picture and the schedule, with links to the columns.",
+  "cta": "See who is next",
+  "ctaUrl": "#bk-next",
+  "cta2": "Read the columns",
+  "cta2Url": "#bk-stories",
+  "image": {
+   "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@b0eb285450375d241d46ff0f34005d1ff5eb883e/assets/creative/basketball-20261215/web/cover-1024.jpg",
+   "srcset": [
+    [
+     "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@b0eb285450375d241d46ff0f34005d1ff5eb883e/assets/creative/basketball-20261215/web/cover-640.jpg",
+     640
+    ],
+    [
+     "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@b0eb285450375d241d46ff0f34005d1ff5eb883e/assets/creative/basketball-20261215/web/cover-1024.jpg",
+     1024
+    ]
+   ],
+   "width": 1024,
+   "height": 1536,
+   "alt": "Cover of the Dec. 15 GatorBait Magazine basketball issue: Florida guard Denzel Aberdeen (No. 1) dribbles upcourt, with Alex Lloyd (No. 4) in an inset. Gators Basketball, the season so far, 9-2 overall, No. 7 in the AP poll.",
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "art": "Codex AP Mode cover, Dec. 15, 2026 (assets/creative/basketball-20261215)"
+  }
+ },
+ "photos": {
+  "lead": {
+   "id": "16b519_8566e7cf675c470f9b53d0f969a66e54",
+   "ext": "jpg",
+   "width": 2494,
+   "height": 3000,
+   "alt": "Florida guard Denzel Aberdeen (No. 1) dribbles past a Georgia Tech defender on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.42
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-14"
+  },
+  "barrage": {
+   "id": "16b519_918e97ed9c8a4dedb5d2a29e6eaf275b",
+   "ext": "jpg",
+   "width": 2593,
+   "height": 3000,
+   "alt": "Florida guard Urban Klavzar (No. 7) dribbles against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.36
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-18"
+  },
+  "golden": {
+   "id": "16b519_17dffc892fbf4c15b84e8617d71cc3bb",
+   "ext": "jpg",
+   "width": 2108,
+   "height": 3000,
+   "alt": "A Florida coach watches from the sideline during the Georgia Tech game on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.3
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-13"
+  },
+  "season": {
+   "id": "16b519_71280387583b4fa3b2173e4d948e4166",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 1920,
+   "alt": "Florida forward Alex Condon (No. 21) with the ball against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.45
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-12"
+  },
+  "buddy": {
+   "id": "d3cfa5_63a0aa1341f543128a37892e6ed81ac0",
+   "ext": "jpg",
+   "width": 914,
+   "height": 1024,
+   "alt": "Florida forward Thomas Haugh (No. 10) drives against Duke on Dec. 1 in Gainesville.",
+   "fp": [
+    0.5,
+    0.45
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "DUKE-12"
+  },
+  "haugh": {
+   "id": "16b519_c37714d89b5d442dad11cf1927b79281",
+   "ext": "jpg",
+   "width": 2022,
+   "height": 3000,
+   "alt": "Florida forward Thomas Haugh (No. 10) sets to shoot against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.28
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-15"
+  },
+  "chinyelu": {
+   "id": "16b519_737e71d9998a48fdb6dc3acf1a5a5400",
+   "ext": "jpg",
+   "width": 2285,
+   "height": 3000,
+   "alt": "Florida center Rueben Chinyelu (No. 9) runs the floor against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.4
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-32"
+  },
+  "condon": {
+   "id": "16b519_eb257c3258bf4166b550f4a935e67cb8",
+   "ext": "jpg",
+   "width": 2449,
+   "height": 3000,
+   "alt": "Florida forward Alex Condon (No. 21) plays defense against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.5,
+    0.38
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-38"
+  },
+  "gal1": {
+   "id": "16b519_c98bc4944c3849019aa84f588fc9fe5d",
+   "ext": "jpg",
+   "width": 2000,
+   "height": 3000,
+   "alt": "Florida guard Urban Klavzar (No. 7) against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.43,
+    0.2
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-33"
+  },
+  "gal2": {
+   "id": "16b519_eccb8fe3460c4c32a4cd294c793bcfca",
+   "ext": "jpg",
+   "width": 2453,
+   "height": 3000,
+   "alt": "Florida guard Isaiah Brown (No. 20) battles for position against Georgia Tech on Dec. 12 in Orlando.",
+   "fp": [
+    0.6,
+    0.2
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-17"
+  },
+  "gal3": {
+   "id": "16b519_f80f87cc57174ad68f874af2cdfdf7d7",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 2000,
+   "alt": "Florida guard AJ Brown (No. 3) sits courtside during the Georgia Tech game on Dec. 12 in Orlando.",
+   "fp": [
+    0.58,
+    0.28
+   ],
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "frame": "GT-26"
+  }
+ },
+ "stories": [
+  {
+   "slug": "orlando-magic-no-9-gators-pull-away-from-georgia-tech-92-77",
+   "photo": "lead",
+   "title": "Aberdeen's night in Orlando: 17 points and MVP honors",
+   "dek": "The Orlando native scored 17 on 6-of-8 shooting as Florida pulled away from Georgia Tech 92-77 in the Hall of Fame Series.",
+   "kicker": "Georgia Tech recap",
+   "cta": "Read the recap"
+  },
+  {
+   "slug": "eight-minute-barrage-shows-gators-how-good-they-can-be",
+   "photo": "barrage",
+   "title": "The eight minutes that showed the Gators' ceiling",
+   "dek": "A second-half run of threes buried Georgia Tech. Franz Beard on Todd Golden's one missing ingredient: consistency.",
+   "kicker": "Franz Beard",
+   "cta": "Read the column"
+  },
+  {
+   "slug": "golden-we-re-further-along-than-we-were-last-year",
+   "photo": "golden",
+   "title": "Why Todd Golden likes where this team is",
+   "dek": "Golden on the bench lift, the Boogie Fland injury and why year two feels further along.",
+   "kicker": "Franz Beard",
+   "note": "Written Dec. 10, when Florida was 8-2.",
+   "cta": "Read the column"
+  },
+  {
+   "slug": "florida-is-8-2-and-no-9-what-10-games-say-about-the-gators",
+   "photo": "season",
+   "title": "What the first 10 games told us",
+   "dek": "Eight wins by an average of 18.6 points, and what comes next. A numbers check on the Gators' first 10.",
+   "kicker": "Season check",
+   "note": "Written Dec. 8, through 10 games and before Georgia Tech.",
+   "cta": "Read the season check"
+  },
+  {
+   "slug": "let-s-hope-it-s-another-89-years-before-duke-comes-back-to-gainesville",
+   "photo": "buddy",
+   "title": "Buddy Martin on Duke: Florida needs more firepower",
+   "dek": "No Boogie Fland, 15 turnovers and a 74-63 loss. Buddy's read on what the Gators must fix.",
+   "kicker": "Buddy Martin",
+   "cta": "Read the column"
+  }
+ ],
+ "moreLabel": "More from Franz Beard and Buddy Martin",
+ "more": [
+  [
+   "Franz Beard",
+   "Gators hold Vermont to 47 in an 87-47 win",
+   "Dec. 7",
+   "/post/intense-gators-find-a-consistent-groove-against-vermont"
+  ],
+  [
+   "Franz Beard",
+   "Golden's search for perimeter help",
+   "Dec. 6",
+   "/post/golden-trying-to-solidify-his-perimeter-rotation"
+  ],
+  [
+   "Franz Beard",
+   "After Duke: the Boogie Fland decision",
+   "Dec. 2",
+   "/post/tough-choice-tough-result-for-golden-gators-vs-duke"
+  ],
+  [
+   "Franz Beard",
+   "Chinyelu's 25 and 16, and Golden's intensity worry",
+   "Nov. 25",
+   "/post/florida-gators-milwaukee-basketball-recap-chinyelu"
+  ],
+  [
+   "Franz Beard",
+   "Ten deep in Las Vegas against West Virginia",
+   "Nov. 19",
+   "/post/opportunity-knocks-gators-answer-against-west-virginia"
+  ],
+  [
+   "Franz Beard",
+   "Klavzar's career night in Las Vegas",
+   "Nov. 18",
+   "/post/when-boogie-went-down-klavzar-became-florida-s-next-man-up"
+  ]
+ ],
+ "leaders": {
+  "points": {
+   "photo": "haugh"
+  },
+  "rebounds": {
+   "photo": "chinyelu"
+  },
+  "assists": {
+   "photo": "condon"
+  }
+ },
+ "gallery": {
+  "label": "From the Georgia Tech game",
+  "note": "Chris Spears, in Orlando on Dec. 12.",
+  "items": [
+   "gal1",
+   "gal2",
+   "gal3"
+  ]
+ },
+ "next": {
+  "label": "Next up",
+  "cta": "Game page on ESPN"
+ },
+ "promo": {
+  "top": {
+   "kicker": "Holiday deal",
+   "title": "All Access is $49 a year",
+   "text": "Through Dec. 31, All Access Annual is $49 and renews at $49 a year until canceled. One per customer.",
+   "cta": "Join for $49",
+   "url": "/pricing-plans",
+   "fine": "If checkout shows $99, enter code MEMBER49 under \"Enter a promo code\" before paying."
+  },
+  "bottom": {
+   "kicker": "Holiday deal ends Dec. 31",
+   "title": "Every column, every game week",
+   "text": "All Access is $49 a year through Dec. 31, with Franz Beard, Buddy Martin and our staff all season.",
+   "cta": "Join for $49",
+   "url": "/pricing-plans",
+   "fine": "Code MEMBER49 if checkout shows $99. Renews at $49 a year until canceled. One per customer."
+  }
+ },
+ "join": {
+  "gift": {
+   "kicker": "Gift membership",
+   "title": "Give a Year of GatorBait, $49",
+   "text": "A year of All Access for the Gators fan on your list.",
+   "cta": "Give a year",
+   "url": "/product-page/give-a-year-of-gatorbait-gift-membership"
+  },
+  "cards": [
+   {
+    "kicker": "The GatorBait Board",
+    "title": "Talk Gators with us",
+    "text": "The Message Board is where the Gator Nation argues, predicts and reacts.",
+    "cta": "Open the Message Board",
+    "url": "/group/the-gatorbait-board/discussion"
+   },
+   {
+    "kicker": "Recruiting desk",
+    "title": "Recruiting and portal trackers",
+    "text": "Commits, targets and the transfer portal, updated by the Recruiting Desk.",
+    "cta": "Open the trackers",
+    "url": "/gatorbait-media-blogs/categories/gator-recruiting"
+   },
+   {
+    "kicker": "The Buddy Martin Show",
+    "title": "Watch and listen",
+    "text": "Full episodes, the podcast and live shows.",
+    "cta": "Visit the show page",
+    "url": "/the-buddy-martin-show"
+   },
+   {
+    "kicker": "YouTube",
+    "title": "Subscribe on YouTube",
+    "text": "Never miss a live show or a clip.",
+    "cta": "Subscribe",
+    "url": "https://www.youtube.com/@TheBuddyMartinShow?sub_confirmation=1"
+   },
+   {
+    "kicker": "Shop Gear",
+    "title": "Gear up",
+    "text": "GatorBait gear from the official store.",
+    "cta": "Shop Gear",
+    "url": "https://gatorbait2026.itemorder.com/shop/home/"
+   },
+   {
+    "kicker": "Latest edition",
+    "title": "See Spot Run, Dec. 16",
+    "text": "Our latest PDF edition, 13 pages for members.",
+    "cta": "Get the PDF edition",
+    "url": "/post/new-edition-gatorbait-magazine"
+   }
+  ]
+ },
+ "pdf": {
+  "_set_url_at_release": "Set url to the uploaded PDF (a gatorbaitmedia.com address, for example /_files/ugd/<id>.pdf). Empty hides the button.",
+  "url": "/_files/ugd/d3cfa5_ffafe8ee843040dca6dae4fbcbc56dbe.pdf",
+  "label": "Download / Print PDF",
+  "note": "This issue as a phone-friendly PDF"
+ },
+ "reference": {
+  "label": "Reference desk",
+  "links": [
+   {
+    "label": "All current stories",
+    "url": "/gatorbait-media-blogs"
+   },
+   {
+    "label": "The GatorBait Board",
+    "url": "/group/the-gatorbait-board/discussion"
+   },
+   {
+    "label": "Official Florida roster",
+    "url": "https://floridagators.com/sports/mens-basketball/roster"
+   },
+   {
+    "label": "Florida basketball schedule",
+    "url": "https://floridagators.com/sports/mens-basketball/schedule"
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 21 at 10:42 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 21 at 11:02 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -10,7 +10,9 @@ _No commitment, flip, decommitment, signing or class-rank change in the last 24 
 
 ## Transfer portal: football, men's and women's basketball
 
-_No portal lead in the last 24 hours._
+- **11:02 a.m.** · PORTAL TARGET · tip: WKYC (via Google News): "Florida Gators Targeting Xavier Atkins in Transfer Portal is a Risk for Roster Building" (10:56 a.m. Dec. 21). A tip: read the story and confirm with a named source. [WKYC (via Google News)](https://news.google.com/rss/articles/CBMirgJBVV95cUxObWgza3l4YTZmREc5ZU1ISVFma0dzX2JWV2FWR3J1MzNRTkREM205U1BONGFVMTRHNVhXWnlUZXVCUmQ3VjJ4RWJnNHFCcnVFVlExNk1tZWFYY1lFU3JoVHpPTmVqUk9CcXdfanZZZ1IxbjQ1dzdWYk00ejk4djFqdUhkR1lpNW52cTFpUXhMbVE3ZmFLUkxsVGw3ZGhlNWVuMWM4UWJydHpZd2VZbC1iZ1RMMTJwcUl5ZEtKd3h2Zy1JakdTa2FseFNFcDBlbDdzY3FTaDFwUUdvMmgzTWdOSlYwek1fQVBZcUM4OVdHMkxfeEJzRDBxcXd3RHR3ZjlxMkFHVGowMXljVUtnNkdxMEMweUxYYXVVcTlLbDg0blNueXptOGgzdEVZVExxdw?oc=5)
+- **11:02 a.m.** · PORTAL ENTRY OUT · **Xavier Atkins** · tip: weareiowa.com (via Google News): "Should Florida Gators Target Auburn LB Xavier Atkins in the Transfer Portal? Scouting Reports" (10:54 a.m. Dec. 21). A tip: read the story and confirm with a named source. [weareiowa.com (via Google News)](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSkdobEFJb21nUDY1ZzZBZzJhV01iUkE5S1dYeVd6bGd3VEZSOHVvNS1kVVlGd0JHUXQwejBQSVpuZmpkZHkxY1pqZ1RHZDl0TUI4NXhVWm9mbGFrN2U3cTJ5QkRlTHExZS1UZy1zdUZoZUhpWVNtajFfdGFQSzJkUlhDcV9JQXhyYm9wenFqUnNjMVRuV3RFMDZLanBlTmRYSVlTSGpmcnBYTC11bFEwbDA0VWpneEI4WGFfMUY4TGtsQk5MdEZwWlB4eWR0WEMyWEVxb2J3Ny1XbFIyWGI0RHRLZFJOQnVPbjhEOTFiYVJLNExKNlNNMEM3QldQWS1sVXN0cXUyUkpOdUQtZHJHVEw1ZHNTTXE1MkJvQTNrYml4WmRXNjRMMmlsNUFZdnZOT2hXemZzU1BrMUE?oc=5)
+- **11:02 a.m.** · PORTAL TARGET · tip: 12News (via Google News): "Florida Gators MUST Pursue IMPACT Players and Qualified Depth in Transfer Portal Under Jon Sumrall" (10:45 a.m. Dec. 21). A tip: read the story and confirm with a named source. [12News (via Google News)](https://news.google.com/rss/articles/CBMivwJBVV95cUxObU9haWVQSnJESTBtMERYaFg0bTQzR0tqNlY2OG0xWjNBMVVQYlV3UnVLZTRFUHZxUEZnNU1UeTlzZkE1VHpzZ21WZjBoWTdSMVpCNG5UNGQ0czlDV09VdG91QTh1bXEyWHJNalV6eEttUS1FcncySExudjM2MmpVQ2VlWWN6MkZiNnRha1ZoMnZJOG52R0FlN1JpbXFsVlhCVTFzbEJCVFlheVNQWVJMMnRLbzRMNmFTdlVnUnFKejFkdVBEYngtSUdGSmxDalkxVmFEeS1rVm5IOFlJTWlEdDF3TW1fWGVwanlXT3NvaWxFNzdvYW9iMzg1azczZWliT0dZNXQwNnR6RjlFaE1XZDluZFFqWnczSXc4dWJaeFRvTkxpN2o2c0NZc3BOYng1bjdUNlUtZ1l2cndpWmo4?oc=5)
 
 ## X leads (unverified posts; confirm the account and a second source)
 
@@ -18,6 +20,11 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
+- **11:02 a.m.** · NEW HEADLINE · tip: WUSA9 (via Google News): "Florida Gators Transfer Portal: Needs at Premium Positions, Building the Defense" (10:58 a.m. Dec. 21). A tip: read the story and confirm with a named source. [WUSA9 (via Google News)](https://news.google.com/rss/articles/CBMiowJBVV95cUxOMTJaU2o0R0ljb2NZRVBzd0JxeFBVRnRLLXlDZEpZLVpJc0psVXRWTEhraVZGZHFXM3pEN2l1anRVQ1hrMEFJenIySGZDWGdoM2EzMnZVQWNmcmRiTXBhMkY5RWlDcTJ4MXBYQXNIQ0x5LWQ2T3BPekQzYW1NSEhUcjJFMFRZTEV5RkRVUmhmck9IemRPVG1jblpIZjhZN0h4eVQ0V1piT1YwS0JoVG5ZbzM5T3duMzJkODRKZlR1Q1pobmdRenptQ05wTjI1X1RYY3RsczhOUWhDd3EzQVllT0JxWkt5aHlHZTFnVWlsckZaYmcxZWlSbl83bG8yeVlpSkpUVUFGX1pxSk4yTTd0N241cGVnWGhoMFlkSzVacjYyVDQ?oc=5)
+- **11:02 a.m.** · NEW HEADLINE · tip: myfoxzone.com (via Google News): "Florida Gators Transfer Portal MUST Address Trenches and Cornerback Room" (10:51 a.m. Dec. 21). A tip: read the story and confirm with a named source. [myfoxzone.com (via Google News)](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUm5mbzZqY2Q3NzJvdWxhdFFrSkJmLTYxdHRkYy1zZEhqVUhfYmgxX1dQSnkzVk5ERndyNUN3RDZnZy1QS0dJTnI0bFh1VnYyX3hzckRMcDd3MXdZMENVUm4wZHdndVhSNGpnQkZOSzY5U1dZd1k3N3U0eFpBaktjUWI4ckdWUmRHeC0wLTdrSnUyVlVxSDZZMHpmVTE1Y0hBdy1PbVJKZERuQnlGb3M1SVd1WjFIWUpHUFJYZUFhVmVBbEdreVR2LVpmM2dPQTBPU2ZlSGZJRE5KQzNJWjkzemVsNUlzT0lqRHpyc2o2ei1xcEFFRmJDV2VyVldNU1RyTDFHNi1aVS12bXExSUp5eDZvQTRHbkNzdS1TeFRpTkI?oc=5)
+- **11:02 a.m.** · NEW HEADLINE · tip: On3 (via Google News): "Tracking the outgoing transfers for the Florida Gators" (10:47 a.m. Dec. 21). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDRqZlVNbWRDOEFGYnRkTzkyYld0c0xPbU40VmkycUs1Nko2TjFMZ0FmS3NvRVNYMjBsYkNPcGE2Q0dWeHZXcVdnNDNEMGRENkFneGRLcVhKWmRKb0ROalFGQ0dwWVNtU3lCT3czcnRGT2pCZlg5QW5LakNrWFpFMGFYdjNsb0V6LVFfOFh2ZHNFTUlJVFV0RHVLNFJabzctdzVN?oc=5)
+- **11:02 a.m.** · NEW HEADLINE · tip: On3 (via Google News): "Tracking the players who have re-signed with Florida for 2027" (10:44 a.m. Dec. 21). A tip: read the story and confirm with a named source. [On3 (via Google News)](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHk1dlpybmVXb0o4VmJKTm1EZ21RUGlKc1ZUdTQ0ZDJVTG9taE5rLVY1bGcxSUt6WHR6eERJTDJUbFU0QXgzTW94U1hwMUpDREF6UHRqeGxhVmVFdkFUdWN4eFdqOThwZHgybnA4eFVYQnpvTW84ekVCNmxFZkJRaEMwdjVMMlZOb292bW11Y2daa1VsUHZDOThrUHkxWlNxZlVJSmM2QUVaQlJralRhMQ?oc=5)
+- **11:02 a.m.** · NEW HEADLINE · tip: kiiitv.com (via Google News): "Florida Gators Transfer Portal Plan Under Jon Sumrall to Reach College Football Playoff" (10:42 a.m. Dec. 21). A tip: read the story and confirm with a named source. [kiiitv.com (via Google News)](https://news.google.com/rss/articles/CBMisAJBVV95cUxPV2tWRDdadEZseWZZSEpfR1lkeDltcS1HaHhDdGVCV0MzYk16MXZ6Zy1IYnRhZllCUndLbWNnb1l5YUF1WGhrV1Z0QUdoT3JwYlNISFlDWTJHY2NLTllIZm9xVy1yQVcxM1JRQy1WV3Q4N3htT3d1SWZmQ0hUMmdoR2hSRWhQcEM4R3ExazZBcllVUHo3REhNTHpMQW54bjJGS0VSTVJHdHMwTEQwSm5zRS1ZWlNjaDVXdWNYRUhTelg3bmhhamZFUDhoMkNZeEtsWEs0Nm1LQnB4dkpzSzhBMW5RRGtfSlk4R0lkZFlhM0VmV1dFbDdETEc0TERTMUNWWGxmOVlUQWNjVEJTazZhS0JPeTF2WThLSnFPY1M5bGc4Y2VrczBQblhRRXdvaGdz?oc=5)
 - **10:42 a.m.** · NEW HEADLINE · tip: KVUE (via Google News): "Florida Gators Completely DOMINATE 2027 Signing Day With Every Commit Joining Jon Sumrall" (10:40 a.m. Dec. 21). A tip: read the story and confirm with a named source. [KVUE (via Google News)](https://news.google.com/rss/articles/CBMisAJBVV95cUxOZjBrM01OSzZuYlhMcWlINllSVmlkcEJLVXBOaGJCc21yNTJ3T2IxVm5EcEZqYnNtMEFfUi0taWlic0Y4NVVLRGFaTHUxMnRMMDhRWG9SVVNSWGp4Q0Z5bkFlOXVVT0Q1SEpFNWlhci0yU2RUYlFTaFlXaVJOVzNhdGJoYnJvbi1jSF90OTM5T09Nc0JnalUwYWwwSTA5a0YtczlpSVRSNlZJYzVuVHJrcnRSM2JDazh4Y1hZQ2tQMm0zX2hLa0hhUHdiR2tQc2NYRDNlUmxMazVyRXB6Qi1KaWV1cE1YSWd1MGNKLXZaMzgyMTFZSUp3ZzhvampEMUJYb3NiLWl1bmVDQW5SUkFaRkd4M3dlbGZwNnQzTWkzTjY4RjgyTFNfTXoycG9FaE41?oc=5)
 - **10:42 a.m.** · NEW HEADLINE · tip: fox61.com (via Google News): "Jon Sumrall, Florida Gators Early Signing Day for 2027 Recruiting Class & Transfer Portal Impact!" (10:35 a.m. Dec. 21). A tip: read the story and confirm with a named source. [fox61.com (via Google News)](https://news.google.com/rss/articles/CBMitwJBVV95cUxNZkhmekdVdE1pTnZ1XzNLQ051X09uUnJHWGpQdkFSd2R1N1FzRjZvTE1KdTJCUWhrX0JzTjh2TURpMEw0ZXRIU2c1N3RJeGxOYW1udjhwTW1CVldvaVdYS00wbk5CUXZoZFhNdnNPYTE3YjE0N21VenlKeU56ejNCQnA0c0RFTkowWHpQUGIxM3F6Q2ljdnRQZ2w3SVlxNHJYS0RyT0VON2k1OHNzd2dibC1pREpnOVJETEJSY3h1Y3lZcjFxSlVvQ2E2TXpzcmFQelpYcnViY1hDc3hTQld6RnVWUDBOY2d3b0l1UkF1dUV6Q2VfWGpqTFFKc1I5T3h3MVF0QTRENmtxQmJsN3BGQjJZZnlzamRmV2dTeEt6Q2NFM0FYLWZOaUJZcFpFM3h5RHBxS2Z5cw?oc=5)
 - **10:42 a.m.** · NEW HEADLINE · tip: KTVB (via Google News): "Florida Gators Transfer Portal Plan REVEALED? Jon Sumrall Letting Aaron Philo Lead the Way?" (10:22 a.m. Dec. 21). A tip: read the story and confirm with a named source. [KTVB (via Google News)](https://news.google.com/rss/articles/CBMisAJBVV95cUxORHZpMkFPc3gteGR0LThUbWxVYVYyS3plZVNRLU5kRk9KbHBaU1RBTkVSSmV1VHByV2pvTEF4THZvczZ2elk5dy13Yy1iSGFUME1JRzFETmJJSVJoaVFYNGRvcTZfV2tMMGdhNmh4NURLc1hkVUNyeXo4c0JkUDhGMEY4U1hpMkpHSG4xVkpnbEtRajZ6REdhSEgwd3AyNWtIRVB1RGoybllvNkpRdzdMVU5QSTVEckdDeHZXNEM0QkEwSUpfQkk4NkxfOVlwMF96MGNDZTF5eGYtbXlIcVFtbE1mV1ZyX05ySVQxZGkxSkNteDJMaUUxR2hBc2N2QlN3U0JwQjROby1UZ04yUHNoX2pRazVUNEdIWFVYQkEweXNnRll4N21idHk2RldmYV9q?oc=5)
@@ -34,34 +41,34 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 10:42 a.m.) | 27 commits at the last good read, Dec. 20 4:01 a.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 10:42 a.m.) | 3 commits at the last good read, Dec. 19 6:01 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 11:02 a.m.) | 27 commits at the last good read, Dec. 20 4:01 a.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 11:02 a.m.) | 3 commits at the last good read, Dec. 19 6:01 p.m.; not loading now |
 
-- 247Sports Composite class rank (2027): No. 6 at the last good read.
+- 247Sports Composite class rank (2027): No. 6.
 - 247Sports class rank (2027): No. 11 at the last good read.
 
 ## Sources this run
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 21 10:42 a.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 21 10:42 a.m. |
-| ESPN Florida 2027 class page (commit dates) | loaded | 27 | Dec. 21 10:42 a.m. |
-| ESPN Florida 2028 class page (commit dates) | loaded | 3 | Dec. 21 10:42 a.m. |
-| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 20 4:01 a.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 21 11:02 a.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 21 11:02 a.m. |
+| ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 21 10:42 a.m. |
+| ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 21 10:42 a.m. |
+| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 20 4:01 a.m. |
 | 247Sports Florida 2028 commits | not loaded: HTTP 406 |  | Dec. 19 6:01 p.m. |
-| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 21 4:41 a.m. |
-| 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 21 4:41 a.m. |
+| 247Sports Composite 2027 team rankings | loaded | 50 | Dec. 21 11:02 a.m. |
+| 247Sports 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 21 4:41 a.m. |
 | 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 18 2:01 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 21 10:42 a.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 21 10:42 a.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 21 10:42 a.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 21 11:02 a.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 21 11:02 a.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 21 11:02 a.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | not loaded: HTTP 429 (rate limited) |  | Dec. 21 10:23 a.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 46 | Dec. 21 10:42 a.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 21 | Dec. 21 11:02 a.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 58 | Dec. 21 11:02 a.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

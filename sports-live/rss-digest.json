@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T10:14:17.521Z",
+ "generatedAt": "2026-12-21T13:13:59.998Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-21T10:14:17.521Z",
+  "checkedAt": "2026-12-21T13:13:59.998Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 5
   },
   {
    "id": "floridagators",
@@ -49,5 +47,118 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+   "publishedAt": "2026-12-21T12:34:50.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Connelly's alternative awards: 'Dog In Him,' YAC Kings, Upset of the Year and more",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
+   "publishedAt": "2026-12-21T12:24:22.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "College Football Playoff 2026: Quarterfinal first look",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
+   "publishedAt": "2026-12-21T00:22:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Connelly: How Iowa Iowa'd things and the chaotic Texas Tech-Miami finish",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+   "publishedAt": "2026-12-21T00:22:38.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
+   "publishedAt": "2026-12-20T18:38:07.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Miami rallies from brink, stuns Texas Tech in 2OT to reach CFP quarterfinals",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Ferentz moved to tears as Iowa advanced in CFP with thrilling win",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Toney becomes Miami's all-time receptions leader in 26 games",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50833806/malachi-toney-becomes-miami-all-receptions-leader",
+   "publishedAt": "2026-12-20T18:27:03.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Georgia moves to odds-on favorite to win the 2027 CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
+   "publishedAt": "2026-12-20T18:15:03.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+   "publishedAt": "2026-12-20T16:39:54.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "'Hawks on (Rocky) Top': Iowa trolls Tennessee after first-round CFP win in Knoxville",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50831190/iowa-tennessee-college-football-playoff-troll",
+   "publishedAt": "2026-12-20T16:39:54.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Picking MVPs for every bowl game: Alabama rolls past Cincinnati",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2026-12-19T21:43:12.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-21T21:41:13.581Z",
+ "generatedAt": "2026-12-21T22:02:09.666Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Fletcher Westphal",
+   "title": "Florida OT Fletcher Westphal plans to enter NCAA transfer portal",
+   "outlet": "Gators Wire (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjE2ck0yNTJ3M09scmlfQWlVb2EtM3pXdmpoZ3dIVGVEWWFtamUwVXZ3eGJocGp5dzZEakR6SXZxZno5WXRzV1RxeDh4YV9Wem1XV01zSjBGMllGVDdBNzRNRjdzR3MtVVBvZE5ZNV94VURoanVSSnZpUFNoQ0VnY3oxelBvNGE4dWNmRU96VG1nQzRGSHI0dG1EVUNmYTlMTlpacGpWMURndFJJLVdJb1Q5anZhS1M5OFpqZkhPQWI1Slk4UDNDX29hZ3hSZDYta1FEN1VjQjZwSTQ?oc=5",
+   "publishedAt": "2026-12-21T21:42:00.000Z",
+   "firstSeenAt": "2026-12-21T22:02:09.666Z",
+   "confirmation": "tip",
+   "summary": "Gators Wire (via Google News): \"Florida OT Fletcher Westphal plans to enter NCAA transfer portal\" (4:42 p.m. Dec. 21). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -1122,6 +1134,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida OT Fletcher Westphal plans to enter NCAA transfer portal",
+   "outlet": "Gators Wire",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjE2ck0yNTJ3M09scmlfQWlVb2EtM3pXdmpoZ3dIVGVEWWFtamUwVXZ3eGJocGp5dzZEakR6SXZxZno5WXRzV1RxeDh4YV9Wem1XV01zSjBGMllGVDdBNzRNRjdzR3MtVVBvZE5ZNV94VURoanVSSnZpUFNoQ0VnY3oxelBvNGE4dWNmRU96VG1nQzRGSHI0dG1EVUNmYTlMTlpacGpWMURndFJJLVdJb1Q5anZhS1M5OFpqZkhPQWI1Slk4UDNDX29hZ3hSZDYta1FEN1VjQjZwSTQ?oc=5",
+   "publishedAt": "2026-12-21T21:42:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Fletcher Westphal",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators WILL Target Nate Sheppard in Transfer Portal if He Leaves Duke",
    "outlet": "firstcoastnews.com",
    "via": "Google News",
@@ -1336,7 +1361,7 @@
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcktmNVYxdHI0WFctQXBGcDVZVEo5dUNIRnhnTDlMUmRKM0ZtbUpXRE9UbXR6dmtrYjNtR0syWHVIVXBpVHhzZjg2VExOWGJUQXl1MExLZTk2OTlqNTRCLVpSbjZhdDlDLVB5ay1OQld4WFZHNFhCRlRQTEM1Umk3dmV3RXNMYXR4bzNaaEFtTFJrNTlYOW1PZE51QlZCZmVESnk3LU5qdzZ6Q2FYVVlabzFicUI5QkFvakotVTVaR0hXNGwxS2dLTGtWMDk5WGJvNWlXWms3cXRZYnFGWUdqSUdhQUY1MjQzMVNiOG4wZXVrWHZoN1VqMUd1MlhyWVpEVUtIYXFCVURScVZwbWRjUEtTVjdPX0loNVQ4?oc=5",
    "publishedAt": "2026-12-21T15:51:46.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1349,20 +1374,7 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDRqZlVNbWRDOEFGYnRkTzkyYld0c0xPbU40VmkycUs1Nko2TjFMZ0FmS3NvRVNYMjBsYkNPcGE2Q0dWeHZXcVdnNDNEMGRENkFneGRLcVhKWmRKb0ROalFGQ0dwWVNtU3lCT3czcnRGT2pCZlg5QW5LakNrWFpFMGFYdjNsb0V6LVFfOFh2ZHNFTUlJVFV0RHVLNFJabzctdzVN?oc=5",
    "publishedAt": "2026-12-21T15:47:32.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida Gators Transfer Portal Plan Under Jon Sumrall to Reach College Football Playoff",
-   "outlet": "kens5.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNSFZCX0hNZ3NraU4zTlkwdFlSQVhMTk16Q05URkl6bXIybW9OZ2NkaklxTDdmODBuakxmUDNxeTYzbm4tblBkTzNDX2V2VUdVUDAxRHVoaHg3bmdmd2RJdHQyZzNDaXoyNXE3TjRVYWx4bXctYmpOb2RfbTBnOG0xTWR5WGN6Y3lzcE8yVzlKSVJEWWp4cENvWFpxQ20wMWQza1RxSm5adGs4S3NHY3FvVUFxeVJsQlNvUkRsX1IzRnNCX1NTeFpnS01VQVhiSnplSk93NGZ2UHlBVHVLcU1xMnpyMEtmZTlyWGlOYVBfM0RQNzRfVUhQSjJJRnpwd18tQ1hqNDMtTmNRLVI1R0Q4ME9TTHQ1bDZGOVpYNHlYS1o5bDZoX1c4OXVaSTJaTW8?oc=5",
-   "publishedAt": "2026-12-21T15:41:46.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1374,6 +1386,19 @@
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYWhHTnMxWlJUVWF2bVM0YllNdldRYWNZWHd4ampiWVY5X1NQYk5mcXZub2FTM2FuSnc2YWNfWEhfb1JtTlVlc1Jkamg4V3JFNnUybTdUa1I0dFFSSTdxdmpVa1lHQWRwNmRGeV9qZnFpczFlWVVWTnVrOTdlSENvSldFbGR2by1kbXJEaF9XVjUwa3c2all2VUNHOHVoX2J1Z1BDeF9fWVhXN1l6Nm9XQWVsRnU1ejdqSHRvaXBydXVFYnBzcHdBTmxZWUhGakRXWnRyUTZ0MzN1bXp2UE1jN1ZtVW5qa3VSMldKQzJEMVB2Q3VHY2NqR0E2d3RUU1BiVmh4SXFvQmVzZWRieEdvcndLWTlLY3NWRzZUVGRjM2g4VHloZjR5OVFmVGZjU3dzZUxyQzhn?oc=5",
    "publishedAt": "2026-12-21T15:39:13.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators Transfer Portal Plan Under Jon Sumrall to Reach College Football Playoff",
+   "outlet": "WLTX",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNTGd6Q2xMVXhMODVmZVU2aWZiVThqQWNPZUtQZ1ZYR19xTFE1c0FzZ3VDTVl6Ym9xOTUzR00tQWpfbTBJaHQ0ek1aSjJ2LURPNDVGTHVWelBBOG54Z2owbW9NakxDU29kM3JzUEtUOG1yYkc0aWRsVEZTa3FFMXcxTUFId2hOY2tvX2JBS0l2dWlubFhQcWRyeWsyNGEwc2RGVE4tbXN1SkpiVkNYTGh5OGRDWkRUNVd1eTA3UmtUVnRlWTdHQlNHdlhkUUJLNFpXSjA4VE1vOXVqcnVaY2U0MnlKd0xBQ0haOURzTEVtN3pfVjBYSl9MU0FOQjBvMUJETWE3WTQ5aXFjZ0lyUkp5SUEzWGlIbjFNRGFNbXNFSlk4LXZrWGtmNTVwUXB6QQ?oc=5",
+   "publishedAt": "2026-12-21T15:39:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -1448,7 +1473,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 76,
+  "portal_entry_out": 77,
   "portal_commit_in": 8,
   "portal_target": 8
  }

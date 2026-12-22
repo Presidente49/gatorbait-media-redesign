@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-22",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing.",
+    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing. Dec. 22: FloridaGators.com (Dec. 19) and WRUF (Dec. 20) list 11 football players who plan to enter, adding Fletcher Westphal. No incoming commitment was found.",
     "windows": [
       {
         "sport": "football",
@@ -46,10 +46,10 @@
         "group": "leaving",
         "sport": "football",
         "empty": false,
-        "text": "WRUF reports that ten Florida football players plan to enter the portal. As of Dec. 16, the reporting reviewed confirms those plans. Formal entries and destinations remain unconfirmed.",
-        "source": "WRUF",
-        "sourceUrl": "https://www.wruf.com/headlines/2026/12/12/2026-florida-gators-football-transfer-portal-tracker/",
-        "readDate": "2026-12-16"
+        "text": "FloridaGators.com reports that 11 Florida football players have announced plans to transfer. The portal window opens Jan. 4; no destinations are confirmed.",
+        "source": "FloridaGators.com",
+        "sourceUrl": "https://floridagators.com/news/2026/12/19/football-carters-corner-brown-highlights-busy-day-of-gators-re-signings",
+        "readDate": "2026-12-22"
       },
       {
         "group": "coming",
@@ -104,7 +104,7 @@
       }
     ],
     "counts": {
-      "leaving": 10,
+      "leaving": 11,
       "coming": 0,
       "targets": 0
     },
@@ -157,6 +157,20 @@
         "readDate": "2026-12-18",
         "ok": true,
         "result": "Ten outgoing announcements; page updated Dec. 17, 3:10 p.m. ET. No new Florida entry."
+      },
+      {
+        "label": "FloridaGators.com, Carter's Corner (Dec. 19)",
+        "url": "https://floridagators.com/news/2026/12/19/football-carters-corner-brown-highlights-busy-day-of-gators-re-signings",
+        "readDate": "2026-12-22",
+        "ok": true,
+        "result": "Eleven players announced plans to transfer; Westphal the latest."
+      },
+      {
+        "label": "WRUF (updated Dec. 20)",
+        "url": "https://www.wruf.com/headlines/2026/12/20/2026-florida-gators-football-transfer-portal-tracker/",
+        "readDate": "2026-12-22",
+        "ok": true,
+        "result": "Eleven Florida football players listed."
       }
     ]
   },
@@ -325,6 +339,22 @@
       ],
       "readDate": "2026-12-12",
       "publicNote": "Plans to enter when the portal opens Jan. 4, per On3 and 247Sports. No destination."
+    },
+    {
+      "sport": "football",
+      "name": "Fletcher Westphal",
+      "position": "OT",
+      "eligibility": null,
+      "status": "Announced",
+      "statusDate": "2026-12-19",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://floridagators.com/news/2026/12/19/football-carters-corner-brown-highlights-busy-day-of-gators-re-signings",
+        "https://www.wruf.com/headlines/2026/12/20/2026-florida-gators-football-transfer-portal-tracker/"
+      ],
+      "readDate": "2026-12-22",
+      "publicNote": "His agents announced the plan, per FloridaGators.com. No destination."
     }
   ],
   "coming": [],

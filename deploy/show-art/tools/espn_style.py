@@ -9,7 +9,7 @@ def cover(img,side_x0,side_x1,pos):
     cw=int(h*ar) if h*ar<=w else w; ch=int(cw/ar)
     cx=int(w*pos); x0=max(0,min(w-cw,cx-cw//2)); y0=0
     return img.crop((x0,y0,x0+cw,y0+ch)).resize((side_x1-side_x0,H),Image.LANCZOS)
-def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=("MEN","WOMEN")):
+def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=(("MEN'S BASKETBALL","10-2","NO. 8 AP"),("WOMEN'S BASKETBALL","9-4","W 98-47"))):
     L=Image.open(left).convert("RGB"); R=Image.open(right).convert("RGB")
     cx=W//2; slant=int(110*K)
     base=Image.new("RGB",(W,H))
@@ -96,13 +96,32 @@ def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=("MEN"
     bsh=bd.filter(ImageFilter.GaussianBlur(8*K)); 
     img=Image.alpha_composite(img,ImageChops.offset(bsh,0,int(8*K)).point(lambda p:p//2) if False else bsh.point(lambda p:int(p*0.0)))
     img=Image.alpha_composite(img,bd)
-    # side labels (score-bug style)
-    lb=Image.new("RGBA",(W,H),(0,0,0,0)); l=ImageDraw.Draw(lb); lf=font(54)
-    for txt,x0,col in [(lbl[0],int(40*K),OR),(lbl[1],W-int(40*K)-int(lf.getlength(lbl[1])+60*K),NV)]:
-        tw2=lf.getlength(txt); l.polygon([(x0+int(20*K),int(150*K)),(x0+tw2+int(80*K),int(150*K)),(x0+tw2+int(60*K),int(222*K)),(x0,int(222*K))],fill=col+(255,))
-        l.text((x0+int(38*K),int(158*K)),txt,font=lf,fill=WH)
-    img=Image.alpha_composite(img,lb)
-
+    # side badges: layered score-bug cards
+    def badge(x0,y0,bw,bh,col,small,big,tag,flip=False):
+        sh=Image.new("RGBA",(W,H),(0,0,0,0)); sd=ImageDraw.Draw(sh); sk=int(26*K)
+        poly=[(x0+sk,y0),(x0+bw+sk,y0),(x0+bw,y0+bh),(x0,y0+bh)]
+        sd.polygon([(px+int(8*K),py+int(12*K)) for px,py in poly],fill=(0,0,0,170))
+        sh=sh.filter(ImageFilter.GaussianBlur(9*K)); out=Image.alpha_composite(Image.new("RGBA",(W,H),(0,0,0,0)),sh)
+        fillm=Image.new("L",(W,H),0); ImageDraw.Draw(fillm).polygon(poly,fill=255)
+        g=Image.new("RGBA",(W,H),(0,0,0,0)); gd=ImageDraw.Draw(g)
+        for yy in range(y0,y0+bh):
+            t=(yy-y0)/bh; c=tuple(int(col[i]*(1.15-0.45*t)) if int(col[i]*(1.15-0.45*t))<255 else 255 for i in range(3)); gd.line([(0,yy),(W,yy)],fill=c+(255,))
+        card=Image.new("RGBA",(W,H),(0,0,0,0)); card.paste(g,(0,0),fillm); out=Image.alpha_composite(out,card)
+        ed=Image.new("RGBA",(W,H),(0,0,0,0)); e=ImageDraw.Draw(ed)
+        e.line(poly+[poly[0]],fill=(255,255,255,235),width=int(3*K)); e.line([(x0+sk+int(6*K),y0+int(7*K)),(x0+bw+sk-int(4*K),y0+int(7*K))],fill=(255,255,255,120),width=int(2*K))
+        out=Image.alpha_composite(out,ed)
+        # side accent block
+        ac=Image.new("RGBA",(W,H),(0,0,0,0)); ad=ImageDraw.Draw(ac)
+        ad.polygon([(x0+sk,y0),(x0+sk+int(16*K),y0),(x0+int(16*K),y0+bh),(x0,y0+bh)],fill=(255,255,255,255))
+        out=Image.alpha_composite(out,ac)
+        t=ImageDraw.Draw(out)
+        t.text((x0+int(46*K),y0+int(10*K)),small,font=font(30),fill=(255,255,255,235))
+        t.text((x0+int(46*K),y0+int(36*K)),big,font=font(84),fill=WH,stroke_width=2*K,stroke_fill=(0,0,0,110))
+        tf=font(30); tw3=tf.getlength(tag)
+        t.text((x0+bw-int(20*K)-tw3,y0+bh-int(52*K)),tag,font=tf,fill=(255,255,255,235))
+        return out
+    img=Image.alpha_composite(img,badge(int(40*K),int(150*K),int(330*K),int(130*K),OR,lbl[0][0],lbl[0][1],lbl[0][2]))
+    img=Image.alpha_composite(img,badge(W-int(40*K)-int(330*K)-int(26*K),int(150*K),int(330*K),int(130*K),(20,50,170),lbl[1][0],lbl[1][1],lbl[1][2]))
     # --- texture pass: halftone, hatch, gloss/bevel, grain ---
     pm=Image.new("L",(W,H),0); pmd=ImageDraw.Draw(pm)
     pmd.polygon([(0,top+int(60*K)),(W,top-int(30*K)),(W,H),(0,H)],fill=255)
@@ -129,12 +148,14 @@ def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=("MEN"
     n=Image.effect_noise((W,H),38).convert("RGB"); ov=ImageChops.overlay(img.convert("RGB"),n)
     img=Image.blend(img.convert("RGB"),ov,0.35).convert("RGBA")
     # subtitle and credits
-    sd2=ImageDraw.Draw(img); sf=font(46); sw=sf.getlength(sub)
-    sd2.text(((W-sw)/2+3*K,int(782*K)+3*K),sub,font=sf,fill=(0,0,0,255)); sd2.text(((W-sw)/2,int(782*K)),sub,font=sf,fill=OR)
+    sd2=ImageDraw.Draw(img); sf=font(39); sw=sf.getlength(sub)
+    lt,rt=sub.split("|"); lw=sf.getlength(lt); rw=sf.getlength(rt)
+    for txt,xx in [(lt,W*0.235-lw/2),(rt,W*0.765-rw/2)]:
+        sd2.text((xx+3*K,int(782*K)+3*K),txt,font=sf,fill=(0,0,0,255)); sd2.text((xx,int(782*K)),txt,font=sf,fill=OR)
     cf=font(28); sd2.text((int(40*K),H-int(58*K)),credit_l,font=cf,fill=WH); sd2.text((W-int(40*K)-cf.getlength(credit_r),H-int(58*K)),credit_r,font=cf,fill=WH)
     # film grain / final frame
     fr=ImageDraw.Draw(img); fr.rectangle([0,0,W,int(12*K)],fill=OR); fr.rectangle([0,H-int(12*K),W,H],fill=OR)
     img.convert("RGB").resize((1600,900),Image.LANCZOS).save(out,quality=92)
 if __name__=="__main__":
     S="/tmp/claude-0/-home-user-gatorbait-media-redesign/cd3b0a89-2678-5856-96f6-cbc2d6d437c6/scratchpad/"
-    build(S+"spears-bb1.jpg",S+"owen.jpg",0.60,0.28,"BEHIND THE ARC","GATORBAIT BASKETBALL NOTEBOOK","GATORS MEN  •  GATORS WOMEN  •  ONE OPPONENT","Photo: Chris Spears, GatorBait Media","Photo: Florida Athletics",S+"bta-espn.jpg")
+    build(S+"spears-bb1.jpg",S+"owen.jpg",0.60,0.28,"BEHIND THE ARC","GATORBAIT BASKETBALL NOTEBOOK","VS. FLORIDA A&M  •  TONIGHT 7 P.M. ET|VS. FLORIDA A&M  •  TUE. 1 P.M. ET","Photo: Chris Spears, GatorBait Media","Photo: Florida Athletics",S+"bta-espn.jpg")

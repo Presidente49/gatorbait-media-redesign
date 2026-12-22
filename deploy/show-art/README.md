@@ -9,3 +9,5 @@ Episode art for The Buddy Martin Show posts. It is supplied by Brenden and kept 
 - tbms-20261221-so-long-coach-brantley.jpg: made by Jarvis (Claude) Dec. 21, 2026 from the brand background and Barlow Condensed type, no photos. Used as the cover of the Dec. 21 live-show post.
 
 - behind-the-arc-20261221-cover.jpg: made by Jarvis (Claude) Dec. 21, 2026. Photo by Chris Spears, GatorBait Media; title card in Barlow Condensed. Cover of "Behind the Arc: A Florida Basketball Notebook".
+
+- behind-the-arc-20261221-half-half.jpg: made by Jarvis (Claude) Dec. 21, 2026. Left: Chris Spears, GatorBait Media (men). Right: Florida Athletics (Skye Owen, women), already on our media bin. Replaces the single-photo cover.

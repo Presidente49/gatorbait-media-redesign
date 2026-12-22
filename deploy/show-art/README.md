@@ -15,3 +15,4 @@ Episode art for The Buddy Martin Show posts. It is supplied by Brenden and kept 
 - behind-the-arc-20261221-layered.jpg: made by Jarvis (Claude) Dec. 21, 2026 with tools/espn_style.py (layered ESPN-style split cover: slash, angled panel, flare, extruded title). Left Chris Spears, GatorBait Media; right Florida Athletics.
 
 - famu-chinyelu-20261221-16x9.jpg: Rueben Chinyelu vs. Florida A&M, Dec. 21. Photo: Florida Athletics (game gallery), cropped 16:9.
+- behind-the-arc-20261222.jpg: layered poster (tools/poster.py). Photos: Florida Athletics (Chinyelu and Golden, Dec. 21; Murray and Owen, Dec. 6).

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T19:11:50.909Z",
+ "generatedAt": "2026-12-22T20:13:01.050Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-22T19:11:50.909Z",
+  "checkedAt": "2026-12-22T20:13:01.050Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 6
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,118 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Texas A&M WR Craver to enter portal, latest Aggie to leave after 4-8 season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Nation's yards-per-carry leader Tabb re-signs with Cincinnati under new coach Hill",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50857951/star-rb-cole-tabb-re-signs-cincinnati-new-coach-jay-hill",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Missouri promotes QB coach Riley to offensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: QB recruit Lopati released from Michigan paperwork, will sign with Utah",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50854889/granted-release-michigan-lopati-join-utah",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Notre Dame gets defensive starters Bowen, McKinney back for CFP vs. Iowa",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50850182/notre-dame-defensive-starters-lb-bowen-cb-mckinney-back-cfp",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🤔 The Protect College Sports Act has passed. What does it actually do?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-   "publishedAt": "2026-12-22T19:01:01.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50852413/texas-state-drops-65-points-wmu-potato-bowl-rout",
-   "publishedAt": "2026-12-22T19:01:00.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "No panic: Miami has managed to stay calm in the clutch all season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50849319/miami-hurricanes-first-round-clutch-cfp",
-   "publishedAt": "2026-12-22T19:00:54.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "The 26 best last-second college football endings since 2000",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
-   "publishedAt": "2026-12-22T16:04:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "College Football Playoff 2026: Quarterfinal first look",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-   "publishedAt": "2026-12-22T12:53:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-   "publishedAt": "2026-12-22T04:46:38.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "'Hawks on (Rocky) Top': Iowa trolls Tennessee after first-round CFP win in Knoxville",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50831190/iowa-tennessee-college-football-playoff-troll",
-   "publishedAt": "2026-12-22T04:46:38.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Georgia moves to odds-on favorite to win the 2027 CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

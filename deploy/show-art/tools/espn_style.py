@@ -34,7 +34,7 @@ def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=("MEN"
     pd.polygon([(0,top+int(60*K)),(W,top-int(30*K)),(W,H),(0,H)],fill=NV+(238,))
     try:
         tex=Image.open("assets/brand/gatorbait-background-gator-scales-1920x1080.jpg").convert("RGB").resize((W,H))
-        tl=Image.new("RGBA",(W,H),(0,0,0,0)); tl.paste(tex.convert("RGBA"),(0,0)); tl.putalpha(ImageChops.multiply(pan.split()[3],Image.new("L",(W,H),70)))
+        tl=Image.new("RGBA",(W,H),(0,0,0,0)); tl.paste(tex.convert("RGBA"),(0,0)); tl.putalpha(ImageChops.multiply(pan.split()[3],Image.new("L",(W,H),150)))
         pan=Image.alpha_composite(pan,tl)
     except Exception as e: pass
     # panel top edge: orange line + white line
@@ -102,6 +102,32 @@ def build(left,right,lpos,rpos,title,kicker,sub,credit_l,credit_r,out,lbl=("MEN"
         tw2=lf.getlength(txt); l.polygon([(x0+int(20*K),int(150*K)),(x0+tw2+int(80*K),int(150*K)),(x0+tw2+int(60*K),int(222*K)),(x0,int(222*K))],fill=col+(255,))
         l.text((x0+int(38*K),int(158*K)),txt,font=lf,fill=WH)
     img=Image.alpha_composite(img,lb)
+
+    # --- texture pass: halftone, hatch, gloss/bevel, grain ---
+    pm=Image.new("L",(W,H),0); pmd=ImageDraw.Draw(pm)
+    pmd.polygon([(0,top+int(60*K)),(W,top-int(30*K)),(W,H),(0,H)],fill=255)
+    ht=Image.new("RGBA",(W,H),(0,0,0,0)); hd=ImageDraw.Draw(ht); step=int(16*K)
+    for gy in range(top-int(40*K),H,step):
+        t=min(1,max(0,(gy-(top-40*K))/(H-top+40*K)))
+        for gx in range(0,W,step):
+            off=(step//2 if ((gy//step)%2) else 0)
+            rr=(1-t)*5.5*K*(0.35+0.65*abs(math.sin(gx/(W/6.0))))
+            if rr>0.8*K: hd.ellipse([gx+off-rr,gy-rr,gx+off+rr,gy+rr],fill=(250,90,30,95))
+    ht.putalpha(ImageChops.multiply(ht.split()[3],pm)); img=Image.alpha_composite(img,ht)
+    hc=Image.new("RGBA",(W,H),(0,0,0,0)); hcd=ImageDraw.Draw(hc)
+    for xx in range(-H,W,int(11*K)): hcd.line([(xx,H),(xx+H,0)],fill=(255,255,255,16),width=int(2*K))
+    hc.putalpha(ImageChops.multiply(hc.split()[3],pm)); img=Image.alpha_composite(img,hc)
+    # title bevel + gloss
+    tm=skew(main).split()[3]
+    hi=ImageChops.subtract(tm,ImageChops.offset(tm,int(4*K),int(4*K))); lo=ImageChops.subtract(tm,ImageChops.offset(tm,-int(4*K),-int(4*K)))
+    bev=Image.new("RGBA",(W,H),(0,0,0,0)); bev.paste(Image.new("RGBA",(W,H),(255,255,255,255)),(0,0),hi.point(lambda v:min(255,v*2)))
+    bev.paste(Image.new("RGBA",(W,H),(20,40,140,255)),(0,0),lo.point(lambda v:min(255,v)))
+    img=Image.alpha_composite(img,bev)
+    gl=Image.new("L",(W,H),0); gld=ImageDraw.Draw(gl); gld.rectangle([0,ty,W,ty+int(75*K)],fill=120)
+    gloss=Image.new("RGBA",(W,H),(255,255,255,0)); gloss.putalpha(ImageChops.multiply(tm,gl)); img=Image.alpha_composite(img,gloss)
+    # grain
+    n=Image.effect_noise((W,H),38).convert("RGB"); ov=ImageChops.overlay(img.convert("RGB"),n)
+    img=Image.blend(img.convert("RGB"),ov,0.35).convert("RGBA")
     # subtitle and credits
     sd2=ImageDraw.Draw(img); sf=font(46); sw=sf.getlength(sub)
     sd2.text(((W-sw)/2+3*K,int(782*K)+3*K),sub,font=sf,fill=(0,0,0,255)); sd2.text(((W-sw)/2,int(782*K)),sub,font=sf,fill=OR)

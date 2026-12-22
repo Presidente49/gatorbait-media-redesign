@@ -26,3 +26,10 @@ Re-sample the next five outputs. Score: duplicates (target 0), stat errors found
 ## Log (Dec. 14)
 
 - Dec. 14 sample: duplicates 0 (blog re-queried by title before the Notebook create). Stat errors found by QC after publish: 0 (every number read from ESPN or FloridaGators.com the same morning and named in the receipt). Cover mismatch 0. Writers-portal sweep found nothing new in Gmail or Drive, so nothing was held. Clean cycle 1 of 2; the loop stays open until a second clean cycle.
+
+## Log (Dec. 21)
+
+- 2026-12-21 MISS: "Behind the Arc: A Florida Basketball Notebook" went live with claims no primary source backed (Condon SEC-first career totals, Golden's public pushback, "no grandfather clause"), a stale ranking (No. 7; AP and Coaches had Florida No. 8), an unverified network (SEC Network), an unverified "program record," and generated cover art whose title cropped on phones. Cause: relayed claims were published without an ESPN or FloridaGators.com check.
+- 2026-12-21 FIX: updated in place (no new email). Cover swapped to a Chris Spears photo with credit; every number re-read from the ESPN box scores; cap section cut to what AP and ESPN support; excerpt rewritten without an ampersand.
+- Rules added: (1) check every relayed claim against ESPN or FloridaGators.com before publish; (2) no generated cover art with title text, use a real photo; (3) keep "&" out of excerpts until the loader re-pin (PR #785); (4) the Wix draft-update call through the tool needs `body`, not `data`.
+- Show-night kit: thumbnail 1280x720, X banner 1500x500, YouTube title (no punctuation, 50-70 characters), Facebook and X copy, MEMBER49 line.

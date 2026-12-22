@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T01:15:08.461Z",
+ "generatedAt": "2026-12-22T02:17:55.920Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-22T01:15:08.461Z",
+  "checkedAt": "2026-12-22T02:17:55.920Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Behind the Arc: A Florida Basketball Notebook",
-   "link": "https://www.gatorbaitmedia.com/post/behind-the-arc-a-florida-basketball-notebook",
-   "publishedAt": "2026-12-21T19:13:10.000Z"
+   "title": "LIVE NOW: The Buddy Martin Show with Steve Spurrier, Shane Matthews, John Brantley III, Steve Russell and Franz Beard",
+   "link": "https://www.gatorbaitmedia.com/post/buddy-martin-show-so-long-john-brantley",
+   "publishedAt": "2026-12-22T02:06:58.000Z"
   },
   "problems": []
  },

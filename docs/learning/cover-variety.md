@@ -24,3 +24,8 @@
 - Dec. 13 open template issue: basketball stories still show the "Gators Football" label and football strip. Needs the Wix Editor; Brenden's yes not needed, a Mac-session item.
 
 - Dec. 14 read (newest 12 live posts): 12 of 12 real credited photos, 0 template cards, 12 different image files, no bad crops seen in alt text or renders. Today's Notebook cover is a Chris Spears FSU game-action frame (41 of 88), not the Notebook card. Pass line met for a second cycle in a row: loop closed. Keep the standing cover order and the watch item (rotate football frames, pull Georgia Tech and Duke frames for basketball).
+
+## Log (Dec. 21, late)
+
+- Brenden, Dec. 21: for graphics, "look at what ESPN does and just copy them." Rule: study ESPN-style game graphics (action photo, split men/women or matchup layouts, heavy condensed type, big headline, small credit line) and copy the style, never their logos, photos or text. Real game action first (Chris Spears, then Florida Athletics, credited); designed cards we build ourselves are fine; no podium shots, no AI art.
+- First use: "Behind the Arc" half-and-half cover (men left, women right) and the "So Long Coach Brantley" show card.

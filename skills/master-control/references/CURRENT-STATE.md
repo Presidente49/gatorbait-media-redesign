@@ -1,5 +1,14 @@
 # Master Control Current State
 
+## Standing rule: the $49 annual replaces other subscriptions (Brenden, Dec. 22, 2026)
+
+Brenden: "If anybody bought the $49 annual, then cancel their other subscriptions. That should be written into the logbook."
+
+- Who: a member with a paid, active All Access Annual at $49 (any $49 code).
+- What: every other live order of that member is cancelled at its NEXT payment date (access kept until then). Never cancel the $49 order. No refunds; those stay Brenden's call.
+- How: list Pricing Plans orders (price is `pricing.prices[0].price.total`), re-read each order before and after `POST /pricing-plans/v2/orders/{id}/cancel` with `effectiveAt: NEXT_PAYMENT_DATE`, post scope and a counts-only receipt on #34.
+- First run, Dec. 22: 61 members held a $49 annual; 9 orders for 8 members set to cancel, all confirmed. Run again after the sale ends Dec. 31.
+
 ## Art route, Dec. 6, 2026
 
 Codex (AP Mode Art Director) is the design department for all new creative; requests go through #34 and `docs/team/art-requests.md`, checked every hourly sweep. See `docs/START-HERE.md` "Standing art route".

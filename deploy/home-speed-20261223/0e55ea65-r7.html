@@ -1,0 +1,25 @@
+<!-- GBM first-paint guard v1 (jarvis/uniform-flash2-20261018): font preloads, feed hold, AA button labels, UF accent tokens -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@795ad4be4b8870b96984cea73717dcf9b5c6bb08/assets/weather/Barlow-700.woff2">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://static.wixstatic.com">
+<script>(function(){if(location.pathname!=='/')return;var u='/blog-feed.xml?t='+Math.floor(Date.now()/60000),q=window.__GBM_FEED_P__=fetch(u,{credentials:'omit',cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()});q.then(function(x){var m=/<enclosure url="(https:\/\/static\.wixstatic\.com\/media\/[^\/"?#]+~mv2\.(?:jpe?g|png|webp))/.exec((x.split('<item>')[1]||''));if(!m)return;var p=document.createElement('link'),f=function(w){return m[1]+'/v1/fit/w_'+w+',h_'+Math.round(w*2/3)+',al_c,q_80,enc_auto/file.jpg '+w+'w'};p.rel='preload';p.as='image';p.fetchPriority='high';p.imageSrcset=[480,800,1200].map(f).join(', ');p.imageSizes='(max-width: 700px) 100vw, (max-width: 1099px) 60vw, 800px';document.head.appendChild(p)}).catch(function(){});var l=document.createElement('link');l.rel='preload';l.as='script';l.href='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@4484307d1f0c2d67d53d1cabd622f93d2c234e69/deploy/no-outbound-links-20261218/bundles/broadcast-home-light.js';document.head.appendChild(l)})();</script>
+<script>(function(){try{if(/^\/gatorbait-media-blogs(\/|$)/.test(location.pathname))document.documentElement.classList.add("gbm-feed-pre")}catch(e){}})();</script>
+<style id="gbm-firstpaint-guard">
+/* Feed pages: hold the native list until the Latest block and the section nav both exist, then show once (2.5 s failsafe). */
+html.gbm-feed-pre:not(:has(#gbm-sn):has(#gbm-lp)) [data-hook=feed-page-root]{visibility:hidden;animation:gbmshow 0s linear 2.5s forwards}
+@keyframes gbmshow{to{visibility:visible}}
+/* Skip link: first Tab stop on inner pages. Wix's own button sits after the header (inner) or targets a hidden container (home). */
+#gbm-site-header .gbm-skip{position:fixed!important;left:-9999px;top:8px;z-index:99;padding:12px 16px!important;background:#fff!important;color:#0021A5!important;-webkit-text-fill-color:#0021A5!important;font:700 16px/1.2 Barlow,Arial,sans-serif!important;outline:3px solid #FA4616!important}
+#gbm-site-header .gbm-skip:focus{left:12px}
+#gbm-site-header:has(.gbm-skip:focus){z-index:2147483600!important}
+html:has(#gbm-site-header .gbm-skip) #SKIP_TO_CONTENT_BTN,html:has(#gbm-live.gbm-gazette) #SKIP_TO_CONTENT_BTN{display:none!important}
+#PAGES_CONTAINER{scroll-margin-top:68px}
+/* One label color on Core Orange: #07122E (5.26:1, AA). */
+html .gbc-b,html .gbc-b *,html a.kr-acct,html a.kr-acct *,html section#pm-cover a.pm-btn,html section#pm-cover a.pm-btn *,html a.sh-cta,html a.sh-cta *,html:not(.gbm-standalone-live) a.gbf-btn,html:not(.gbm-standalone-live) a.gbf-btn *,html [data-hook=plan-cta],html [data-hook=plan-cta] *,html #comp-lii7mqe42 button[data-testid=buttonElement],html #comp-lii7mqe42 button[data-testid=buttonElement] span,html a.gbm-ms-shop,html a.gbm-ms-shop *,html a.gbm-kit-chip.lead{color:#07122E!important;-webkit-text-fill-color:#07122E!important}
+/* UF accent tokens: official #FA4616 for rules, bars, logo accent, chips and orange text that passes AA on navy. */
+html .sh-bar:after,html #gbm-band:after,html body #gbm-footer#gbm-footer:before{background:linear-gradient(90deg,#FA4616,#FA4616 60%,#fa461600)!important;box-shadow:0 0 14px #fa461680!important}
+html .sh-logo b,html .gbm-ms-logo:after,html .gbm-ms-head a:after{color:#FA4616!important;-webkit-text-fill-color:#FA4616!important}
+html .gbm-ms-bars i{background:#FA4616!important}
+html .sh-util .sh-shop,html .gbm-ms-foot a,html #gbm-footer .gbf-map h3,html .pm-final-l{color:#FA4616!important;-webkit-text-fill-color:#FA4616!important}
+html a.gbm-kit-chip.lead{background:#FA4616!important;border-color:#FA4616!important}
+</style>

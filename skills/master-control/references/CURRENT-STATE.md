@@ -8,6 +8,10 @@ Brenden: "If anybody bought the $49 annual, then cancel their other subscription
 - What: every other live order of that member is cancelled at its NEXT payment date (access kept until then). Never cancel the $49 order. No refunds; those stay Brenden's call.
 - How: list Pricing Plans orders (price is `pricing.prices[0].price.total`), re-read each order before and after `POST /pricing-plans/v2/orders/{id}/cancel` with `effectiveAt: NEXT_PAYMENT_DATE`, post scope and a counts-only receipt on #34.
 - First run, Dec. 22: 61 members held a $49 annual; 9 orders for 8 members set to cancel, all confirmed. Run again after the sale ends Dec. 31.
+- Match people, not just logins (Dec. 23): the first run matched by login and missed members who bought the $49 plan under a second email. Also compare full name and phone across live orders. Act only when something beyond the name ties the two accounts together (shared handle, phone, or an email from the member); a name match alone goes to Brenden.
+- Two $49 plans count too: a HOLIDAY49 order renews at $99, so when the member also holds a MEMBER49 order, stop the HOLIDAY49 one.
+- The cancel call returns before the order updates. Re-read after about a minute; do not send it twice.
+- Second run, Dec. 23: 61 holders; 4 more orders for 4 people set to cancel, all confirmed; 0 same-login holders left with a second renewing plan; 1 name-only match held for Brenden.
 
 ## Art route, Dec. 6, 2026
 

@@ -38,3 +38,27 @@ Fetch the post with a phone UA and a Googlebot UA and grep for facts that exist 
 
 ## Rollback (ungate)
 One `PATCH /blog/v3/draft-posts/{id}` with `{draftPost:{id, memberId, pricingPlanIds: [], richContent:{nodes}}, action:"UPDATE_PUBLISH"}` after a GET (stop if `hasUnpublishedChanges`). Then reload logged out and confirm the full text shows. That edit fires no new email.
+
+## News gathering: X first, then verify (Brenden, Dec. 23, 2026)
+
+Brenden: "Your schedule should be looking at the most recent news on X and verifying that on FloridaGators.com or ESPN or On3 or whatever other sources of truth we have." Then: "Add The Athletic."
+
+1. Start on X. Read the newest posts about Florida Gators sports from the last 24 hours (official Florida team accounts, established beat and national reporters) and list what is new.
+2. An X post is a lead, never a source. Use an item only after you confirm it yourself on a source of truth: FloridaGators.com, ESPN, On3 or The Athletic.
+3. Recruiting and transfer portal items need two of those outlets. Scores and stats come only from ESPN or FloridaGators.com.
+4. Drop anything you cannot confirm. Do not print rumors.
+5. No outside links in the post. Never Gator Country.
+6. In the #34 receipt, name the outlet that confirmed each item and count the X leads that were dropped.
+
+This rule applies to every scheduled news task: the daily roundup, the morning note and the news check.
+
+## Titles for Google News (Brenden, Dec. 23, 2026)
+
+Brenden: "We gotta start optimizing our titles for Google News." Applies to every post, not only the roundup.
+
+1. Every post gets its own search title (SEO title), 60 characters or fewer, no "| GatorBait Media" suffix.
+2. Say who and what: "Florida" or "Gators" plus the sport or the person's name, then the news. Put the name and the number first ("Iwuchukwu scores 30, Florida women beat FAMU 94-48").
+3. No "LIVE NOW" once the show is over. Show posts name the topic, not the guest list.
+4. Columns keep the writer's own headline on the page. The search title carries the plain version.
+5. Write a 120 to 160 character description for every post; do not let the excerpt stand in.
+6. Only facts that are in the story. No teasing or question-mark bait in the search title.

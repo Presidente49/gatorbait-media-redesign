@@ -1,0 +1,55 @@
+#SITE_FOOTER,#gbm-live>footer[aria-label="GatorBait Media footer"]{display:none!important}
+#gbm-footer{position:relative;overflow:hidden;background:radial-gradient(900px 440px at 10% -8%,rgba(40,86,255,.6),transparent 62%),radial-gradient(720px 400px at 100% 4%,rgba(250,70,22,.24),transparent 60%),linear-gradient(160deg,#001a80,#050d2b 64%)!important;border:0!important;padding:0 28px calc(26px + env(safe-area-inset-bottom))!important;color:#c9d3ea!important;font-family:Barlow,Arial,sans-serif!important;text-align:left!important}
+#gbm-footer::before{content:none!important}
+#gbm-footer *{box-sizing:border-box;-webkit-text-fill-color:currentColor!important}
+#gbm-footer .gf{max-width:1264px;margin:0 auto}
+#gbm-footer .gl{border-radius:22px;background:linear-gradient(135deg,rgba(40,86,255,.34),rgba(0,24,130,.3));border:1px solid rgba(255,255,255,.22);border-top-color:rgba(255,255,255,.62);border-left-color:rgba(255,255,255,.4);box-shadow:0 18px 40px rgba(0,8,60,.4),inset 0 2px 1px rgba(255,255,255,.3),inset 0 -4px 8px rgba(0,10,80,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+#gbm-footer .gf-top{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:44px 0 18px;padding:30px 34px}
+#gbm-footer a{color:#fff!important;text-decoration:none!important;font-family:Barlow,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+#gbm-footer .gf-logo{display:inline-block;color:#fff!important;font:800 50px/.9 "Barlow Condensed",Barlow,Arial,sans-serif!important;letter-spacing:-.01em!important;text-transform:uppercase!important;text-decoration:none!important;text-shadow:0 3px 0 rgba(0,10,80,.5)}
+#gbm-footer .gf-logo b{color:#ff5a26!important;font:inherit!important}
+#gbm-footer .gf-top p{margin:10px 0 0!important;color:#e3e9f8!important;font:500 18px/1.4 Barlow,Arial,sans-serif!important}
+#gbm-footer .gf-cta{display:flex;align-items:center;gap:14px;flex:none}
+#gbm-footer a.gf-sub,#gbm-footer a.gf-free{display:inline-flex!important;align-items:center;justify-content:center;height:54px!important;padding:0 30px!important;border-radius:999px!important;font:800 18px/1 Barlow,Arial,sans-serif!important;transition:transform .15s,filter .15s,background .15s}
+#gbm-footer a.gf-sub{background:linear-gradient(180deg,#ff8a5c,#f03d0c)!important;border:0!important;color:#08143a!important;box-shadow:0 12px 24px rgba(250,70,22,.42),inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(120,25,0,.32)!important}
+#gbm-footer a.gf-sub:hover{transform:translateY(-2px);filter:brightness(1.08)}
+#gbm-footer a.gf-sub:active{transform:translateY(1px)}
+#gbm-footer a.gf-free{padding:0 24px!important;font-weight:700!important;font-size:16px!important;background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.5)!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.18)}
+#gbm-footer a.gf-free:hover{background:rgba(255,255,255,.2)!important}
+#gbm-footer .gf-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border:0!important;padding:0}
+#gbm-footer .gf-map>div{padding:22px 14px 14px}
+#gbm-footer h2{margin:0 10px 10px!important;color:#fff!important;font:800 22px/1.1 "Barlow Condensed",Barlow,Arial,sans-serif!important;letter-spacing:.01em!important;text-transform:none!important}
+#gbm-footer ul{list-style:none;margin:0;padding:0}
+#gbm-footer li{margin:0;padding:0}
+#gbm-footer .gf-map a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:42px;padding:0 10px;border-radius:12px;font-size:16px;font-weight:600;line-height:1.2;transition:background .15s}
+#gbm-footer .gf-map a::after{content:"\203A";flex:none;color:#ff9b78;font-size:22px;line-height:1;opacity:0;transform:translateX(-6px);transition:opacity .15s,transform .15s}
+#gbm-footer .gf-map a:hover{background:rgba(255,255,255,.14)}
+#gbm-footer .gf-map a:hover::after{opacity:1;transform:none}
+#gbm-footer a:focus-visible{outline:3px solid #ff9b78!important;outline-offset:3px!important}
+#gbm-footer .gf-base{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:26px;font:500 14px/1.4 Barlow,Arial,sans-serif;color:#aebbd9!important}
+#gbm-footer .gf-soc{display:flex;gap:8px}
+#gbm-footer .gf-soc a{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 2px 0 rgba(255,255,255,.2);transition:background .15s,transform .15s}
+#gbm-footer .gf-soc a:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+#gbm-footer .gf-pol{display:flex;flex-wrap:wrap;gap:0 20px}
+#gbm-footer .gf-pol a{display:inline-flex;align-items:center;min-height:44px;color:#dbe3f5!important;font-size:15px;font-weight:500}
+#gbm-footer .gf-pol a:hover{color:#ff9b78!important}
+#gbm-footer .gf-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.16)}
+#gbm-footer .gf-end p{margin:0!important;color:#aebbd9!important;font:500 14px/1.4 Barlow,Arial,sans-serif!important}
+#gbm-footer a.gf-x{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline!important;text-decoration-color:#7f93c4!important;text-underline-offset:5px!important}
+#gbm-footer a.gf-x:hover{color:#ff9b78!important}
+@media(max-width:900px){
+#gbm-footer{padding:0 16px calc(24px + env(safe-area-inset-bottom))!important}
+#gbm-footer .gf-top{display:block;margin:28px 0 14px;padding:24px 20px}
+#gbm-footer .gf-logo{font-size:44px!important}
+#gbm-footer .gf-top p{font-size:17px!important}
+#gbm-footer .gf-cta{display:block;margin-top:20px}
+#gbm-footer a.gf-sub,#gbm-footer a.gf-free{display:flex!important;width:100%!important}
+#gbm-footer a.gf-free{margin-top:10px;height:48px!important}
+#gbm-footer .gf-map{grid-template-columns:1fr;gap:14px}
+#gbm-footer .gf-map>div{padding:18px 10px 10px}
+#gbm-footer .gf-map ul{display:grid;grid-template-columns:1fr 1fr;gap:2px 6px}
+#gbm-footer .gf-map a{min-height:46px}
+#gbm-footer .gf-map a::after{content:none}
+#gbm-footer .gf-base{display:block;margin-top:22px}
+#gbm-footer .gf-pol{margin-top:10px}
+}

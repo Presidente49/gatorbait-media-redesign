@@ -26,3 +26,7 @@ Effective immediately, every desk and publishing lane must verify art before pub
 - Historical articles remain records of their own event; do not relabel an old photograph as current. Featuring or promoting a historical story in a current package must pass this current-week art gate. A historical-subject exception requires an explicit owner instruction.
 
 This gate supersedes older guidance allowing generic file photos for current coverage. Credit requirements above still apply. A missing requested asset is reported plainly; use only a verified, accurately captioned current-week alternative while obtaining it.
+
+## Our own media bin (Brenden, Dec. 23, 2026)
+
+Brenden: "All photography inside the media bin is from Chris Spears." Credit photos in the dated game folders as "Photo: Chris Spears, GatorBait Media" without asking again. A file that carries another photographer's name or mark (for example `VictoriaRiccobono`, `TimCasey`, a Florida Victorious logo) or that we imported from FloridaGators.com keeps its own credit.

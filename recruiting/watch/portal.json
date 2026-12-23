@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-23T20:23:17.281Z",
+ "generatedAt": "2026-12-23T20:41:30.641Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Linked to Former Four-Star Offensive Prospect in the Portal",
+   "outlet": "Heavy.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlQyUnZfZ3pla19fZzRjZDMxaC1odkxFWXJhd19HZkhKNUJGUTlVbXIzOWs1SXpsSE13RnpKV29nb1JRcFNOWUdBaVJTZ0NaVWpPZ1BQczhTTkE2NHE1MjNXQmJNWnNLVjVmY2tPVklEeFlvSFB2UkJiRmtzaVlIdzQydmVyZ1ExRVB4MnJITUw5ekZFR3dBeW9Yc0tlVEtLd253bDBseVBqNGFmeGVha05nT1Q2cndueDcxWnd0aHFwQQ?oc=5",
+   "publishedAt": "2026-12-23T20:35:55.000Z",
+   "firstSeenAt": "2026-12-23T20:41:30.641Z",
+   "confirmation": "tip",
+   "summary": "Heavy.com (via Google News): \"Gators Linked to Former Four-Star Offensive Prospect in the Portal\" (3:35 p.m. Dec. 23). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -1182,6 +1194,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Linked to Former Four-Star Offensive Prospect in the Portal",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlQyUnZfZ3pla19fZzRjZDMxaC1odkxFWXJhd19HZkhKNUJGUTlVbXIzOWs1SXpsSE13RnpKV29nb1JRcFNOWUdBaVJTZ0NaVWpPZ1BQczhTTkE2NHE1MjNXQmJNWnNLVjVmY2tPVklEeFlvSFB2UkJiRmtzaVlIdzQydmVyZ1ExRVB4MnJITUw5ekZFR3dBeW9Yc0tlVEtLd253bDBseVBqNGFmeGVha05nT1Q2cndueDcxWnd0aHFwQQ?oc=5",
+   "publishedAt": "2026-12-23T20:35:55.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Former Florida Volleyball Players Make Commitments Via Transfer Portal",
    "outlet": "WRUF",
    "via": "Google News",
@@ -1326,7 +1351,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 77,
+  "portal_entry_out": 78,
   "portal_commit_in": 9,
   "portal_target": 11
  }

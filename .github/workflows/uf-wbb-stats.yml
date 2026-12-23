@@ -1,0 +1,51 @@
+name: Women's basketball stats from FloridaGators.com
+
+# Every hour: read UF's official cumulative PDF, check that it adds up, and commit the hub's data file only when a number
+# changed. A PDF that fails the checks is refused, the run goes red and the last good file stays live.
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/sport-hub/fetch-uf-wbb-stats*.mjs'
+      - '.github/workflows/uf-wbb-stats.yml'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: uf-wbb-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: PDF text reader
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Unit tests
+        run: node --test tools/sport-hub/fetch-uf-wbb-stats.test.mjs
+      - name: Read and check the official sheet
+        run: node tools/sport-hub/fetch-uf-wbb-stats.mjs
+      - name: Commit a change and ask Pages to publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          F=sports-live/hub-data/womens-basketball-uf-stats.json
+          if git diff --quiet -- "$F"; then echo 'No new numbers.'; exit 0; fi
+          git config user.name 'gatorbait-newsroom-bot'
+          git config user.email 'brenden@gatorbaitmedia.com'
+          git add "$F"
+          git commit -m "data: women's basketball stats from FloridaGators.com"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push && break; [ "$i" = 4 ] && exit 1; sleep 5; done
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

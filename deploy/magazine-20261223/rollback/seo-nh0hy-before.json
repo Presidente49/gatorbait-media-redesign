@@ -1,0 +1,132 @@
+{
+ "_note": "SEO tags of static page nh0hy (/magazine) before the Dec. 23 edition. Restore: PATCH https://www.wixapis.com/promote/seo/v1/item-seo-tags/STATIC_PAGE/nh0hy with {itemSeoTags:{tags:<this list>},fieldMask:'tags',publish:true}. No site publish afterwards.",
+ "tags": [
+  {
+   "type": "title",
+   "children": "GatorBait Magazine: No. 7 Gators basketball, trackers, columns",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "description",
+    "content": "The basketball issue: No. 7 Gators basketball, trackers and columns."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:title",
+    "content": "GatorBait Magazine: No. 7 Gators basketball, trackers, columns"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:description",
+    "content": "The basketball issue: No. 7 Gators basketball, trackers and columns."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:title",
+    "content": "GatorBait Magazine: No. 7 Gators basketball, trackers, columns"
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:description",
+    "content": "The basketball issue: No. 7 Gators basketball, trackers and columns."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "script",
+   "props": {
+    "type": "application/ld+json"
+   },
+   "meta": {
+    "schemaType": "CollectionPage",
+    "displayName": "CollectionPage"
+   },
+   "children": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://www.gatorbaitmedia.com/magazine#webpage\",\"url\":\"https://www.gatorbaitmedia.com/magazine\",\"name\":\"GatorBait Magazine | National Signing Day | Florida's 2027 Class Signs\",\"description\":\"National Signing Day edition for Dec. 2, 2026: every Florida signee, the class snapshot, GatorBait's signing-day stories and what's next.\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@id\":\"https://www.gatorbaitmedia.com/#website\"},\"about\":{\"@id\":\"https://www.gatorbaitmedia.com/magazine#periodical\"},\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/d3cfa5_2c5d7640f71947eba93c2e28383b033f~mv2.jpg\",\"caption\":\"GatorBait Magazine, National Signing Day edition, Dec. 2, 2026: Florida's 2027 class signs. Graphic: GatorBait Media.\"},\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"GatorBait Media\",\"item\":\"https://www.gatorbaitmedia.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Magazine\",\"item\":\"https://www.gatorbaitmedia.com/magazine\"}]}},{\"@type\":\"Periodical\",\"@id\":\"https://www.gatorbaitmedia.com/magazine#periodical\",\"name\":\"GatorBait Magazine\",\"url\":\"https://www.gatorbaitmedia.com/magazine\",\"about\":\"Florida Gators football and athletics\",\"inLanguage\":\"en-US\",\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"}},{\"@type\":\"WebSite\",\"@id\":\"https://www.gatorbaitmedia.com/#website\",\"url\":\"https://www.gatorbaitmedia.com/\",\"name\":\"GatorBait Media\",\"publisher\":{\"@id\":\"https://www.gatorbaitmedia.com/#organization\"}}]}",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image",
+    "content": "d3cfa5_abe6f37f3405459698b8fbc82287f6d5~mv2.jpg"
+   },
+   "meta": {
+    "width": 1600,
+    "height": 900
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:image",
+    "content": "d3cfa5_abe6f37f3405459698b8fbc82287f6d5~mv2.jpg"
+   },
+   "meta": {
+    "width": 1600,
+    "height": 900
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "property": "og:image:alt",
+    "content": "GatorBait Magazine, National Signing Day edition: Florida's 2027 class signs. Graphic: GatorBait Media."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  },
+  {
+   "type": "meta",
+   "props": {
+    "name": "twitter:image:alt",
+    "content": "GatorBait Magazine, National Signing Day edition: Florida's 2027 class signs. Graphic: GatorBait Media."
+   },
+   "children": "",
+   "custom": false,
+   "disabled": false
+  }
+ ]
+}

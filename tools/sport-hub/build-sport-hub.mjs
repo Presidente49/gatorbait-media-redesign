@@ -14,14 +14,16 @@ if (!HUBS[hub]) { console.error('hub must be one of', Object.keys(HUBS).join(', 
 const { cfg, snapshot } = HUBS[hub];
 const src = fs.readFileSync('sports-live/src/sport-hub.js', 'utf8');
 const cut = (a, b) => src.slice(src.indexOf(a) + a.length, src.indexOf(b));
-const fns = new Function('LOGO', cut('/*NORM*/', '/*NORM-END*/') + cut('/*STATS*/', '/*STATS-END*/') + '; return {normSchedule: normSchedule, normRank: normRank, bbNew: bbNew, bbAdd: bbAdd};')('https://a.espncdn.com/i/teamlogos/ncaa/500/');
+const fns = new Function('LOGO', cut('/*NORM*/', '/*NORM-END*/') + cut('/*STATS*/', '/*STATS-END*/') + '; return {normSchedule: normSchedule, normRank: normRank, availCurrent: availCurrent, bbNew: bbNew, bbAdd: bbAdd};')('https://a.espncdn.com/i/teamlogos/ncaa/500/');
 const curl = (u) => JSON.parse(execFileSync('curl', ['-sS', '--fail', '-m', '40', u], { maxBuffer: 64 * 1024 * 1024 }).toString());
 const dir = 'sports-live/hub-data';
 
 if (process.argv.includes('--fetch') && cfg.espn) {
   const base = 'https://site.api.espn.com/apis/site/v2/sports/' + cfg.espn.path;
   fs.mkdirSync(dir, { recursive: true });
-  const sched = curl(base + '/teams/57/schedule');
+  // Regular season plus postseason: the default schedule URL returns only the current season type.
+  const sched = curl(base + '/teams/57/schedule?seasontype=2');
+  sched.events = sched.events.concat(curl(base + '/teams/57/schedule?seasontype=3').events || []);
   fs.writeFileSync(`${dir}/${hub}-espn-schedule.json`, JSON.stringify(sched));
   fs.writeFileSync(`${dir}/${hub}-espn-rankings.json`, JSON.stringify(curl(base + '/rankings')));
   console.log('fetched ESPN', hub);
@@ -34,6 +36,7 @@ if (process.argv.includes('--fetch') && cfg.espn) {
 const raw = snapshot();
 const snap = { ...raw, fetchedAt: new Date().toISOString() };
 if (raw.sched) { snap.games = fns.normSchedule(raw.sched, null); snap.rank = fns.normRank(raw.rank, null); delete snap.sched; }
+if (snap.status && !fns.availCurrent(snap.rosterStamp, snap.games)) { console.log('availability note', snap.rosterStamp, 'predates the last final game; left out'); snap.status = {}; snap.availability = {}; }
 if (!(snap.games.length || snap.fgGames)) throw new Error('no games for ' + hub);
 if (cfg.boxStats) {
   const acc = fns.bbNew(), bd = `${dir}/${hub}-box`;

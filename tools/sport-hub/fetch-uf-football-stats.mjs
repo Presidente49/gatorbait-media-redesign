@@ -35,12 +35,12 @@ for (const l of lines) {
   if (!m[1].length) team[m[2].trim()] = [m[3], m[4]];
 }
 const T = (k) => { if (!team[k]) throw new Error('team stat not found: ' + k); return team[k]; };
-const results = lines.filter((l) => /^\S*\s*\d\d\/\d\d\/\d{4}/.test(l.replace(/^.{0,60}?(\d\d\/\d\d\/\d{4})/, '$1'))).map((l) => l.match(/(\d\d\/\d\d\/\d{4})\s+(.+?)\s{2,}([WLT])\s+(\d+-\d+)\s+(\d+-\d+)\s*,\s*(\d+-\d+)/)).filter(Boolean);
+const results = lines.filter((l) => /^\S*\s*\d\d\/\d\d\/\d{4}/.test(l.replace(/^.{0,90}?(\d\d\/\d\d\/\d{4})/, '$1'))).map((l) => l.match(/(\d\d\/\d\d\/\d{4})\s+(.+?)\s{2,}([WLT])\s+(\d+-\d+)\s+(\d+-\d+)\s*,\s*(\d+-\d+)/)).filter(Boolean);
 if (!results.length) throw new Error('no results rows');
 const gp = results.length, last = results[results.length - 1], record = last[5], conf = last[6];
 const MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
 const tc = (s) => (s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s.-])([a-z])/g, (a, b, c) => b + c.toUpperCase()) : s);
-const lastDate = last[1].split('/'), lastOpp = last[2].trim();
+const lastDate = last[1].split('/'), lastOpp = last[2].trim().replace(/ St\.$/i, ' State');
 const through = MON[+lastDate[0] - 1] + ' ' + +lastDate[1] + ' ' + (/^at /i.test(lastOpp) ? 'at ' + tc(lastOpp.slice(3)) : 'vs. ' + tc(lastOpp.replace(/^vs /i, '')));
 const avg = (v) => (v / gp).toFixed(1);
 const pts = T('SCORING'), tot = T('TOTAL OFFENSE/Avg Per Game'), rush = T('RUSHING YARDAGE/Avg Per Game'), ypc = T('RUSHING YARDAGE/Avg Per Attempt'), passAvgG = T('PASSING YARDAGE/Avg Per Game');
@@ -70,8 +70,8 @@ for (const l of lines) {
   const m = l.match(/^\d+\s+(.+?,\s+.+?)\s{2,}(.*)$/); if (!m) continue;
   const name = nm(m[1]), c = m[2].trim().split(/\s{1,}/);
   if (mode === 'pass') { const [g, rating, cai, p, yds, td] = c; const [cc, aa, ii] = cai.split('-'); lead.pass.push([name, cc + '-' + aa, Number(yds).toLocaleString('en-US'), td, ii]); }
-  if (mode === 'rush') { const [g, att, gain, loss, net, av, td, lg] = c; lead.rush.push([name, att, net, num(att) ? (num(net) / num(att)).toFixed(1) : '0.0', td, lg]); }
-  if (mode === 'rec') { const [g, no, yds, av, td, lg] = c; lead.rec.push([name, no, yds, num(no) ? (num(yds) / num(no)).toFixed(1) : '0.0', td, lg]); }
+  if (mode === 'rush') { const [g, att, gain, loss, net, av, td, lg] = c; lead.rush.push([name, att, Number(net).toLocaleString('en-US'), num(att) ? (num(net) / num(att)).toFixed(1) : '0.0', td, lg]); }
+  if (mode === 'rec') { const [g, no, yds, av, td, lg] = c; lead.rec.push([name, no, Number(yds).toLocaleString('en-US'), num(no) ? (num(yds) / num(no)).toFixed(1) : '0.0', td, lg]); }
   if (mode === 'def') { const [g, solo, ast, tot2, tfl, sk, intyds, bu] = c; lead.def.push([name, trim0(tot2), trim0(dash(tfl).split('-')[0]), trim0(dash(sk).split('-')[0]), dash(intyds).split('-')[0], dash(bu)]); }
 }
 for (const k of Object.keys(lead)) if (!lead[k].length) throw new Error('no rows parsed for ' + k);

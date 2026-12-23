@@ -7,6 +7,8 @@ description: GatorBait's senior sports graphic-design and art-direction skill fo
 
 Use this skill whenever GatorBait needs a visual asset or visual system: magazine cover, show thumbnail, broadcast graphic, social card, email hero, print/PDF page, promotional poster, scoreboard/data graphic, or campaign creative.
 
+For thumbnails and covers with words on them, start with [gatorbait-thumbnails](../gatorbait-thumbnails/SKILL.md) (Dec. 23, 2026).
+
 ## Brand look: gator scales on everything — owner standing order, Dec. 5, 2026
 
 Brenden: "I like the scales on everything that we do." Every new graphic uses the brand gator-scale background (`assets/brand/gatorbait-background-gator-scales-1920x1080.jpg`) with chrome and hot-orange display type and, when there is a photo, a glass photo panel. Never flat navy or clip art. Full rule: `docs/START-HERE.md` (Brand look). Models: `deploy/story-alert-magazine-card-20261203/cover.html`, `deploy/category-cards-20261205/card.html`.

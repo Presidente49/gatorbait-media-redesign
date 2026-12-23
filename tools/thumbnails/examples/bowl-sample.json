@@ -1,0 +1,13 @@
+{
+  "note": "Style sample only, not for publication. This photo already ran on the bowl story.",
+  "layout": "person",
+  "photo": "../../../deploy/ap-art-20261206/references/spears-florida-fsu-frame22-original.jpg",
+  "photoEvent": "Florida at Florida State",
+  "photoDate": "2026-11-27",
+  "face": [0.59, 0.22, 0.665, 0.375],
+  "credit": "Photo: Chris Spears, GatorBait Media",
+  "lines": [{ "text": "One more" }, { "text": "game", "hot": true }],
+  "plate": "Florida vs. Nebraska",
+  "wide": { "zoom": 1.9, "x": 47, "y": 24 },
+  "tall": { "zoom": 4.2, "x": 65, "y": 27 }
+}

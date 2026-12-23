@@ -4940,7 +4940,7 @@
   }
  ],
  "basketball": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-23",
   "note": "Added Nov. 30, 2026 (Brenden Martin, Nov. 29: \"Yes add basketball to the recruiting tracker\"). Read Nov. 30. Kept apart from `recruits` so the football lists and any page bundle already pinned are unchanged. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Signed is used where the school release exists and two named outlets report the signing. Minors: basketball facts only.",
   "teams": [
    {
@@ -5018,7 +5018,7 @@
         "nationalRank": 50,
         "positionRank": 7,
         "stateRank": 2,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/261877"
        }
       ],
@@ -5175,11 +5175,11 @@
     "classRanks": [
      {
       "service": "ESPN",
-      "rank": 8,
-      "readDate": "2026-11-30",
+      "rank": 7,
+      "readDate": "2026-12-23",
       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
       "classYear": 2027,
-      "note": "ESPN class rankings, Shane Laflin, Nov. 22: No. 8, previous ranking 8. The school release headline (Nov. 11) and WCJB say sixth; WRUF (Nov. 12) says No. 7. The page shows ESPN's own Nov. 22 figure."
+      "note": "ESPN class rankings, Dec. 9: No. 7, previous ranking 8. The school release headline (Nov. 11) and WCJB say sixth; WRUF (Nov. 12) says No. 7. The page shows ESPN's own figure."
      }
     ],
     "recruits": [
@@ -5200,7 +5200,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 26,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5268,7 +5268,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 48,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5336,7 +5336,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 61,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5404,7 +5404,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 70,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5459,6 +5459,13 @@
    }
   ],
   "sourcesRead": [
+   {
+    "label": "ESPN, Florida men and women, class of 2027 (re-read Dec. 23)",
+    "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+    "readDate": "2026-12-23",
+    "ok": true,
+    "result": "Women: No. 7, up from No. 8 (Dec. 9 update); same four players and top-100 ranks. Men: Awaka and Condon records still Signed with the same grades; Florida not in the Dec. 17 men's top 25. 247Sports pages were not readable, so their figures keep the Nov. 30 read date."
+   },
    {
     "label": "ESPN recruiting database, Florida men and women, class of 2027 (re-read Dec. 2)",
     "url": null,

@@ -1,7 +1,28 @@
 {
  "meta": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "latestMoves": [
+   {
+    "text": "Roster retention: TE Lacota Dippre announced his return for 2027",
+    "date": "2026-12-22",
+    "source": "SI",
+    "url": "https://sports.yahoo.com/college-football/articles/gators-sign-key-tight-end-205404037.html",
+    "readDate": "2026-12-23"
+   },
+   {
+    "text": "Roster retention: RB Duke Clark announced his return for 2027",
+    "date": "2026-12-22",
+    "source": "247Sports",
+    "url": "https://247sports.com/college/florida/article/florida-gators-football-duke-clark-announces-return-2027-season-294393391/",
+    "readDate": "2026-12-23"
+   },
+   {
+    "text": "Roster retention: Vernell Brown III, Jamari Lyons, Justin Williams, TJ Dice Jr. and Myles Johnson announced their returns for 2027",
+    "date": "2026-12-19",
+    "source": "FloridaGators.com",
+    "url": "https://floridagators.com/news/2026/12/19/football-carters-corner-brown-highlights-busy-day-of-gators-re-signings",
+    "readDate": "2026-12-22"
+   },
    {
     "text": "Roster retention: TE Heze Kent announced his return for 2027",
     "date": "2026-12-17",
@@ -213,6 +234,16 @@
   ],
   "schema": 1,
   "stories": [
+   {
+    "title": "Five more Gators re-sign Saturday as Florida's 2027 return count reaches 20",
+    "date": "2026-12-19",
+    "url": "https://www.gatorbaitmedia.com/post/five-more-gators-re-sign-saturday-as-florida-s-2027-return-count-reaches-20"
+   },
+   {
+    "title": "Recruiting Notebook: Tight end Heze Kent re-signs with Florida for 2027",
+    "date": "2026-12-17",
+    "url": "https://www.gatorbaitmedia.com/post/recruiting-notebook-tight-end-heze-kent-re-signs-with-florida-for-2027"
+   },
    {
     "title": "Who is back for 2027: the Gators' retention scoreboard",
     "date": "2026-12-17",
@@ -4295,8 +4326,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/274746",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida not in his school list"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: Undeclared"
     },
     {
      "service": "SI",
@@ -4356,8 +4387,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/261544",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: Undeclared"
     }
    ],
    "publicNote": "247Sports lists him on Florida's target board (\"Scout Look\")."
@@ -4411,8 +4442,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/259421",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: Undeclared"
     }
    ],
    "publicNote": "247Sports lists him on Florida's target board (\"Interested\")."
@@ -4467,8 +4498,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/267506",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Undecided; Florida in his school list"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: Undeclared"
     }
    ]
   },
@@ -4523,8 +4554,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/271217",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Florida verbal"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: listed among Florida's three 2028 commits"
     }
    ]
   },
@@ -4579,8 +4610,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/264915",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Florida verbal"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: listed among Florida's three 2028 commits"
     }
    ]
   },
@@ -4635,8 +4666,8 @@
     {
      "service": "ESPN",
      "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/272041",
-     "readDate": "2026-11-29",
-     "read": "recruit record: Florida verbal"
+     "readDate": "2026-12-23",
+     "read": "re-read Dec. 23: listed among Florida's three 2028 commits"
     }
    ]
   },
@@ -4909,7 +4940,7 @@
   }
  ],
  "basketball": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-23",
   "note": "Added Nov. 30, 2026 (Brenden Martin, Nov. 29: \"Yes add basketball to the recruiting tracker\"). Read Nov. 30. Kept apart from `recruits` so the football lists and any page bundle already pinned are unchanged. Rules: skills/gatorbait-writer/references/RECRUITING-DESK.md. Signed is used where the school release exists and two named outlets report the signing. Minors: basketball facts only.",
   "teams": [
    {
@@ -4987,7 +5018,7 @@
         "nationalRank": 50,
         "positionRank": 7,
         "stateRank": 2,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/college-sports/basketball/recruiting/player/_/id/261877"
        }
       ],
@@ -5144,11 +5175,11 @@
     "classRanks": [
      {
       "service": "ESPN",
-      "rank": 8,
-      "readDate": "2026-11-30",
+      "rank": 7,
+      "readDate": "2026-12-23",
       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
       "classYear": 2027,
-      "note": "ESPN class rankings, Shane Laflin, Nov. 22: No. 8, previous ranking 8. The school release headline (Nov. 11) and WCJB say sixth; WRUF (Nov. 12) says No. 7. The page shows ESPN's own Nov. 22 figure."
+      "note": "ESPN class rankings, Dec. 9: No. 7, previous ranking 8. The school release headline (Nov. 11) and WCJB say sixth; WRUF (Nov. 12) says No. 7. The page shows ESPN's own figure."
      }
     ],
     "recruits": [
@@ -5169,7 +5200,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 26,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5237,7 +5268,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 48,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5305,7 +5336,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 61,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5373,7 +5404,7 @@
         "service": "ESPN",
         "stars": null,
         "nationalRank": 70,
-        "readDate": "2026-11-30",
+        "readDate": "2026-12-23",
         "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings"
        }
       ],
@@ -5428,6 +5459,13 @@
    }
   ],
   "sourcesRead": [
+   {
+    "label": "ESPN, Florida men and women, class of 2027 (re-read Dec. 23)",
+    "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+    "readDate": "2026-12-23",
+    "ok": true,
+    "result": "Women: No. 7, up from No. 8 (Dec. 9 update); same four players and top-100 ranks. Men: Awaka and Condon records still Signed with the same grades; Florida not in the Dec. 17 men's top 25. 247Sports pages were not readable, so their figures keep the Nov. 30 read date."
+   },
    {
     "label": "ESPN recruiting database, Florida men and women, class of 2027 (re-read Dec. 2)",
     "url": null,

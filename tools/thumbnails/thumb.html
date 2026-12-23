@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>GatorBait thumbnail</title>
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(../../sports-live/gameday/fonts/BarlowCondensed-800.ttf)}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../../sports-live/gameday/fonts/BarlowCondensed-700.ttf)}
+*{box-sizing:border-box;margin:0}
+body{--or:#fa4616;--ink:#061e4d;background:var(--ink);font-family:"Barlow Condensed",sans-serif}
+#t{position:relative;width:var(--w);height:var(--h);overflow:hidden;background:var(--ink) url(../../assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover;isolation:isolate}
+#photo,#cut{position:absolute;inset:0;background-repeat:no-repeat}
+#cut{z-index:3}
+#shade{position:absolute;inset:0;z-index:1}
+#words{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:flex-start}
+.ln{display:block;white-space:nowrap;font-weight:800;line-height:.86;text-transform:uppercase;letter-spacing:-.012em;transform:skewX(-6deg);transform-origin:0 100%;color:#fff;
+ filter:drop-shadow(0 3px 0 #0a2a6e) drop-shadow(0 6px 0 #0a2466) drop-shadow(0 12px 16px #000a)}
+.ln.hot{color:var(--or);filter:drop-shadow(0 3px 0 #5c1503) drop-shadow(0 6px 0 #3d0e02) drop-shadow(0 12px 16px #000a)}
+#plate{margin-top:34px;background:#fff;color:var(--ink);font-weight:800;font-size:62px;line-height:1;padding:12px 30px 15px;border-left:14px solid var(--or);text-transform:uppercase;letter-spacing:.01em;box-shadow:0 10px 24px #0008}
+#brand{position:absolute;z-index:4;font-weight:800;font-size:58px;line-height:1;color:#fff;text-shadow:0 2px 10px #000b;letter-spacing:-.005em}
+#brand b{color:var(--or);font-weight:800}
+#credit{position:absolute;z-index:4;font-weight:700;font-size:24px;line-height:1;color:#fff;text-shadow:0 1px 6px #000,0 0 2px #000}
+/* wide */
+.wide #brand{left:64px;top:52px}.wide #credit{right:36px;bottom:30px}
+.wide.person #words{left:64px;bottom:76px;width:var(--col)}
+.wide.person #shade{background:linear-gradient(90deg,#04153af5 0%,#04153ae0 34%,#04153a70 54%,#04153a00 68%)}
+.wide.scene #words{left:64px;bottom:76px;width:var(--col)}
+.wide.scene #shade{background:linear-gradient(0deg,#030d25f2 0%,#030d25b0 34%,#030d2500 66%)}
+.wide.board #words{left:140px;right:140px;top:170px;bottom:90px;align-items:center;justify-content:center}
+/* tall: keep words out of the top 14% and bottom 20%, where phone apps put buttons */
+.tall #brand{left:64px;top:150px;font-size:76px}.tall #credit{left:64px;bottom:300px}
+.tall #words{left:64px;right:64px;bottom:390px}
+.tall #shade{background:linear-gradient(0deg,#04153af7 0%,#04153aeb 34%,#04153a00 60%)}
+.tall.board #words{align-items:center}
+</style><div id="t"><div id="photo"></div><div id="shade"></div><div id="words"></div><div id="cut"></div><div id="brand">GATOR<b>BAIT</b></div><div id="credit"></div></div></html>

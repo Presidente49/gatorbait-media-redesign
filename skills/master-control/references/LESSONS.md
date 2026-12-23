@@ -1131,3 +1131,12 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **The rule:** do not depend on one scrape. Plan the fallback first: the media bin, then Chris Spears frames. Do not try to get around the block.
 
 **Check:** the task names its photo source and its fallback before work starts.
+
+
+## A headline or speed fix is not done until the live page shows it (Dec. 23, 2026)
+
+**Trigger:** a smaller story headline was patched, read back correctly and never appeared, because `story-front.css` sits in the `gbmsf` CSS layer and an !important rule in a layer beats one outside it. The same day a Magazine speed change passed local tests and then scored 0.895 for layout shift in Google's test.
+
+**The rule:** to change story-page type, write inside `@layer gbmsf`. After any loader change, run PageSpeed on the live page with a new query string and read layout shift as well as speed. Roll back if either gets worse.
+
+**Check:** a live screenshot shows the change, and the before and after numbers include layout shift.

@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {check} from './make.mjs';
+const good=JSON.parse(fs.readFileSync(new URL('./examples/bowl-sample.json',import.meta.url)));
+const has=(change,re)=>assert.match(check({...good,...change}).join('\n'),re);
+test('samples pass',()=>{assert.deepEqual(check(good),[]);assert.deepEqual(check(JSON.parse(fs.readFileSync(new URL('./examples/board-sample.json',import.meta.url)))),[])});
+test('six words fail',()=>has({lines:[{text:'one two three four five six'}]},/6 words/));
+test('missing credit fails',()=>has({credit:''},/credit/));
+test('missing face box fails',()=>has({face:null},/face/));
+test('Ole Miss photo fails',()=>{has({photoDate:'2026-09-26'},/Ole Miss/);has({photoEvent:'Florida vs. Ole Miss'},/Ole Miss/)});
+test('quote needs a source',()=>has({lines:[{text:'“Never seen it”'}]},/quoteSource/));
+test('two orange lines fail',()=>has({lines:[{text:'a',hot:true},{text:'b',hot:true}]},/orange/));

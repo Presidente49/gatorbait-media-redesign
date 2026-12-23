@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T08:17:15.259Z",
+ "generatedAt": "2026-12-23T12:17:53.829Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-23T08:17:15.259Z",
+  "checkedAt": "2026-12-23T12:17:53.829Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 3
   },
   {
    "id": "floridagators",
@@ -49,5 +47,104 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "QB Iamaleava, who drove UCLA to 4-0 start, returning for 2027",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "South Dakota AD apologizes for message blasting football players' transfer plans",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Iowa returning TE Vonnahme, other draft-eligible team stars for '27",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50864366/iowa-returning-te-vonnahme-others-2027-seasons",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Entz, Wake Forest to add Fresno State's Benedetto as defensive coordinator",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: UNC luring Ole Miss' Thomas for GM role after Lombardi exit, inquiry",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50861509/sources-north-carolina-finalizing-austin-thomas-hire-gm",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Notre Dame backup WR Saldate faces misdemeanor charges following OWI arrest",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50864187/notre-dame-receiver-logan-saldate-arrested-charged-owi",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "🤔 The Protect College Sports Act has passed. What does it actually do?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+   "publishedAt": "2026-12-23T12:08:18.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "publishedAt": "2026-12-23T05:23:48.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl MVPs: Georgia Southern gets past Toledo in the Cure Bowl",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2026-12-23T05:09:37.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+   "publishedAt": "2026-12-23T02:25:25.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+   "publishedAt": "2026-12-21T18:08:32.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Georgia moves to odds-on favorite to win the 2027 CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
+   "publishedAt": "2026-12-21T18:08:32.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

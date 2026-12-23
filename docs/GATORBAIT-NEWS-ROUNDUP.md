@@ -51,3 +51,14 @@ Brenden: "Your schedule should be looking at the most recent news on X and verif
 6. In the #34 receipt, name the outlet that confirmed each item and count the X leads that were dropped.
 
 This rule applies to every scheduled news task: the daily roundup, the morning note and the news check.
+
+## Titles for Google News (Brenden, Dec. 23, 2026)
+
+Brenden: "We gotta start optimizing our titles for Google News." Applies to every post, not only the roundup.
+
+1. Every post gets its own search title (SEO title), 60 characters or fewer, no "| GatorBait Media" suffix.
+2. Say who and what: "Florida" or "Gators" plus the sport or the person's name, then the news. Put the name and the number first ("Iwuchukwu scores 30, Florida women beat FAMU 94-48").
+3. No "LIVE NOW" once the show is over. Show posts name the topic, not the guest list.
+4. Columns keep the writer's own headline on the page. The search title carries the plain version.
+5. Write a 120 to 160 character description for every post; do not let the excerpt stand in.
+6. Only facts that are in the story. No teasing or question-mark bait in the search title.

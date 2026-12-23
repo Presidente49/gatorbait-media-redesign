@@ -1,0 +1,6 @@
+<!-- GBM_FIND_V1 rollback: disable this embed --><script id="gbm-find-loader">(function(){var W=window,D=document,on=0,H=['cdn','gcore','fastly'],i=0;if(W.__GBM_FIND_L__)return;W.__GBM_FIND_L__=1;
+function get(b){if(on)return;on=1;var s=D.createElement('script');s.src='https://'+H[i]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__PIN__/deploy/section-pages-v1/find-anything.js';s.onload=function(){W.GBMFind.open(b)};s.onerror=function(){on=0;s.remove();++i<H.length?get(b):location.assign('/search')};D.head.appendChild(s)}
+W.GBMFind={open:get};
+D.addEventListener('click',function(e){if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var a=e.composedPath&&e.composedPath().filter(function(n){return n.matches&&n.matches('a[href*="#gbm-lp-search"],[data-gbm-find]')})[0];if(!a)return;e.preventDefault();e.stopImmediatePropagation();W.GBMFind.open(a)},true);
+function hash(){if(/^#(gbm-lp-search|find)$/.test(location.hash))W.GBMFind.open()}
+D.readyState==='loading'?D.addEventListener('DOMContentLoaded',hash):hash();W.addEventListener('hashchange',hash)})();</script>

@@ -1,0 +1,7 @@
+html.gs-on #gbm-np,html.gs-on #gbm-sn,html.gs-on #gbm-lp,html.gs-on #gbm-lf{display:none!important}
+html.gs-on [data-hook=feed-page-root]{position:relative!important;height:1px!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;clip-path:inset(50%)!important;pointer-events:none!important}
+html.gs-on #gbm-sh-football .s-top .s-wrap>div:first-child,html.gs-on #gbm-sh-womens-basketball .s-top .s-wrap>div:first-child,html.gs-on #gbm-bb .b-top .b-wrap>div:first-child,html.gs-on #gbm-sh-football-stories,html.gs-on #gbm-sh-womens-basketball-stories,html.gs-on #gbm-bb-stories{display:none!important}
+html.gs-on :is(#gbm-sh-football,#gbm-sh-womens-basketball) .s-top .s-wrap,html.gs-on #gbm-bb .b-top .b-wrap{display:block!important}
+html.gs-on,html.gs-on body{overflow-x:clip!important}
+html.gs-on :is(#site-root,#SITE_PAGES,#SITE_PAGES_TRANSITION_GROUP,#masterPage,#PAGES_CONTAINER){overflow:visible!important}
+#gbm-sec{background:#fff!important;max-width:100vw!important}

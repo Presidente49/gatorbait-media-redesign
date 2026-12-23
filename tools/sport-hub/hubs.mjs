@@ -16,7 +16,7 @@ export const HUBS = {
       ...common, key: 'football', route: CAT + 'gator-football', title: 'Florida Gators football', shortName: 'football', kicker: 'Gator football hub', nameHtml: 'Florida Gators<br>Football',
       lede: 'Live score, schedule and TV, season stats and the full roster for Jon Sumrall’s Florida Gators, with GatorBait’s coverage below.',
       espn: { path: 'football/college-football', sport: 'football', league: 'college-football', web: 'college-football' },
-      minGames: 8, rosterClip: 24, seasonLabel: '2026 season', schedHeading: 'Florida football schedule, results and TV', schedSource: 'ESPN. TV listings are ESPN’s current data and can change.',
+      timeNote: 'Times Eastern. An opponent’s ranking is the one ESPN lists for that game.', minGames: 8, rosterClip: 24, seasonLabel: '2026 season', schedHeading: 'Florida football schedule, results and TV', schedSource: 'ESPN. TV listings are ESPN’s current data and can change.',
       statsHeading: 'Florida football season stats', rosterHeading: '2026 Florida football roster', rosterUrl: 'https://floridagators.com/sports/football/roster', rosterLink: '/roster', storiesHeading: 'Latest Florida football coverage',
       feedCategory: 'Gator Football', liveFiles: [{ file: 'florida-roster.json', kind: 'roster' }, { file: 'hub-data/football-uf-stats.json', kind: 'stats' }],
       posNames: { QB: 'quarterback', RB: 'running back', WR: 'wide receiver', TE: 'tight end', OL: 'offensive lineman', DL: 'defensive lineman', ILB: 'inside linebacker', JACK: 'jack linebacker', CB: 'cornerback', S: 'safety', STAR: 'star', K: 'kicker', P: 'punter', LS: 'long snapper' },

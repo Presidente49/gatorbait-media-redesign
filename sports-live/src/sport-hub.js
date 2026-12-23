@@ -40,6 +40,11 @@
     });
     return out;
   }
+  // An injury or availability note is only current if it was written after the last game Florida finished.
+  function availCurrent(updated, games) {
+    var last = 0; (games || []).forEach(function (g) { if (g.state === 'post') last = Math.max(last, Date.parse(g.date) || 0); });
+    return Date.parse(updated) > last;
+  }
   /*NORM-END*/
 
   /*STATS*/
@@ -104,7 +109,8 @@
   function timeLabel(g) { return g.timeText != null && g.fgDay ? (g.timeText || 'Time TBA') : g.tbd ? 'Time TBA' : apTime(et(g.date)) + ' ET'; }
   function dayOf(g) { return g.fgDay ? g.fgDay : (function (p) { return p.y + '-' + (p.m < 9 ? '0' : '') + (p.m + 1) + '-' + (p.d < 10 ? '0' : '') + p.d; })(et(g.date)); }
   function todayKey() { var p = et(Date.now()); return p.y + '-' + (p.m < 9 ? '0' : '') + (p.m + 1) + '-' + (p.d < 10 ? '0' : '') + p.d; }
-  function isPast(g) { return g.state === 'post' || (g.fgDay ? dayOf(g) < todayKey() : false); }
+  // A stored game still marked 'pre' long after kickoff is over, even if no live data arrived to say so; never show it as next.
+  function isPast(g) { return g.state === 'post' || (g.fgDay ? dayOf(g) < todayKey() : g.state !== 'in' && new Date(g.date).getTime() + (g.tbd ? 30 : 6) * 36e5 < Date.now()); }
   function site(g) { return g.where === 'away' ? 'at' : 'vs.'; }
   function siteWord(g) { return g.where === 'home' ? 'Home' : g.where === 'away' ? 'Away' : 'Neutral'; }
   function tvOf(g) { return g.tv && g.tv.length ? g.tv.join(', ') : 'TV TBA'; }
@@ -378,11 +384,14 @@
   function getJson(urls, i) { i = i || 0; if (i >= urls.length) return Promise.reject(0); return fetch(urls[i], { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return getJson(urls, i + 1); }); }
   function refreshEspn() {
     if (!ESPN) return Promise.resolve();
-    return Promise.all([getJson(ESPN.map(function (b) { return b + '/teams/57/schedule'; })).catch(function () { return null; }), getJson(ESPN.map(function (b) { return b + '/rankings'; })).catch(function () { return null; })]).then(function (r) {
-      if (!r[0] || !onRoute()) return;
-      var g = normSchedule(r[0], D.games);
-      if (g.length < CFG.minGames) return;
-      D.games = g; D.rank = normRank(r[1], D.rank); D.fetchedAt = new Date().toISOString(); repaintAll(); bbCatchUp();
+    // ESPN's default schedule is only the current season type (bowl season returns the bowl alone), so ask for the regular season and the postseason and join them.
+    var part = function (t) { return getJson(ESPN.map(function (b) { return b + '/teams/57/schedule?seasontype=' + t; })).catch(function () { return null; }); };
+    return Promise.all([part(2), part(3), getJson(ESPN.map(function (b) { return b + '/rankings'; })).catch(function () { return null; })]).then(function (r) {
+      if (!onRoute()) return;
+      if (r[2]) D.rank = normRank(r[2], D.rank);
+      var g = r[0] && r[1] ? normSchedule({ events: (r[0].events || []).concat(r[1].events || []) }, D.games) : [];
+      if (g.length < CFG.minGames) { repaintAll(); return; }
+      D.games = g; D.fetchedAt = new Date().toISOString(); repaintAll(); bbCatchUp();
     }).catch(function () {});
   }
   function bbCatchUp() {
@@ -419,16 +428,16 @@
     (CFG.liveFiles || []).forEach(function (f) {
       fetch(DATA_BASE + f.file + '?cb=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
         if (!onRoute() || !D) return;
-        if (f.kind === 'roster' && j.players && j.updated && j.updated !== D.rosterStamp) {
+        if (f.kind === 'roster' && j.players && j.updated && !(Date.parse(j.updated) <= Date.parse(D.rosterStamp))) {
           D.roster = j.players.map(function (p) { return { no: p.no, name: p.name, pos: p.pos, cls: p.yr, ht: p.ht, wt: p.wt, home: p.home, school: p.school, prev: String(p.prev || '').replace(/^Previous School:\s*/, ''), img: p.img, url: p.url }; });
-          D.status = j.status || {}; D.availability = j.availability || {}; D.rosterStamp = j.updated; D.rosterUpdated = j.updatedLabel || D.rosterUpdated;
-          var a = document.getElementById(ROOT + '-avail'), t = document.createElement('div'); t.innerHTML = availSec(D); if (a && t.firstChild) a.replaceWith(t.firstChild);
+          var cur = availCurrent(j.updated, D.games); D.status = cur && j.status || {}; D.availability = cur && j.availability || {}; D.rosterStamp = j.updated; D.rosterUpdated = j.updatedLabel || D.rosterUpdated;
+          var a = document.getElementById(ROOT + '-avail'), t = document.createElement('div'); t.innerHTML = availSec(D); if (a) { if (t.firstChild) a.replaceWith(t.firstChild); else a.remove(); } else if (t.firstChild && HUB) { var seo = HUB.querySelector('.s-seo'); if (seo) seo.parentNode.insertBefore(t.firstChild, seo); }
           repaintRoster();
         }
         if (f.kind === 'bb' && j.bb && j.bb.updated && D.bb && j.bb.updated !== D.bb.updated) {
           D.bb = j.bb; var sb = document.getElementById(ROOT + '-stats'), t3 = document.createElement('div'); t3.innerHTML = bbStatsSec(D); if (sb && t3.firstChild) sb.replaceWith(t3.firstChild);
         }
-        if (f.kind === 'stats' && j.tiles && j.updated && D.stats && j.updated !== D.stats.updated) {
+        if (f.kind === 'stats' && j.tiles && j.updated && D.stats && !(Date.parse(j.updated) <= Date.parse(D.stats.updated))) {
           D.stats = { tiles: j.tiles, teamRows: j.teamRows, lead: j.lead, through: j.through, updatedLabel: j.updatedLabel, updated: j.updated, src: j.src, source: j.source };
           var s = document.getElementById(ROOT + '-stats'), t2 = document.createElement('div'); t2.innerHTML = statsSec(D); if (s && t2.firstChild) s.replaceWith(t2.firstChild);
         }

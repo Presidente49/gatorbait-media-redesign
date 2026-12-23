@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T18:15:12.715Z",
+ "generatedAt": "2026-12-23T19:11:29.300Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-23T18:15:12.715Z",
+  "checkedAt": "2026-12-23T19:11:29.300Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Iwuchukwu scores 30 as Florida women beat Florida A&M 94-48",
-   "link": "https://www.gatorbaitmedia.com/post/iwuchukwu-scores-30-florida-women-beat-florida-am-94-48",
-   "publishedAt": "2026-12-23T02:14:07.000Z"
+   "title": "Saban to be honored at Spurrier Awards; Sumrall is a finalist",
+   "link": "https://www.gatorbaitmedia.com/post/spurrier-awards-2027-saban-legend-coach-sumrall-finalist",
+   "publishedAt": "2026-12-23T19:09:52.000Z"
   },
   "problems": []
  },
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 3
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,104 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Highly coveted Cal QB Sagapolutele plans to enter transfer portal, sources say",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50866927/sources-cal-qb-sagapolutele-plans-enter-transfer-portal",
-   "publishedAt": "2026-12-23T17:59:32.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🏈 The 26 best last-second endings since 2000",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
-   "publishedAt": "2026-12-23T17:59:32.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Hoosiers star receiver Becker taking next step, entering NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "FBS schools owe $148 million to ex-head coaches this season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50867220/fbs-schools-owe-148-million-ex-head-football-coaches-season",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "UCLA hoops coach rips 'discriminatory' PCSA: Isn't football, 'so nobody cares'",
-   "source": "ESPN",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Kinne, candidate for Ole Miss OC, gets deal to remain Texas State HC",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50867085/gj-kinne-gets-new-deal-texas-state-hc-sources-say",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "QB Iamaleava, who drove UCLA to 4-0 start, returning for 2027",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "South Dakota AD apologizes for message blasting football players' transfer plans",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "publishedAt": "2026-12-23T17:59:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Best available in the portal: JKS lands as No. 1 QB",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-   "publishedAt": "2026-12-23T16:26:46.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Five fits for Cal QB Jaron-Keawe Sagapolutele in transfer portal",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits",
-   "publishedAt": "2026-12-23T16:26:46.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "No panic: Miami has managed to stay calm in the clutch all season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50849319/miami-hurricanes-first-round-clutch-cfp",
-   "publishedAt": "2026-12-23T14:35:34.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Georgia moves to odds-on favorite to win the 2027 CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

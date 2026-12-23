@@ -25,3 +25,7 @@ Google names the next two fixes: server response (about 1.9 s) and render-blocki
 ## Follow-up: menu text (518e8bcf r7)
 
 The "Free email" text sat high in its box and "Store" printed at 16 px next to 13 px items. A menu rule in `gbm-nav-v2` with five placeholder IDs outranked ours. r7 uses a stronger selector, desktop only (1101 px and up). Rollback: `518e8bcf-r6.html`.
+
+## Follow-up: desktop photo crops (518e8bcf r8)
+
+At 1101 px and up the lead photo and the two "From the desk" photos show at 16:9. The old side box was 376x139, which cut off heads and headline art. Rollback: `518e8bcf-r7.html`.

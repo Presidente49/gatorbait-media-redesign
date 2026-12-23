@@ -189,3 +189,6 @@ R .rb .rb-join h2{font-size:64px}
 @media(min-width:900px) and (max-width:1100px){R .rb .rb-cover{grid-template-columns:400px minmax(0,1fr)}R .rb h1{font-size:50px}R .rb .rb-toc ul{grid-template-columns:1fr}R .rb .rb-names{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){R .rb *{transition:none!important}}
 @media print{R .rb .rb-glass{-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* assets/sitewide-type.css sets Barlow with !important on every heading, link, p and span of #gbm-magazine-page. Win it back for display type. */
+R .rb :is(h1,h2,h3,.rb-k,.rb-btn,.rb-name,.rb-sig,blockquote p),R .rb :is(h1,h2,h3,.rb-btn) :is(span,strong,em,b),R .rb .rb-mast a,R .rb .rb-mast a b,R .rb .rb-toc b,R .rb .rb-days b{font-family:var(--co)!important}
+R .rb :is(h1,h2,h3){letter-spacing:-.005em!important}

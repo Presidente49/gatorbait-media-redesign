@@ -21,8 +21,9 @@
       var it = items[i];
       function g(t) { var e = it.getElementsByTagName(t)[0]; return e ? e.textContent.trim() : ''; }
       var enc = it.getElementsByTagName('enclosure')[0], link = g('link');
-      if (!link || !g('title')) continue;
-      out.push({ t: g('title'), l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: enc ? enc.getAttribute('url') : '' });
+      var title = g('title').replace(/&(?:amp|#0*38|#x0*26);/gi, '&');
+      if (!link || !title || /^LIVE NOW:/i.test(title)) continue; // the live show has its own player
+      out.push({ t: title, l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: enc ? enc.getAttribute('url') : '' });
     }
     return out;
   }

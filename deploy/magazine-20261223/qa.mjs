@@ -11,7 +11,7 @@ const R = 'sports-live/magazine-rulebook', bundle = readFileSync(R + '.js', 'utf
 const strip = existsSync('sports-live/magazine-latest.js') ? readFileSync('sports-live/magazine-latest.js', 'utf8') : '';
 const posts = [issue.bill, issue.buddy.lead, ...issue.buddy.items, issue.franz.lead, ...issue.franz.items, ...issue.hoops.items, issue.back, issue.bowls];
 const item = (t, l) => `<item><title>${t}</title><link>https://www.gatorbaitmedia.com${l}</link><pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate></item>`;
-const feed = '<?xml version="1.0"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>' + posts.map((p) => item(p.title, p.url)).join('') + [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => item('Other story ' + n, '/post/other-' + n)).join('') + '</channel></rss>';
+const feed = '<?xml version="1.0"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>' + posts.map((p) => item(p.title, p.url)).join('') + [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => item((n === 1 ? 'LIVE NOW: ' : n === 2 ? 'Florida A&amp;#38;M ' : '') + 'Other story ' + n, '/post/other-' + n)).join('') + '</channel></rss>';
 const browser = await chromium.launch(process.env.HTTPS_PROXY ? { proxy: { server: process.env.HTTPS_PROXY } } : {});
 const fails = [], report = [];
 for (const [w, h] of [[320, 700], [390, 844], [430, 932], [820, 1180], [1366, 900]]) {
@@ -29,6 +29,7 @@ for (const [w, h] of [[320, 700], [390, 844], [430, 932], [820, 1180], [1366, 90
     return route.continue();
   });
   await page.goto('https://www.gatorbaitmedia.com/magazine', { waitUntil: 'load' }); await page.waitForSelector('#gbm-magazine-page .rb', { timeout: 15000 });
+  await page.addStyleTag({ content: readFileSync('assets/sitewide-type.css', 'utf8') }); // live pages load this; it sets Barlow with !important
   const early = hits.filter((u) => /static\.wixstatic\.com\/media\/(?!d3cfa5_95dd8a25)/.test(u)).length;
   await page.evaluate(async () => { const im = [...document.querySelectorAll('#gbm-magazine-page img')]; im.forEach((i) => { i.loading = 'eager'; }); await Promise.all(im.map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))); await document.fonts.ready; });
   const before = await page.evaluate(() => document.querySelectorAll('#gbm-magazine-page img').length);
@@ -51,6 +52,8 @@ for (const [w, h] of [[320, 700], [390, 844], [430, 932], [820, 1180], [1366, 90
       strip: [...document.querySelectorAll('#gbm-latest-strip .ml-row')].map((a) => new URL(a.href).pathname), text: rb.innerText, edition: window.__GBM_MAG_EDITION__, title: document.title };
   });
   const bad = (m) => fails.push(w + ': ' + m);
+  const wide = await page.evaluate(() => [...document.querySelectorAll('#gbm-magazine-page .rb :is(h1,h2,h3,.rb-k,.rb-btn,.rb-name,.rb-sig,blockquote p)')].filter((e) => !/^"?Barlow Condensed/.test(getComputedStyle(e).fontFamily)).map((e) => e.textContent.slice(0, 30)));
+  if (wide.length) bad('display type lost Barlow Condensed: ' + wide.slice(0, 5).join(' | '));
   if (r.scroll > r.vw) bad('sideways scroll ' + r.scroll); for (const k of ['over', 'clipped', 'tiny', 'taps', 'dead']) if (r[k].length) bad(k + ' ' + r[k].join(' | '));
   if (r.fonts.some((f) => !/^Barlow( Condensed)?$/.test(f))) bad('fonts ' + r.fonts);
   r.imgs.forEach((i) => { if (!i[1]) bad('image not loaded ' + i[0]); if (!i[2]) bad('no alt ' + i[0]); });

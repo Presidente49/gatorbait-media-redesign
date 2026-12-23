@@ -38,3 +38,16 @@ Fetch the post with a phone UA and a Googlebot UA and grep for facts that exist 
 
 ## Rollback (ungate)
 One `PATCH /blog/v3/draft-posts/{id}` with `{draftPost:{id, memberId, pricingPlanIds: [], richContent:{nodes}}, action:"UPDATE_PUBLISH"}` after a GET (stop if `hasUnpublishedChanges`). Then reload logged out and confirm the full text shows. That edit fires no new email.
+
+## News gathering: X first, then verify (Brenden, Dec. 23, 2026)
+
+Brenden: "Your schedule should be looking at the most recent news on X and verifying that on FloridaGators.com or ESPN or On3 or whatever other sources of truth we have." Then: "Add The Athletic."
+
+1. Start on X. Read the newest posts about Florida Gators sports from the last 24 hours (official Florida team accounts, established beat and national reporters) and list what is new.
+2. An X post is a lead, never a source. Use an item only after you confirm it yourself on a source of truth: FloridaGators.com, ESPN, On3 or The Athletic.
+3. Recruiting and transfer portal items need two of those outlets. Scores and stats come only from ESPN or FloridaGators.com.
+4. Drop anything you cannot confirm. Do not print rumors.
+5. No outside links in the post. Never Gator Country.
+6. In the #34 receipt, name the outlet that confirmed each item and count the X leads that were dropped.
+
+This rule applies to every scheduled news task: the daily roundup, the morning note and the news check.

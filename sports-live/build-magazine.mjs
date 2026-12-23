@@ -47,7 +47,10 @@ const DUKE = !POSTGAME && VARIANT === 'duke' && issue.layout === 'pregame' && is
 // still-to-sign lists and the count come from issue.data (recruiting/recruits.json cut down by deploy/signing-day-magazine-20261202/build_issue.py) and are refreshed in the browser
 // from the Recruiting tracker's feed. This edition must not carry #pm-cover, .pm-capb or .pm-wrap: the Duke Game Center embed mounts on those.
 const SIGNING = !POSTGAME && VARIANT === 'signing' && issue.layout === 'pregame' && issue.edition === 'signing';
-const css = (read('sports-live/src/magazine.css') + read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css') + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '') + (DUKE ? read('sports-live/src/magazine-pregame-standards.css') + read('sports-live/src/magazine-duke.css') : '') + (SIGNING ? read('sports-live/src/magazine-duke.css') + read('sports-live/src/magazine-signing.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
+// "New Rules. Same Swamp." (Dec. 23, 2026): src/magazine-rulebook.{js,css} draw the whole page on the shared runtime (src/magazine.js: mount, routing, safeUrl). No feed, countdown,
+// football pregame code or photo-credit table is bundled, so the page is about a third of the other editions. The bundle also carries the no-outbound-links backstop.
+const RULEBOOK = !POSTGAME && VARIANT === 'rulebook' && issue.layout === 'pregame' && issue.edition === 'rulebook';
+const css = (RULEBOOK ? read('sports-live/src/magazine-rulebook.css').replace(/(^|[},])R(?=[ {])/gm, '$1#gbm-magazine-page.mz26') : read('sports-live/src/magazine.css') + (RULEBOOK ? '' : read(POSTGAME ? 'sports-live/src/magazine-postgame.css' : 'sports-live/src/magazine-pregame.css')) + (NEWS ? read('sports-live/src/magazine-news.css') : '') + (STANDARDS ? read('sports-live/src/magazine-pregame-standards.css') : '') + (VIDEOS ? read('sports-live/src/magazine-pregame-videos.css') : '') + (FSU_STORIES ? read('sports-live/src/magazine-fsu-stories.css') : '') + (FSU_ED ? read('sports-live/src/magazine-fsu-postgame.css') : '') + (DUKE ? read('sports-live/src/magazine-pregame-standards.css') + read('sports-live/src/magazine-duke.css') : '') + (SIGNING ? read('sports-live/src/magazine-duke.css') + read('sports-live/src/magazine-signing.css') : '')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n').trim();
 // capture.js goes first: magazine.js mounts synchronously at its end, and the postgame signup needs window.GBM_CAPTURE by then.
 const runtimeBase = (POSTGAME ? read('sports-live/src/capture.js') + '\n;' : '') + read('sports-live/src/magazine.js') + read('sports-live/src/magazine-feed.js') + read('sports-live/src/magazine-pregame.js') +
   (POSTGAME ? '\n' + read('sports-live/src/magazine-postgame.js') : '');
@@ -58,7 +61,7 @@ const baseRuntime = VARIANT === 'wednesday' ? runtimeBase.replace('Six complete 
   // its kickoff countdown (the only timer: one tick a minute, cleared on remount, blank after kickoff) and the membership block.
   NEWS ? newsRuntime(runtimeBase + '\n' + read('sports-live/src/magazine-news.js')) :
   STANDARDS ? standardsRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : runtimeBase;
-const runtime = SIGNING ? signingRuntime(runtimeBase) : DUKE ? dukeRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : FSU_ED ? fsuEditorialRuntime(baseRuntime) : baseRuntime;
+const runtime = RULEBOOK ? rulebookRuntime(read('sports-live/src/magazine.js')) : SIGNING ? signingRuntime(runtimeBase) : DUKE ? dukeRuntime(runtimeBase + read('sports-live/src/magazine-pregame-standards.js')) : FSU_STORIES ? fsuStoriesRuntime(baseRuntime + read('sports-live/src/magazine-fsu-stories.js')) : VIDEOS ? videosRuntime(baseRuntime + read('sports-live/src/magazine-pregame-videos.js')) : FSU_ED ? fsuEditorialRuntime(baseRuntime) : baseRuntime;
 // The FSU web issue links to Wix for the articles. Keep the complete source manuscripts for print and editorial use.
 const readerIssue = FSU_STORIES ? fsuArticleIndex(issue) : issue;
 function fsuArticleIndex(data) {
@@ -96,6 +99,17 @@ function signingRuntime(code) {
   const out = code + '\n' + duke.slice(a, b) + read('sports-live/src/magazine-signing.js');
   if (/pm-cover|pm-capb|pm-wrap/.test(read('sports-live/src/magazine-signing.js'))) throw new Error('Signing Day: the page must not name the Game Center mount points');
   return out;
+}
+// Rulebook: keep the shared runtime, drop the weekly issue's sections (this page draws its own) and route the render and start hooks. Every cut and hook must match exactly once.
+function rulebookRuntime(code) {
+  const once = (mark) => { if (code.split(mark).length !== 2) throw new Error('Rulebook: block not found exactly once: ' + mark); return code.indexOf(mark); };
+  const a = once('  /* ---------- Sections. Each returns'), b = once('  function render(D) {'), c = once('    var stories=D.stories||[], L=D.labels||{};'), d = once('  /* ---------- Lifecycle ---------- */');
+  if (!(a < b && b < c && c < d)) throw new Error('Rulebook: blocks out of order');
+  code = code.slice(0, a) + code.slice(b, c) + "    return '';\n  }\n  var passportCleanup = function () {};\n\n" + code.slice(d);
+  for (const [from, to] of [['return renderPregame(D);', 'return renderRulebook(D);'], ["    if (D.layout === 'pregame') pgStart(m);\n", ''], ["    if (D.layout === 'postgame') pmStart(m);\n", ''], ['    passport(m, D);\n', '']]) { once(from); code = code.replace(from, to); }
+  const patch = read('tools/no-outbound-links/patch_bundle.py'), p = patch.indexOf('BACKSTOP = MARK + r"""'), q = patch.indexOf('"""', p + 23);
+  if (p < 0 || q < p) throw new Error('Rulebook: outbound backstop not found');
+  return code + '\n' + read('sports-live/src/magazine-rulebook.js') + '/*GBM-NO-OUTBOUND*/' + patch.slice(p + 23, q);
 }
 function fsuStoriesRuntime(code) {
   if (!STANDARDS || issue.liveFeed !== false || issue.videos || issue.cards) throw new Error('FSU story-first requires standards, liveFeed:false and no video/card blocks');
@@ -141,7 +155,7 @@ function standardsRuntime(code) {
   return code;
 }
 // Photo credits the homepage already verified (front-page.config.json), so the live card refresh can credit a new card's photo.
-const credits = JSON.parse(read('sports-live/front-page.config.json')).credits || {};
+const credits = RULEBOOK ? {} : JSON.parse(read('sports-live/front-page.config.json')).credits || {};
 // Every edition repeats these page selectors hundreds of times. Store each as one character and
 // expand it before injection, preserving the exact CSS bytes. A literal token in future source
 // falls back to plain CSS rather than changing its meaning; the normal size budget still applies.

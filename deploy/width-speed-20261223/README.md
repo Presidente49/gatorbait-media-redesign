@@ -21,3 +21,7 @@ Roll back by restoring the matching file in `rollback/` to that embed, with the 
 Local slow-phone tests had shown the homepage going from 9.0 s to between 5.6 and 8.0 s. **Google's test does not confirm a homepage gain.** The Magazine change (`1dd74333` r213) was rolled back the same afternoon; r214 matches `deploy/magazine-20261223/1dd74333-new.html`.
 
 Google names the next two fixes: server response (about 1.9 s) and render-blocking files (about 0.9 s). Both come from the size of the Wix page, about 2.6 MB of HTML, so the next real gain is removing unused page content and unused Wix apps.
+
+## Follow-up: menu text (518e8bcf r7)
+
+The "Free email" text sat high in its box and "Store" printed at 16 px next to 13 px items. A menu rule in `gbm-nav-v2` with five placeholder IDs outranked ours. r7 uses a stronger selector, desktop only (1101 px and up). Rollback: `518e8bcf-r6.html`.

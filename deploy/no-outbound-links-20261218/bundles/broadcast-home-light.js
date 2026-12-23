@@ -750,7 +750,10 @@ return front.concat(ordered.filter(function(f){var path=storyPath(f[2]);return!u
 /* Default owner order, Nov. 10: newest-first by first-published date outside an active dated package. No writer or staff grouping.
    (Replaces the Oct. 27 "named writers first" rule.) The current nine are chosen newest-first, then ordered the same way. */
 function homepageStories(records){
-var seen={},t=Date.now(),current=(records||[]).slice().sort(function(a,b){return b[0]-a[0];}).filter(function(f){var h=storyPath(f[2]);if(!f[0]||f[0]>t+DAY||!h||seen[h])return false;seen[h]=true;return true;}).slice(0,9);
+var seen={},t=Date.now(),current=(records||[]).slice().sort(function(a,b){return b[0]-a[0];}).filter(function(f){var h=storyPath(f[2]);if(!f[0]||f[0]>t+DAY||!h||seen[h]||/^LIVE NOW:/i.test(f[1]))return false;seen[h]=true;return true;}).slice(0,9);
+// Owner order, Dec. 22: the live show has its own player, so it never takes a story slot. Buddy Martin's or Franz Beard's newest story from the last 16 hours leads; otherwise the newest story does.
+var writer=current.findIndex(function(f){return/buddy m|franz b/i.test(f[3])&&t-f[0]<576e5;});
+if(writer>0)current.unshift(current.splice(writer,1)[0]);
 // Wednesday's editor-selected lead. Keep the rest of the feed in first-publication order.
 if(t>=Date.parse('2026-12-16T05:00:00Z')&&t<Date.parse('2026-12-17T05:00:00Z')){
   var leadIndex=current.findIndex(function(row){return storyPath(row[2])==='/post/thoughts-of-the-day-december-16-2026';});

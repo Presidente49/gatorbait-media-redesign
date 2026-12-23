@@ -1,0 +1,36 @@
+{
+  "asOf": "2026-12-22",
+  "sources": "Returns: FloridaGators.com (Dec. 19 list) plus Duke Clark's own announcement (Dec. 22). 2026 stats: FloridaGators.com cumulative statistics through Nov. 30.",
+  "returning": [
+    ["Aaron Philo","QB","QB","1,854 pass yds, 9 TD"],
+    ["Duke Clark","RB","RB","374 rush yds, 3 TD","New today"],
+    ["London Montgomery","RB","RB","514 kick-return yds"],
+    ["Vernell Brown III","WR","WR","271 rec yds, 2 punt-return TD"],
+    ["Bailey Stockton","WR","WR","43 catches, 432 yds"],
+    ["Justin Williams","WR","WR","4 catches, 30 yds"],
+    ["Marquez Daniel","WR","WR",""],
+    ["Evan Chieca","TE","TE","2 catches, 30 yds"],
+    ["Heze Kent","TE","TE",""],
+    ["Jason Zandamela","OL","OL",""],
+    ["TJ Dice Jr.","OL","OL",""],
+    ["Jayden Woods","EDGE","EDGE","10 sacks, 14 TFL"],
+    ["Brendan Bett","DL","DL","37 tackles, 7.5 TFL"],
+    ["DK Kalu","DL","DL","2.5 TFL, 1.5 sacks"],
+    ["Jamari Lyons","DL","DL","5 tackles"],
+    ["Aaron Chiles","LB","LB","75 tackles, 4.5 TFL"],
+    ["Ty Jackson","LB","LB","26 tackles, 2 forced fumbles"],
+    ["Myles Johnson","LB","LB","9 tackles, 2 fumble recoveries"],
+    ["DJ Coleman","S","DB","42 tackles, 2 INT"],
+    ["Dylan Purter","STAR","DB",""],
+    ["Patrick Durkin","K","ST","18 of 19 field goals"]
+  ],
+  "leavingStats": {"TJ Abrams":"12 catches, 193 yds","Dijon Johnson":"10 tackles, 1 INT"},
+  "undecided": [["Jadan Baugh","RB","1,057 rush yds, 17 TD"],["Myles Graham","LB","98 tackles, 4.5 sacks"],["Dallas Wilson","WR","44 catches, 528 yds"]],
+  "production": [
+    {"label":"Passing yards","total":2623,"back":1854,"gone":0},
+    {"label":"Rushing yards","total":2011,"back":772,"gone":0},
+    {"label":"Receiving yards","total":2623,"back":869,"gone":193},
+    {"label":"Tackles","total":772,"back":253,"gone":11},
+    {"label":"Sacks","total":35,"back":14.5,"gone":0}
+  ]
+}

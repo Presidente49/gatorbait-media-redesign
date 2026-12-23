@@ -1,0 +1,17 @@
+<!-- GBM_MAGAZINE_2026_V1 gators-basketball 2026-12-17 src=b477dc45835fcb28ba91255aa9e1df2d96e605b5 immutable=1 bundle=sports-live/magazine-basketball.js --><style id="gbm-magazine-2026-shell">
+
+.gbm-magazine-live #SITE_PAGES,html:has(#gbm-magazine-page) #SITE_PAGES,.gbm-magazine-live #pageBackground_nh0hy{display:none!important}
+.gbm-magazine-live #SITE_CONTAINER,.gbm-magazine-live #masterPage,.gbm-magazine-live #PAGES_CONTAINER,.gbm-magazine-live #SITE_PAGES_TRANSITION_GROUP{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+html.gbm-pre #SITE_PAGES{visibility:hidden!important}
+</style><script id="gbm-magazine-2026-loader">(function(){
+if(window.__GBMM_2026_LOADER__)return;window.__GBMM_2026_LOADER__=1;
+var loaded=false,failed=false,H=document.documentElement.classList;
+function on(){return /^\/magazine\/?$/.test(location.pathname||'')}
+function stop(){clearTimeout(window.__GBMM_PRE_T__);H.remove('gbm-pre')}
+function fallback(){if(document.getElementById('gbm-magazine-page')){stop();return}if(window.__GBM_MAG26__&&!window.__GBM_MAG26__.failed&&document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(fallback,0)},{once:true});return}failed=true;stop();H.remove('gbm-mq','gbm-magazine-live');var s=document.getElementById('gbm-mag26-bundle');if(s)s.remove();window.__GBM_MAG26__={sync:function(){},ready:false,failed:true};}
+function sync(){if(!on()){stop();H.remove('gbm-mq','gbm-magazine-live');if(window.__GBM_MAG26__)window.__GBM_MAG26__.sync();return;}
+if(failed)return;if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready){stop();window.__GBM_MAG26__.sync();return;}if(loaded)return;loaded=true;H.add('gbm-pre');window.__GBMM_PRE_T__=setTimeout(fallback,8000);
+try{var l=document.createElement('link');l.rel='preload';l.as='image';l.href="https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@396e7fd289c34c121ff6e1ddabac01c58252a450/assets/creative/basketball-20261215/web/cover-1024.webp";l.setAttribute('imagesrcset',"https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@396e7fd289c34c121ff6e1ddabac01c58252a450/assets/creative/basketball-20261215/web/cover-640.webp 640w, https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@396e7fd289c34c121ff6e1ddabac01c58252a450/assets/creative/basketball-20261215/web/cover-1024.webp 1024w");l.setAttribute('imagesizes','(max-width: 560px) 100vw, 520px');l.setAttribute('fetchpriority','high');document.head.appendChild(l)}catch(e){}
+var s=document.createElement('script');s.id='gbm-mag26-bundle';s.async=true;s.src='https://fastly.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@b477dc45835fcb28ba91255aa9e1df2d96e605b5/deploy/gift-path-20261218/bundles/magazine-basketball.js';s.onerror=fallback;s.onload=function(){if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready)stop();};document.head.appendChild(s);}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

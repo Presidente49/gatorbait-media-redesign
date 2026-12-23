@@ -1,0 +1,6 @@
+const fs=require('fs'),T=require('./tb/node_modules/terser'),C=require('./tb/node_modules/clean-css');
+const css=f=>{const r=new C({level:1}).minify(fs.readFileSync(f,'utf8'));if(r.errors.length||r.warnings.length)console.log(r.errors,r.warnings);return r.styles.replace(/\\/g,'\\\\').replace(/'/g,"\\'")};
+(async()=>{fs.mkdirSync('dist',{recursive:true});
+for(const [n,m] of [['sec',{__CSS__:'src/sec.css',__PAGE__:'src/page.css'}],['find',{__CSS__:'src/find.css'}]]){if(!fs.existsSync(`src/${n}.js`))continue;let s=fs.readFileSync(`src/${n}.js`,'utf8');for(const k in m)s=s.replace(k,()=>css(m[k]));
+const r=await T.minify(s,{compress:{passes:2},mangle:true,format:{ascii_only:true}});if(r.error)throw r.error;const out=n==='sec'?'section-pages.js':'find-anything.js';fs.writeFileSync('dist/'+out,`/* GatorBait ${n==='sec'?'section pages':'find anything'} v1. Built file: edit src/${n}.js and src/${n}.css, then node build.cjs */\n`+r.code);console.log(out,r.code.length)}
+for(const f of fs.readdirSync('src').filter(f=>/^embed-/.test(f))){let h=fs.readFileSync('src/'+f,'utf8').trim();h=h.replace(/(<script[^>]*>)([\s\S]*?)(<\/script>)/,(q,a,b,c)=>a+b.trim()+c);fs.writeFileSync('dist/'+f,h);console.log(f,h.length)}})();

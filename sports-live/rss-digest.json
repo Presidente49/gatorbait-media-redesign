@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T01:13:49.278Z",
+ "generatedAt": "2026-12-23T02:17:04.014Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-23T01:13:49.278Z",
+  "checkedAt": "2026-12-23T02:17:04.014Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "John Brantley III, Spurrier’s First Florida Quarterback, Retires From Coaching",
-   "link": "https://www.gatorbaitmedia.com/post/john-brantley-iii-spurrier-s-first-florida-quarterback-retires-from-coaching",
-   "publishedAt": "2026-12-22T23:05:03.000Z"
+   "title": "Iwuchukwu scores 30 as Florida women beat Florida A&M 94-48",
+   "link": "https://www.gatorbaitmedia.com/post/iwuchukwu-scores-30-florida-women-beat-florida-am-94-48",
+   "publishedAt": "2026-12-23T02:14:07.000Z"
   },
   "problems": []
  },
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 5
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,104 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "No panic: Miami has managed to stay calm in the clutch all season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50849319/miami-hurricanes-first-round-clutch-cfp",
-   "publishedAt": "2026-12-23T00:41:21.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Former No. 2 recruit DE Elee to transfer after standout season at Maryland",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50862867/maryland-defensive-end-zion-elee-enter-college-football-transfer-portal",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: UNC luring Ole Miss' Thomas for GM role following Lombardi exit, probe",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50861509/sources-north-carolina-finalizing-austin-thomas-hire-gm",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Montana State hires Northern Arizona's Wright as new coach",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50862160/montana-state-hires-northern-arizona-brian-wright-coach",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Texas A&M WR Craver to enter portal, latest Aggie to leave after 4-8 season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Missouri promotes QB coach Riley to offensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🤔 The Protect College Sports Act has passed. What does it actually do?",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-   "publishedAt": "2026-12-23T00:20:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "The 26 best last-second college football endings since 2000",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
-   "publishedAt": "2026-12-22T16:04:27.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "College Football Playoff 2026: Quarterfinal first look",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-   "publishedAt": "2026-12-22T12:53:31.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  },
-  {
-   "title": "Georgia moves to odds-on favorite to win the 2027 CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
-   "publishedAt": "2026-12-21T18:08:32.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

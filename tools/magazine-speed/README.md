@@ -1,4 +1,4 @@
-# Magazine speed trial, Dec. 24, 2026 (test copy only; nothing here is live)
+# Magazine speed trial, Dec. 24, 2026 (released the same day: loader embed `1dd74333` rev 215, then the new edition in rev 216)
 
 Goal: the /magazine cover ready sooner on a slow phone (390 px, slow 4G, 4x slower processor), same look and content.
 

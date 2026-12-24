@@ -1,0 +1,21 @@
+<!-- GBM_MAGAZINE_2026_V1 sold-on-saturdays 2026-12-24 src=7aa4567acefd484dd61b40ceb97902aabc3cd8cb immutable=1 bundle=sports-live/magazine-rulebook.js --><style id="gbm-magazine-2026-shell">
+
+.gbm-magazine-live #SITE_PAGES,html:has(#gbm-magazine-page) #SITE_PAGES,.gbm-magazine-live #pageBackground_nh0hy{display:none!important}
+.gbm-magazine-live #SITE_CONTAINER,.gbm-magazine-live #masterPage,.gbm-magazine-live #PAGES_CONTAINER,.gbm-magazine-live #SITE_PAGES_TRANSITION_GROUP{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+html.gbm-pre #SITE_PAGES{visibility:hidden!important}
+</style><script id="gbm-magazine-2026-loader">(function(){
+if(window.__GBMM_2026_LOADER__)return;window.__GBMM_2026_LOADER__=1;
+var loaded=false,failed=false,H=document.documentElement.classList;
+function on(){return /^\/magazine\/?$/.test(location.pathname||'')}
+var held=[],mo;
+function hold(){if(mo||!window.MutationObserver)return;function take(n){if(!n.closest||!n.closest('#SITE_PAGES'))return;['src','srcset'].forEach(function(a){var v=n.getAttribute(a);if(v){held.push([n,a,v]);n.removeAttribute(a)}})}
+mo=new MutationObserver(function(l){l.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(/^(IMG|SOURCE)$/.test(n.tagName))take(n);else if(n.querySelectorAll)n.querySelectorAll('img,source').forEach(take)})})});mo.observe(document.documentElement,{childList:true,subtree:true})}
+function free(){if(mo){mo.disconnect();mo=null}held.splice(0).reverse().forEach(function(h){if(!h[0].getAttribute(h[1]))h[0].setAttribute(h[1],h[2])})}
+function stop(){clearTimeout(window.__GBMM_PRE_T__);H.remove('gbm-pre')}
+function fallback(){if(document.getElementById('gbm-magazine-page')){stop();return}if(window.__GBM_MAG26__&&!window.__GBM_MAG26__.failed&&document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(fallback,0)},{once:true});return}failed=true;stop();free();H.remove('gbm-mq','gbm-magazine-live');var s=document.getElementById('gbm-mag26-bundle');if(s)s.remove();window.__GBM_MAG26__={sync:function(){},ready:false,failed:true};}
+function sync(){if(!on()){stop();free();H.remove('gbm-mq','gbm-magazine-live');if(window.__GBM_MAG26__)window.__GBM_MAG26__.sync();return;}
+if(failed)return;hold();if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready){stop();window.__GBM_MAG26__.sync();return;}if(loaded)return;loaded=true;H.add('gbm-pre');window.__GBMM_PRE_T__=setTimeout(fallback,8000);
+try{var l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/avif';l.href="https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg";l.setAttribute('imagesrcset',"https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_480,h_600,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg 480w, https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg 800w, https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_1100,h_1375,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg 1100w");l.setAttribute('imagesizes','(max-width: 899px) min(100vw, 620px), 520px');l.setAttribute('fetchpriority','high');document.head.appendChild(l)}catch(e){}
+var hosts=['fastly','cdn','gcore'],n=0;(function get(){var s=document.createElement('script');s.id='gbm-mag26-bundle';s.async=true;s.src='https://'+hosts[n]+'.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@7aa4567acefd484dd61b40ceb97902aabc3cd8cb/sports-live/magazine-rulebook.js';s.onerror=function(){if(failed)return;s.remove();if(++n<hosts.length)get();else fallback();};s.onload=function(){if(window.__GBM_MAG26__&&window.__GBM_MAG26__.ready)stop();};document.head.appendChild(s);})();}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

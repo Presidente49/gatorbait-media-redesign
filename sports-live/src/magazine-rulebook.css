@@ -48,6 +48,16 @@ R .rb .rb-toc b{display:block;font:800 25px/1.1 var(--co)}
 R .rb .rb-toc span{display:block;font:500 17px/1.4 var(--sa);margin-top:3px;color:#dbe5ff;text-wrap:balance}
 R .rb .rb-toc a:hover b{color:#ffb39a}
 
+/* Christmas poem: a night sky; condensed type keeps each line whole on a phone */
+R .rb .rb-poem{position:relative;padding-bottom:56px;background:linear-gradient(180deg,#020a30,#00124f 55%,#04142f)}
+R .rb .rb-poem .rb-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,10,48,.35),rgba(2,10,48,.12) 40%,#020a30 99%)}
+R .rb .rb-poem .rb-cp{position:relative;margin-top:-26px;padding:0 18px}
+R .rb .rb-poem h2{font-size:44px}
+R .rb .rb-verse{margin-top:30px;padding:26px 0 4px;border-top:4px solid var(--or)}
+R .rb .rb-verse p{font:700 clamp(14.5px,4.6vw,24px)/1.55 var(--co);letter-spacing:.01em}
+R .rb .rb-verse p+p{margin-top:24px}
+R .rb .rb-verse span{display:block;padding-left:1.1em;text-indent:-1.1em}
+
 R .rb .rb-bill{padding:48px 16px 52px}
 R .rb .rb-vote{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
 R .rb .rb-vote div{padding:14px 16px;background:linear-gradient(135deg,#1f50f5,#00177c)}
@@ -146,6 +156,13 @@ R .rb .rb-say{margin:0 0 0 -90px;padding:30px 34px 34px 80px}
 R .rb .rb-toc{margin-top:30px}
 R .rb .rb-toc ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
 R .rb .rb-toc a{padding:12px 0}
+R .rb .rb-poem{padding-bottom:88px}
+R .rb .rb-poem .rb-ph{max-height:520px;overflow:hidden}
+R .rb .rb-poem .rb-cp{max-width:1144px;margin:-90px auto 0;padding:0 24px}
+R .rb .rb-poem h2{font-size:76px;max-width:900px}
+R .rb .rb-verse{columns:2;column-gap:64px;padding-top:34px}
+R .rb .rb-verse p{break-inside:avoid;font-size:24px;line-height:1.45;padding-bottom:28px}
+R .rb .rb-verse p+p{margin-top:0}
 R .rb .rb-bill,R .rb .rb-hoops{padding:76px max(24px,calc(50% - 596px)) 84px}
 R .rb .rb-bill header{display:grid;grid-template-columns:1fr 400px;gap:40px;align-items:end}
 R .rb .rb-vote dd{font-size:52px}
@@ -190,5 +207,5 @@ R .rb .rb-join h2{font-size:64px}
 @media(prefers-reduced-motion:reduce){R .rb *{transition:none!important}}
 @media print{R .rb .rb-glass{-webkit-backdrop-filter:none;backdrop-filter:none}}
 /* assets/sitewide-type.css sets Barlow with !important on every heading, link, p and span of #gbm-magazine-page. Win it back for display type. */
-R .rb :is(h1,h2,h3,.rb-k,.rb-btn,.rb-name,.rb-sig,blockquote p),R .rb :is(h1,h2,h3,.rb-btn) :is(span,strong,em,b),R .rb .rb-mast a,R .rb .rb-mast a b,R .rb .rb-toc b,R .rb .rb-days b{font-family:var(--co)!important}
+R .rb :is(h1,h2,h3,.rb-k,.rb-btn,.rb-name,.rb-sig,blockquote p),R .rb :is(h1,h2,h3,.rb-btn) :is(span,strong,em,b),R .rb .rb-mast a,R .rb .rb-mast a b,R .rb .rb-toc b,R .rb .rb-days b,R .rb .rb-verse :is(p,span){font-family:var(--co)!important}
 R .rb :is(h1,h2,h3){letter-spacing:-.005em!important}

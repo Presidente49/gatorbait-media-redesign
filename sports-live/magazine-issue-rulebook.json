@@ -1,34 +1,34 @@
 {
- "$comment": "GatorBait Magazine, Dec. 24, 2026. Cover story: Buddy Martin's The Road South Runs Through Gainesville. An update of the Dec. 23 edition. Facts and quotes come from the linked posts, read from the Wix Blog API Dec. 24. The college sports bill was not signed as of Dec. 23: copy says 'would'. Build: MAG_VARIANT=rulebook.",
- "id": "2026-12-24-sold-on-saturdays",
+ "$comment": "GatorBait Magazine, Christmas edition, Dec. 24, 2026. Replaces the same-day 'Sold on Saturdays' cover and adds the Christmas Eve poem. Facts and quotes come from the linked posts. The college sports bill was not signed as of Dec. 23: copy says 'would'. Build: MAG_VARIANT=rulebook.",
+ "id": "2026-12-24-merry-christmas",
  "layout": "pregame",
  "edition": "rulebook",
  "liveFeed": false,
  "issue": {
   "number": "Holiday edition",
-  "name": "Sold on Saturdays",
+  "name": "Merry Christmas",
   "date": "Thursday, Dec. 24, 2026",
-  "pageTitle": "GatorBait Magazine | Sold on Saturdays | Dec. 24, 2026"
+  "pageTitle": "GatorBait Magazine | Merry Christmas, Gators | Dec. 24, 2026"
  },
  "cover": {
-  "kicker": "Cover story",
-  "headline": "Sold on Saturdays",
+  "kicker": "Christmas edition",
+  "headline": "Merry Christmas",
   "url": "/magazine",
-  "open": "The Road South Runs Through Gainesville",
-  "dek": "Students from New Jersey and Illinois are picking SEC schools, and football Saturdays are a big reason. Buddy Martin on what that means for Florida, and for the name on the airport.",
-  "byline": "Buddy Martin",
-  "cta": "Read the cover story",
-  "ctaUrl": "#rb-buddy",
+  "open": "A Christmas Eve in The Swamp",
+  "dek": "Saint Nick lands in The Swamp with eight reindeer you will recognize. Read the poem, then Buddy Martin and Franz Beard.",
+  "byline": "GatorBait Staff",
+  "cta": "Read the poem",
+  "ctaUrl": "#rb-poem",
   "image": {
-   "src": "https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg",
+   "src": "https://static.wixstatic.com/media/d3cfa5_ae3a9543ba384fd880e97f8d11989cb0~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-christmas-cover.jpg",
    "srcset": [
-    ["https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_480,h_600,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg", 480],
-    ["https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg", 800],
-    ["https://static.wixstatic.com/media/d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg/v1/fill/w_1100,h_1375,al_c,q_80,enc_avif,quality_auto/gatorbait-magazine-cover.jpg", 1100]
+    ["https://static.wixstatic.com/media/d3cfa5_ae3a9543ba384fd880e97f8d11989cb0~mv2.jpg/v1/fill/w_480,h_600,al_c,q_80,enc_avif,quality_auto/gatorbait-christmas-cover.jpg", 480],
+    ["https://static.wixstatic.com/media/d3cfa5_ae3a9543ba384fd880e97f8d11989cb0~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_80,enc_avif,quality_auto/gatorbait-christmas-cover.jpg", 800],
+    ["https://static.wixstatic.com/media/d3cfa5_ae3a9543ba384fd880e97f8d11989cb0~mv2.jpg/v1/fill/w_1100,h_1375,al_c,q_80,enc_avif,quality_auto/gatorbait-christmas-cover.jpg", 1100]
    ],
    "width": 1600,
    "height": 2000,
-   "alt": "GatorBait Magazine cover, Dec. 24, 2026: Buddy Martin smiles in a white GatorBait cap near the statues at the Swamp. Sold on Saturdays. Buddy Martin: The road to Gainesville. Franz Beard: A ninth win in Tampa?",
+   "alt": "GatorBait Magazine Christmas cover, Dec. 24, 2026: Buddy Martin smiles in a white GatorBait cap near the statues at the Swamp, framed by garland, lights and ornaments. Merry Christmas.",
    "credit": "Cover photo courtesy of Buddy Martin"
   }
  },
@@ -122,7 +122,7 @@
   "nav": "The road south, Brantley and the portal",
   "writer": "Buddy Martin",
   "lead": {
-   "kicker": "Cover story",
+   "kicker": "The road south",
    "title": "The Road South Runs Through Gainesville",
    "author": "Buddy Martin",
    "date": "Dec. 24",
@@ -399,5 +399,55 @@
    ["Watch The Buddy Martin Show", "https://www.youtube.com/@TheBuddyMartinShow/live"]
   ],
   "staff": "Brenden Martin, publisher. Buddy Martin, editor. Franz Beard, senior columnist. Loren Meadows, football analyst. Chris Spears, photographer."
+ },
+ "poem": {
+  "nav": "Saint Nick bleeds orange and blue",
+  "kicker": "Christmas Eve",
+  "title": "'Twas the Night Before Christmas in The Swamp",
+  "author": "GatorBait Staff",
+  "date": "Dec. 24",
+  "stanzas": [
+   ["'Twas the night before Christmas, and all through The Swamp,", "Not a Gator was stirring, not even to chomp.", "The stockings were hung by the chimney with care,", "In hopes that Saint Nicholas soon would be there."],
+   ["The faithful were nestled all snug in their beds,", "While visions of touchdowns went long in their heads.", "With Mama in orange, and me in my cap,", "We'd just settled in for a long winter's nap,"],
+   ["When out on the field there arose such a clatter,", "I sprang from my bed to see what was the matter.", "Away to the window I flew like a flash,", "Like Percy in space on a hundred-yard dash."],
+   ["The moon on the grass of that field down below", "Lit the yard lines like ribbons, in row after row,", "When what to my wondering eyes should appear", "But a bright orange sleigh and eight tiny reindeer,"],
+   ["With a driver so jolly, from cap down to shoe,", "I knew in a moment he bled orange and blue.", "More rapid than eagles his coursers they came,", "And he whistled and shouted and called them by name:"],
+   [
+    "\"Now, Spurrier! Now, Emmitt! Now, Wuerffel and Tebow!",
+    "On, Harvin! On, Spikes! Reggie Nelson and Leak, go!",
+    "To the top of the stands! To the top of the wall!",
+    "Now dash away, dash away, dash away all!\""
+   ],
+   ["Ninety-six and oh-six and oh-eight, how they gleamed,", "Three titles as big as the ones we had dreamed.", "Then he spoke of this season, of Sumrall's Year One,", "Eight wins in the books and a bowl to be won,"],
+   ["Of Baugh through the middle, so hard to bring down,", "And The Swamp on its feet when the ball went to Brown,", "Of Clark coming back, and of Dippre, who'll stay,", "And of twenty-two Gators not going away."],
+   [
+    "\"There's a date down in Tampa,\" he said with a grin,",
+    "\"On the thirty-first day, with a trophy to win.",
+    "The Huskers are waiting. The kickoff's at noon.",
+    "Rest up, Gator Nation. It's coming up soon.\""
+   ],
+   [
+    "He left Buddy a headset, all shiny and new,",
+    "And a note in my stocking, in orange and blue.",
+    "I read it out loud by the light of the tree:",
+    "\"In all kinds of weather, we're one family.\""
+   ],
+   [
+    "He sprang to his sleigh, gave his team a big chomp,",
+    "And away they all flew, up and over The Swamp.",
+    "But I heard him exclaim, as he drove out of sight,",
+    "\"Merry Christmas, you Gators! To all a good night!\""
+   ]
+  ],
+  "note": "With thanks to \"A Visit From St. Nicholas.\"",
+  "image": {
+   "id": "16b519_bd4db014e3cb488f82927284dbf7f9c2",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 969,
+   "alt": "The Swamp at dusk on Sept. 6, 2025, seen from the end zone.",
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "fp": [0.55, 0.5]
+  }
  }
 }

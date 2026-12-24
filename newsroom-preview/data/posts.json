@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "'Twas the Night Before Christmas in The Swamp",
+      "excerpt": "A Gators Christmas Eve poem: a bright orange sleigh, eight gators in gear and the names every Florida fan knows, from Van Sickel to Tebow.",
+      "url": "https://www.gatorbaitmedia.com/post/twas-the-night-before-christmas-in-the-swamp",
+      "author": "GatorBait Staff",
+      "firstPublishedDate": "2026-12-24T20:38:18Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/16b519_bd4db014e3cb488f82927284dbf7f9c2~mv2.jpg/v1/fit/w_1000,h_969,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for 'Twas the Night Before Christmas in The Swamp"
+      }
+    },
+    {
       "title": "The Road South Runs Through Gainesville",
       "excerpt": "Buddy Martin on why students from New Jersey and Illinois are heading to SEC schools, and what Steve Spurrier's name could mean for Gainesville.",
       "url": "https://www.gatorbaitmedia.com/post/the-road-south-runs-through-gainesville",
@@ -153,20 +167,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Mission accomplished! Gators hold FAMU to 48"
-      }
-    },
-    {
-      "title": "The Buddy Martin Show with Steve Spurrier, Shane Matthews, John Brantley III, Steve Russell and Franz Beard",
-      "excerpt": "The Buddy Martin Show is live with Steve Spurrier, Shane Matthews, John Brantley III, Steve Russell and Franz Beard as we say so long to Coach John Brantley III. Watch on YouTube.",
-      "url": "https://www.gatorbaitmedia.com/post/buddy-martin-show-so-long-john-brantley",
-      "author": "GatorBait Staff",
-      "firstPublishedDate": "2026-12-22T02:06:58Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/d3cfa5_27e0216cab5b4df0ad042430bce32e96~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for LIVE NOW: The Buddy Martin Show with Steve Spurrier, Shane Matthews, John Brantley III, Steve Russell and Franz Beard"
       }
     }
   ]

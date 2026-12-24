@@ -2,7 +2,7 @@
    * Same contract as the other layouts: the issue JSON holds every word and number, this file lays them out. Built only for this edition
    * (build-magazine.mjs, MAG_VARIANT=rulebook) on the shared runtime (mount, routing, safeUrl) with its own stylesheet, so it carries none
    * of the football pregame code. A story links its post once from the headline and once from the button. Crops use a focal point per photo. */
-  function rbArt(u) { return /^https:\/\/(?:cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/creative\/[A-Za-z0-9._\/-]+\.(?:jpg|webp|png|avif)$/.test(u || '') ? u : ''; } // a function, not a var: the shared runtime mounts before this file's vars would be set
+  function rbArt(u) { return /^https:\/\/static\.wixstatic\.com\/media\/d3cfa5_[0-9a-f]{32}~mv2\.jpg\/v1\/fill\/[a-z0-9_,]+\/[a-z0-9.-]+\.jpg$/.test(u || '') || /^https:\/\/(?:cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/creative\/[A-Za-z0-9._\/-]+\.(?:jpg|webp|png|avif)$/.test(u || '') ? u : ''; } // a function, not a var: the shared runtime mounts before this file's vars would be set
   function pgStop() {} // shared lifecycle hook: this edition starts no timer
   function rbHref(u) { u = text(u, 400); return u.charAt(0) === '#' ? u : /^https:\/\/www\.youtube\.com\/@TheBuddyMartinShow(?:\/|$)/.test(u) ? u : safeUrl(u); }
   function rbImg(img, ratio, sizes, widths) {

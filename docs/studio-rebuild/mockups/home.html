@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GatorBait Media | Studio homepage mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<style>
+.hero{display:grid;gap:var(--s4);padding:var(--s4) var(--gut) 0}
+.lead{aspect-ratio:4/5;min-height:420px}
+.lead h3{font-size:clamp(32px,4.4vw,64px);line-height:.92}
+.lead .dek{font-size:var(--t-m);color:#e6edff;margin-top:var(--s2)}
+.side{display:grid;gap:var(--s3)}
+.side .pc{aspect-ratio:16/9}
+@media (min-width:700px){.lead{aspect-ratio:16/10;min-height:0}}
+@media (min-width:1000px){
+  .hero{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);align-items:stretch}
+  .lead{aspect-ratio:auto;min-height:560px}
+  .side{grid-template-rows:repeat(3,1fr)}
+  .side .pc{aspect-ratio:auto}
+}
+.grid{display:grid;gap:var(--s3);grid-template-columns:1fr}
+.grid .pc{aspect-ratio:16/10}
+@media (min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+
+/* Signing Day band: photo + texture + orange count, not a flat slab */
+.band{position:relative;margin:var(--s6) 0 0;padding:var(--s5) var(--gut);overflow:hidden;isolation:isolate;
+  background:linear-gradient(100deg,#061e4df2 0%,#0a2a6ee0 45%,#061e4d66 100%),url(https://static.wixstatic.com/media/16b519_31d97e72240d497dbcc8854ec82f7a82~mv2.jpg/v1/fill/w_1600,h_700,al_c,q_70,enc_jpg/run.jpg) center/cover;
+  border-top:1px solid #ffffff22;border-bottom:1px solid #ffffff22}
+.band::before{content:"";position:absolute;inset:0;background:var(--bg) right center/cover;opacity:.18;mix-blend-mode:screen;z-index:-1}
+.band .in{display:grid;gap:var(--s4);align-items:center}
+.count{display:flex;align-items:flex-end;gap:var(--s3)}
+.count .n{font:800 clamp(72px,11vw,150px)/.8 var(--cond);background:var(--or-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 0 var(--deep)) drop-shadow(0 0 22px #f9400088)}
+.count .of{font:800 clamp(24px,3vw,40px)/.95 var(--cond);text-transform:uppercase;color:#fff;text-shadow:0 3px 0 var(--deep);padding-bottom:.2em}
+.meter{display:grid;grid-template-columns:repeat(27,1fr);gap:3px;margin-top:var(--s3);max-width:620px}
+.meter i{height:12px;border-radius:2px;background:#ffffff26}
+.meter i.on{background:linear-gradient(180deg,#ff8a57,#f94000);box-shadow:0 0 8px #f9400099}
+.btns{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.btn{font:800 var(--t-s)/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:999px;background:var(--or-grad);color:#fff;box-shadow:0 0 18px #f9400066,inset 0 1px 0 #ffffff55}
+.btn.ghost{background:#ffffff14;border:1px solid #ffffff40;box-shadow:inset 0 1px 0 #ffffff26}
+@media (min-width:1000px){.band .in{grid-template-columns:1.1fr 1fr}}
+
+/* columnists */
+.cols3{display:grid;gap:var(--s3)}
+.col{display:grid;grid-template-columns:84px 1fr;gap:var(--s3);align-items:center;padding:var(--s3);border-radius:var(--radius);
+  background:linear-gradient(135deg,#0b318ae6,#08286ed9 46%,#061e4df2);border:1px solid #ffffff1f;box-shadow:var(--lift)}
+.col img{width:84px;height:84px;object-fit:cover;border-radius:8px;box-shadow:0 0 0 2px var(--or),0 8px 18px #00103c99}
+.col h3{font:800 var(--t-l)/1.05 var(--cond);text-transform:uppercase;margin:var(--s1) 0 0;color:#fff}
+.col p{margin:var(--s1) 0 0;font-size:var(--t-xs);color:#c3cfea}
+@media (min-width:1000px){.cols3{grid-template-columns:repeat(3,1fr)}}
+
+/* membership band */
+.joinband{margin-top:var(--s6);position:relative;min-height:320px;display:flex;align-items:flex-end;padding:var(--s5) var(--gut);isolation:isolate;
+  background:linear-gradient(0deg,#00103cf2 0%,#061e4dcc 40%,#061e4d33 100%),url(https://static.wixstatic.com/media/16b519_f1896506fd1e40f7a0746b897c93e8bc~mv2.jpg/v1/fill/w_1600,h_800,al_c,q_70,enc_jpg/win.jpg) center 30%/cover}
+.joinband .h2{max-width:16ch}
+</style>
+</head>
+<body>
+<div class="stage">
+  <header class="hdr">
+    <a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a>
+    <nav class="nav"><a class="on" href="#">News</a><a href="#">Football</a><a href="#">Basketball</a><a href="#">Recruiting</a><a href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">Board</a></nav>
+    <a class="join" href="#">Join</a>
+  </header>
+  <div class="tick"><b>Live</b><span>Signing Day: 25 of 27 signed, per Florida's signing-day page (12:04 p.m. ET)</span></div>
+
+  <section class="hero">
+    <a class="pc lead" href="#">
+      <img src="https://static.wixstatic.com/media/d3cfa5_e2a5ab89f0ae46b8b44d8892945731e6~mv2.jpg/v1/fill/w_1500,h_940,al_c,q_75,enc_jpg/lead.jpg" alt="Florida basketball against Duke at the O'Connell Center">
+      <span class="edge"></span>
+      <div class="tx">
+        <span class="kick">Column · Basketball</span>
+        <h3>Tough choice, tough result for Golden, Gators vs. Duke</h3>
+        <p class="dek">Todd Golden held Boogie Fland out against Duke, and Cayden Boozer made the Gators pay in a 74-63 loss at the O-Dome.</p>
+        <div class="by">By Franz Beard <small>Dec. 2, 2026 · 6 min read</small></div>
+      </div>
+    </a>
+    <div class="side">
+      <a class="pc" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_9b7484ba18944a38a01a6e8cb8c226ca~mv2.jpg/v1/fill/w_800,h_450,al_c,q_75,enc_jpg/a.jpg" alt=""><div class="tx"><span class="kick">Game story</span><h3>Turnovers sink Gators: Duke beats No. 3 Florida 74-63</h3><div class="by">By GatorBait Staff</div></div></a>
+      <a class="pc" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_861c8a00159a4079b14bdac9a7348710~mv2.jpg/v1/fill/w_800,h_450,al_c,q_75,enc_jpg/b.jpg" alt=""><div class="tx"><span class="kick">Column</span><h3>Free pizza for diligent camper-fans was like fishes and loaves</h3><div class="by">By Buddy Martin</div></div></a>
+      <a class="pc" href="#"><img src="https://static.wixstatic.com/media/ae876a_fa65cf1fd5144deeafc5542b2637ed69~mv2.jpg/v1/fill/w_800,h_450,al_c,q_75,enc_jpg/c.jpg" alt=""><div class="tx"><span class="kick">Football</span><h3>2026 Gator football predictions exit interview</h3><div class="by">By Eddie Gilley</div></div></a>
+    </div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="in">
+    <div>
+      <span class="kick">National Signing Day · Wednesday, Dec. 2</span>
+      <h2 class="h2" style="margin-top:8px">Florida's 2027 class signs</h2>
+      <div class="count"><span class="n">25</span><span class="of">of 27<br>signed</span></div>
+      <div class="meter" aria-hidden="true">
+        <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i>
+      </div>
+    </div>
+    <div>
+      <p class="dek" style="margin-top:0">Still to sign: OT Maxwell Hiller (Coatesville, Pa.) and WR Easton Royal (Brother Martin). The count moves only when Florida's own signing-day page lists a player as signed.</p>
+      <div class="btns"><a class="btn" href="#">Follow Signing Day live</a><a class="btn ghost" href="#">Recruiting tracker</a></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="sh"><h2>Latest</h2><a href="#">All news</a></div>
+  <div class="grid">
+    <a class="pc gfx" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_58efa2e815034435a4f11f4cb838469b~mv2.jpg/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/d.jpg" alt=""><div class="tx"><span class="kick">Recruiting</span><h3>Signing Day tracker: follow every Gators signing</h3><div class="by">By GatorBait Staff</div></div></a>
+    <a class="pc" href="#"><img src="https://static.wixstatic.com/media/ae876a_48c4d4e71cab4eda8053ef7d733d14bb~mv2.jpg/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/e.jpg" alt=""><div class="tx"><span class="kick">Recruiting</span><h3>Signing Day eve: Florida poised for its highest-ranked class since 2013</h3><div class="by">By Franz Beard</div></div></a>
+    <a class="pc" href="#"><img src="https://static.wixstatic.com/media/16b519_42ed85d3056d4115bc41187e34fc1fc0~mv2.jpg/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/f.jpg" alt=""><div class="tx"><span class="kick">Basketball</span><h3>Seven seniors, six freshmen: Florida and Duke, roster by roster</h3><div class="by">By GatorBait Staff</div></div></a>
+    <a class="pc gfx" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_2a0d6a0822e54f1494b72ece7fce0a64~mv2.png/v1/fill/w_640,h_400,al_c,q_75,enc_jpg/g.jpg" alt=""><div class="tx"><span class="kick">Basketball</span><h3>The ink is dry: meet Florida basketball's six 2027 signees</h3><div class="by">By GatorBait Staff</div></div></a>
+  </div>
+
+  <div class="sh"><h2>Our columnists</h2><a href="#">Staff</a></div>
+  <div class="cols3">
+    <a class="col" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_e2a5ab89f0ae46b8b44d8892945731e6~mv2.jpg/v1/fill/w_168,h_168,al_c,q_70,enc_jpg/h.jpg" alt=""><div><span class="kick">Franz Beard</span><h3>Tough choice, tough result for Golden</h3><p>Dec. 2</p></div></a>
+    <a class="col" href="#"><img src="https://static.wixstatic.com/media/d3cfa5_861c8a00159a4079b14bdac9a7348710~mv2.jpg/v1/fill/w_168,h_168,al_c,q_70,enc_jpg/i.jpg" alt=""><div><span class="kick">Buddy Martin</span><h3>Free pizza was like fishes and loaves</h3><p>Dec. 1</p></div></a>
+    <a class="col" href="#"><img src="https://static.wixstatic.com/media/ae876a_fa65cf1fd5144deeafc5542b2637ed69~mv2.jpg/v1/fill/w_168,h_168,al_c,q_70,enc_jpg/j.jpg" alt=""><div><span class="kick">Eddie Gilley</span><h3>Predictions exit interview</h3><p>Dec. 1</p></div></a>
+  </div>
+</main>
+
+<section class="joinband">
+  <div>
+    <span class="kick">GatorBait All Access</span>
+    <h2 class="h2" style="margin-top:8px">Every story, every Magazine, every show</h2>
+    <p class="dek">Columns from Buddy Martin and Franz Beard, the digital Magazine and the Buddy Martin Show, in one membership.</p>
+    <div class="btns"><a class="btn" href="#">See plans</a><a class="btn ghost" href="#">Free newsletter</a></div>
+    <p style="font-size:12px;color:#c3cfea;margin:12px 0 0">Photo by Chris Spears, GatorBait Media</p>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="cols">
+    <div><a class="wm" href="#"><span class="g">GatorBait</span><span class="m">Media</span></a><p>Florida Gators news, columns, the Magazine and the Buddy Martin Show.</p></div>
+    <div><h4>Sections</h4><a href="#">Football</a><a href="#">Basketball</a><a href="#">Recruiting</a><a href="#">Stats</a></div>
+    <div><h4>GatorBait</h4><a href="#">Magazine</a><a href="#">Buddy Martin Show</a><a href="#">The Board</a><a href="#">About</a></div>
+    <div><h4>Account</h4><a href="#">Join</a><a href="#">Log in</a><a href="#">Contact</a><a href="#">Policies</a></div>
+  </div>
+</footer>
+<p class="mock-note">Studio rebuild mockup, Dec. 2, 2026. Static HTML; real posts and photos from the Wix media bin. Not the live site.</p>
+</body></html>

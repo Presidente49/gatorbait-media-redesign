@@ -13,5 +13,7 @@ QA: `qa.mjs <outdir>` and `loader-hosts.mjs` in this folder.
 
 ## Christmas edition, same day
 
+Live: loader rev 217, homepage card rev 11, share tags updated.
+
 New cover and share art (`cover-christmas/`), the Christmas Eve poem as its own section, new pins. Bundle `48ba78ff68b91f6beae6c67ee999ff46c8d209a5`. Cover `d3cfa5_ae3a9543ba384fd880e97f8d11989cb0~mv2.jpg`, share `d3cfa5_71deb6c9a18a4237b61c3f7e763f1eb8~mv2.jpg`. Buddy Martin's photo is unretouched; garland, lights and ornaments are drawn around it.
 Rollback: loader `rollback/1dd74333-rev216.html`; card and share tags to "Sold on Saturdays" with share image `d3cfa5_4fe78f9578bd41e1afb3f4c34346140b~mv2.jpg`.

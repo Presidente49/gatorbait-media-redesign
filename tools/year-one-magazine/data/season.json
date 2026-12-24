@@ -1,0 +1,39 @@
+{
+  "_source": "ESPN site API (site.api.espn.com .../teams/57/schedule?season=2026, .../statistics, core API leaders), read Dec. 10, 2026. Bowl: ESPN scoreboard dates=20261231. Class list: nsd.floridagators.com read Dec. 10, 2026.",
+  "record": "8-4", "sec": "5-4",
+  "games": [
+    {"n":1,"opp":"Florida Atlantic","short":"FAU","date":"Sept. 5","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":66,"op":21,"home":true,"color":"#1f3a8a","post":"FAU"},
+    {"n":2,"opp":"Campbell","short":"CAM","date":"Sept. 12","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":52,"op":3,"home":true,"color":"#e07b00","post":"CAM"},
+    {"n":3,"opp":"Auburn","short":"AUB","date":"Sept. 19","dow":"Saturday","venue":"Jordan-Hare Stadium","city":"Auburn, Ala.","fl":44,"op":39,"home":false,"color":"#0b2341","post":"AUB"},
+    {"n":4,"opp":"Ole Miss","short":"MISS","date":"Sept. 26","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":52,"op":28,"home":true,"color":"#ce1126","post":"OLE"},
+    {"n":5,"opp":"Missouri","short":"MIZ","date":"Oct. 3","dow":"Saturday","venue":"Faurot Field","city":"Columbia, Mo.","fl":17,"op":45,"home":false,"color":"#f1b82d","post":"MIZ"},
+    {"n":6,"opp":"South Carolina","short":"SC","date":"Oct. 10","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":19,"op":38,"home":true,"color":"#73000a","post":"SC"},
+    {"n":7,"opp":"Texas","short":"TEX","date":"Oct. 17","dow":"Saturday","venue":"Darrell K Royal-Texas Memorial Stadium","city":"Austin, Texas","fl":27,"op":24,"home":false,"color":"#bf5700","post":"TEX"},
+    {"n":8,"opp":"Georgia","short":"UGA","date":"Oct. 31","dow":"Saturday","venue":"Mercedes-Benz Stadium","city":"Atlanta","fl":8,"op":27,"home":false,"color":"#ba0c2f","post":"UGA"},
+    {"n":9,"opp":"Oklahoma","short":"OU","date":"Nov. 7","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":7,"op":23,"home":true,"color":"#841617","post":"OKL"},
+    {"n":10,"opp":"Kentucky","short":"UK","date":"Nov. 14","dow":"Saturday","venue":"Kroger Field","city":"Lexington, Ky.","fl":21,"op":14,"home":false,"color":"#0033a0","post":"UK"},
+    {"n":11,"opp":"Vanderbilt","short":"VAN","date":"Nov. 21","dow":"Saturday","venue":"Ben Hill Griffin Stadium","city":"Gainesville","fl":34,"op":27,"home":true,"color":"#a58f4c","post":"VAN"},
+    {"n":12,"opp":"Florida State","short":"FSU","date":"Nov. 27","dow":"Friday","venue":"Doak Campbell Stadium","city":"Tallahassee, Fla.","fl":26,"op":10,"home":false,"color":"#782f40","post":"FSU"}
+  ],
+  "team": {"points":373,"ppg":31.1,"yards":4634,"rush":2011,"pass":2623,"rushTD":29,"passTD":13,"sacks":35,"ints":6,"tackles":765,"allowed":299},
+  "leaders": {
+    "rush": {"name":"Jadan Baugh","pos":"RB","line":"1,057 yards, 17 TD on 216 carries"},
+    "pass": {"name":"Aaron Philo","pos":"QB","line":"1,854 yards, 9 TD, 5 INT"},
+    "pass2": {"name":"Tramell Jones Jr.","pos":"QB","line":"721 yards, 4 TD, 6 INT"},
+    "rec": {"name":"Dallas Wilson","pos":"WR","line":"44 catches, 528 yards, 3 TD"},
+    "rec2": {"name":"Bailey Stockton","pos":"WR","line":"43 catches, 432 yards, 2 TD"},
+    "rec3": {"name":"Eric Singleton Jr.","pos":"WR","line":"25 catches, 297 yards"},
+    "tkl": {"name":"Myles Graham","pos":"LB","line":"98 tackles"},
+    "tkl2": {"name":"Aaron Chiles","pos":"LB","line":"74 tackles"},
+    "sack": {"name":"Jayden Woods","pos":"LB","line":"10 sacks"},
+    "sack2": {"name":"Emmanuel Oyebadejo","pos":"DL","line":"6 sacks"},
+    "int": {"name":"DJ Coleman and J'Vari Flowers","pos":"S / CB","line":"2 interceptions each"},
+    "rush2": {"name":"Duke Clark","pos":"RB","line":"374 yards, 3 TD on 61 carries"}
+  },
+  "bowl": {"name":"ReliaQuest Bowl","opp":"Nebraska","oppRecord":"7-5","date":"Dec. 31","time":"noon ET","tv":"ESPN","venue":"Raymond James Stadium","city":"Tampa, Fla.","flRecord":"8-4"},
+  "class": {
+    "ranking": "Sixth nationally per On3/Rivals and 247Sports, as of the first day of the Early Signing Period (Dec. 2), FloridaGators.com",
+    "count": 27,
+    "signees": [["Maxwell Hiller","OL"],["Easton Royal","WR"],["Raheem Floyd","DB"],["Ellis McGaskin","LB"],["Ja'Bios Smith","LB"],["Peyton Miller","OL"],["KJ Johnson","DB"],["Tramond Collins","WR"],["Zahmar Tookes","DL"],["Tommy Douglas","TE"],["Kailib Dillard","DB"],["Elijah Hutcheson","OL"],["Jaydee Lane","LS"],["Anthony \"Speedy\" Jennings","WR"],["Moreno Fisher","OL"],["Cahron Wheeler","DL"],["TJ Grant","RB"],["Aamaury Fountain","DB"],["Eli Pearl","WR"],["De'Voun Kendrick","DL"],["Davin Davidson","QB"],["Bam Whitfield","DB"],["Jackson Ballinger","TE"],["Tre Geathers III","LB"],["Aaron McWilliams","K"],["Andrew Beard II","RB"],["Amare Nugent","DB"]]
+  }
+}

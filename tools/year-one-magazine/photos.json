@@ -1,0 +1,301 @@
+{
+ "_readme": "Swap photos here. Each key resolves to cache/orig/<KEY>.<ext>. Put a larger original at originals/<KEY>.<ext> (or set \"local\") and re-run build.mjs; dpi is recomputed. hold:true keeps a photo out of the book.",
+ "photos": {
+  "FSU-69": {
+   "wix": "16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "Cover cutout: Jon Sumrall (assigned 69/88)"
+  },
+  "FSU-68": {
+   "wix": "16b519_c39f0066989748f4932442a823596654~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "Cover night backdrop (assigned 68/88)"
+  },
+  "FSU-50": {
+   "wix": "16b519_710bdb6ba8ff4c758a3dd0f62de90436~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned"
+  },
+  "FSU-71": {
+   "wix": "16b519_c9b4204134f347a0a59dfe2926e8761a~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned"
+  },
+  "FSU-43": {
+   "wix": "16b519_48e60b4efa574eeb825994e40dd100f6~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-7": {
+   "wix": "16b519_35f973a1c6c948fa92fcca7f08396ac6~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-10": {
+   "wix": "16b519_d0202152af5f4da294e055b348d8c6c2~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FAU-7": {
+   "wix": "16b519_d74531e5deaa43d6bca60a1bb90df6f5~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-53": {
+   "wix": "16b519_402a8f329dc147d4b9c5386802988fc0~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-6": {
+   "wix": "16b519_83edbb612ce447179d2d3d59ef908374~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-11": {
+   "wix": "16b519_10b84516f1754abfaed8cef0d16a53f7~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FSU-24": {
+   "wix": "16b519_5e1d18ad479d48f3a7dee45a20d8a8d1~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FAU-16": {
+   "wix": "16b519_b7051dbf6bdd45daa8a13795188e27d4~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned b7051dbf"
+  },
+  "FAU-12": {
+   "wix": "16b519_e89130b57e3a4fceb631d2ff7f8588fe~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned e89130b5"
+  },
+  "FAU-17": {
+   "wix": "16b519_7f9ce6ba2d6b47c3ad901783ea0f78a8~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FAU-1": {
+   "wix": "16b519_6ff92a587d6d4ec8b93cd045b407638b~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "FAU-26": {
+   "wix": "16b519_30f990c78aed46b48107418f1f84dcd3~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "AUB-80": {
+   "wix": "16b519_48dff3444d0f4abcb3863a98d351e591~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned 48dff344"
+  },
+  "AUB-101": {
+   "wix": "16b519_521b23d4f6414c78b662307164c8130e~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "AUB-86": {
+   "wix": "16b519_fc2d8c92765d43dbbfabd28b40ac7a32~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "AUB-85": {
+   "wix": "16b519_63a2f265222443a48a6bb0a6ad1f307b~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "AUB-89": {
+   "wix": "16b519_a7ef6b30ac954bf5962d6583bbd14b1e~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "SC-27": {
+   "wix": "16b519_642f6f4c095745ef8e990d20cf6433d0~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned 642f6f4c"
+  },
+  "SC-9": {
+   "wix": "16b519_57bf6b10238b4cc083a0ee2281d6f138~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned 57bf6b10"
+  },
+  "SC-24": {
+   "wix": "16b519_79987fbda38743d9842a0ba355b3e83a~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "SC-22": {
+   "wix": "16b519_c4fae2ba8e9c40699fedbc2d8e81b93d~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "UGA-39": {
+   "wix": "16b519_d1f3b3874cc448f0850b136fe582273d~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned d1f3b387"
+  },
+  "UGA-34": {
+   "wix": "16b519_128605c9b9c146d6ab59ff119c6e5726~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "UGA-38": {
+   "wix": "16b519_5f98741afac24dab957a919880a317ea~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "UGA-47": {
+   "wix": "16b519_c21f11eedb1b4c2ea27c8c3396ca40b0~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "VAN-63": {
+   "wix": "16b519_ed9f7f98947c4cb59f310d08ecaf98ae~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "assigned ed9f7f98"
+  },
+  "VAN-38": {
+   "wix": "16b519_de547ad35cdc4f9eb86949c987c08c34~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "VAN-48": {
+   "wix": "16b519_17097d60d93e43abbb44a37a041ae875~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "VAN-35": {
+   "wix": "16b519_ac89f5a9647241a6bd255815e0e12ad2~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "VAN-12": {
+   "wix": "16b519_c4f09e8e9729464fa4d473d764a9e25d~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "VAN-80": {
+   "wix": "16b519_12e91913b20a4588be680f4af126de35~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": ""
+  },
+  "CAM-chris": {
+   "wix": "d3cfa5_e1904a8d956c4c56b021aa44d4a376e2~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "note": "Only Chris Spears Campbell frame in the bin: 960x640"
+  },
+  "CAM-caruso": {
+   "wix": "d3cfa5_8d0397e1196a48089a3084f1a003b292~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Ethan Caruso, UAA Communications)",
+   "note": "No hi-res Chris frame for Campbell; UAA photo, credited"
+  },
+  "CAM-djuricich": {
+   "wix": "d3cfa5_83315d83ba7f42bf89b7159bd9854906~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Audrey Djuricich)",
+   "note": ""
+  },
+  "TEX-sack": {
+   "wix": "d3cfa5_bfe845c472904d15a75184d5b53a93f6~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Hannah White)",
+   "note": "No Chris frames for Texas in the bin"
+  },
+  "TEX-gang": {
+   "wix": "d3cfa5_a38ad2951a7848bdb538476b28eb76c2~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Hannah White)",
+   "note": ""
+  },
+  "TEX-locker": {
+   "wix": "d3cfa5_2f6744f26b44456cbbff97d6181203eb~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Hannah White)",
+   "note": ""
+  },
+  "OKL-run": {
+   "wix": "d3cfa5_b546b94712024f87b3039fcbb6fcc8a1~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Emma Brugna)",
+   "note": "No Chris frames for Oklahoma in the bin"
+  },
+  "OKL-tackle": {
+   "wix": "d3cfa5_bb403ee551db4d92a76ce3bbcc13ef70~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Cassie Baker)",
+   "note": ""
+  },
+  "OKL-pile": {
+   "wix": "d3cfa5_2503400ea63241218aeba9371e09b857~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com (Victoria Riccobono)",
+   "note": ""
+  },
+  "UK-philo": {
+   "wix": "d3cfa5_fa57aa84912b434281d9e92a148acc44~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo: Florida Gators / floridagators.com",
+   "note": "No Chris frames for Kentucky in the bin; credit per the story"
+  },
+  "UK-cel": {
+   "wix": "d3cfa5_9d90bd2c81974bf39a13495fc5b8eaf9~mv2.png",
+   "ext": "png",
+   "credit": "Photo: Florida Gators / floridagators.com",
+   "note": ""
+  },
+  "OLE-19": {
+   "wix": "16b519_4d80d39e264c45009a3abeba5beee4c1~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "hold": true,
+   "note": "HELD: standing rule (Brenden, Nov. 8): no photos from the Sept. 26 Ole Miss game. Assigned 4d80d39e; flip hold to false only on his OK."
+  },
+  "OLE-34": {
+   "wix": "16b519_8bdb00bf53a64a479c8fa1409d3bd9fa~mv2.jpg",
+   "ext": "jpg",
+   "credit": "Photo by Chris Spears",
+   "hold": true,
+   "note": "HELD: same rule. Assigned 8bdb00bf."
+  }
+ }
+}

@@ -1,90 +1,553 @@
 {
- "$comment": "GatorBait Magazine, Dec. 23, 2026. Cover story: the Protect College Sports Act. Facts and quotes come from the linked posts (read from the Wix Blog API Dec. 23); bowl dates, times and TV rechecked against ESPN's scoreboard the same day. The bill was not signed as of Dec. 22: copy says 'would'. Build: MAG_VARIANT=rulebook.",
- "id": "2026-12-23-new-rules", "layout": "pregame", "edition": "rulebook", "liveFeed": false,
- "issue": {"number": "Holiday edition", "name": "New Rules. Same Swamp.", "date": "Wednesday, Dec. 23, 2026", "pageTitle": "GatorBait Magazine | New Rules. Same Swamp. | Dec. 23, 2026"},
- "cover": {
-  "kicker": "Cover story", "headline": "New Rules. Same Swamp.", "url": "/magazine",
-  "open": "What the College Sports Bill Would Do in Gainesville",
-  "dek": "The Senate passed a bill that would rewrite transfers, athlete pay and coaching buyouts. Six graphics show where the Gators would land.",
-  "byline": "GatorBait Staff", "cta": "Read the cover story", "ctaUrl": "#rb-bill",
-  "image": {"src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@893eea1dd6c5ed30ce5401b3a61486b2f8ec07c9/assets/creative/magazine-20261223/cover-800.webp",
-   "avif": true, "srcset": [["https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@893eea1dd6c5ed30ce5401b3a61486b2f8ec07c9/assets/creative/magazine-20261223/cover-480.webp", 480], ["https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@893eea1dd6c5ed30ce5401b3a61486b2f8ec07c9/assets/creative/magazine-20261223/cover-800.webp", 800], ["https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@893eea1dd6c5ed30ce5401b3a61486b2f8ec07c9/assets/creative/magazine-20261223/cover-1100.webp", 1100]],
-   "width": 1600, "height": 2000,
-   "alt": "GatorBait Magazine cover, Dec. 23, 2026: a Florida player in a blue throwback helmet looks into the camera. New Rules. Same Swamp. The college sports bill, explained: 1 free transfer, 5 years to play, $49 million a year for athletes.",
-   "credit": "Photo: Chris Spears, GatorBait Media"}
+ "$comment": "GatorBait Magazine, Dec. 24, 2026. Cover story: Buddy Martin's The Road South Runs Through Gainesville. An update of the Dec. 23 edition. Facts and quotes come from the linked posts, read from the Wix Blog API Dec. 24. The college sports bill was not signed as of Dec. 23: copy says 'would'. Build: MAG_VARIANT=rulebook.",
+ "id": "2026-12-24-sold-on-saturdays",
+ "layout": "pregame",
+ "edition": "rulebook",
+ "liveFeed": false,
+ "issue": {
+  "number": "Holiday edition",
+  "name": "Sold on Saturdays",
+  "date": "Thursday, Dec. 24, 2026",
+  "pageTitle": "GatorBait Magazine | Sold on Saturdays | Dec. 24, 2026"
  },
- "contents": {"label": "In this issue"},
+ "cover": {
+  "kicker": "Cover story",
+  "headline": "Sold on Saturdays",
+  "url": "/magazine",
+  "open": "The Road South Runs Through Gainesville",
+  "dek": "Students from New Jersey and Illinois are picking SEC schools, and football Saturdays are a big reason. Buddy Martin on what that means for Florida, and for the name on the airport.",
+  "byline": "Buddy Martin",
+  "cta": "Read the cover story",
+  "ctaUrl": "#rb-buddy",
+  "image": {
+   "src": "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@f4ea4bdc8471cc29d3674f72698f04de23cef2c0/assets/creative/magazine-20261224/cover-800.webp",
+   "avif": true,
+   "srcset": [
+    [
+     "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@f4ea4bdc8471cc29d3674f72698f04de23cef2c0/assets/creative/magazine-20261224/cover-480.webp",
+     480
+    ],
+    [
+     "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@f4ea4bdc8471cc29d3674f72698f04de23cef2c0/assets/creative/magazine-20261224/cover-800.webp",
+     800
+    ],
+    [
+     "https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@f4ea4bdc8471cc29d3674f72698f04de23cef2c0/assets/creative/magazine-20261224/cover-1100.webp",
+     1100
+    ]
+   ],
+   "width": 1600,
+   "height": 2000,
+   "alt": "GatorBait Magazine cover, Dec. 24, 2026: Buddy Martin smiles in a white GatorBait cap near the statues at the Swamp. Sold on Saturdays. Buddy Martin: The road to Gainesville. Franz Beard: A ninth win in Tampa?",
+   "credit": "Photo courtesy of Buddy Martin"
+  }
+ },
+ "contents": {
+  "label": "In this issue"
+ },
  "bill": {
-  "nav": "What the college sports bill would change", "kicker": "Cover story", "title": "One Signature From a Different Game", "author": "GatorBait Staff",
+  "nav": "What the college sports bill would change",
+  "kicker": "The new rules",
+  "title": "One Signature From a Different Game",
+  "author": "GatorBait Staff",
   "credit": "Graphics by GatorBait Media. Photos in the graphics by Chris Spears.",
-  "vote": [["71-27", "Senate"], ["218-205", "House"]],
-  "intro": ["At 1:32 a.m. Sunday, the U.S. Senate voted 71-27 to change how college sports works. The House had passed the same bill five days earlier. The Protect College Sports Act now needs only President Donald Trump's signature, and he had not signed it as of Tuesday night. ESPN reported that he is expected to.",
-   "Florida would feel it in the portal, in the athletic budget and on the men's basketball roster."],
+  "vote": [
+   [
+    "71-27",
+    "Senate"
+   ],
+   [
+    "218-205",
+    "House"
+   ]
+  ],
+  "intro": [
+   "At 1:32 a.m. Sunday, the U.S. Senate voted 71-27 to change how college sports works. The House had passed the same bill five days earlier. The Protect College Sports Act now needs only President Donald Trump's signature, and he had not signed it as of Wednesday. ESPN reported that he is expected to.",
+   "Florida would feel it in the portal, in the athletic budget and on the men's basketball roster."
+  ],
   "plates": [
-   {"title": "Move once, free", "text": "An athlete could transfer one time and play right away. A second move would cost the first academic year at the new school, with four exceptions. The NCAA told schools Tuesday that moves made before the law is signed would not count, ESPN reported. Football's portal window runs Jan. 4-13.", "image": {"id": "d3cfa5_7be9584931034014a0eafb517d41a986", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: One free transfer, the second costs a year. First move, play right away. Second move, sit out one academic year. No penalty if the head coach leaves, the sport is cut, the athlete is pursuing a graduate degree, or was sexually assaulted or harassed."}},
-   {"title": "The clock can start at 19", "text": "Athletes would get five calendar years to compete. The count begins at full-time enrollment or the first academic year after turning 19, whichever comes first. Spend two years after that somewhere other than college, and three are left.", "image": {"id": "d3cfa5_4c6e7d350bd040539e9bbf0c675fd58b", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: Five years to play, and the clock can start before college. Enroll at 18 and all five years are available. Turn 19 and enroll at 21, and three are left."}},
-   {"title": "About $49 million, in three pieces", "text": "This year's limit on direct school payments is $21.58 million, according to the College Sports Commission. The bill keeps it. On top, a school could spend up to $22.5 million to keep athletes who have played a full season there and $5 million on athletes in sports that do not make money.", "image": {"id": "d3cfa5_173d2f0b37264de1956f340014f778b9", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: What a school may pay its athletes each year. $21.6 million under today's cap, $22.5 million for keeping players and $5 million for other sports."}},
-   {"title": "What Florida paid to change coaches", "text": "Coaching changes in football, women's basketball and soccer cost Florida $41.8 million in the fiscal year that ended June 30, its financial statements show. The bill would bar schools with more than $80 million in athletics revenue from signing contracts with buyouts as large as a coach's average annual base salary. Florida reported $224.6 million in operating revenue.", "image": {"id": "d3cfa5_accb688a0aac4ecaa808a7c1d01d4898", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: Florida's coaching changes cost $41.8 million, more than the $35.4 million for athletes' scholarships and pay, in the fiscal year ended June 30, 2026."}},
-   {"title": "Seven from abroad, room for three", "text": "Starting July 1, 2029, international athletes could fill no more than 20 percent of a roster. Seven of Florida's 15 men's basketball players list hometowns outside the United States. A team that size would get three. The count here uses hometowns, not citizenship, and permanent residents would not count toward the limit.", "image": {"id": "d3cfa5_ccef6dc7acd84a3ea734941328bda306", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: Five Florida teams top the 2029 roster limit. Men's basketball 7 now, limit 3; women's basketball 3, limit 2; men's tennis 7, limit 1; women's tennis 8, limit 1; women's golf 3, limit 1."}},
-   {"title": "What starts when", "text": "The transfer rule, the five-year limit and the money to keep players would begin at signing. The bill's own pay cap and its rules for sponsor deals wait until Jan. 1, 2028.", "image": {"id": "d3cfa5_902f6f69900e4a1abf0b5efb4bdb4b23", "ext": "jpg", "width": 1080, "height": 1350, "alt": "Graphic: When each rule starts. At signing, transfers, the five-year limit and the fund to keep players. Within 270 days, health standards. Jan. 1, 2028, pay cap and sponsor-deal rules. July 1, 2028, student-fee reports. July 1, 2029, the international limit."}}
+   {
+    "title": "Move once, free",
+    "text": "An athlete could transfer one time and play right away. A second move would cost the first academic year at the new school, with four exceptions. The NCAA told schools Tuesday that moves made before the law is signed would not count, ESPN reported. Football's portal window runs Jan. 4-13.",
+    "image": {
+     "id": "d3cfa5_7be9584931034014a0eafb517d41a986",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: One free transfer, the second costs a year. First move, play right away. Second move, sit out one academic year. No penalty if the head coach leaves, the sport is cut, the athlete is pursuing a graduate degree, or was sexually assaulted or harassed."
+    }
+   },
+   {
+    "title": "The clock can start at 19",
+    "text": "Athletes would get five calendar years to compete. The count begins at full-time enrollment or the first academic year after turning 19, whichever comes first. Spend two years after that somewhere other than college, and three are left.",
+    "image": {
+     "id": "d3cfa5_4c6e7d350bd040539e9bbf0c675fd58b",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: Five years to play, and the clock can start before college. Enroll at 18 and all five years are available. Turn 19 and enroll at 21, and three are left."
+    }
+   },
+   {
+    "title": "About $49 million, in three pieces",
+    "text": "This year's limit on direct school payments is $21.58 million, according to the College Sports Commission. The bill keeps it. On top, a school could spend up to $22.5 million to keep athletes who have played a full season there and $5 million on athletes in sports that do not make money.",
+    "image": {
+     "id": "d3cfa5_173d2f0b37264de1956f340014f778b9",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: What a school may pay its athletes each year. $21.6 million under today's cap, $22.5 million for keeping players and $5 million for other sports."
+    }
+   },
+   {
+    "title": "What Florida paid to change coaches",
+    "text": "Coaching changes in football, women's basketball and soccer cost Florida $41.8 million in the fiscal year that ended June 30, its financial statements show. The bill would bar schools with more than $80 million in athletics revenue from signing contracts with buyouts as large as a coach's average annual base salary. Florida reported $224.6 million in operating revenue.",
+    "image": {
+     "id": "d3cfa5_accb688a0aac4ecaa808a7c1d01d4898",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: Florida's coaching changes cost $41.8 million, more than the $35.4 million for athletes' scholarships and pay, in the fiscal year ended June 30, 2026."
+    }
+   },
+   {
+    "title": "Seven from abroad, room for three",
+    "text": "Starting July 1, 2029, international athletes could fill no more than 20 percent of a roster. Seven of Florida's 15 men's basketball players list hometowns outside the United States. A team that size would get three. The count here uses hometowns, not citizenship, and permanent residents would not count toward the limit.",
+    "image": {
+     "id": "d3cfa5_ccef6dc7acd84a3ea734941328bda306",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: Five Florida teams top the 2029 roster limit. Men's basketball 7 now, limit 3; women's basketball 3, limit 2; men's tennis 7, limit 1; women's tennis 8, limit 1; women's golf 3, limit 1."
+    }
+   },
+   {
+    "title": "What starts when",
+    "text": "The transfer rule, the five-year limit and the money to keep players would begin at signing. The bill's own pay cap and its rules for sponsor deals wait until Jan. 1, 2028.",
+    "image": {
+     "id": "d3cfa5_902f6f69900e4a1abf0b5efb4bdb4b23",
+     "ext": "jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Graphic: When each rule starts. At signing, transfers, the five-year limit and the fund to keep players. Within 270 days, health standards. Jan. 1, 2028, pay cap and sponsor-deal rules. July 1, 2028, student-fee reports. July 1, 2029, the international limit."
+    }
+   }
   ],
   "close": "Florida's senators split on the bill. Ashley Moody voted for it and Rick Scott voted against it.",
-  "cta": "Read the full explainer", "url": "/post/protect-college-sports-act-explained-florida-gators"
+  "cta": "Read the full explainer",
+  "url": "/post/protect-college-sports-act-explained-florida-gators"
  },
  "buddy": {
-  "nav": "Brantley, the portal list and an airport", "writer": "Buddy Martin",
-  "lead": {"kicker": "Hanging up the whistle", "title": "Spurrier's First Quarterback Says So Long", "author": "Buddy Martin", "date": "Dec. 22",
-   "dek": "John Brantley III is retiring from high school coaching after stops at Forest, Trinity Catholic and Belleview. He turns 70 in about three months, and Steve Spurrier still remembers where it started.",
-   "quote": "Johnny was my first quarterback, and he really played well several games.", "who": "Steve Spurrier, on John Brantley III",
-   "url": "/post/john-brantley-iii-spurrier-s-first-florida-quarterback-retires-from-coaching",
-   "image": {"id": "ae876a_3e9c5be6585a4d6baace6a0a73a1c73d", "ext": "jpg", "width": 1206, "height": 618, "alt": "John Brantley III holding a football.", "credit": "Photo courtesy of Brantley", "fp": [0.51, 0.4]}},
+  "nav": "The road south, Brantley and the portal",
+  "writer": "Buddy Martin",
+  "lead": {
+   "kicker": "Cover story",
+   "title": "The Road South Runs Through Gainesville",
+   "author": "Buddy Martin",
+   "date": "Dec. 24",
+   "dek": "Florida drew 95,986 applications for fall 2026, up 47 percent from fall 2023. Buddy Martin has been around the SEC long enough to remember when a recruit from Ohio was an exotic species.",
+   "quote": "One miracle gets you a good year. A dynasty gets you a different university.",
+   "who": "Buddy Martin",
+   "url": "/post/the-road-south-runs-through-gainesville",
+   "image": {
+    "id": "16b519_1c8dbd13692a49bc8aa556e1faf892d8",
+    "ext": "jpg",
+    "width": 3000,
+    "height": 1435,
+    "alt": "Florida students raise their hands in the Swamp during the Texas A&M game on Sept. 14, 2024.",
+    "credit": "Photo: Chris Spears, GatorBait Media",
+    "fp": [
+     0.5,
+     0.6
+    ]
+   }
+  },
   "items": [
-   {"kicker": "The portal", "title": "Ten or 12 Names, and No Impulse Buys", "author": "Buddy Martin", "date": "Dec. 21", "dek": "Jon Sumrall wants \u201c10 to 12 dudes, difference-makers.\u201d The window opens Jan. 4, and Buddy Martin sees the case for a coach who shops from a short list.", "url": "/post/sumrall-s-gators-hit-the-portal-with-a-list-not-a-cart",
-    "image": {"id": "16b519_7070e1a767404cc999ce9808b0d13780", "ext": "jpg", "width": 3000, "height": 1818, "alt": "Jon Sumrall on the Florida sideline before kickoff against South Carolina on Oct. 10, 2026.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.82, 0.45]}},
-   {"kicker": "Gainesville", "title": "Put the Ball Coach on the Terminal", "author": "Buddy Martin", "date": "Dec. 19", "dek": "The airport authority is preparing to form a committee to consider naming the place for Steve Spurrier. He is 82. Buddy Martin would like the vote soon, and he has a list of reasons.", "url": "/post/welcome-to-steve-spurrier-airport-why-not-put-the-hbc-s-name-on-it",
-    "image": {"id": "d3cfa5_8acb17fa05274836baf80421256e7668", "ext": "jpg", "width": 1280, "height": 474, "alt": "Steve Spurrier waves to the crowd from the sideline at Ben Hill Griffin Stadium.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.6, 0.4]}}
+   {
+    "kicker": "Hanging up the whistle",
+    "title": "Spurrier's First Quarterback Says So Long",
+    "author": "Buddy Martin",
+    "date": "Dec. 22",
+    "dek": "John Brantley III is retiring from high school coaching after stops at Forest, Trinity Catholic and Belleview. He turns 70 in about three months, and Steve Spurrier still remembers where it started.",
+    "url": "/post/john-brantley-iii-spurrier-s-first-florida-quarterback-retires-from-coaching",
+    "image": {
+     "id": "ae876a_3e9c5be6585a4d6baace6a0a73a1c73d",
+     "ext": "jpg",
+     "width": 1206,
+     "height": 618,
+     "alt": "John Brantley III holding a football.",
+     "credit": "Photo courtesy of Brantley",
+     "fp": [
+      0.51,
+      0.4
+     ]
+    }
+   },
+   {
+    "kicker": "The portal",
+    "title": "Ten or 12 Names, and No Impulse Buys",
+    "author": "Buddy Martin",
+    "date": "Dec. 21",
+    "dek": "Jon Sumrall wants “10 to 12 dudes, difference-makers.” The window opens Jan. 4, and Buddy Martin sees the case for a coach who shops from a short list.",
+    "url": "/post/sumrall-s-gators-hit-the-portal-with-a-list-not-a-cart",
+    "image": {
+     "id": "16b519_7070e1a767404cc999ce9808b0d13780",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 1818,
+     "alt": "Jon Sumrall on the Florida sideline before kickoff against South Carolina on Oct. 10, 2026.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.82,
+      0.45
+     ]
+    }
+   }
   ]
  },
  "franz": {
-  "nav": "The 48-point goal and a ninth win", "writer": "Franz Beard",
-  "lead": {"kicker": "Men's basketball", "title": "The Number Was 48", "author": "Franz Beard", "date": "Dec. 22",
+  "nav": "The 48-point goal and a ninth win",
+  "writer": "Franz Beard",
+  "lead": {
+   "kicker": "Men's basketball",
+   "title": "The Number Was 48",
+   "author": "Franz Beard",
+   "date": "Dec. 22",
    "dek": "Todd Golden gave his team a goal at a Sunday practice devoted to defense: hold Florida A&M to 48 points or fewer. The Rattlers finished with 48. Franz Beard on what the Gators found in a 61-point win.",
-   "stats": [["109-48", "Final score"], ["23 / 10", "Rueben Chinyelu, points and rebounds"], ["12 / 9", "Alex Condon, rebounds and assists"]],
+   "stats": [
+    [
+     "109-48",
+     "Final score"
+    ],
+    [
+     "23 / 10",
+     "Rueben Chinyelu, points and rebounds"
+    ],
+    [
+     "12 / 9",
+     "Alex Condon, rebounds and assists"
+    ]
+   ],
    "url": "/post/mission-accomplished-gators-hold-famu-to-48",
-   "image": {"id": "d3cfa5_3d5ced3579534af88dc6b896124e0b14", "ext": "jpg", "width": 2000, "height": 1125, "alt": "Florida center Rueben Chinyelu (No. 9) flexes and shouts under the basket against Florida A&M, with Thomas Haugh (No. 10) behind him.", "credit": "Photo: Florida Athletics", "fp": [0.52, 0.4]}},
+   "image": {
+    "id": "d3cfa5_3d5ced3579534af88dc6b896124e0b14",
+    "ext": "jpg",
+    "width": 2000,
+    "height": 1125,
+    "alt": "Florida center Rueben Chinyelu (No. 9) flexes and shouts under the basket against Florida A&M, with Thomas Haugh (No. 10) behind him.",
+    "credit": "Photo: Florida Athletics",
+    "fp": [
+     0.52,
+     0.4
+    ]
+   }
+  },
   "items": [
-   {"kicker": "Thoughts of the Day", "title": "A Ninth Win Is Waiting in Tampa", "author": "Franz Beard", "date": "Dec. 21", "dek": "Florida has not won nine games since 2020. Franz Beard on the bowl plan, a No. 5 signing class, the players who said yes and the bowl trip Alabama asked for.", "url": "/post/thoughts-of-the-day-december-21-2026",
-    "image": {"id": "ae876a_6b7c999869e44c6bbab329e3e6511df1", "ext": "jpg", "width": 3000, "height": 1767, "alt": "Florida quarterback Aaron Philo (No. 12) throws against Vanderbilt on Nov. 21, 2026, at The Swamp.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.52, 0.45]}}
+   {
+    "kicker": "Thoughts of the Day",
+    "title": "A Ninth Win Is Waiting in Tampa",
+    "author": "Franz Beard",
+    "date": "Dec. 21",
+    "dek": "Florida has not won nine games since 2020. Franz Beard on the bowl plan, a No. 5 signing class, the players who said yes and the bowl trip Alabama asked for.",
+    "url": "/post/thoughts-of-the-day-december-21-2026",
+    "image": {
+     "id": "ae876a_6b7c999869e44c6bbab329e3e6511df1",
+     "ext": "jpg",
+     "width": 3000,
+     "height": 1767,
+     "alt": "Florida quarterback Aaron Philo (No. 12) throws against Vanderbilt on Nov. 21, 2026, at The Swamp.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.52,
+      0.45
+     ]
+    }
+   }
   ]
  },
  "hoops": {
-  "nav": "Condon's nine, Murray's 10", "label": "Around the hoop",
+  "nav": "Condon's nine, Iwuchukwu's 30",
+  "label": "Around the hoop",
   "items": [
-   {"kicker": "Women's basketball", "title": "Ten Threes, One Record", "author": "Loren Meadows", "date": "Dec. 20", "dek": "Moriah Murray scored 30 and broke a program mark that had stood since 2012. Skye Owen had 13 points and 13 assists in the 98-47 win over Charleston Southern.", "url": "/post/moriah-murray-and-skye-owen-continue-to-break-florida-marks-under-first-year-coach-tammi-reiss",
-    "image": {"id": "d3cfa5_8975f6d2564a40648571d04475d054cb", "ext": "jpg", "width": 2000, "height": 1125, "alt": "Florida guard Skye Owen (No. 5) shoots a jumper over a Norfolk State defender on Dec. 17, 2026, at Tower Hill Arena.", "caption": "Skye Owen shoots against Norfolk State on Dec. 17.", "credit": "Photo: Florida Athletics", "fp": [0.26, 0.42]}},
-   {"kicker": "Behind the Arc", "title": "Nine Assists From the Big Man", "author": "GatorBait Staff", "date": "Dec. 21", "dek": "Alex Condon followed 22 points against Grand Canyon with a career-high nine assists three days later. The notebook has both Florida programs and the roster math behind an international limit.", "url": "/post/behind-the-arc-a-florida-basketball-notebook",
-    "image": {"id": "16b519_58aab096703d4d9c96b35968a834ce89", "ext": "jpg", "width": 2287, "height": 3000, "alt": "Florida forward Alex Condon (No. 21) lines up a shot against Georgia Tech on Dec. 12 in Orlando.", "caption": "Alex Condon against Georgia Tech on Dec. 12.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.54, 0.25]}}
+   {
+    "kicker": "Women's basketball",
+    "title": "Thirty Points and Two Records",
+    "author": "GatorBait Staff",
+    "date": "Dec. 22",
+    "dek": "Vivian Iwuchukwu made 16 of 19 free throws, both Florida single-game records, and scored a career-high 30 in a 94-48 win over Florida A&M. The Gators have won five in a row, with No. 5 Kentucky next.",
+    "url": "/post/iwuchukwu-scores-30-florida-women-beat-florida-am-94-48",
+    "image": {
+     "id": "d3cfa5_abb68fb28cf0466ca6661351127f7186",
+     "ext": "jpg",
+     "width": 1600,
+     "height": 1066,
+     "alt": "Florida women's basketball players pose at midcourt after their 94-48 win over Florida A&M on Dec. 22, 2026, in Gainesville.",
+     "caption": "The Gators after beating Florida A&M on Dec. 22.",
+     "credit": "Photo: Florida Athletics",
+     "fp": [
+      0.5,
+      0.45
+     ]
+    }
+   },
+   {
+    "kicker": "Behind the Arc",
+    "title": "Nine Assists From the Big Man",
+    "author": "GatorBait Staff",
+    "date": "Dec. 21",
+    "dek": "Alex Condon followed 22 points against Grand Canyon with a career-high nine assists three days later. The notebook has both Florida programs and the roster math behind an international limit.",
+    "url": "/post/behind-the-arc-a-florida-basketball-notebook",
+    "image": {
+     "id": "16b519_58aab096703d4d9c96b35968a834ce89",
+     "ext": "jpg",
+     "width": 2287,
+     "height": 3000,
+     "alt": "Florida forward Alex Condon (No. 21) lines up a shot against Georgia Tech on Dec. 12 in Orlando.",
+     "caption": "Alex Condon against Georgia Tech on Dec. 12.",
+     "credit": "Photo: Chris Spears, GatorBait Media",
+     "fp": [
+      0.54,
+      0.25
+     ]
+    }
+   }
   ]
  },
  "back": {
-  "nav": "Every Gator who said yes", "kicker": "The 2027 roster", "title": "Twenty Said Yes", "author": "GatorBait Staff", "date": "Dec. 19",
-  "dek": "Five more Gators announced Saturday that they are coming back, with the portal window still two weeks away. Linebacker Myles Graham, the leading tackler, had not announced a decision.",
-  "groups": [["Quarterback", ["Aaron Philo"]], ["Running back", ["London Montgomery"]], ["Wide receiver", ["Vernell Brown III", "Marquez Daniel", "Bailey Stockton", "Justin Williams"]], ["Tight end", ["Evan Chieca", "Heze Kent"]], ["Offensive line", ["TJ Dice Jr.", "Jason Zandamela"]], ["Edge", ["Jayden Woods"]], ["Defensive line", ["Brendan Bett", "DK Kalu", "Jamari Lyons"]], ["Linebacker", ["Aaron Chiles", "Ty Jackson", "Myles Johnson"]], ["Safety", ["DJ Coleman", "Dylan Purter"]], ["Specialist", ["Patrick Durkin"]]],
-  "note": "Announced returns for 2027 as of Dec. 21.", "cta": "Read about Saturday's five", "url": "/post/five-more-gators-re-sign-saturday-as-florida-s-2027-return-count-reaches-20",
-  "image": {"id": "16b519_def32a1436b9454a907cca7674a69058", "ext": "jpg", "width": 3000, "height": 2091, "alt": "Florida players celebrate on the turf in front of fans after the 26-10 win at Florida State on Nov. 27, 2026.", "caption": "Florida after the 26-10 win at Florida State.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.5, 0.42]}
+  "nav": "Every Gator who said yes",
+  "kicker": "The 2027 roster",
+  "title": "Twenty-Two Said Yes",
+  "author": "GatorBait Staff",
+  "date": "Dec. 23",
+  "dek": "Running back Duke Clark and tight end Lacota Dippre announced Tuesday that they are coming back, 247Sports reported. Eleven Gators plan to enter the portal, which opens Jan. 4. Linebacker Myles Graham, the leading tackler, had not announced a decision.",
+  "groups": [
+   [
+    "Quarterback",
+    [
+     "Aaron Philo"
+    ]
+   ],
+   [
+    "Running back",
+    [
+     "Duke Clark",
+     "London Montgomery"
+    ]
+   ],
+   [
+    "Wide receiver",
+    [
+     "Vernell Brown III",
+     "Marquez Daniel",
+     "Bailey Stockton",
+     "Justin Williams"
+    ]
+   ],
+   [
+    "Tight end",
+    [
+     "Evan Chieca",
+     "Lacota Dippre",
+     "Heze Kent"
+    ]
+   ],
+   [
+    "Offensive line",
+    [
+     "TJ Dice Jr.",
+     "Jason Zandamela"
+    ]
+   ],
+   [
+    "Edge",
+    [
+     "Jayden Woods"
+    ]
+   ],
+   [
+    "Defensive line",
+    [
+     "Brendan Bett",
+     "DK Kalu",
+     "Jamari Lyons"
+    ]
+   ],
+   [
+    "Linebacker",
+    [
+     "Aaron Chiles",
+     "Ty Jackson",
+     "Myles Johnson"
+    ]
+   ],
+   [
+    "Safety",
+    [
+     "DJ Coleman",
+     "Dylan Purter"
+    ]
+   ],
+   [
+    "Specialist",
+    [
+     "Patrick Durkin"
+    ]
+   ]
+  ],
+  "note": "Announced returns for 2027 as of Dec. 23, by GatorBait's count.",
+  "cta": "See who is back and who is leaving",
+  "url": "/post/florida-gators-2027-returning-players",
+  "image": {
+   "id": "16b519_def32a1436b9454a907cca7674a69058",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 2091,
+   "alt": "Florida players celebrate on the turf in front of fans after the 26-10 win at Florida State on Nov. 27, 2026.",
+   "caption": "Florida after the 26-10 win at Florida State.",
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "fp": [
+    0.5,
+    0.42
+   ]
+  }
  },
  "bowls": {
-  "nav": "Florida, Nebraska and every SEC date left", "kicker": "Bowl guide", "title": "Noon in Tampa, New Year's Eve", "author": "GatorBait Staff", "date": "Dec. 22",
+  "nav": "Florida, Nebraska and every SEC date left",
+  "kicker": "Bowl guide",
+  "title": "Noon in Tampa, New Year's Eve",
+  "author": "GatorBait Staff",
+  "date": "Dec. 24",
   "dek": "No. 19 Florida (8-4) meets Nebraska in the ReliaQuest Bowl on Dec. 31 at Raymond James Stadium. ESPN has it. Here is the rest of the SEC's holiday.",
-  "days": [["Dec. 29", [["2 p.m.", "South Carolina vs. East Carolina", "Birmingham Bowl", "ESPN"]]],
-   ["Dec. 30", [["11:30 a.m.", "No. 23 Auburn vs. Louisville", "Gator Bowl", "ESPN"], ["3 p.m.", "No. 24 Kentucky vs. Penn State", "Music City Bowl", "ESPN"]]],
-   ["Dec. 31", [["Noon", "No. 19 Florida vs. Nebraska", "ReliaQuest Bowl", "ESPN", 1], ["3:45 p.m.", "No. 21 Ole Miss vs. No. 12 USC", "Las Vegas Bowl", "ESPN"], ["7:30 p.m.", "Missouri vs. Baylor", "Texas Bowl", "ESPN"]]],
-   ["Jan. 1", [["4 p.m.", "No. 1 Georgia vs. No. 8 BYU", "Peach Bowl, playoff quarterfinal", "ABC, ESPN"], ["8 p.m.", "No. 5 Texas vs. No. 4 Wake Forest", "Rose Bowl, playoff quarterfinal", "ESPN"]]],
-   ["Jan. 2", [["Noon", "No. 14 Oklahoma vs. No. 25 Wisconsin", "Citrus Bowl", "ABC"], ["7:30 p.m.", "LSU vs. Iowa State", "Liberty Bowl", "ABC"]]]],
-  "note": "All times Eastern. Source: ESPN.", "cta": "Open the bowl guide", "url": "/post/florida-gators-bowl-guide-todays-games-sec-dates",
-  "image": {"id": "16b519_7f0b55ba05b841b3adce5c0c88341e07", "ext": "jpg", "width": 3000, "height": 1853, "alt": "The Florida mascot Albert carries a Gators flag before the South Carolina game on Oct. 10, 2026.", "credit": "Photo: Chris Spears, GatorBait Media", "fp": [0.52, 0.4]}
+  "days": [
+   [
+    "Dec. 29",
+    [
+     [
+      "2 p.m.",
+      "South Carolina vs. East Carolina",
+      "Birmingham Bowl",
+      "ESPN"
+     ]
+    ]
+   ],
+   [
+    "Dec. 30",
+    [
+     [
+      "11:30 a.m.",
+      "No. 23 Auburn vs. Louisville",
+      "Gator Bowl",
+      "ESPN"
+     ],
+     [
+      "3 p.m.",
+      "No. 24 Kentucky vs. Penn State",
+      "Music City Bowl",
+      "ESPN"
+     ]
+    ]
+   ],
+   [
+    "Dec. 31",
+    [
+     [
+      "Noon",
+      "No. 19 Florida vs. Nebraska",
+      "ReliaQuest Bowl",
+      "ESPN",
+      1
+     ],
+     [
+      "3:45 p.m.",
+      "No. 21 Ole Miss vs. No. 12 USC",
+      "Las Vegas Bowl",
+      "ESPN"
+     ],
+     [
+      "7:30 p.m.",
+      "Missouri vs. Baylor",
+      "Texas Bowl",
+      "ESPN"
+     ]
+    ]
+   ],
+   [
+    "Jan. 1",
+    [
+     [
+      "4 p.m.",
+      "No. 1 Georgia vs. No. 8 BYU",
+      "Peach Bowl, playoff quarterfinal",
+      "ABC, ESPN"
+     ],
+     [
+      "8 p.m.",
+      "No. 5 Texas vs. No. 4 Wake Forest",
+      "Rose Bowl, playoff quarterfinal",
+      "ESPN"
+     ]
+    ]
+   ],
+   [
+    "Jan. 2",
+    [
+     [
+      "Noon",
+      "No. 14 Oklahoma vs. No. 25 Wisconsin",
+      "Citrus Bowl",
+      "ABC"
+     ],
+     [
+      "7:30 p.m.",
+      "LSU vs. Iowa State",
+      "Liberty Bowl",
+      "ABC"
+     ]
+    ]
+   ]
+  ],
+  "note": "All times Eastern. Source: ESPN.",
+  "cta": "Open the bowl guide",
+  "url": "/post/florida-gators-bowl-guide-todays-games-sec-dates",
+  "image": {
+   "id": "16b519_7f0b55ba05b841b3adce5c0c88341e07",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 1853,
+   "alt": "The Florida mascot Albert carries a Gators flag before the South Carolina game on Oct. 10, 2026.",
+   "credit": "Photo: Chris Spears, GatorBait Media",
+   "fp": [
+    0.52,
+    0.4
+   ]
+  }
  },
- "join": {"title": "Read every word, all year", "offer": "All Access Annual is $49 with code MEMBER49 at GatorBaitMedia.com through Dec. 31.", "cta": "Subscribe", "url": "/pricing-plans?utm_source=magazine&utm_medium=site&utm_campaign=magazine_20261223"},
- "foot": {"label": "More from GatorBait", "links": [["All stories", "/gatorbait-media-blogs"], ["Transfer portal tracker", "/transfer-portal"], ["Recruiting", "/recruiting"], ["Watch The Buddy Martin Show", "https://www.youtube.com/@TheBuddyMartinShow/live"]],
-  "staff": "Brenden Martin, publisher. Buddy Martin, editor. Franz Beard, senior columnist. Loren Meadows, football analyst. Chris Spears, photographer."}
+ "join": {
+  "title": "Read every word, all year",
+  "offer": "All Access Annual is $49 with code MEMBER49 at GatorBaitMedia.com through Dec. 31.",
+  "cta": "Subscribe",
+  "url": "/pricing-plans?utm_source=magazine&utm_medium=site&utm_campaign=magazine_20261224"
+ },
+ "foot": {
+  "label": "More from GatorBait",
+  "links": [
+   [
+    "All stories",
+    "/gatorbait-media-blogs"
+   ],
+   [
+    "Transfer portal tracker",
+    "/transfer-portal"
+   ],
+   [
+    "Recruiting",
+    "/recruiting"
+   ],
+   [
+    "Watch The Buddy Martin Show",
+    "https://www.youtube.com/@TheBuddyMartinShow/live"
+   ]
+  ],
+  "staff": "Brenden Martin, publisher. Buddy Martin, editor. Franz Beard, senior columnist. Loren Meadows, football analyst. Chris Spears, photographer."
+ }
 }

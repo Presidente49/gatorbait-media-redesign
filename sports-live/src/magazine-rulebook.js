@@ -22,7 +22,7 @@
   }
   function rbCover(D) {
     var C = D.cover, I = C.image, set = list(I.srcset, 4).filter(function (x) { return rbArt(x[0]); }), src = rbArt(I.src);
-    var toc = [['rb-bill', D.bill.author, D.bill.nav], ['rb-buddy', D.buddy.writer, D.buddy.nav], ['rb-franz', D.franz.writer, D.franz.nav], ['rb-hoops', D.hoops.label, D.hoops.nav], ['rb-back', D.back.kicker, D.back.nav], ['rb-bowls', D.bowls.kicker, D.bowls.nav]];
+    var toc = [['rb-buddy', D.buddy.writer, D.buddy.nav], ['rb-bill', D.bill.kicker, D.bill.nav], ['rb-franz', D.franz.writer, D.franz.nav], ['rb-hoops', D.hoops.label, D.hoops.nav], ['rb-back', D.back.kicker, D.back.nav], ['rb-bowls', D.bowls.kicker, D.bowls.nav]];
     return '<section class="rb-cover" id="rb-cover"><a class="rb-art" href="' + esc(rbHref(C.ctaUrl)) + '"><picture>' + (I.avif ? '<source type="image/avif" srcset="' + esc(set.map(function (x) { return x[0].replace(/webp$/, 'avif') + ' ' + x[1] + 'w'; }).join(', ')) + '" sizes="(max-width: 899px) min(100vw, 620px), 520px">' : '') + '<img src="' + esc(src) + '" srcset="' + esc(set.map(function (x) { return x[0] + ' ' + x[1] + 'w'; }).join(', ')) + '" sizes="(max-width: 899px) min(100vw, 620px), 520px" width="1600" height="2000" alt="' + esc(text(I.alt, 400)) + '" loading="eager" fetchpriority="high" decoding="async"></picture></a>' +
       '<div class="rb-open"><div class="rb-glass rb-say"><p class="rb-k">' + esc(text(C.kicker, 40)) + '</p><h1>' + esc(text(C.open, 80)) + '</h1><p class="rb-dek">' + esc(text(C.dek, 400)) + '</p>' + rbBtn(C.ctaUrl, C.cta) + '</div>' +
       '<nav class="rb-toc" aria-labelledby="rb-toc-t"><h2 id="rb-toc-t">' + esc(text(D.contents.label, 40)) + '</h2><ul>' + toc.map(function (t) { return '<li><a href="#' + t[0] + '"><b>' + esc(text(t[1], 60)) + '</b><span>' + esc(text(t[2], 100)) + '</span></a></li>'; }).join('') + '</ul></nav></div></section>';
@@ -56,7 +56,7 @@
   }
   function renderRulebook(D) {
     var J = D.join, F = D.foot;
-    return '<div class="rb"><header class="rb-mast"><a href="/">GatorBait <b>Magazine</b></a><p>' + esc(text(D.issue.date, 60)) + '</p></header>' + rbCover(D) + rbBill(D.bill) + rbBuddy(D.buddy) + rbFranz(D.franz) + rbHoops(D.hoops) + rbBack(D.back) + rbBowls(D.bowls) +
+    return '<div class="rb"><header class="rb-mast"><a href="/">GatorBait <b>Magazine</b></a><p>' + esc(text(D.issue.date, 60)) + '</p></header>' + rbCover(D) + rbBuddy(D.buddy) + rbBill(D.bill) + rbFranz(D.franz) + rbHoops(D.hoops) + rbBack(D.back) + rbBowls(D.bowls) +
       '<section class="rb-join" id="rb-join"><div class="rb-glass"><h2>' + esc(text(J.title, 60)) + '</h2><p>' + esc(text(J.offer, 200)) + '</p>' + rbBtn(J.url, J.cta) + '</div></section>' +
       '<footer class="rb-foot"><nav aria-label="' + esc(text(F.label, 40)) + '">' + list(F.links, 6).map(function (l) { return '<a href="' + esc(rbHref(l[1])) + '">' + esc(text(l[0], 40)) + '</a>'; }).join('') + '</nav><p>' + esc(text(F.staff, 300)) + '</p></footer></div>';
   }

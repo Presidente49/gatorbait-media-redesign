@@ -8,5 +8,5 @@ Buddy Martin cover story, plus 22 returning players, the women's win over Florid
 | Homepage card embed `7ca45db7` | rev 9 | edition data only | edition data in `../magazine-20261223/7ca45db7-edition.json` |
 | /magazine share tags `STATIC_PAGE/nh0hy` | "New Rules. Same Swamp." | title, description, image, alt, JSON-LD | `../magazine-20261223` release values; share image `d3cfa5_dde1dab89bac47db90ed474ebca4affc~mv2.jpg` |
 
-Bundle commit `78f8d7fb3765a0dfca1dbce702fff1926985acf7`; art commit `f4ea4bdc8471cc29d3674f72698f04de23cef2c0`. Share image: `d3cfa5_4fe78f9578bd41e1afb3f4c34346140b~mv2.jpg`.
-QA: `node deploy/magazine-20261224/qa.mjs <outdir>`.
+Bundle commit `7aa4567acefd484dd61b40ceb97902aabc3cd8cb`. The cover is Wix file `d3cfa5_acb956b3a6994a54b05f62a49560eddf~mv2.jpg` (source art in `assets/creative/magazine-20261224/`): jsDelivr answered some fresh cover requests with 403 "Package size exceeded 50 MB" and 429. The loader now tries fastly, cdn, then gcore. Share image: `d3cfa5_4fe78f9578bd41e1afb3f4c34346140b~mv2.jpg`.
+QA: `qa.mjs <outdir>` and `loader-hosts.mjs` in this folder.

@@ -20,6 +20,8 @@ These are lab numbers from a sealed copy. The two accidental loads below had the
 | 7 | Draw as soon as the container exists | dropped: 7,462, and the page jumped (CLS 0.73) |
 | 8 | Run 2 again after run 3 | dropped, 6,484 |
 
+An independent review then found two gaps (photos not held on a second visit; an old photo could be restored). Both are fixed and tested. Final re-measure: 6,347 ms.
+
 Not tried: reserving 307 px above the magazine so run 7 would not jump. Most of that height is the $49 sale box, which ends Dec. 31.
 
 **Incident:** the first draft of the benchmark relied on browser flags to stay local. They were ignored and the browser loaded the live /magazine page twice, analytics included. Nothing was written. `sealed.sh` now runs everything in a network with no route out and refuses to start if one exists.

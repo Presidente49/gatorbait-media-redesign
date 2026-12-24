@@ -106,7 +106,9 @@ function rulebookRuntime(code) {
   const a = once('  /* ---------- Sections. Each returns'), b = once('  function render(D) {'), c = once('    var stories=D.stories||[], L=D.labels||{};'), d = once('  /* ---------- Lifecycle ---------- */');
   if (!(a < b && b < c && c < d)) throw new Error('Rulebook: blocks out of order');
   code = code.slice(0, a) + code.slice(b, c) + "    return '';\n  }\n  var passportCleanup = function () {};\n\n" + code.slice(d);
-  for (const [from, to] of [['return renderPregame(D);', 'return renderRulebook(D);'], ["    if (D.layout === 'pregame') pgStart(m);\n", ''], ["    if (D.layout === 'postgame') pmStart(m);\n", ''], ['    passport(m, D);\n', '']]) { once(from); code = code.replace(from, to); }
+  for (const [from, to] of [['return renderPregame(D);', 'return renderRulebook(D);'], ["    if (D.layout === 'pregame') pgStart(m);\n", ''], ["    if (D.layout === 'postgame') pmStart(m);\n", ''], ['    passport(m, D);\n', ''],
+    // Draw as soon as the page's own container exists instead of waiting for every Wix script; look again when parsing ends, in case Wix replaced it.
+    ["if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true }); else start();", "if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });\n  if (document.readyState !== 'loading' || document.getElementById('SITE_PAGES')) start();"]]) { once(from); code = code.replace(from, to); }
   const patch = read('tools/no-outbound-links/patch_bundle.py'), p = patch.indexOf('BACKSTOP = MARK + r"""'), q = patch.indexOf('"""', p + 23);
   if (p < 0 || q < p) throw new Error('Rulebook: outbound backstop not found');
   return code + '\n' + read('sports-live/src/magazine-rulebook.js') + '/*GBM-NO-OUTBOUND*/' + patch.slice(p + 23, q);

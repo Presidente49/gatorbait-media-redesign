@@ -12,9 +12,6 @@
 #gbm-plan-benefits h2{margin:0 0 8px;font:700 26px/1.15 "Barlow Condensed",Barlow,Arial,sans-serif;color:#11274a}
 #gbm-plan-benefits p{margin:8px 0}
 @media(max-width:600px){#gbm-plan-benefits{padding:16px;margin:16px 0 20px}}
-
-#gbm-gator49-offer{grid-row:5;grid-column:1/-1;margin:12px 0;padding:10px 0;border-top:1px solid #c5c9ce;border-bottom:1px solid #c5c9ce;color:inherit;font:600 15px/1.4 Barlow,Arial,sans-serif;text-align:center;white-space:normal}
-#gbm-gator49-offer strong{font-weight:800}
 </style>
 <script>
 (function(){
@@ -50,25 +47,9 @@ var el=document.createElement('section');el.id=BENEFITS_ID;el.setAttribute('aria
 el.innerHTML='<h2 id="gbm-plan-benefits-h">Support independent Gator coverage</h2><p>Your membership supports GatorBait reporting and columns, recruiting coverage, live shows and podcasts.</p><p><strong>All Access is $99 per year or $9.99 per month, charged when you sign up.</strong> Annual billing saves $20.88 compared with 12 monthly payments.</p><p>Your selected plan renews automatically until canceled. See the billing details below.</p>';
 return el;
 }
-function annualOffer(root){
-var prior=document.getElementById('gbm-gator49-offer');
-var now=Date.now(),active=now>=Date.parse('2026-11-27T05:00:00Z')&&now<Date.parse('2026-12-02T04:55:00Z');
-if(!active||!/^\/pricing-plans\/?$/.test(location.pathname||'')){if(prior)prior.remove();return;}
-root.querySelectorAll('[data-hook="plan-title"]').forEach(function(title){
-if(!/^all access annual$/i.test(norm(title.textContent)))return;
-var card=title.closest('li');if(!card||card.querySelectorAll('[data-hook="plan-title"]').length!==1)return;
-var price=card.querySelector('[data-hook="plan-price"]'),recurrence=card.querySelector('[data-hook="plan-recurrence"]');
-if(!price||!recurrence||price.parentElement!==recurrence.parentElement||norm(price.getAttribute('title'))!=='$99')return;
-if(prior){if(prior.closest('li')===card)return;prior.remove();}
-var note=document.createElement('p');note.id='gbm-gator49-offer';
-note.innerHTML='<strong>$49 with code GATOR49</strong><br>Black Friday/Cyber Weekend, Nov. 27–Dec. 1.<br>$49 now and at every annual renewal.';
-recurrence.parentElement.insertBefore(note,recurrence.nextSibling);
-});
-}
 function install(){
 if(!onPlanPage())return;
 var root=document.getElementById('PAGES_CONTAINER')||document.querySelector('main')||document.body;if(!root)return;
-annualOffer(root);
 // Exact native Editor placeholder confirmed on this pricing page. Keep future real copy visible.
 var placeholder=root.querySelector('#comp-musf2gox');
 if(placeholder&&norm(placeholder.textContent)==="I'm a paragraph. Click here to add your own text and edit me. It's easy.")placeholder.style.display='none';
@@ -80,7 +61,7 @@ box.parentElement.insertBefore(buildTerms(),box.nextSibling);
 }
 function stop(){if(observer)observer.disconnect();observer=null;clearTimeout(deadline);deadline=0;if(frame)cancelAnimationFrame(frame);frame=0;}
 function sync(){
-stop();if(!onPlanPage()){[BENEFITS_ID,TERMS_ID,'gbm-gator49-offer'].forEach(function(id){var el=document.getElementById(id);if(el)el.remove();});return;}
+stop();if(!onPlanPage()){[BENEFITS_ID,TERMS_ID].forEach(function(id){var el=document.getElementById(id);if(el)el.remove();});return;}
 observer=new MutationObserver(function(){if(frame)return;frame=requestAnimationFrame(function(){frame=0;install();});});
 observer.observe(document.documentElement,{childList:true,subtree:true,characterData:true});
 install();deadline=setTimeout(stop,30000);

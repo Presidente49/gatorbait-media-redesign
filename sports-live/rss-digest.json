@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T20:12:59.235Z",
+ "generatedAt": "2026-12-25T21:11:44.628Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-25T20:12:59.235Z",
+  "checkedAt": "2026-12-25T21:11:44.628Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 1
   },
   {
    "id": "floridagators",
@@ -49,5 +47,90 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "publishedAt": "2026-12-25T20:06:32.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl MVPs: Jackson Arnold has four-TD outing for UNLV",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2026-12-25T20:06:32.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Iowa OL Pieper, a projected 1st round pick, DB Lutmer to return next season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/nfl/story/_/id/50879376/iowa-ol-pieper-db-lutmer-announce-returns-2027-season",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Former five-star CB Dijon Lee Jr. to enter transfer portal, leaving Alabama",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Hoosiers star receiver Becker taking next step, entering NFL draft",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "New Mexico DC Nowinsky to follow ex-Lobos coach Eck to TCU",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50874948/tcu-hires-new-mexico-defensive-coordinator-spence-nowinsky",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "FBS schools owe $148 million to ex-head coaches this season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50867220/fbs-schools-owe-148-million-ex-head-football-coaches-season",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Highly coveted Cal QB Sagapolutele plans to enter transfer portal, sources say",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50866927/sources-cal-qb-sagapolutele-plans-enter-transfer-portal",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Tar Heels star promises Belichick won't outrun mayo bath if UNC wins bowl game",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "UCLA hoops coach rips 'discriminatory' PCSA: Isn't football, 'so nobody cares'",
+   "source": "ESPN",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "🏈 The 26 best last-second endings since 2000",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
+   "publishedAt": "2026-12-25T19:51:47.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Connelly: The PCSA passed: What's good, what's bad and what comes next?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50867608/pcsa-good-bad-next-bill-connelly",
+   "publishedAt": "2026-12-24T13:45:22.000Z",
+   "feed": "espn-ncf"
+  }
+ ]
 }

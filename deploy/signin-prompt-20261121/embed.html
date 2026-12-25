@@ -13,3 +13,11 @@ if(bar()&&a&&typeof a.promptLogin==='function'){if(++ok<3)return;clearInterval(t
 if(out())ask();else location.replace('/account/my-account');}else if(n>80)clearInterval(t);},250);}
 auto();
 })();</script>
+<style id="gbm-signin-tip-css">#gbm-signin-tip{box-sizing:border-box;max-width:320px;margin:26px auto 24px;padding:12px 14px;border-left:4px solid #fa4616;background:#f1f4f9;color:#11274a;font:600 16px/1.4 Barlow,Arial,sans-serif;text-align:left}</style>
+<script id="gbm-signin-tip-js">(function(){if(window.__GBM_SIGNIN_TIP__)return;window.__GBM_SIGNIN_TIP__=1;
+function put(){var d=document.querySelector('[data-testid="siteMembersDialogLayout"]');if(!d)return;var h=d.querySelector('h2[id^="loginHeadline_"]'),b=h&&h.parentNode,n=document.getElementById('gbm-signin-tip');
+if(!b){if(n)n.remove();return;}if(n&&n.parentNode===b)return;n=document.createElement('p');n.id='gbm-signin-tip';n.textContent='Make sure you sign in with the email you used to sign up. It may not be your Apple ID email.';b.appendChild(n);}
+function soon(){[60,400,1200,3000].forEach(function(t){setTimeout(put,t);});}
+document.addEventListener('focusin',function(e){if(e.target&&e.target.closest&&e.target.closest('[data-testid="siteMembersDialogLayout"]')){put();setTimeout(put,60);}});
+window.addEventListener('click',soon,true);
+})();</script>

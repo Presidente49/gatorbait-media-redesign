@@ -80,7 +80,7 @@ Apply [the current policy and exact owner quote](../../../docs/EMAIL-VOLUME-POLI
 
 ## Standing owner orders — Brenden, Nov. 28, 2026 (until he says otherwise)
 
-- **The site stays wide open.** No gating on anything. The robot check (reCAPTCHA on sign-up and login) is gone and stays gone; nobody turns it, a sign-up wall or member-only access back on.
+- **Free or Magazine (Brenden, Dec. 25; replaces "no gating on anything").** Jarvis decides story by story: news stays free, recruiting detail and roster depth go to the Magazine for All Access members with a free opening. Full rule: `docs/START-HERE.md`, standing order 1. No sign-up wall, and the robot check (reCAPTCHA) stays gone.
 - **Sale copy:** any new sale copy anywhere says **Tuesday, Dec. 1**, never Monday and never Nov. 30. **Nothing sale-related is retired before Tuesday night at 11:55 p.m. ET** (2026-12-02T04:55:00Z).
 - **Facebook:** a draft from the Nov. 27 Best Fridays show is sitting on the Page. **Do not publish it**; the game is over and the content is expired. Jarvis has no Facebook connector (Metricool here is linked to a different page, OpusClip needs a plan upgrade), so whoever owns the Page drafts leaves it unpublished or deletes it.
 - **Before changing a sale, analyze what is already sold.** About four or five coupon purchases were in by midday Nov. 28.

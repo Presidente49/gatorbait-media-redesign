@@ -116,7 +116,12 @@ Brenden, Dec. 12: "Stop using podium post game or pregame art." Dec. 13, for eve
 
 Until Brenden says otherwise, for every lane (Muse, Codex, Jarvis, routines and workers):
 
-1. **The site stays wide open.** No gating on anything. The robot check (reCAPTCHA on sign-up and login) is gone and stays gone. Nobody turns it, a sign-up wall or any member-only access back on.
+1. **Free or Magazine (Brenden, Dec. 25; replaces the Nov. 28 "no gating on anything" order).** Jarvis decides story by story.
+   - **Free, front page:** breaking news, scores and recaps, injuries and game availability, schedule and TV, stadium and ticket news, columns by Franz Beard, Buddy Martin and the other named writers, shows, galleries.
+   - **Magazine, All Access:** recruiting and portal detail, roster breakdowns, film and scheme pieces, long features, the GatorBait News daily issue.
+   - **Every Magazine story opens free** (headline, art and the main fact), then the All Access gate, with the same plan list as the newest GatorBait News issue. Test logged out for leaks (LESSONS 148).
+   - **When in doubt, free.** Stories already published free stay free. No sign-up wall, and the robot check (reCAPTCHA on sign-up and login) stays gone.
+   - Prices, plans and refunds stay Brenden's call (section 3).
 2. **Sale copy says Tuesday, Dec. 1.** Never Monday, never Nov. 30. Nothing sale-related is retired before **Tuesday, Dec. 1, 11:55 p.m. ET** (2026-12-02T04:55:00Z): page copy, the pricing note's show-until bound, coupons, emails and social. Before changing a sale, analyze what is already sold (LESSONS 122: on Nov. 28 that was 10 GATOR49 purchases plus 3 RENEW49 sign-ups, not the four or five Brenden estimated). Coupon, price and plan changes stay his call (section 3).
 3. **Do not publish the Best Fridays Facebook draft** on the Page "Best Fridays in Football." The game is over and the content is expired. Jarvis cannot see or touch that Page (LESSONS 125); whoever owns the Page leaves the draft unpublished or deletes it.
 4. **Coach and player statements on the record are sources of truth.** Brenden, Nov. 28, 1:51 p.m. ET: "Stop worrying about the halftime claim. If it came out of his mouth, it's a source of truth." Attribute what was said ("Sumrall said"), do not hold a story to re-verify it and do not run a verification pass on a quote. Our own numbers (scores, stats, records) still come from ESPN or FloridaGators.com, and when a coach's figure differs from one we publish, attribute it by name instead of stating it as our fact. LESSONS 128.

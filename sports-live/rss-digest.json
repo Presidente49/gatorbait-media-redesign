@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T13:12:59.912Z",
+ "generatedAt": "2026-12-25T14:13:13.073Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-25T13:12:59.912Z",
+  "checkedAt": "2026-12-25T14:13:13.073Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "The Road South Runs Through Gainesville",
-   "link": "https://www.gatorbaitmedia.com/post/the-road-south-runs-through-gainesville",
-   "publishedAt": "2026-12-24T10:43:26.000Z"
+   "title": "Around the Tree: Christmas Stories From The Buddy Martin Show",
+   "link": "https://www.gatorbaitmedia.com/post/around-the-tree-christmas-stories-from-the-buddy-martin-show",
+   "publishedAt": "2026-12-25T13:49:45.000Z"
   },
   "problems": []
  },

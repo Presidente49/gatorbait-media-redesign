@@ -1,0 +1,35 @@
+// GatorBait Magazine cover and share image, Dec. 24, 2026. Same Three.js look as deploy/act-explainer-20261222/v.js. Local render only.
+import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {TTFLoader} from 'three/addons/loaders/TTFLoader.js';import {Font} from 'three/addons/loaders/FontLoader.js';import {TextGeometry} from 'three/addons/geometries/TextGeometry.js';
+const font=new Font(await new TTFLoader().loadAsync('BarlowCondensed-800.ttf')),D=3600;
+const M=(c,o={})=>new T.MeshPhysicalMaterial({color:c,metalness:.5,roughness:.24,clearcoat:1,clearcoatRoughness:.12,envMapIntensity:1.15,...o});
+const BL=()=>M(0x0030f0),OR=()=>M(0xff6712),WH=()=>M(0xf4f7ff,{metalness:.25,roughness:.2});
+function stage(id,W,H){const r=new T.WebGLRenderer({canvas:document.getElementById(id),alpha:true,antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1.25);r.setSize(W,H,false);r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=1.05;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;const s=new T.Scene();s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.03).texture;s.environmentIntensity=.55;const c=new T.PerspectiveCamera(2*Math.atan(H/2/D)*180/Math.PI,W/H,100,9000);c.position.z=D;
+const k=new T.DirectionalLight(0xffffff,2.6);k.position.set(-900,1500,1900);k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-1100,right:1100,top:1200,bottom:-1200,near:100,far:6000});k.shadow.radius=6;s.add(k);const o=new T.PointLight(0xffb070,5e5,0,2);o.position.set(800,-500,800);s.add(o);
+return{s,put(m,x,y,z=0,rx=0,ry=0){m.position.set(x-W/2,H/2-y,z);m.rotation.set(rx,ry,0);s.add(m);return m},go:()=>r.render(s,c)}}
+function slab(w,h,d,rad,bev,mat){const sh=new T.Shape(),a=w/2-bev,b=h/2-bev,q=Math.min(rad,a,b);sh.moveTo(-a+q,-b);sh.lineTo(a-q,-b);sh.quadraticCurveTo(a,-b,a,-b+q);sh.lineTo(a,b-q);sh.quadraticCurveTo(a,b,a-q,b);sh.lineTo(-a+q,b);sh.quadraticCurveTo(-a,b,-a,b-q);sh.lineTo(-a,-b+q);sh.quadraticCurveTo(-a,-b,-a+q,-b);const g=new T.ExtrudeGeometry(sh,{depth:d,bevelEnabled:true,bevelThickness:bev,bevelSize:bev,bevelSegments:7,curveSegments:16});g.translate(0,0,-d);const m=new T.Mesh(g,mat);m.castShadow=m.receiveShadow=true;return m}
+// width-fitted extruded line: gradient-free bright face, metal bevel and sides
+function txt(t,fit,{size=300,face=0xf6f8ff,side=0x0a2ccc,d=70,bev=7,max=0}={}){const mk=z=>{const g=new TextGeometry(t,{font,size:z,depth:d,curveSegments:14,bevelEnabled:true,bevelThickness:bev,bevelSize:bev*.6,bevelSegments:6});g.computeBoundingBox();return g};let g=mk(size),b=g.boundingBox;if(fit){let z=size*fit/(b.max.x-b.min.x);if(max)z=Math.min(z,max);g=mk(z);b=g.boundingBox}g.translate(-(b.max.x+b.min.x)/2,-(b.max.y+b.min.y)/2,0);const m=new T.Mesh(g,[M(face,face==0xf6f8ff?{metalness:.15,roughness:.22}:{metalness:.34,roughness:.3,clearcoat:.6}),M(side,{metalness:.7,roughness:.2})]);m.castShadow=true;return m}
+
+// Christmas pieces: all drawn, none of them touch the person in the photo
+let seed=7;const R=(a=1,b=0)=>{seed=(seed*16807)%2147483647;return b+(a-b)*(seed/2147483647)};
+function snowy(t,fit,o={}){const g=new T.Group(),m=txt(t,fit,o);g.add(m);m.geometry.computeBoundingBox();
+ const top=txt(t,fit,{...o,d:(o.d||70)*.9,bev:(o.bev||7)*1.5});top.material=new T.MeshStandardMaterial({color:0xffffff,roughness:.95,envMapIntensity:.9});top.position.set(0,o.snow||13,-4);const p=top.geometry.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setY(i,y+Math.sin(x*.05)*3+Math.sin(x*.021+1)*4)}top.geometry.computeVertexNormals();g.add(top);return g}
+function garland(pts,rad,n,bulbs=46,sc=1){const G=new T.Group(),cv=new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),cone=new T.ConeGeometry(2.6*sc,46*sc,5);cone.translate(0,23*sc,0);
+ const im=new T.InstancedMesh(cone,new T.MeshStandardMaterial({roughness:.75,envMapIntensity:.7}),n),d=new T.Object3D(),up=new T.Vector3(0,1,0),c=new T.Color();im.castShadow=im.receiveShadow=true;
+ for(let i=0;i<n;i++){const u=R(),p=cv.getPointAt(u),t=cv.getTangentAt(u),a=R(Math.PI*2),v=new T.Vector3(0,Math.cos(a),Math.sin(a)).addScaledVector(t,R(.9,-.3)).normalize();d.position.copy(p).addScaledVector(v,rad*.25*R());d.quaternion.setFromUnitVectors(up,v);d.scale.setScalar(R(1.35,.75)*rad/60);d.updateMatrix();im.setMatrixAt(i,d.matrix);im.setColorAt(i,c.setHSL(R(.39,.33),R(.7,.45),R(.24,.09)))}G.add(im);
+ for(let i=0;i<bulbs;i++){const u=(i+.5)/bulbs,p=cv.getPointAt(u),a=R(1.9,-1.1),k=[0xffd28a,0xff6a1a,0x4f86ff][i%3],b=new T.Mesh(new T.SphereGeometry(10*sc,18,14),new T.MeshStandardMaterial({color:k,emissive:k,emissiveIntensity:1.5,roughness:.3}));b.position.set(p.x,p.y+Math.sin(a)*rad*.75,p.z+Math.cos(a)*rad*.8+14);G.add(b);
+  const cvs=document.createElement('canvas');cvs.width=cvs.height=64;const x=cvs.getContext('2d'),q=x.createRadialGradient(32,32,0,32,32,32);q.addColorStop(0,'rgba(255,255,255,.75)');q.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=q;x.fillRect(0,0,64,64);const sp=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(cvs),color:k,transparent:true,depthWrite:false,blending:T.AdditiveBlending}));sp.scale.setScalar(74*sc);sp.position.copy(b.position);sp.position.z+=14;G.add(sp)}
+ return G}
+function ball(rd,col,string=0){const g=new T.Group(),b=new T.Mesh(new T.SphereGeometry(rd,64,48),M(col,{metalness:.55,roughness:.16}));b.castShadow=true;g.add(b);
+ const gold=M(0xf2c14e,{metalness:.95,roughness:.25}),cap=new T.Mesh(new T.CylinderGeometry(rd*.2,rd*.24,rd*.24,24),gold);cap.position.y=rd*1.06;g.add(cap);const ring=new T.Mesh(new T.TorusGeometry(rd*.13,rd*.03,10,24),gold);ring.position.y=rd*1.3;g.add(ring);
+ const band=new T.Mesh(new T.TorusGeometry(rd*1.0,rd*.045,12,80),col===0xf4f7ff?M(0xff6712):M(0xffffff,{metalness:.2}));band.rotation.x=Math.PI/2-.12;g.add(band);
+ if(string){const s=new T.Mesh(new T.CylinderGeometry(2.2,2.2,string,6),gold);s.position.y=rd*1.4+string/2;g.add(s)}return g}
+const C0=(x,y,z=0)=>[x-800,1000-y,z],S0=(x,y,z=0)=>[x-600,315-y,z];
+{const {s,put,go}=stage('a',1600,2000);put(txt('GATORBAIT',1470,{d:60}),800,236,0,-.08,0);
+ put(ball(74,0xff5f08,190),128,640,40);put(ball(54,0x0030f0,130),268,500,20);put(ball(60,0xf4f7ff,560),1480,980,30);go()}
+{const {s,put,go}=stage('b',1600,2000);s.add(garland([C0(-120,1690,-60),C0(250,1748,-40),C0(800,1768,-30),C0(1350,1748,-40),C0(1720,1690,-60)],54,5200,40));
+ put(snowy('MERRY',640,{d:80,bev:8,snow:12}),800,1390,60,-.09,0);put(snowy('CHRISTMAS',1400,{face:0xff5f08,side:0xc23a00,d:80,bev:8,snow:15}),800,1613,70,-.09,0);
+ put(ball(50,0xff5f08),84,1812,70);put(ball(44,0x0030f0),186,1846,60);put(ball(50,0x0030f0),1516,1812,70);put(ball(42,0xf4f7ff),1416,1846,60);go()}
+{const {s,put,go}=stage('s',1200,630);const w=440;s.add(garland([S0(-60,560,-30),S0(300,602,-20),S0(700,606,-20),S0(1260,560,-30)],36,3200,30,.62));
+ put(snowy('MERRY',262,{d:46,bev:4,snow:6}),48+131,196,0,-.06,.1);put(snowy('CHRISTMAS',w,{face:0xff5f08,side:0xb63200,d:46,bev:4,snow:7}),48+w/2,318,0,-.06,.1);go()}
+await document.fonts.ready;window.done=1;

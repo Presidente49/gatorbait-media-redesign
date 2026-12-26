@@ -21,3 +21,13 @@ function soon(){[60,400,1200,3000].forEach(function(t){setTimeout(put,t);});}
 document.addEventListener('focusin',function(e){if(e.target&&e.target.closest&&e.target.closest('[data-testid="siteMembersDialogLayout"]')){put();setTimeout(put,60);}});
 window.addEventListener('click',soon,true);
 })();</script>
+<style id="gbm-signedin-css">html body #gbm-signedin{box-sizing:border-box;width:auto;max-width:980px;margin:20px auto;padding:20px 22px;background:#fff;color:#11274a;border-left:6px solid #fa4616;box-shadow:0 6px 24px rgba(8,20,58,.14);font:500 18px/1.45 Barlow,Arial,sans-serif;text-align:left}html body #gbm-signedin h2{margin:0 0 6px;color:#0021a5;font:800 28px/1.15 Barlow,Arial,sans-serif;text-transform:none;letter-spacing:0}html body #gbm-signedin p{margin:0 0 14px;color:#11274a;font:inherit}html body #gbm-signedin a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;margin:0 10px 8px 0;padding:0 20px;border:2px solid #0021a5;border-radius:8px;background:#0021a5;color:#fff;font:700 17px/1 Barlow,Arial,sans-serif;text-decoration:none}html body #gbm-signedin a+a{background:#fff;color:#0021a5}html body #gbm-signedin a:focus-visible{outline:3px solid #fa4616;outline-offset:2px}@media(max-width:1020px){html body #gbm-signedin{margin:16px}}@media(max-width:480px){html body #gbm-signedin{padding:16px}html body #gbm-signedin a{display:flex;width:100%;margin:0 0 10px}}</style>
+<script id="gbm-signedin-js">(function(){if(window.__GBM_SIGNEDIN__)return;window.__GBM_SIGNEDIN__=1;
+function isIn(){var b=document.querySelector('.wixui-login-social-bar');if(!b)return false;var t=(b.textContent||'').trim();if(/log ?in|sign ?in|sign ?up/i.test(t))return false;return!!t||!!b.querySelector('[data-testid="handle-button"]');}
+function labels(){var l=document.querySelectorAll('a[href$="/account/my-account"]');for(var i=0;i<l.length;i++){var a=l[i];if(!a.children.length&&/^sign in( \/ account)?$/i.test((a.textContent||'').trim()))a.textContent='Account';}}
+function note(){var on=/^\/account\/my-account\/?$/.test(location.pathname),n=document.getElementById('gbm-signedin');if(!on){if(n)n.remove();return;}if(n)return;
+var m=document.getElementById('PAGES_CONTAINER')||document.querySelector('main');if(!m)return;n=document.createElement('section');n.id='gbm-signedin';n.setAttribute('aria-label','Sign-in status');
+n.innerHTML='<h2>You\u2019re signed in</h2><p>You\u2019re all set. You don\u2019t need to fill in the boxes below.</p><a href="/">Read the latest</a><a href="/magazine">Open the Magazine</a>';m.insertBefore(n,m.firstChild);}
+function run(){if(isIn()){labels();note();}}
+run();setInterval(run,1500);window.addEventListener('click',function(){setTimeout(run,80);},true);
+})();</script>

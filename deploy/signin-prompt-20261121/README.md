@@ -47,3 +47,12 @@ Brenden asked for one line at the bottom of the sign-in box. The embed now also 
 - Sign-in methods turned on for the site, read from Wix the same day: Google, Facebook and password. Apple is not on.
 
 Rollback: remove `gbm-signin-tip-css` and `gbm-signin-tip-js` from the embed.
+
+## Dec. 25, 2026, later: signed-in label and account note (rev 5)
+
+A paying member was signed in but thought sign-in had failed: menus said "Sign in" for everyone, and that link opened Wix's account form with empty "Plan Name" and "Active" boxes.
+
+- Signed-in members now see "Account" in the menus. `/account/my-account` opens with a "You're signed in" note that links to the latest stories and the Magazine.
+- Logged-out readers see no change.
+- Tested on a local page copy at 320, 390, 430 and 1366: signed in, signed in late, signed out. Not tested in a real member session.
+- Rev 5, 5,387 characters, hash 1580298814. Rollback: remove `gbm-signedin-css` and `gbm-signedin-js`.

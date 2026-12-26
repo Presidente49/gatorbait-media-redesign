@@ -552,9 +552,21 @@ html.gb-light:has(@) #gbm-footer .gbf-btn{background:#fa4616!important}
 @ .gl-ehp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @ .gl-emsg{margin:0;font:600 14px/1.4 Barlow,sans-serif;min-height:1.4em}
 @ .gl-emsg[data-tone=err]{color:#b42318}
-@ .gl-email.gl-ejoined .gl-erow,@ .gl-email.gl-ejoined .gl-econsent,@ .gl-email.gl-ejoined form>label.gl-fine{display:none}
+@ .gl-email.gl-ejoined .gl-erow,@ .gl-email.gl-ejoined .gl-econsent,@ .gl-email.gl-ejoined form>label.gl-fine{display:none!important}
 @ .gl-fine{margin:10px 0 0;font:500 12px/1.4 Barlow,sans-serif;color:var(--mu,#6b7686)}
 @ .gl-fine a{text-decoration:underline}
+@ .gl-email .gl-chead{margin:0 0 10px}
+@ .gl-email .gl-chead h3{font:800 38px/1 var(--dc)!important;letter-spacing:0!important;text-transform:none!important;color:#07122e!important;text-wrap:balance}
+@ .gl-email .gl-fbtxt{margin:0 0 18px;font:500 18px/1.45 Barlow,sans-serif!important;color:#33405c!important}
+@ .gl-email form>label.gl-fine{display:block;margin:0 0 8px;font:700 16px/1.35 Barlow,sans-serif;color:#07122e}
+@ .gl-email input[type=email]{height:54px;padding:0 14px;font-size:18px}
+@ .gl-email button[type=submit]{min-height:54px;padding:0 26px;font:800 19px/1 Barlow,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+@ .gl-econsent{gap:10px;margin:4px 0 10px;font:500 16px/1.45 Barlow,sans-serif;color:#33405c}
+@ .gl-econsent input{width:20px;height:20px;margin-top:2px}
+@ .gl-emsg{font-size:16px}
+@ .gl-emsg:empty{min-height:0}
+@media(max-width:359px){@ .gl-email button[type=submit]{flex:1 0 100%}}
+@ .gl-email p.gl-fine{margin:8px 0 0;font:500 14px/1.45 Barlow,sans-serif!important;color:#4a5670!important}
 @ .gl-more .gl-chead{margin-bottom:16px}
 @ .gl-srow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 @ .gl-sc{display:flex;flex-direction:column;gap:8px;min-width:0;text-decoration:none;color:var(--tx)!important}
@@ -833,7 +845,7 @@ if(!res.ok&&tagged&&/UNKNOWN_VALUE_ERROR|signup_source/.test(res.text)&&res.stat
 if(!res.ok&&res.status===401)ecPut('sessionStorage',EC.K_TOKEN,'');
 return res;});});}
 function glEmailHtml(){var joined=ecJoined();
-return'<div class="gl-card gl-email'+(joined?' gl-ejoined':'')+'" id="gl-email"><div class="gl-chead"><h3>Free GatorBait Email Updates</h3></div>'+
+return'<div class="gl-card gl-email'+(joined?' gl-ejoined':'')+'" id="gl-email"><div class="gl-chead"><h3>Free GatorBait email updates</h3></div>'+
 '<p class="gl-fbtxt">'+(joined?'You’re on the GatorBait Magazine list. Thanks for signing up.':'Florida reporting, Buddy Martin’s columns and the stories on this page, in your inbox.')+'</p>'+
 '<form novalidate><label class="gl-fine" for="gl-email-e">Email address</label>'+
 '<div class="gl-erow"><input type="email" id="gl-email-e" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required><button type="submit">Sign up</button></div>'+

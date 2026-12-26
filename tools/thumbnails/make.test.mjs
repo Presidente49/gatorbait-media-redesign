@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {check} from './make.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {check,outsideSafe,sizes} from './make.mjs';
 const good=JSON.parse(fs.readFileSync(new URL('./examples/bowl-sample.json',import.meta.url)));
 const has=(change,re)=>assert.match(check({...good,...change}).join('\n'),re);
 test('samples pass',()=>{assert.deepEqual(check(good),[]);assert.deepEqual(check(JSON.parse(fs.readFileSync(new URL('./examples/board-sample.json',import.meta.url)))),[])});
@@ -8,3 +8,10 @@ test('missing face box fails',()=>has({face:null},/face/));
 test('Ole Miss photo fails',()=>{has({photoDate:'2026-09-26'},/Ole Miss/);has({photoEvent:'Florida vs. Ole Miss'},/Ole Miss/)});
 test('quote needs a source',()=>has({lines:[{text:'“Never seen it”'}]},/quoteSource/));
 test('two orange lines fail',()=>has({lines:[{text:'a',hot:true},{text:'b',hot:true}]},/orange/));
+const cover={...good,layout:'scene',cover:true,faces:[[.4,.8,.47,.97]]};
+test('cover adds a 4:5 portrait; other specs keep two sizes',()=>{assert.deepEqual(check(cover),[]);assert.deepEqual(sizes(cover).map(x=>x.join()),['wide,1920,1080','portrait,1080,1350','tall,1080,1920']);assert.deepEqual(sizes(good).map(x=>x[0]),['wide','tall'])});
+test('cover needs faces and a real place',()=>{assert.match(check({...cover,faces:[]}).join(),/faces/);assert.match(check({...cover,tall:{place:'left'}}).join(),/tall place/)});
+test('cover words must stay in the center crop',()=>{const q={left:560,top:100,right:1360,bottom:300};
+  assert.deepEqual(outsideSafe('wide',{line1:q}),[]);
+  assert.deepEqual(outsideSafe('wide',{line1:{...q,left:500},credit:{...q,right:1400}}),['line1','credit']);
+  assert.deepEqual(outsideSafe('tall',{brand:{left:90,top:200,right:400,bottom:260},credit:{left:90,top:1510,right:400,bottom:1560}}),['brand','credit'])});

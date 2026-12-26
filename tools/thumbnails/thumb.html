@@ -28,4 +28,18 @@ body{--or:#fa4616;--ink:#061e4d;background:var(--ink);font-family:"Barlow Conden
 .tall #words{left:64px;right:64px;bottom:390px}
 .tall #shade{background:linear-gradient(0deg,#04153af7 0%,#04153aeb 34%,#04153a00 60%)}
 .tall.board #words{align-items:center}
+/* cover: centered, inside the 864px middle that the site's 1:1 and 4:5 crops keep. --edge is where the photo stops. */
+.cover.cover #words{left:50%;right:auto;width:var(--col);transform:translateX(-50%);align-items:center}
+.cover .ln{transform-origin:50% 50%}
+.cover #plate{font-size:46px;padding:9px 24px 12px;margin-top:26px}
+.cover #brand{left:50%;right:auto;transform:translateX(-50%);white-space:nowrap}
+.cover.cover.top #words{top:var(--wt);bottom:auto}
+.cover.top #shade{background:linear-gradient(180deg,#04153a 0,#04153a calc(var(--edge) + 4px),#04153ad9 calc(var(--edge) + 110px),#04153a8c calc(var(--edge) + 270px),#04153a00 calc(var(--edge) + 460px)),linear-gradient(0deg,#04153ae0 0,#04153aa0 60px,#04153a00 150px)}
+.cover.bottom #shade{background:linear-gradient(0deg,#04153a66 0,#04153aa6 calc(var(--edge)*.45),#04153a var(--edge),#04153a calc(var(--edge) + 4px),#04153a00 calc(var(--edge) + 260px))}
+.cover.wide{--wt:118px}.cover.wide #brand{top:46px;font-size:54px}.cover.wide #credit{right:556px;bottom:44px;font-size:24px}
+.cover.portrait{--wt:142px}.cover.portrait #brand{top:56px;font-size:62px}.cover.portrait #credit{right:60px;bottom:52px;font-size:26px}
+.cover.tall{--wt:370px}.cover.tall #brand{top:280px;font-size:70px}.cover.tall #credit{left:50%;transform:translateX(-50%);white-space:nowrap;bottom:392px;font-size:28px}.cover.cover.tall.bottom #words{bottom:440px}
+.cover.portrait #plate{font-size:52px}.cover.tall #plate{font-size:58px}
+/* words below the photo: wordmark and plate share one row under the headline */
+.cover.bottom #plate{align-self:flex-end;margin-right:34px}.cover.cover.bottom #brand{left:calc(50% - var(--col)/2 + 34px);transform:none;top:auto;bottom:446px}
 </style><div id="t"><div id="photo"></div><div id="shade"></div><div id="words"></div><div id="cut"></div><div id="brand">GATOR<b>BAIT</b></div><div id="credit"></div></div></html>

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-26T18:23:13.686Z",
+ "generatedAt": "2026-12-26T18:41:16.253Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators to Lose Another Former Four-Star Recruit in Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZW5vVjhrQmVDZ2hfNGhNY3VLMG9qUE5IRGlJMmZqSDJWM1VSTWxxaUxnaWtrOGtfaTQ4TVIydHUtamRvLWFUTnlmTkhNcFY2TmczdVh1VWxZRnJyZ24zeXN6eHdSdU1FMl9sSmthb3NxX0UyWDFlbGtlelJiZjNsUnJKXzdrMW5QY0dfWld2TmdVT0xLVmt4ZW13OVBCblZ1bmQ4NDRLSzRfVUJXUzVLSFVPZ0JaVHFBeDVXTTlNamswYlU?oc=5",
+   "publishedAt": "2026-12-26T18:30:48.000Z",
+   "firstSeenAt": "2026-12-26T18:41:16.253Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida Gators to Lose Another Former Four-Star Recruit in Transfer Portal\" (1:30 p.m. Dec. 26). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1206,6 +1218,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators to Lose Another Former Four-Star Recruit in Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZW5vVjhrQmVDZ2hfNGhNY3VLMG9qUE5IRGlJMmZqSDJWM1VSTWxxaUxnaWtrOGtfaTQ4TVIydHUtamRvLWFUTnlmTkhNcFY2TmczdVh1VWxZRnJyZ24zeXN6eHdSdU1FMl9sSmthb3NxX0UyWDFlbGtlelJiZjNsUnJKXzdrMW5QY0dfWld2TmdVT0xLVmt4ZW13OVBCblZ1bmQ4NDRLSzRfVUJXUzVLSFVPZ0JaVHFBeDVXTTlNamswYlU?oc=5",
+   "publishedAt": "2026-12-26T18:30:48.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Baylor Football Should Reconnect With Florida WR Davian Groce Who Entered Transfer Portal",
    "outlet": "Sports Illustrated",
    "via": "Google News",
@@ -1220,7 +1245,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 79,
+  "portal_entry_out": 80,
   "portal_commit_in": 9,
   "portal_target": 11
  }

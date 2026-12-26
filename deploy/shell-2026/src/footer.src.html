@@ -35,7 +35,7 @@ var map=[
 ['News',[['Front Page','/'],['Latest','/gatorbait-media-blogs'],['Breaking News',CAT+'gator-breaking-news'],['Recruiting',CAT+'gator-recruiting'],['Basketball',CAT+'gator-basketball'],['Search','/gatorbait-media-blogs#gbm-lp-search']]],
 ['Voices',[['Magazine','/magazine'],["Buddy's Blog",CAT+'buddy-s-blog'],['Franz Beard',CAT+'franz-beard-blog'],['Thoughts of the Day',CAT+'thoughts-of-the-day-franz-beard-1'],['TV &amp; Podcasts','/the-buddy-martin-show'],['Podcasts','/the-buddy-martin-show#podcasts']]],
 ['Gators Football',[['Scores &amp; Schedule',GUIDE+'#schedule'],['Roster',GUIDE+'#roster'],['Stats','/florida-football-stats'],['Football',CAT+'gator-football'],['Gators in the NFL',CAT+'gators-in-the-nfl'],['Community','/groups']]],
-['GatorBait',[['Join GatorBait','/pricing-plans'],['Sign In / Account','/account/my-account'],['Shop Gear',STORE],['About','/about'],['Contact','/contact'],['Policies','/policies']]]
+['GatorBait',[['Join GatorBait','/pricing-plans'],['Manage subscription','/account/my-subscriptions'],['Shop Gear',STORE],['About','/about'],['Contact','/contact'],['Policies','/policies']]]
 ];
 function a(l){var ext=/^https?:/.test(l[1]);return'<a href="'+l[1]+'"'+(ext?NEWTAB+' aria-label="'+l[0]+' (opens in a new tab)"':'')+'>'+l[0]+'</a>';}
 function build(){
@@ -44,6 +44,26 @@ var f=document.createElement('footer');f.id='gbm-footer';f.setAttribute('aria-la
 f.innerHTML='<div class="gbf"><div class="gbf-shop"><div><h2>GatorBait Gear</h2><p>Shirts, hats and gifts for Gator Nation. The store opens in a new tab, so your story stays right here.</p></div><a class="gbf-btn" href="'+STORE+'"'+NEWTAB+' aria-label="Shop GatorBait gear (opens in a new tab)">Shop Gear <span aria-hidden="true">↗</span></a></div>'+
 '<nav class="gbf-map" aria-label="Site map">'+map.map(function(g){return'<div><h3>'+g[0]+'</h3><ul>'+g[1].filter(function(l){return STATS||l[0]!=='Stats';}).map(function(l){return'<li>'+a(l)+'</li>';}).join('')+'</ul></div>';}).join('')+'</nav>'+
 '<div class="gbf-base"><nav aria-label="Follow GatorBait">'+a(['Facebook','https://www.facebook.com/gatorbaitmedia'])+a(['YouTube','https://www.youtube.com/@thebuddymartinshow?sub_confirmation=1'])+'<a href="mailto:brenden@gatorbaitmedia.com">brenden@gatorbaitmedia.com</a></nav><div>© 2026 GatorBait Media · Independent Florida coverage since 1979</div></div></div>';
+// A full navigation opens Wix's native login gate for a signed-out visitor.
+var manage = f.querySelector('a[href="/account/my-subscriptions"]');
+// The homepage navigation capture skips explicitly targeted links.
+manage.target = '_top';
+manage.addEventListener('click', function (event) {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  event.stopPropagation();
+  var url = this.href;
+  var api = window.wixEmbedsAPI;
+  var loginBar = document.querySelector('.wixui-login-social-bar');
+  function openSubscriptions() { location.assign(url); }
+  if (loginBar && /^\s*log in\s*$/i.test(loginBar.textContent) && api && typeof api.promptLogin === 'function') {
+    try {
+      api.promptLogin({ mode: 'login', modal: true, onSuccess: openSubscriptions, onError: openSubscriptions });
+      return;
+    } catch (error) {}
+  }
+  openSubscriptions();
+});
 document.body.appendChild(f);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build,{once:true});else build();

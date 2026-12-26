@@ -12,6 +12,7 @@ These are reusable bounded worker definitions under the existing controller. The
 | gatorbait-gameday-desk | Game-day posts, final recap and band data from ESPN | [Team roster](../docs/team/TEAM.md) |
 | gatorbait-recruiting-desk | Recruiting, portal and NIL under the two-outlet rule | [Team roster](../docs/team/TEAM.md) |
 | gatorbait-design-desk | Codex briefs and QC of returned art | [Team roster](../docs/team/TEAM.md) |
+| gatorbait-writer | Game stories, news items and the Morning Column in the house voice, with a fact list for the copy desk (Dec. 16) | [Writer](gatorbait-writer.md) |
 | gatorbait-muse-handoff | Art briefs and provenance, exact-item social packets and honest delivery states under Jarvis (Muse seat retired for new work) | [Muse handoff](gatorbait-muse-handoff.md) |
 | gatorbait-learning-desk | After every task: lessons, checklist fixes, new agent roles, guards | [Learning desk](../.claude/agents/gatorbait-learning-desk.md) |
 

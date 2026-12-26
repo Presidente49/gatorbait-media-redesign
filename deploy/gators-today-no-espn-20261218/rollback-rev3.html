@@ -1,0 +1,54 @@
+<!-- GBM_GATORS_TODAY_V2 --><style id="gbm-gt-css">
+#gbm-gt{max-width:1180px;margin:0 auto 20px;padding:12px 16px 14px;background:#06142a;color:#fff;border-top:5px solid #fa4616;font-family:Barlow,Arial,sans-serif;box-sizing:border-box}
+#gbm-gt *{box-sizing:border-box}
+#gbm-gt .gt-h{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:800 13px/1 Barlow,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c8d3e3}
+#gbm-gt .gt-h b{background:#fa4616;color:#fff;padding:5px 9px;letter-spacing:.16em}
+#gbm-gt .gt-g{display:grid;grid-template-columns:130px 1fr auto auto;align-items:center;gap:6px 16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.16)}
+#gbm-gt .gt-sp{font:800 12px/1.2 Barlow,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ff9a6b}
+#gbm-gt .gt-t{font:900 20px/1.2 Barlow,Arial,sans-serif;text-transform:uppercase;color:#fff}
+#gbm-gt .gt-t span{display:block;font:600 12px/1.3 Barlow,Arial,sans-serif;letter-spacing:.06em;color:#aebbd0}
+#gbm-gt .gt-s{font:900 26px/1 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gbm-gt .gt-st{display:inline-block;min-width:150px;padding:7px 10px;border:1px solid rgba(255,255,255,.3);font:800 13px/1.2 Barlow,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+#gbm-gt .gt-st[data-s=in]{background:#c8102e;border-color:#c8102e}
+#gbm-gt .gt-st[data-s=post]{background:#fff;border-color:#fff;color:#06142a}
+#gbm-gt .gt-l{display:inline-block;margin-top:5px;font:800 12px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff!important;text-decoration:underline}
+@media(max-width:640px){#gbm-gt .gt-g{grid-template-columns:1fr auto}#gbm-gt .gt-sp{grid-column:1/-1}#gbm-gt .gt-t{font-size:18px}#gbm-gt .gt-s{font-size:24px}#gbm-gt .gt-st{grid-column:1/-1;width:100%;white-space:normal}}
+</style>
+<script id="gbm-gt-js">(function(){if(window.__GBM_GT__)return;window.__GBM_GT__=1;
+var B='https://site.web.api.espn.com/apis/site/v2/sports/',TZ='America/New_York';
+var FEEDS=[["Men's basketball","basketball/mens-college-basketball","&groups=50",1],["Women's basketball","basketball/womens-college-basketball","&groups=50",1],["Football","football/college-football","&groups=80",0],["Volleyball","volleyball/womens-college-volleyball","",0],["Baseball","baseball/college-baseball","",1],["Softball","baseball/college-softball","",1],["Women's soccer","soccer/usa.ncaa.w.1","",0],["Men's soccer","soccer/usa.ncaa.m.1","",0],["Lacrosse","lacrosse/womens-college-lacrosse","",0]];
+var data={},fut={},sched={},schedAt=0,busy=0;
+function dkey(d){return new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(d).replace(/-/g,'')}
+function tm(d){return new Date(d).toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'}).replace(' AM',' a.m.').replace(' PM',' p.m.')+' ET'}
+var MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+function dt(d){var p={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',month:'numeric',day:'numeric'}).formatToParts(new Date(d)).forEach(function(x){p[x.type]=x.value});return p.weekday+'., '+MO[p.month-1]+' '+p.day}
+function home(){return(location.pathname||'/').replace(/\/+$/,'')===''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function sv(x){return x&&typeof x==='object'?(x.displayValue||x.value||''):x}
+function pick(e,label){var c=(e.competitions||[])[0];if(!c)return null;var F,O;(c.competitors||[]).forEach(function(x){if(x.team&&String(x.team.id)==='57')F=x;else O=x});if(!F||!O)return null;
+var ty=((c.status||e.status||{}).type)||{},st=ty.state||'pre',lbl;var when=e.date||c.date;
+if(st==='pre')lbl=tm(when);else if(st==='in')lbl=ty.shortDetail||'Live';else lbl=ty.shortDetail||'Final';
+var tv='';try{tv=(c.broadcasts||[]).map(function(b){return(b.names||[]).join(', ')||(b.media&&b.media.shortName)||''}).filter(Boolean).join(', ')}catch(x){}
+var link='';(e.links||[]).forEach(function(l){if(!link&&l.rel&&l.rel.indexOf('summary')>-1)link=l.href});if(!link&&e.links&&e.links[0])link=e.links[0].href;
+var note='';try{note=(c.notes||[]).map(function(n){return n.headline}).filter(Boolean)[0]||''}catch(x){}
+var v=c.venue||{},city=(v.address&&v.address.city)||'';
+return{id:e.id,sport:label,st:st,lbl:lbl,date:when,day:dkey(new Date(when)),opp:O.team.displayName||O.team.name,rank:O.curatedRank&&O.curatedRank.current&&O.curatedRank.current<99?O.curatedRank.current:0,away:F.homeAway==='away',neutral:!!c.neutralSite,fs:sv(F.score),os:sv(O.score),tv:tv,link:link,venue:v.fullName||'',city:city,note:note}}
+function vs(g){return'Florida '+(g.neutral?'vs.':g.away?'at':'vs.')+' '+(g.rank?'No. '+g.rank+' ':'')+esc(g.opp)}
+function paint(){if(!home())return;var today=dkey(new Date()),now=Date.now(),all=[],nx=[];
+Object.keys(data).forEach(function(k){all=all.concat(data[k])});all.sort(function(a,b){return new Date(a.date)-new Date(b.date)});
+Object.keys(fut).forEach(function(k){nx=nx.concat(fut[k])});Object.keys(sched).forEach(function(k){nx=nx.concat(sched[k])});
+nx=nx.filter(function(g){return g.st==='pre'&&g.day>today&&new Date(g.date).getTime()>now});nx.sort(function(a,b){return new Date(a.date)-new Date(b.date)});
+var box=document.getElementById('gbm-gt'),h='';
+if(all.length){h='<p class="gt-h"><b>Gators today</b><span>Live scores, all sports</span></p>';
+all.forEach(function(g){var sc=g.st==='pre'?'':'<div class="gt-s">'+esc(g.fs)+'&ndash;'+esc(g.os)+'</div>';var when=g.st==='pre'?dt(g.date)+' &middot; '+esc(g.lbl):esc(g.lbl);
+h+='<div class="gt-g"><div class="gt-sp">'+esc(g.sport)+'</div><div class="gt-t">'+vs(g)+'<span>'+esc(g.note?g.note+(g.city?', '+g.city:''):g.venue)+(g.tv?' &middot; '+esc(g.tv):'')+'</span>'+(g.link?'<a class="gt-l" href="'+esc(g.link)+'" target="_blank" rel="noopener">ESPN Gamecast</a>':'')+'</div>'+sc+'<div class="gt-st" data-s="'+g.st+'">'+when+'</div></div>'})}
+else if(nx.length){var g=nx[0],place=g.note?g.note+(g.city?', '+g.city:''):(g.venue+(g.city&&g.venue.indexOf(g.city)<0?', '+g.city:''));var when=dt(g.date)+' &middot; '+tm(g.date);
+h='<p class="gt-h"><b>Next game</b><span>Florida Gators, all sports</span></p><div class="gt-g"><div class="gt-sp">'+esc(g.sport)+'</div><div class="gt-t">'+vs(g)+'<span>'+when+(place?' &middot; '+esc(place):'')+(g.tv?' &middot; '+esc(g.tv):'')+'</span></div><div class="gt-st" data-s="pre">'+when+'</div></div>'}
+if(!h){if(box&&box.parentNode)box.parentNode.removeChild(box);return}
+if(!box){box=document.createElement('section');box.id='gbm-gt';box.setAttribute('aria-label','Florida Gators games')}
+if(box.getAttribute('data-h')!==h){box.innerHTML=h;box.setAttribute('data-h',h)}
+var slot=document.getElementById('gbm-score-slot');if(slot&&box.parentNode!==slot)slot.insertBefore(box,slot.firstChild);}
+function loadSched(){if(Date.now()-schedAt<18e5)return;schedAt=Date.now();FEEDS.forEach(function(f){if(!f[3])return;fetch(B+f[1]+'/teams/57/schedule',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){var out=[];if(j&&j.events)j.events.forEach(function(e){var g=pick(e,f[0]);if(g)out.push(g)});sched[f[0]]=out;paint()},function(){})})}
+function load(){if(busy||!home())return;busy=1;var d=dkey(new Date()),n=FEEDS.length;loadSched();
+FEEDS.forEach(function(f){fetch(B+f[1]+'/scoreboard?dates='+d+'&limit=400'+f[2]+'&_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){var t=[],u=[];if(j&&j.events)j.events.forEach(function(e){var g=pick(e,f[0]);if(!g)return;if(g.day===d||g.st==='in')t.push(g);else u.push(g)});data[f[0]]=t;fut[f[0]]=u},function(){}).then(function(){if(--n===0){busy=0;paint()}})})}
+setInterval(load,20000);setInterval(paint,2000);setTimeout(load,300);document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});})();</script>

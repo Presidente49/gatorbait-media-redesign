@@ -1,7 +1,7 @@
 <script>
 (function () {
   var ID = 'gbm-breaking-bar';
-  var SRC = 'https://presidente49.github.io/gatorbait-media-redesign/sports-live/breaking.json';
+  var SRC = 'https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@0ba193c347c7f40886f967b1a49a02cfbd5ae88d/sports-live/breaking.json';
   function isHome() { return location.pathname.replace(/\/+$/, '') === ''; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function safeUrl(u) {
@@ -43,8 +43,7 @@
   }
   function run() {
     if (!isHome()) { var o = document.getElementById(ID); if (o) { o.remove(); } return; }
-    var bucket = Math.floor(Date.now() / 60000);
-    fetch(SRC + '?t=' + bucket, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    fetch(SRC).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       var tries = 0;
       (function attempt() { if (place(d) === 'wait' && tries++ < 40) { setTimeout(attempt, 250); } })();
     }).catch(function () {});

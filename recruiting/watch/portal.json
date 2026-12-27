@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-27T03:02:03.655Z",
+ "generatedAt": "2026-12-27T03:26:01.019Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Linked to Elite Defensive Lineman in the Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTG5QbUdJcE9JZ3JFV2M0MlhPYnV5R0s0NDhyUmN2YlljcURHbEVNdnBrVmRBbktjNDhhdXY1QW5rY0NGcl94bUJ0XzRZVXN0VEtvRkZ2WkJXeUJCU0FCUl9EdDZUQmpaazJyQ2dRVWpUdy0zN25FMVBoS214SmtkeGJrWmk2c3BSdXJfeldPTFJNbnFYNTUyLV95bzJ0V2JWcllmVDhqMFNSTVQ0VDF6TF90VUk?oc=5",
+   "publishedAt": "2026-12-27T03:15:56.000Z",
+   "firstSeenAt": "2026-12-27T03:26:01.019Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Gators Linked to Elite Defensive Lineman in the Transfer Portal\" (10:15 p.m. Dec. 26). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1218,6 +1230,19 @@
  ],
  "headlines": [
   {
+   "title": "Gators Linked to Elite Defensive Lineman in the Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTG5QbUdJcE9JZ3JFV2M0MlhPYnV5R0s0NDhyUmN2YlljcURHbEVNdnBrVmRBbktjNDhhdXY1QW5rY0NGcl94bUJ0XzRZVXN0VEtvRkZ2WkJXeUJCU0FCUl9EdDZUQmpaazJyQ2dRVWpUdy0zN25FMVBoS214SmtkeGJrWmk2c3BSdXJfeldPTFJNbnFYNTUyLV95bzJ0V2JWcllmVDhqMFNSTVQ0VDF6TF90VUk?oc=5",
+   "publishedAt": "2026-12-27T03:15:56.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators to Lose Another Former Four-Star Recruit in Transfer Portal",
    "outlet": "roundtable.io",
    "via": "Google News",
@@ -1245,7 +1270,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 80,
+  "portal_entry_out": 81,
   "portal_commit_in": 9,
   "portal_target": 11
  }

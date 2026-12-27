@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T14:11:33.587Z",
+ "generatedAt": "2026-12-27T16:13:14.252Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-27T14:11:33.587Z",
+  "checkedAt": "2026-12-27T16:13:14.252Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 2
   },
   {
    "id": "floridagators",
@@ -49,5 +47,90 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Sources: QB Washington tells Maryland he's transferring",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50891673/sources-maryland-qb-malik-washington-set-transfer-portal",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "All-Big Ten receiver Marsh leaves Indiana, declares for NFL draft",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Georgia starting safety Dinkins arrested on misdemeanor speeding charges",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: QB Joseph re-signs with Badgers after 21-TD season",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Northwestern breaks up fourth-down pass to hold off Virginia in Pinstripe Bowl",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50886318/northwestern-stout-defense-stop-virginia-pinstripe-bowl",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Fresno State to promote DC Benedetto to head coach",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50885305/sources-fresno-state-name-nick-benedetto-new-head-coach",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Former five-star CB Dijon Lee Jr. to enter transfer portal, leaving Alabama",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "👀 Best available in the transfer portal at every position",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+   "publishedAt": "2026-12-27T16:03:14.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'Everybody thinks we suck': The 2026 college football season in quotes",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50857803/best-quotes-college-football-2026",
+   "publishedAt": "2026-12-27T15:53:50.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Five fits for Cal QB Jaron-Keawe Sagapolutele in transfer portal",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits",
+   "publishedAt": "2026-12-27T15:05:46.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "publishedAt": "2026-12-27T15:04:54.000Z",
+   "feed": "espn-ncf"
+  }
+ ]
 }

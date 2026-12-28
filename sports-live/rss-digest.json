@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T16:14:28.421Z",
+ "generatedAt": "2026-12-28T17:11:41.991Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-28T16:14:28.421Z",
+  "checkedAt": "2026-12-28T17:11:41.991Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Four Gators out for ReliaQuest Bowl, including Jadan Baugh",
-   "link": "https://www.gatorbaitmedia.com/post/four-gators-out-reliaquest-bowl-jadan-baugh-stockton",
-   "publishedAt": "2026-12-28T14:10:25.000Z"
+   "title": "Florida quarterbacks coach Joe Craddock named Wake Forest offensive coordinator",
+   "link": "https://www.gatorbaitmedia.com/post/joe-craddock-named-wake-forest-offensive-coordinator",
+   "publishedAt": "2026-12-28T16:32:30.000Z"
   },
   "problems": []
  },
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 5
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,97 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "A thorn on its side: Wake Forest unveils Rose Bowl helmets with red rose through logo",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet",
-   "publishedAt": "2026-12-28T15:36:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sprinkles swag: Oklahoma State unveils must-see Pop-Tarts Bowl helmet",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
-   "publishedAt": "2026-12-28T15:36:19.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🔮 Predicting the score of every bowl game, including the CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "publishedAt": "2026-12-28T15:29:04.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Ole Miss set to hire Texas Tech's Mack Leftwich as OC, sources say",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: QB Washington tells Maryland he's transferring",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50891673/sources-maryland-qb-malik-washington-set-transfer-portal",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Source: Ole Miss' Thomas changes mind, won't be taking UNC GM job",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50893297/mark-stoops-missouri-dc-corey-batoon-stanford",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Duke QB Eget (finger surgery) out for Holiday Bowl vs. Arizona",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50892953/sources-duke-qb-walker-eget-finger-holiday-bowl",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Georgia starting safety Dinkins arrested on misdemeanor speeding charges",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "All-Big Ten receiver Marsh leaves Indiana, declares for NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft",
-   "publishedAt": "2026-12-28T15:29:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Latest odds, one bet to make for every bowl game",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-   "publishedAt": "2026-12-28T14:43:03.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-28T14:43:03.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

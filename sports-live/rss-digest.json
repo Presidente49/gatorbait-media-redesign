@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T04:17:36.294Z",
+ "generatedAt": "2026-12-28T05:15:30.810Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-28T04:17:36.294Z",
+  "checkedAt": "2026-12-28T05:15:30.810Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -26,8 +26,8 @@
    "source": "ESPN",
    "label": "ESPN college football headlines",
    "ok": false,
-   "status": 0,
-   "reason": "network",
+   "status": 202,
+   "reason": "HTTP 202",
    "items": 0
   },
   {
@@ -35,8 +35,8 @@
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
    "ok": false,
-   "status": 0,
-   "reason": "network",
+   "status": 202,
+   "reason": "HTTP 202",
    "items": 0
   },
   {

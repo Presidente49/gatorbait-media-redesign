@@ -209,3 +209,27 @@ R .rb .rb-join h2{font-size:64px}
 /* assets/sitewide-type.css sets Barlow with !important on every heading, link, p and span of #gbm-magazine-page. Win it back for display type. */
 R .rb :is(h1,h2,h3,.rb-k,.rb-btn,.rb-name,.rb-sig,blockquote p),R .rb :is(h1,h2,h3,.rb-btn) :is(span,strong,em,b),R .rb .rb-mast a,R .rb .rb-mast a b,R .rb .rb-toc b,R .rb .rb-days b,R .rb .rb-verse :is(p,span){font-family:var(--co)!important}
 R .rb :is(h1,h2,h3){letter-spacing:-.005em!important}
+
+/* Bowl issue: matchup table and who is out */
+R .rb .rb-game{padding-bottom:52px}
+R .rb .rb-game .rb-cp{padding:28px 16px 0}
+R .rb .rb-game .rb-by{color:var(--ink)}
+R .rb .rb-mu{width:100%;margin-top:38px;border-collapse:collapse;table-layout:fixed}
+R .rb .rb-mu caption{font:800 30px/1 var(--co);color:#0021a5;text-align:left;padding-bottom:12px}
+R .rb .rb-mu :is(th,td){padding:12px 4px;text-align:center;vertical-align:middle}
+R .rb .rb-mu thead th{font:800 22px/1 var(--co);color:#fff;background:#0021a5}
+R .rb .rb-mu thead th:last-child{background:#c8102e}
+R .rb .rb-mu tbody tr{border-bottom:1px solid rgba(0,33,165,.25)}
+R .rb .rb-mu tbody td{font:800 32px/1 var(--co);color:var(--ink)}
+R .rb .rb-mu tbody th{font:600 15px/1.25 var(--sa);color:var(--ink)}
+R .rb .rb-outs{margin-top:40px}
+R .rb .rb-outs h3{font-size:30px}
+R .rb .rb-outs ul{margin-top:10px}
+R .rb .rb-outs li{padding:12px 0;border-top:1px solid rgba(0,33,165,.25)}
+R .rb .rb-outs b{display:block;font:800 24px/1.1 var(--co)}
+R .rb .rb-outs span{display:block;font:500 16px/1.4 var(--sa);margin-top:2px}
+@media (min-width:900px){
+R .rb .rb-game{display:grid;grid-template-columns:minmax(0,620px) minmax(0,1fr);gap:0 48px;max-width:none;padding:56px max(24px,calc((100vw - 1240px)/2))}
+R .rb .rb-game .rb-cp{padding:0}
+R .rb .rb-game .rb-ph img{border-radius:18px}
+}

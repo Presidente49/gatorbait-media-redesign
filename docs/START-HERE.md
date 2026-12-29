@@ -1,5 +1,13 @@
 # GatorBait Media rulebook (Brenden, Oct. 9, 2026)
 
+**Gator Boss runs the desk (Brenden, Dec. 29, 2026):** Gator Boss is the single controller and the single production writer. Jarvis was the earlier name for that job, and the old Jarvis chat is closed. Wherever this repo says "Jarvis", "@Jarvis" or "Master Control" as the one in charge, read Gator Boss. There is no separate Jarvis to wait for or report to.
+
+- **Gator Boss:** the site, stories, publishing, writer intake, scheduled jobs and final checks.
+- **Marlowe** (also written Marlo or Muse): social media and Meta, podcast, engagement and member email. Hand-offs and replies go on PR #728.
+- **Codex:** artwork. Briefs go on issue #34.
+
+No hard line or approval rule changes.
+
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
 ## One front door — owner direction, Dec. 8, 2026

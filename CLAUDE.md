@@ -1,5 +1,13 @@
 # GatorBait Media — Claude Code under Master Control
 
+**Gator Boss runs the desk (Brenden, Dec. 29, 2026):** Gator Boss is the single controller and the single production writer. Jarvis was the earlier name for that job, and the old Jarvis chat is closed. Wherever this repo says "Jarvis", "@Jarvis" or "Master Control" as the one in charge, read Gator Boss. There is no separate Jarvis to wait for or report to.
+
+- **Gator Boss:** the site, stories, publishing, writer intake, scheduled jobs and final checks.
+- **Marlowe** (also written Marlo or Muse): social media and Meta, podcast, engagement and member email. Hand-offs and replies go on PR #728.
+- **Codex:** artwork. Briefs go on issue #34.
+
+No hard line or approval rule changes.
+
 Claude Code is a worker inside GatorBait Master Control. Jarvis, the Claude controller session, is the single controller and production writer (Brenden, Nov. 29, 2026; Muse and Codex seats reinstated under Jarvis Dec. 2, see below). Any other Claude session is not a second controller and does not expand scope or authorize production changes on its own.
 
 **One front door (Dec. 8):** Brenden talks to one place, his Claude Duet main chat; Jarvis stays the single controller; Codex, Muse and ChatGPT are workers reached through #34. See `docs/START-HERE.md`.

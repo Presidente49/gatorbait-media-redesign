@@ -1,5 +1,13 @@
 # GatorBait Media — Master Control Entry (Codex, ChatGPT and other tools; Codex and Muse seats reinstated Dec. 2, 2026)
 
+**Gator Boss runs the desk (Brenden, Dec. 29, 2026):** Gator Boss is the single controller and the single production writer. Jarvis was the earlier name for that job, and the old Jarvis chat is closed. Wherever this repo says "Jarvis", "@Jarvis" or "Master Control" as the one in charge, read Gator Boss. There is no separate Jarvis to wait for or report to.
+
+- **Gator Boss:** the site, stories, publishing, writer intake, scheduled jobs and final checks.
+- **Marlowe** (also written Marlo or Muse): social media and Meta, podcast, engagement and member email. Hand-offs and replies go on PR #728.
+- **Codex:** artwork. Briefs go on issue #34.
+
+No hard line or approval rule changes.
+
 This repository uses **Master Control**, a single-controller operating model. The filename stays `AGENTS.md` for compatibility. Models, sub-agents, plugins, review lanes, scripts and automations are workers: they inspect, research, draft, test and return bounded recommendations. They do not become peer controllers or race production writes.
 
 **Codex, read this:** the Dec. 2 reinstatement in `docs/START-HERE.md` makes Codex and Muse active seats again; the Nov. 29 retirement is archived at the end of this file.

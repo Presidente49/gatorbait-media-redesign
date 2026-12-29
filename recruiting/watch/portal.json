@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-29T15:41:45.796Z",
+ "generatedAt": "2026-12-29T16:02:12.659Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "LJ McCray",
+   "title": "Florida football transfer tacker | DE LJ McCray entering portal",
+   "outlet": "Gainesville Sun (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOckw4aFRpMl9CcUVvd1FFdkw3RV9SNm5zT05HVFhSdTZYbmhGNVV0eFVpd19fS3Noa3BaT3dNQ2V1WGlzTl9qd2k4dXg0aVV4NGtLdThDeUJwR2poRklmdzBQVlo5d0kyT1U2OVhhemkySGxRSmRsWHBpajM4c0ZhdnAtSkk1LVNQNjJiUVN3WDdKakZuZTRHUzZnWGxjSnIzOXZsWlhrUkpZZzdBZGNKNVhTVlJkLXlyNDJtLWdkOTVMX1piSjhXcF9EdEE?oc=5",
+   "publishedAt": "2026-12-29T15:47:00.000Z",
+   "firstSeenAt": "2026-12-29T16:02:12.659Z",
+   "confirmation": "tip",
+   "summary": "Gainesville Sun (via Google News): \"Florida football transfer tacker | DE LJ McCray entering portal\" (10:47 a.m. Dec. 29). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1302,6 +1314,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida football transfer tacker | DE LJ McCray entering portal",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOckw4aFRpMl9CcUVvd1FFdkw3RV9SNm5zT05HVFhSdTZYbmhGNVV0eFVpd19fS3Noa3BaT3dNQ2V1WGlzTl9qd2k4dXg0aVV4NGtLdThDeUJwR2poRklmdzBQVlo5d0kyT1U2OVhhemkySGxRSmRsWHBpajM4c0ZhdnAtSkk1LVNQNjJiUVN3WDdKakZuZTRHUzZnWGxjSnIzOXZsWlhrUkpZZzdBZGNKNVhTVlJkLXlyNDJtLWdkOTVMX1piSjhXcF9EdEE?oc=5",
+   "publishedAt": "2026-12-29T15:47:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "LJ McCray",
+   "confirmation": "tip"
+  },
+  {
    "title": "Former 5-Star Recruit Makes Florida Transfer Decision",
    "outlet": "Heavy.com",
    "via": "Google News",
@@ -1406,19 +1431,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida football transfer tracker | Which UF players are entering portal",
-   "outlet": "Gainesville Sun",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmZSTjczd3RYUWZMQTB5dVdQbm5VR1ExVVhNTFc1ZnU0UlI3Vmg1TWhHTVpTRy1HWDdVOG0yZWgtNkxDWlA0X0Z0dTh5SWVONWZtV3ZIMmFQSjlvTS1GQkhqUGhjU1BZekY4Wld5VmlxOFJINzdBZ2hxR3BfRTBYV1V5QWNFQ2N6NW5VQnZYbUpqWG5FSmxRd0NYYVFMbTUxMVh5cERBd29hLUNpZEFrUm9jNmVlVUpaa2pBTUExT3llYXluYVhSMWI3ZHBrUXR6WjdVeFJaYndPRGlsN3d0em11S1ZJUQ?oc=5",
-   "publishedAt": "2026-12-28T20:04:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Gators Linked to Five-Star Transfer Portal Edge Rusher",
    "outlet": "Heavy.com",
    "via": "Google News",
@@ -1433,7 +1445,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 85,
+  "portal_entry_out": 86,
   "portal_commit_in": 9,
   "portal_target": 13
  }

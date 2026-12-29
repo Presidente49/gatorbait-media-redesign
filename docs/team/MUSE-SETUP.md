@@ -1,5 +1,14 @@
 # Muse setup brief (Dec. 8, 2026)
 
+**Gator Boss leads, and Jarvis works under Gator Boss (Brenden, Dec. 29, 2026).**
+
+- **Gator Boss** is the single controller: sets and assigns the work, does the final checks and talks to Brenden. Where this repo gives Jarvis the final say, that is now Gator Boss.
+- **Jarvis** stays, and reports to Gator Boss. Jarvis does the site, story and publishing jobs Gator Boss assigns, one writer per item. The old Jarvis chat is closed, so send requests for Jarvis to Gator Boss.
+- **Marlowe** (also written Marlo or Muse): social media and Meta, podcast, engagement and member email. Hand-offs and replies go on PR #728.
+- **Codex:** artwork. Briefs go on issue #34.
+
+No hard line or approval rule changes.
+
 Brenden, Dec. 8: the goal is that Jarvis and Codex run in learning loops and need him for almost nothing. Muse runs on Brenden's iPhone and Mac and can use the Facebook and Instagram apps directly. Until today nothing closed the loop: packets went to Buddy's inbox, Muse never confirmed receipt on #34 (last ACCEPTED Nov. 22), and Jarvis could not see what was posted.
 
 ## What Muse does every day

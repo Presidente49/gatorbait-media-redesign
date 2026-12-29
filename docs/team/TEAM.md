@@ -1,5 +1,14 @@
 # GatorBait team roster (Brenden, Dec. 6, 2026)
 
+**Gator Boss leads, and Jarvis works under Gator Boss (Brenden, Dec. 29, 2026).**
+
+- **Gator Boss** is the single controller: sets and assigns the work, does the final checks and talks to Brenden. Where this repo gives Jarvis the final say, that is now Gator Boss.
+- **Jarvis** stays, and reports to Gator Boss. Jarvis does the site, story and publishing jobs Gator Boss assigns, one writer per item. The old Jarvis chat is closed, so send requests for Jarvis to Gator Boss.
+- **Marlowe** (also written Marlo or Muse): social media and Meta, podcast, engagement and member email. Hand-offs and replies go on PR #728.
+- **Codex:** artwork. Briefs go on issue #34.
+
+No hard line or approval rule changes.
+
 Brenden: "Set up your exact agent team, including the team that we made for our game day, and make that our regular team; take the desk, our writing style, everything... and make this a regular system." This page is the roster. The rules stay in [START-HERE](../START-HERE.md); the post flow is [PIPELINE](PIPELINE.md); who approves whom is [AUTONOMY](AUTONOMY.md); how desks improve each other is [PEER-LOOPS](PEER-LOOPS.md). Where this page and START-HERE differ, START-HERE wins.
 
 Seats (START-HERE, Dec. 2 and Dec. 6 direction as relayed): **Jarvis** is the single controller and the single production writer. **Codex** is the design department (hero art and covers). **Muse** prepares social outbound packets. Neither seat writes live Wix objects or sends anything without asking in #34. Claude helpers work under Jarvis and are not extra controllers.

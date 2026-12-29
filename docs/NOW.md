@@ -18,6 +18,9 @@ Updated Dec. 29, 2026, by Gator Boss. **Every new chat reads this page first.** 
 - **The look (approved Dec. 29):** the Oct. 19 near-black homepage with glass score cards, across the whole site, with nothing jarring between pages. Pictures: `deploy/homepage-mobile-style-20261019/qc/before-*`. Restore and improve it; do not redesign. Details and every verdict: [design-taste](learning/design-taste.md).
 - **Art style:** Brenden's own thumbnails. Real players in full color from this season; no silhouettes or faded photos. Codex makes that art.
 - **Best of the best:** build each part from our best existing version, and carry the learning notes into every job.
+- **Gator Boss decides (Brenden, Dec. 29):** "You make all the decisions." "I want you to make every decision." "You can use whatever tools, skills, or whatever you need." Decide and act, then tell him after; do not send him routine questions. Use Wix help and outside research before building. Still tell him first, in one line, before money is spent or anything is permanently deleted. His named bans stay: no Gator Country, no Firecrawl, TinyFish or Symphony.
+- **Scheduled jobs:** keep only what is needed, give each an end point, and never delete an old job that ran in a chat we want to keep; turn it off instead.
+- **Marlowe also watches writer intake** (the Drive portal and the inbox) and flags new filings on #34 with "@Jarvis intake:". Training is on PR #728, Dec. 29. Gator Boss still does the desk work and publishing.
 
 ## How the live site is built
 Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits on top as 79 active custom code blocks in Wix, and many of those load design files, fonts and scores from this GitHub repo. So a change in GitHub is not live until the matching Wix block points to it, and a file the live site uses must never be deleted or moved.
@@ -35,6 +38,9 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | Free readers | Plan agreed: breaking news stays free | Test one deeper locked story after the bowl |
 
 ## Dates
+- **Wed. Dec. 30:** pre-bowl Magazine goes out in the new near-black look, with the bowl guide (who is in and out, roster, portal, how to watch). The old-design release set for Dec. 29 was paused; PR #890 holds the content.
+- **Thu. Dec. 31, morning:** one last-chance $49 email (code MEMBER49 ends that day) to non-members only. Same audience rules as the Dec. 26 send: subscribed and valid, no paid or comp plan, no VIP, do-not-email or bounced labels, not already a MEMBER49 buyer. Check the count and the coupon first; send once.
+- **Thu. Dec. 31, noon ET:** ReliaQuest Bowl, Florida vs. Nebraska, Tampa, ESPN. Game-day desk covers it.
 - Thu., Dec. 31: ReliaQuest Bowl vs. Nebraska, noon ET. Women's basketball vs. Kentucky, 3 p.m. ET. Holiday sale ends 11:59 p.m. ET.
 - Mon., Jan. 4: Mailchimp closes.
 - Fri., Jan. 15: last day code MEMBER49 works; public copy says Dec. 31.

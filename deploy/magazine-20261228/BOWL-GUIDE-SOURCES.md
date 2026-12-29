@@ -19,7 +19,7 @@ These addresses are for checking only. Do not print or link them on the site.
 | Florida playing | Singleton | Hail Florida Hail, quoting Philo; On3, Dec. 29 (headline and summary only) |
 | Florida expected | Clark, Williams, Daniel, Dice | Gainesville Sun, Dec. 27 and 28 |
 | Florida expected | Griffin | Sumrall transcript; Florida Gators on SI; On3, Dec. 28 (headline and summary only) |
-| Nebraska out | Chambliss, Shavers, Foster, Marshall, McDougle, Barney | Nebraska Cornhuskers on SI, coordinators' news conference, Dec. 28 |
+| Nebraska out | Chambliss, Shavers, Marshall, McDougle, Barney | Nebraska Cornhuskers on SI, coordinators' news conference, Dec. 28 |
 | Nebraska out | Shavers | Also Cornhuskers Wire, Dec. 28 |
 | Nebraska out | Whittington | Action Network and Covers bowl trackers |
 | Nebraska portal | Barney, Van Poppel, Hill, Smith, Lateef | SI roster tracker and Hail Varsity, Dec. 28 (two outlets) |
@@ -36,7 +36,7 @@ The Florida release has template leftovers (a Nov. 20 date and a mention of UCF)
 
 - **Ugorji, Dippre and Coleman.** No bowl-week word from Florida. The Sun's Dec. 28 page still lists Ugorji as out with a sprained ankle.
 - **Will Griffin.** Sumrall had not decided as of Sunday.
-- **Dexter Foster.** SI says he is not expected to play. Action Network still says questionable.
+- **Dexter Foster.** Moved from "out" to "unconfirmed" the evening of Dec. 29. Coach Matt Rhule said Dec. 27 he would likely be listed as questionable (Sports Betting Dime tracker). SI says he is not expected to play.
 - **TJ Lateef.** He is in Tampa, but no source says whether he will play.
 - **McCray's bowl status.** No source says outright that he is out. SI says Florida expects its roster to be available apart from announced transfers and injured players.
 - **SiriusXM channel.** Not found, so left out.

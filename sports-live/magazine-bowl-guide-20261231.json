@@ -244,11 +244,6 @@
     "Not in Tampa. Expected to enter the portal."
    ],
    [
-    "Dexter Foster",
-    "LB",
-    "Injured. Not expected to play."
-   ],
-   [
     "Andrew Marshall",
     "CB",
     "Out for the season. Second-team All-Big Ten."
@@ -294,6 +289,11 @@
     "TJ Lateef",
     "QB",
     "Plans to enter the portal, but he made the trip to Tampa. Not known if he will play."
+   ],
+   [
+    "Dexter Foster",
+    "LB",
+    "Injured and questionable. Watched Sunday's practice in street clothes."
    ]
   ],
   "playing": [
@@ -1804,6 +1804,7 @@
  "recheckBeforeRelease": [
   "The betting line and total",
   "Ugorji, Dippre and Coleman",
+  "Dexter Foster",
   "Whether Will Griffin will play (Sumrall was to settle the rotation about 48 hours before kickoff)",
   "Any new portal or draft announcement",
   "Drop the parade row after 5:30 p.m. ET Wednesday",

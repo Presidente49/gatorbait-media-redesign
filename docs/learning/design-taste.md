@@ -31,6 +31,8 @@ Each round starts from the last round's notes. A designer reports one `Learned:`
 | Dec. 29, 2026 | Spaces app pictures | "Ugly as sin." | One template used for every tile: faded photo right, plain white words left, blue fade. | Each picture gets its own composition and crop. Full-strength photo, large lettering, real depth. |
 | Dec. 29, 2026 | Lettering kit for email titles | "Way too long. Huge." "Massive and looks really, really cartoonish." | Oversized, shiny 3D words that filled a phone screen. | Live titles stay flat Barlow, about 26 to 32 px on a phone. Words inside a picture: two to four, matte, never shiny 3D. |
 | Dec. 29, 2026 | Sale bar and footer on a phone | "Don't you hate that color and that footer at the bottom?" | The bright blue sale bar covered part of the story photo. | Keep fixed bars slim and calm. Check what they cover on a phone. |
+| Dec. 29, 2026 | App button font sample | "I don't like that template style." "Not with like the thumbnails that we were talking about." "Not totally sold on that font." | Words on the left over a dark fade, photo on the right, in a narrow rough font (Anton). | Buttons look like his own thumbnails: stadium light, big real players, brush strokes, layers, punchy words. No Anton. Plain, easy-to-read type is only for text people read. |
+| Dec. 29, 2026 | New-story email, second test | "It feels like it doesn't use all the space on the email screen." "I want more updated pictures." | A short design left empty space on a phone, and the small pictures were old. | Test the shortest headline first, because that is where empty space shows. |
 
 ## Rules seen twice
 
@@ -39,3 +41,4 @@ Each round starts from the last round's notes. A designer reports one `Learned:`
 - **An approved mock is not an approved install.** Show the real thing in the real place before it goes live.
 - **Too many versions.** Brenden, Dec. 29: "always just copy everything," because Jarvis and the repos already have it, and "I think I've created too many. There's so many versions." Improve the current version. Name one current version per item and mark the others old; do not delete them.
 - **Newest direction wins.** When saved design rules disagree, follow the most recent one from Brenden and fix the older line.
+- **This season's photos only.** Brenden, Dec. 29: "we gotta always be this season." Older artwork, even from a year ago, is a style reference and never a photo source, except in a history story.

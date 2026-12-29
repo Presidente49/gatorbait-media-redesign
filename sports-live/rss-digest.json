@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T13:14:02.702Z",
+ "generatedAt": "2026-12-29T14:13:28.294Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-29T13:14:02.702Z",
+  "checkedAt": "2026-12-29T14:13:28.294Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Florida quarterbacks coach Joe Craddock named Wake Forest offensive coordinator",
-   "link": "https://www.gatorbaitmedia.com/post/joe-craddock-named-wake-forest-offensive-coordinator",
-   "publishedAt": "2026-12-28T16:32:30.000Z"
+   "title": "GatorBait News, Dec. 29: No. 8 Gators host LIU tonight at 6",
+   "link": "https://www.gatorbaitmedia.com/post/gatorbait-news-dec-29-2026-florida-liu-boogie-fland",
+   "publishedAt": "2026-12-29T13:49:01.000Z"
   },
   "problems": []
  },
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 4
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,90 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "Best bets for the CFP quarterfinals: Upsets, underdogs and predictions for each game",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50901268/college-football-playoff-quarterfinals-bets-predictions-odds",
-   "publishedAt": "2026-12-29T12:37:08.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-29T12:37:08.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: USC star DE Wafle not with team at Las Vegas Bowl, intends to transfer",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFB transfer window extended through Feb. 8 to comply with PCSA",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50902218/cfb-transfer-window-extended-feb-8-sources-say",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Rose Bowl organizers monitoring weather forecasts, confident in preparations",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "WVU star quarterback Hawkins agrees to re-sign for 2027 season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "North Texas RB White to enter portal, weighing draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50903607/north-texas-jahiem-white-transfer-portal-nfl-draft",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Wake Forest hires Florida QB coach Craddock as offensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50901688/wake-forest-hires-florida-qb-coach-joe-craddock-oc",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Ole Miss hires Texas Tech's Mack Leftwich as new offensive coordinator",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: QB Washington tells Maryland he's transferring",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50891673/sources-maryland-qb-malik-washington-set-transfer-portal",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "🔮 Predicting the score of every bowl game, including the CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "publishedAt": "2026-12-29T12:35:53.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'National champion': Darian Mensah's manifestations",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50903673/darian-mensah-miami-hurricanes-cfp",
-   "publishedAt": "2026-12-29T12:35:32.000Z",
-   "feed": "espn-ncf"
-  }
- ]
+ "headlines": []
 }

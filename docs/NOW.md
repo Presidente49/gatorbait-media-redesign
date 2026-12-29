@@ -15,6 +15,9 @@ Updated Dec. 29, 2026, by Gator Boss. **Every new chat reads this page first.** 
 - **One boss:** Gator Boss holds the Jarvis role. Marlowe owns social, podcast and member email campaigns (PR #728). Codex makes artwork (issue #34).
 - Every story sends the standard email and app alert. No refunds. VIPs are never removed or charged. No Apple sign-in for now.
 - UF photos are fine with full credit: [PHOTO-ATTRIBUTION](PHOTO-ATTRIBUTION.md).
+- **The look (approved Dec. 29):** the Oct. 19 near-black homepage with glass score cards, across the whole site, with nothing jarring between pages. Pictures: `deploy/homepage-mobile-style-20261019/qc/before-*`. Restore and improve it; do not redesign. Details and every verdict: [design-taste](learning/design-taste.md).
+- **Art style:** Brenden's own thumbnails. Real players in full color from this season; no silhouettes or faded photos. Codex makes that art.
+- **Best of the best:** build each part from our best existing version, and carry the learning notes into every job.
 
 ## How the live site is built
 Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits on top as 79 active custom code blocks in Wix, and many of those load design files, fonts and scores from this GitHub repo. So a change in GitHub is not live until the matching Wix block points to it, and a file the live site uses must never be deleted or moved.
@@ -22,10 +25,10 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 ## In progress
 | Work | State | Next step |
 | --- | --- | --- |
-| Story email | New photo-led design made; members still get the old one | Brenden's verdict, fix covers with words on them, real test, then install in automation `e4ff0da9` with the old version saved |
+| Story email | Third layout fills the phone screen; members still get the old one | Add three button pictures, send Brenden a test, then install in automation `e4ff0da9` with the old version saved |
 | Welcome emails | Waiting | Match the approved story email |
-| Spaces app look | First set rejected; quiet version shown; bolder version being made | Brenden picks; nothing changes in the app before that |
-| Sale bar and footer on phones | Being redesigned from footer v16 | Show before and after, then small live edit |
+| Spaces app look | Code-made buttons rejected twice | Codex makes two buttons in his thumbnail style (asked on #34, due Dec. 30, 5 p.m. ET); nothing changes in the app before he approves |
+| Whole-site look | Slim sale bar and cream footer rejected. A working demo of the approved near-black look is being built and tested on top of the real Wix pages | Check it, show Brenden, then install in small steps that can each be undone |
 | Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |
 | Member service | Sign-in and duplicate-account replies partly done | Finish replies; fix 3 to 5 clear duplicates first; merge or delete nothing |
 | Locked stories | 101 may not list the current annual plan | Check, then fix |

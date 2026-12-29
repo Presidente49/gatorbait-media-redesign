@@ -16,3 +16,5 @@ Jarvis prepares; Muse/Marlowe posts by hand (Meta posting is Muse's lane; no Met
 
 ## Still missing
 Instagram/Facebook/TikTok read access for the loop (Brenden's connections; do not connect them ourselves).
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

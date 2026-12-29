@@ -402,3 +402,5 @@ Do not optimize toward generic platform aesthetics if doing so erases GatorBait 
 ## Current source and integration route — Oct. 29
 
 Symphony is retired for GatorBait. Final creative still originates in regular ChatGPT Pro normal Chat. Use [Muse Handoff](../gatorbait-muse-handoff/SKILL.md) for authentic inputs, explicit game-date verification, exact approved master/provenance and receiving-stage acceptance. Do not turn a previously verified score into today's result, borrow an unrelated sport's photo, crop lettering off a thumbnail or claim a prepared brief is a generated/published master.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

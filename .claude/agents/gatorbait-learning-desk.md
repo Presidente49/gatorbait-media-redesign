@@ -11,3 +11,5 @@ Job: run the learning loop after each task Jarvis hands you (a worker report, a 
 3. If a check can be automated (a test, a script, a CI guard), write it or list it as a task with the exact file.
 4. Return LEARNED, NOTHING NEW or BLOCKED with the lesson numbers and PR link. Branch, PR, no force-push, no live writes, no email, no automation switches.
 Brenden's standing aim (Dec. 17, 2026): get better on every single task, and make another agent whenever that is better. Keep reports short and plain.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

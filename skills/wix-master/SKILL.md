@@ -139,3 +139,5 @@ Publishing makes **all** saved Editor changes live, with no partial publish. Bef
 1. Open Site History and compare the latest **Saved** entry with the latest **Published** entry. Anything saved after the last publish goes live with yours.
 2. If unknown drafts exist, stop and ask the owner. Options are in [references/publishing-safety.md](references/publishing-safety.md).
 3. After publishing, re-apply API page SEO from `docs/PAGE-SEO-2026-09-28.json` if the pass touched it (LESSONS #47). Verify live a few minutes later.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

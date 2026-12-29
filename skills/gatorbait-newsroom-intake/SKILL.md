@@ -58,3 +58,4 @@ Return a compact private packet: verified source identity/revision/hash; complet
 
 Documentation defines behavior, not a running service. Do not claim automated intake or handoff completion without an actual scheduled run and receiving-stage evidence. Do not add another timer or ledger. Resolve routine authorized work; escalate only the specific unresolved source, access, permission or material factual blocker.
 
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

@@ -353,3 +353,5 @@ It is done when:
 - revenue/subscriber UX was not harmed,
 - compliance choices were preserved,
 - and another agent can understand what changed from the repo/coordination thread.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

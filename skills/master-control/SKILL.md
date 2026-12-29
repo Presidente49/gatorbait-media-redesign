@@ -207,3 +207,5 @@ If a historical document conflicts with live state, fix the document or label it
 ## Project worker definitions
 
 Load only the bounded role needed from [agents/README.md](../../agents/README.md). Codex and Claude project definitions read the same portable role instructions and canonical skills (the Codex definitions are history since Nov. 29, 2026). They inherit the actual host's model, reasoning effort, tools and permission limits. Do not claim those definitions recreated external service accounts, deployed a workflow, connected Muse or started a background agent. Symphony remains retired.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

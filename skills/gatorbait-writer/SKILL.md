@@ -99,3 +99,5 @@ For a fast straight-news post right after a game, end with an editor's note that
 ## Related skills
 
 [Newsroom Intake](../gatorbait-newsroom-intake/SKILL.md), [Editorial](../gatorbait-editorial/SKILL.md), [Publication QC](../gatorbait-publication-qc/SKILL.md), [Muse handoff](../gatorbait-muse-handoff/SKILL.md).
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

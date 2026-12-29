@@ -102,3 +102,5 @@ Return a compact receipt with:
 - Whether any production change occurred, current release/rollback reference and any propagation limit.
 
 Never report "fixed" from a model's recommendation, a prepared file, an API success or agreement between workers. The observed reader/provider outcome closes the check.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

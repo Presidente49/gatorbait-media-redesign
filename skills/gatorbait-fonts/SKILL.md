@@ -66,3 +66,5 @@ Rewritten for GatorBait from ideas in free, open-source projects, read Dec. 23, 
 - nextlevelbuilder/ui-ux-pro-max-skill at `dfb47a4` (MIT): lists Barlow Condensed with Barlow as its sports pairing.
 
 To refresh, re-read those projects and update this file by pull request. Do not install them as plugins.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

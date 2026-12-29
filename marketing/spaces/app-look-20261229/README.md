@@ -1,6 +1,6 @@
 # Spaces app look, Dec. 29, 2026
 
-Approved by Brenden on Dec. 29. Installed by hand in the Wix dashboard (Mobile App > Spaces by Wix app > Edit Mobile App); this folder only holds the art and the plan.
+**Rejected by Brenden on Dec. 29 ("ugly as sin"). Do not install.** Kept as history only. Original plan: Installed by hand in the Wix dashboard (Mobile App > Spaces by Wix app > Edit Mobile App); this folder only holds the art and the plan.
 
 1. Screenshot every current screen first, for rollback.
 2. Header: `assets/cover-1-swamp.jpg`, `assets/logo-square.png`, name "GatorBait Media", subtitle "Florida Gators coverage since 1979".

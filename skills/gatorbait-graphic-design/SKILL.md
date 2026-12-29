@@ -7,6 +7,8 @@ description: GatorBait's senior sports graphic-design and art-direction skill fo
 
 Use this skill whenever GatorBait needs a visual asset or visual system: magazine cover, show thumbnail, broadcast graphic, social card, email hero, print/PDF page, promotional poster, scoreboard/data graphic, or campaign creative.
 
+Read [design-taste.md](../../docs/learning/design-taste.md) first: Brenden's verdicts and the loop every design runs through (Dec. 29, 2026).
+
 For thumbnails and covers with words on them, start with [gatorbait-thumbnails](../gatorbait-thumbnails/SKILL.md) (Dec. 23, 2026).
 
 ## Brand look: gator scales on everything — owner standing order, Dec. 5, 2026

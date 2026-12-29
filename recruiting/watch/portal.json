@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-29T16:23:39.883Z",
+ "generatedAt": "2026-12-29T16:41:33.972Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Luke Wafle",
+   "title": "Column: Why Florida is a program to watch for USC EDGE Luke Wafle if he enters NCAA Transfer Portal",
+   "outlet": "247Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZGxEd245N0xHYnNzYjdCS1RqY1A2b205QXdUNzV5di1TWUE1UWc0a2pwOUxlSWVDRHVvQWpLbVVIc1lYeGFvX2pYcGNKWnBmMVJybWt1YkxnVEN2VmJlSEhmUzAwT0xsdlY4dGxSMTlOd0phVFRiRjZ4REJuaTdaaUxNbmI5NmtUcGF0ZUd4UHF6VXlJM1pERW9nQVI4Qm9lNmVjZ2dTZ3NTS21ubHB2cDJ2ZmRGUkZja3l4SVpObjF5UDJ6d2F6STduWDdVMVU1U3dIMg?oc=5",
+   "publishedAt": "2026-12-29T16:40:20.000Z",
+   "firstSeenAt": "2026-12-29T16:41:33.972Z",
+   "confirmation": "tip",
+   "summary": "247Sports (via Google News): \"Column: Why Florida is a program to watch for USC EDGE Luke Wafle if he enters NCAA Transfer Portal\" (11:40 a.m. Dec. 29). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1326,6 +1338,32 @@
  ],
  "headlines": [
   {
+   "title": "Column: Why Florida is a program to watch for USC EDGE Luke Wafle if he enters NCAA Transfer Portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZGxEd245N0xHYnNzYjdCS1RqY1A2b205QXdUNzV5di1TWUE1UWc0a2pwOUxlSWVDRHVvQWpLbVVIc1lYeGFvX2pYcGNKWnBmMVJybWt1YkxnVEN2VmJlSEhmUzAwT0xsdlY4dGxSMTlOd0phVFRiRjZ4REJuaTdaaUxNbmI5NmtUcGF0ZUd4UHF6VXlJM1pERW9nQVI4Qm9lNmVjZ2dTZ3NTS21ubHB2cDJ2ZmRGUkZja3l4SVpObjF5UDJ6d2F6STduWDdVMVU1U3dIMg?oc=5",
+   "publishedAt": "2026-12-29T16:40:20.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Luke Wafle",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Gators’ football transfer tracker: Jon Sumrall overhauls 2027 roster",
+   "outlet": "Orlando Sentinel",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORGt3czNLTEQ5bGhoemhGRXA1eXFWaDlHdU45UU9icndBNWsxLWxmak0yb3BpdkdzQ3RJZXY5SXpzT1ZZaWNhYjJoS0gxaWNEaHN1MHJoVFU5eVVhWjQ3UzYxeFN5QXY0NVRBYjhCdHNqbFdxWXc1eVE1TU1QS0xwN1UxTTRjODJQOTdqWlhlZUFGRWhxcVA3VDV5TG0ybnFMN191cV9oS3duR1h5MTRoREl1c0FxUmhveTlNZy1SOUdtWDQxN3BMSEpnWjQ5MHF6d1JhNWkyeTU1ci04eC10MVVjNGZPVTg?oc=5",
+   "publishedAt": "2026-12-29T16:33:01.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Gators’ LJ McCray, a former 5-star recruit, plans to enter the transfer portal",
    "outlet": "Orlando Sentinel",
    "via": "Google News",
@@ -1358,7 +1396,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
    "publishedAt": "2026-12-29T15:36:55.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1469,19 +1507,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida football transfer tracker | Which UF players are entering portal",
-   "outlet": "Gainesville Sun",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmZSTjczd3RYUWZMQTB5dVdQbm5VR1ExVVhNTFc1ZnU0UlI3Vmg1TWhHTVpTRy1HWDdVOG0yZWgtNkxDWlA0X0Z0dTh5SWVONWZtV3ZIMmFQSjlvTS1GQkhqUGhjU1BZekY4Wld5VmlxOFJINzdBZ2hxR3BfRTBYV1V5QWNFQ2N6NW5VQnZYbUpqWG5FSmxRd0NYYVFMbTUxMVh5cERBd29hLUNpZEFrUm9jNmVlVUpaa2pBTUExT3llYXluYVhSMWI3ZHBrUXR6WjdVeFJaYndPRGlsN3d0em11S1ZJUQ?oc=5",
-   "publishedAt": "2026-12-28T20:04:00.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Gators Linked to Five-Star Transfer Portal Edge Rusher",
    "outlet": "Heavy.com",
    "via": "Google News",
@@ -1496,7 +1521,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 87,
+  "portal_entry_out": 88,
   "portal_commit_in": 9,
   "portal_target": 13
  }

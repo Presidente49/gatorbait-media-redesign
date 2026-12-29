@@ -31,11 +31,22 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | Story email | Third layout fills the phone screen; members still get the old one | Add three button pictures, send Brenden a test, then install in automation `e4ff0da9` with the old version saved |
 | Welcome emails | Waiting | Match the approved story email |
 | Spaces app look | Code-made buttons rejected twice | Codex makes two buttons in his thumbnail style (asked on #34, due Dec. 30, 5 p.m. ET); nothing changes in the app before he approves |
-| Whole-site look | Slim sale bar and cream footer rejected. A working demo of the approved near-black look is being built and tested on top of the real Wix pages | Check it, show Brenden, then install in small steps that can each be undone |
+| Whole-site look | Brenden liked the demo and asked for splashes of Gator blue, some in button motion, on the near-black base. That blue version is built but not finally checked. Not live | Review `deploy/night-look-20261229/site/`, show him the blue version, then install in small steps that can each be undone |
+| Pre-bowl Magazine | Built in the new look with blue. Not live. He has not yet said to release the final version | Files in `deploy/night-look-20261229/magazine/`; content on PR #890. Check cover photo, facts and a real iPhone, then release |
+| Checkout price | Fixed Dec. 29: phone checkout shows $49. In about 3 of 17 tests Join Now did not open checkout; cause unknown | Find that cause; test signed in and on an iPhone |
 | Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |
 | Member service | Sign-in and duplicate-account replies partly done | Finish replies; fix 3 to 5 clear duplicates first; merge or delete nothing |
 | Locked stories | 101 may not list the current annual plan | Check, then fix |
 | Free readers | Plan agreed: breaking news stays free | Test one deeper locked story after the bowl |
+
+## Paused to save usage (Dec. 29, 2:30 p.m. ET)
+All saved work is on branch `claude/save-night-look-20261229` (draft PR #903, keep open; not for merging), folder `deploy/night-look-20261229/`; read its README first.
+
+Brenden: usage is at 92%. Do only what has a deadline; no new helpers or designers until it resets.
+- News desk check is off; turn it back on after the reset and give it an end date. Member help desk runs once a day, 2:23 p.m. ET.
+- Still running: bowl preview about 6:15 p.m. ET Dec. 29 (its own chat holds the timer), show post 8:58 p.m. ET, daily roundup 7:11 a.m. ET. The roundup's fresh chats have had no Wix connection, so it may not publish; check it each morning.
+- Not scheduled, so a person or chat must start them: LIU recap, Magazine release, Thursday $49 email.
+- `recruiting/portal.json` still says 11 leaving and a Jan. 13 close; correct is 12 and Feb. 8.
 
 ## Dates
 - **Wed. Dec. 30:** pre-bowl Magazine goes out in the new near-black look, with the bowl guide (who is in and out, roster, portal, how to watch). The old-design release set for Dec. 29 was paused; PR #890 holds the content.

@@ -1,5 +1,7 @@
 # GatorBait Media rulebook (Brenden, Oct. 9, 2026)
 
+**New chat? Read [NOW.md](NOW.md) first.** It is one page: what is decided, what is in progress and what comes next. Continue from it; do not start over. Update it when any of that changes.
+
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
 ## One front door — owner direction, Dec. 8, 2026

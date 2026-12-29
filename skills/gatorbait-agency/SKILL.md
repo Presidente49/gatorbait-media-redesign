@@ -142,3 +142,5 @@ or
 **“Take this from Juice and market it.”**
 
 Run the full campaign-packaging workflow without asking him to restate the process.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

@@ -304,3 +304,5 @@ Use [Newsroom Intake](../gatorbait-newsroom-intake/SKILL.md) for portal/Gmail fi
 Keep the real writer's native member/byline and RSS/card identity aligned, separately from photo credit. Never infer a writer from style or an image. Owner instructions to leave a specific incomplete passage unchanged are item-scoped; do not invent its ending or silently apply the exception to other stories. Resolve ambiguous wording with evidence and ordinary editorial judgment before asking a routine question.
 
 Use [Publication QC](../gatorbait-publication-qc/SKILL.md) for the full public ending, appropriate prose initial, one intended lead, visible bylines and distinct relevant photos. Use [Muse Handoff](../gatorbait-muse-handoff/SKILL.md) for exact-item acceptance and ChatGPT Pro normal Chat artwork provenance. Symphony is retired. A complete text draft, native save, prepared packet and actual publication/delivery are distinct states.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

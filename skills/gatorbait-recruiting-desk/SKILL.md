@@ -24,3 +24,5 @@ Dallas Wilson portal watch (routine). Delete the routine after Jan. 13 or when r
 
 ## Not live yet
 "Ask the Recruiting Desk" (PR #741) is deployed switched off; it waits for Brenden's Anthropic key and his yes. The X API key for sweeps is also his.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

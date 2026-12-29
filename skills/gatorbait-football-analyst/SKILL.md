@@ -144,3 +144,5 @@ Look-ahead line (dates and TV only after you re-fetch them from ESPN or FloridaG
 ## Learning log
 
 Add a dated line to `skills/gatorbait-writer/references/LEARNINGS.md` by pull request when the analyst desk catches a new error, a new reconciliation issue or a new rule from Brenden. First entry to propose: 2026-11-08, ESPN play sums can differ from the box score by a few yards when penalties negate plays; reconcile and publish the box score.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

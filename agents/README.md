@@ -22,3 +22,5 @@ Load only the worker needed for a separable task. One controller serializes live
 Codex format reference: https://developers.openai.com/codex/multi-agent/ (project-scoped standalone custom-agent files, name/description/developer_instructions; verified October 29, 2026).
 
 Team roster, post pipeline v2, peer approval and peer learning loops: [docs/team/TEAM.md](../docs/team/TEAM.md), [PIPELINE.md](../docs/team/PIPELINE.md), [AUTONOMY.md](../docs/team/AUTONOMY.md), [PEER-LOOPS.md](../docs/team/PEER-LOOPS.md). The three new desk definitions exist only under `.claude/agents/`.
+
+Every agent runs [docs/learning/AGENT-LOOP.md](../docs/learning/AGENT-LOOP.md) (Dec. 29, 2026).

@@ -80,3 +80,5 @@ The board must feel like part of GatorBait on desktop and mobile:
 - no fake activity counters;
 - no manufactured urgency;
 - moderation rules visible before scale.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

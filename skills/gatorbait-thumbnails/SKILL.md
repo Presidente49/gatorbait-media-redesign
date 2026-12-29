@@ -66,3 +66,5 @@ An optional `cutout` (a transparent PNG with the same crop as the photo) puts th
 - Check 16:9, 1:1 and 4:5 crops for story covers.
 - Record photo file, credit, game date and spec in the #34 receipt.
 - After a week, compare click rate with the show's usual rate and add what it taught us here. One result is a hint, not a rule.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

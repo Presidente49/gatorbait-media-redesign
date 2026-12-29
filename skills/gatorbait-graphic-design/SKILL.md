@@ -7,6 +7,8 @@ description: GatorBait's senior sports graphic-design and art-direction skill fo
 
 Use this skill whenever GatorBait needs a visual asset or visual system: magazine cover, show thumbnail, broadcast graphic, social card, email hero, print/PDF page, promotional poster, scoreboard/data graphic, or campaign creative.
 
+Read [design-taste.md](../../docs/learning/design-taste.md) first: Brenden's verdicts and the loop every design runs through (Dec. 29, 2026).
+
 For thumbnails and covers with words on them, start with [gatorbait-thumbnails](../gatorbait-thumbnails/SKILL.md) (Dec. 23, 2026).
 
 ## Brand look: gator scales on everything — owner standing order, Dec. 5, 2026
@@ -256,3 +258,4 @@ Symphony is retired. Use [Muse Handoff](../gatorbait-muse-handoff/SKILL.md) to b
 
 Check the current front-page image set and visually compare the underlying photograph with recent covers, magazine editions and collage components before choosing a cover. Different crops, new media IDs and embedded collage use still count as prior use of that photograph. Do not clear an explicit owner/Muse `spent` flag solely because the asset is absent from the current nine stories or RSS; retain the evidence and let the production controller resolve the recommended art under current owner direction. Relevant, honestly labeled archive reuse remains valid when approved for the intended use, rather than being universally prohibited. When a writer requests a specific supplied photograph, preserve that source requirement; do not silently substitute an unrelated or already-spent asset. If the exact source is unavailable, record that dependency without claiming to have read, uploaded or swapped it. Preserve authentic supplied photos, archive/illustration labels and proportional crops; contain text-bearing art whole. Verify an explicit event/date for scores and next-game claims before the Chat brief. When normal ChatGPT Pro or the approved original is unavailable, finish source/copy/native-draft work and record the exact art dependency. Do not silently substitute another generator or say the artwork is complete.
 
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

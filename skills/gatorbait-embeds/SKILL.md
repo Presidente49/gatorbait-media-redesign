@@ -13,3 +13,5 @@ description: Playbook for Wix custom embeds on gatorbaitmedia.com: route gating,
 - **Redirects:** to change one, delete then create; verify with a curl that follows nothing. A duplicate post is fixed with an unpublished copy plus a 301.
 - **Covers:** set media id and url both, or the post ships without og:image. Check with a Googlebot UA curl (the default curl UA works for most pages; the gatorbaitmedia.com UA is blocked, 403).
 - **Staff posts** are backdated behind the newest Franz/Buddy post (update-and-publish, no new email).
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

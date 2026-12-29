@@ -48,3 +48,4 @@ The controller retains Wix production authority. Muse remains the existing socia
 
 Return the exact stage, receiving owner/route evidence, actual sent/acceptance receipt, private packet reference, source/master provenance, dedupe/provider state and next bounded action. Report missing access or assets precisely, without routine re-confirmations or invented completion.
 
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

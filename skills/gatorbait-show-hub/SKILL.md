@@ -15,3 +15,5 @@ description: The Buddy Martin Show page, podcast feed Worker, live-post routine 
 - The page's own script can reset what an embed set (the show page resets its own title). Re-apply once, guarded; never in a loop. A MutationObserver on `document.title` froze a browser once.
 - Re-query the blog for tonight's title before creating the post.
 - Waiting on Brenden: show social links (Facebook, Instagram, X, TikTok) for the page.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

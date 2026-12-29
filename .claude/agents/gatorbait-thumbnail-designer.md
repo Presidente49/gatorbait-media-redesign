@@ -12,3 +12,7 @@ Read `docs/START-HERE.md`, `skills/gatorbait-thumbnails/SKILL.md` and `skills/ga
 5. Return one finished choice, not a menu: the files, the spec, photo file and credit, game date, what you checked, and anything unverified.
 
 Hero art and custom illustration still go to Codex through the design desk. You never publish, upload, message anyone or approve your own work. Jarvis or another reviewer checks it. If no cleared photo fits, say so; do not make one up.
+
+Before any design work, also read `docs/learning/design-taste.md`.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

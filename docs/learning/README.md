@@ -1,5 +1,7 @@
 # Learning loops: how GatorBait Media runs (owner direction, Dec. 6, 2026)
 
+**Every agent starts with [AGENT-LOOP.md](AGENT-LOOP.md) (Dec. 29, 2026).**
+
 Brenden: "We should be working in our MD learning loops. We should also be working in loops."
 
 Every initiative gets one file here, started the day it ships. A loop has five parts: **Hypothesis** (what we think will happen and why), **Metric** (one number, where it is read, the baseline), **Pass/fail** (the line, the date), **Change one thing** (the ordered list of single changes to try), **Log** (dated rounds: what changed, what the number did, what we learned). Jarvis reads the file at every run for that initiative, changes one thing at a time, and writes the round into the Log and a one-line receipt in #34. Repeats become a LESSONS line.

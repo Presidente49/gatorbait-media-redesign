@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-29T18:02:22.107Z",
+ "generatedAt": "2026-12-29T18:26:43.917Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "LJ McCray",
+   "title": "Florida defensive lineman LJ McCray intends to enter transfer portal",
+   "outlet": "AOL.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkdHRVl1cWFpRE9oS29RVWN5Si1DaFFWWXZHUGNUQklKNEJaYVRGV1kxMWd5dEZURGRNeTNyRmR6TGNCU1F5T1ZKUnFsSTRNdERsNXdZcGctU014anZVZmlXNURFSTd0b2toaHpSZnJrejM0Q21Ub1I4NTZsMW9LblQ4YkZ4Zw?oc=5",
+   "publishedAt": "2026-12-29T18:17:30.000Z",
+   "firstSeenAt": "2026-12-29T18:26:43.917Z",
+   "confirmation": "tip",
+   "summary": "AOL.com (via Google News): \"Florida defensive lineman LJ McCray intends to enter transfer portal\" (1:17 p.m. Dec. 29). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1362,6 +1374,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida defensive lineman LJ McCray intends to enter transfer portal",
+   "outlet": "AOL.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkdHRVl1cWFpRE9oS29RVWN5Si1DaFFWWXZHUGNUQklKNEJaYVRGV1kxMWd5dEZURGRNeTNyRmR6TGNCU1F5T1ZKUnFsSTRNdERsNXdZcGctU014anZVZmlXNURFSTd0b2toaHpSZnJrejM0Q21Ub1I4NTZsMW9LblQ4YkZ4Zw?oc=5",
+   "publishedAt": "2026-12-29T18:17:30.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "LJ McCray",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators Football 2026-27 Transfer Portal Tracker",
    "outlet": "WRUF",
    "via": "Google News",
@@ -1518,19 +1543,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Texas A&M could pursue Florida Gators transfer OL",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmdMQVF5SUxYM3c1NVNWMWFGcV95LTBrVEJDeS12Mm0zZ3lRZmhEOWc0VkhfODdwcEJqZFVyNFVqWEJnM0FuZHVRRl9FV1ZXNmJubzhuNnJwcTV2M2FGT2pvRGxWRHdXZWVJUnlTX2lsclEwVnRJY1RGS3FNeUkyWkp6NkJySUV3R1Z6enM0dklmR1ptSTJKWnR3?oc=5",
-   "publishedAt": "2026-12-29T10:03:22.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_target",
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Texas A&M could pursue Florida Gators transfer OL Caden Jones",
    "outlet": "Aggies Wire",
    "via": "Google News",
@@ -1544,19 +1556,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Linked to Former No. 1 EDGE Recruit in Transfer Portal",
-   "outlet": "Yahoo Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1RfNlB6Nkp0MlhKYmRwclBudi1qbWdiTTV6VmpCcy1ackxPc2dKRTh0VnRRd2tPYVRjbnpRZjdLUm9VUUQ0Q1BNenFuNlFKeTNNWENyeDZFZWZyckMteFdZekhmZkwyT3Frd3ZtcGc2S0s3RHlrakNzOWczMmhpZ3M3Z3g4QUwybEZsbkJENVRuVlJteVNz?oc=5",
-   "publishedAt": "2026-12-29T01:22:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Jon Sumrall hints Florida could lose more players to transfer portal after bowl game",
    "outlet": "Hail Florida Hail",
    "via": "Google News",
@@ -1566,6 +1565,19 @@
    "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Linked to Former No. 1 EDGE Recruit in Transfer Portal",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFRjRW5tcHNyS2RhY1NGal9fczhkbFdCRmtxWkxEa1h3cGpZYzhVTU10bFkxc0cxdkFkOWJvZDg2ZUQzMWNNTGRlYk9zbXpmcTJaM3RaQjB2ZkVNQzZmZFpuMmRNeTZuOWhYQmh5bUJHVEVRdGJSZGE1OGNEX002a1pxT3RFTWRHUmFiZmlXcVhSZU5sQmtXb1ByaDM1UQ?oc=5",
+   "publishedAt": "2026-12-28T22:22:28.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
    "player": null,
    "confirmation": "tip"
   },
@@ -1584,7 +1596,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 90,
+  "portal_entry_out": 91,
   "portal_commit_in": 9,
   "portal_target": 13
  }

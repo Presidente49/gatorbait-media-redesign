@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-29T20:41:47.665Z",
+ "generatedAt": "2026-12-29T21:01:59.322Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_commit_in",
+   "sport": "football",
+   "name": null,
+   "title": "Florida 'Instant Favorite' To Land Elite Transfer Portal Target",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FpN1hDNHllSnV6VmxIbHBHNVFMYVVyUDdNeHBpclN6Nll2VWkwcVNnbjVYWmpYSFpDMTVrZDh6YUFjOTM1SEtNQkI1OF9jcU84cW1CUTNRaUpLVk5PZEpFcklkcjBjRWVkSURJT3piSGZSQ2JCYi1mSFNNOW1VVEtPQVV2RTY1Z1Vsc3ZaOTdYYkhvOHhIdS1HOVNVcjQ5cW9XeUNxRDdSSEJ4bHZRU3pn?oc=5",
+   "publishedAt": "2026-12-29T21:00:44.000Z",
+   "firstSeenAt": "2026-12-29T21:01:59.322Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida 'Instant Favorite' To Land Elite Transfer Portal Target\" (4 p.m. Dec. 29). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_target",
    "sport": "football",
@@ -1374,6 +1386,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida 'Instant Favorite' To Land Elite Transfer Portal Target",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FpN1hDNHllSnV6VmxIbHBHNVFMYVVyUDdNeHBpclN6Nll2VWkwcVNnbjVYWmpYSFpDMTVrZDh6YUFjOTM1SEtNQkI1OF9jcU84cW1CUTNRaUpLVk5PZEpFcklkcjBjRWVkSURJT3piSGZSQ2JCYi1mSFNNOW1VVEtPQVV2RTY1Z1Vsc3ZaOTdYYkhvOHhIdS1HOVNVcjQ5cW9XeUNxRDdSSEJ4bHZRU3pn?oc=5",
+   "publishedAt": "2026-12-29T21:00:44.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators should target top player in transfer portal, and it makes all the sense in the world",
    "outlet": "A to Z Sports",
    "via": "Google News",
@@ -1427,12 +1452,12 @@
   },
   {
    "title": "Gators Lose Former 5-Star Pass-Rusher to Transfer Portal",
-   "outlet": "roundtable.io",
+   "outlet": "Yahoo Sports",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZC1vQlFYMGRXYTdOSHRjMlQ5RjBGSk5qYzd4S0VkTnFnSWNNMjJJMnBYZ2p1dlRvaDNBeE5IQnZCVkxQVnppVUtqQ1FYX1NhYXc2Q3d2YUZXSEV6N0NNank0VmNrSW9sQUdQLTZ6SWdGWDdtckE0R0h5WDFWdnJDSG41YVpZemVRRW1VQTc5VmgwRjdZenBhLVh3bl9OVHVEQVFQbndhR1BqZXc?oc=5",
-   "publishedAt": "2026-12-29T17:15:05.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0g1M0ZjQWNPbmhQenpscVc2VmE2SEthZ2QtSFJ1Y19Tb3FrNHpvc1BndjR3SDRNUmVWazFLSjRwdnEyd3M5N2dfSVZOMDBoX0F5akVlczlNVk5Nd2hWQWJNdXozN3RHUy1EUGhTNDJBbWo4X215TERvS2Q4WWlvLWlzd0Ryc0UzU0kzZ0oxQVlZWFJwMEE?oc=5",
+   "publishedAt": "2026-12-29T17:13:43.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": null,
@@ -1623,7 +1648,7 @@
  ],
  "counts": {
   "portal_entry_out": 91,
-  "portal_commit_in": 8,
+  "portal_commit_in": 9,
   "portal_target": 14
  }
 }

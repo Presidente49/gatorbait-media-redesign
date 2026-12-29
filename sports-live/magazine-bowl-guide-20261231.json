@@ -1,0 +1,1788 @@
+{
+ "$comment": "ReliaQuest Bowl guide content for the designer. Content only: nothing here is wired into the page yet. Every fact was read Dec. 29, 2026 (about 1 p.m. ET). 'sourceNote' is safe to print as plain text. Sources with addresses are in deploy/magazine-20261228/BOWL-GUIDE-SOURCES.md; never print or link them. 'unconfirmed' items must stay labeled that way or be left out. 'recheckBeforeRelease' lists what goes stale.",
+ "id": "2026-12-31-reliaquest-bowl-guide",
+ "asOf": "2026-12-29",
+ "asOfLabel": "As of Tuesday, Dec. 29",
+ "howToWatch": {
+  "title": "How to watch",
+  "items": [
+   [
+    "Game",
+    "No. 19 Florida (8-4) vs. Nebraska (7-5)"
+   ],
+   [
+    "Bowl",
+    "ReliaQuest Bowl"
+   ],
+   [
+    "Date",
+    "Thursday, Dec. 31"
+   ],
+   [
+    "Kickoff",
+    "Noon ET"
+   ],
+   [
+    "TV",
+    "ESPN"
+   ],
+   [
+    "TV crew",
+    "Anish Shroff, Andre Ware, Morgan Uber"
+   ],
+   [
+    "Spanish TV",
+    "ESPN Deportes"
+   ],
+   [
+    "National radio",
+    "ESPN Radio: Chris Carlin, Jordan Reid, Marilyn Payne"
+   ],
+   [
+    "Gainesville radio",
+    "WRUF: 98.1 FM, 850 AM"
+   ],
+   [
+    "Nebraska radio",
+    "Huskers Radio Network, Huskers.com and the Huskers app"
+   ],
+   [
+    "Stadium",
+    "Raymond James Stadium"
+   ],
+   [
+    "City",
+    "Tampa, Florida"
+   ],
+   [
+    "Line",
+    "Florida by 2.5, total 47.5 (DraftKings, Dec. 29)"
+   ]
+  ],
+  "rankNote": "No. 19 is the College Football Playoff ranking. Florida is No. 18 in the AP poll.",
+  "sourceNote": "Sources: ESPN, WRUF, University of Nebraska."
+ },
+ "gameDay": {
+  "title": "Going to the game",
+  "items": [
+   [
+    "Parade",
+    "Wednesday, Dec. 30, 5:30 p.m. ET, Seventh Avenue, Ybor City"
+   ],
+   [
+    "Pep rally",
+    "After the parade, in front of Centro Ybor"
+   ],
+   [
+    "Parking lots",
+    "Open at 8 a.m. ET Thursday"
+   ],
+   [
+    "Gates",
+    "Open 90 minutes before kickoff"
+   ],
+   [
+    "Pregame show",
+    "Starts 40 minutes before kickoff"
+   ],
+   [
+    "Bags",
+    "No bags. One clutch, no larger than 4.5 by 6.5 inches"
+   ],
+   [
+    "Tickets",
+    "Mobile only"
+   ],
+   [
+    "Paying",
+    "Parking and concessions are cashless"
+   ],
+   [
+    "Tailgating",
+    "No grilling in the stadium lots"
+   ],
+   [
+    "Getting back in",
+    "No re-entry"
+   ]
+  ],
+  "sourceNote": "Source: ReliaQuest Bowl. Times can change."
+ },
+ "florida": {
+  "title": "Florida: who's in, who's out",
+  "out": [
+   [
+    "Jadan Baugh",
+    "RB",
+    "Will not play. Expected to enter the NFL Draft, not announced. 1,057 yards, 17 touchdowns."
+   ],
+   [
+    "Bailey Stockton",
+    "WR",
+    "Surgery. 43 catches, 432 yards. Back for 2027."
+   ],
+   [
+    "Vernell Brown III",
+    "WR",
+    "Knee injury from September. Back for 2027."
+   ],
+   [
+    "Evan Chieca",
+    "TE",
+    "Surgery. Back for 2027."
+   ],
+   [
+    "Jaden Robinson",
+    "LB",
+    "Surgery. Had missed the last five games."
+   ]
+  ],
+  "portalNote": "The 12 Gators who plan to enter the portal are not expected to play.",
+  "unconfirmed": [
+   [
+    "Emeka Ugorji",
+    "RT",
+    "Ankle. Missed the last two games. The Gainesville Sun listed him as still out Dec. 28; Florida has not said."
+   ],
+   [
+    "Lacota Dippre",
+    "TE",
+    "Ankle. Missed the last two games. No bowl update found."
+   ],
+   [
+    "DJ Coleman",
+    "S",
+    "Missed the last two games. No bowl update found."
+   ]
+  ],
+  "playing": [
+   [
+    "Aaron Philo",
+    "QB",
+    "Will start, coach Jon Sumrall said."
+   ],
+   [
+    "Myles Graham",
+    "LB",
+    "Playing while he weighs the NFL Draft. 98 tackles."
+   ],
+   [
+    "Emmanuel Oyebadejo",
+    "DE",
+    "Playing. He considered sitting out."
+   ],
+   [
+    "Eric Singleton Jr.",
+    "WR",
+    "Healthy after an ankle injury. 10 catches, 188 yards in the last two games."
+   ],
+   [
+    "Elijah Owens",
+    "DB",
+    "Eligible for the first time. Most likely on special teams."
+   ]
+  ],
+  "expected": [
+   [
+    "Duke Clark",
+    "RB",
+    "In line to start. 374 yards, 6.1 a carry."
+   ],
+   [
+    "TJ Dice Jr.",
+    "RT",
+    "Could make his first start if Ugorji is out."
+   ],
+   [
+    "Justin Williams, Marquez Daniel",
+    "WR",
+    "More snaps possible with Stockton out."
+   ],
+   [
+    "Will Griffin",
+    "QB",
+    "Could take his first college snaps. Not decided as of Sunday."
+   ]
+  ],
+  "sourceNote": "Sources: Jon Sumrall, Gainesville Sun, Florida Gators on SI, ESPN stats."
+ },
+ "nebraska": {
+  "title": "Nebraska: who's in, who's out",
+  "out": [
+   [
+    "Owen Chambliss",
+    "LB",
+    "Entering the NFL Draft. 55 tackles."
+   ],
+   [
+    "Vincent Shavers Jr.",
+    "LB",
+    "Not in Tampa. Expected to enter the portal."
+   ],
+   [
+    "Dexter Foster",
+    "LB",
+    "Injured. Not expected to play."
+   ],
+   [
+    "Andrew Marshall",
+    "CB",
+    "Out for the season. Second-team All-Big Ten."
+   ],
+   [
+    "Dwayne McDougle III",
+    "S",
+    "Will not play."
+   ],
+   [
+    "Jahsear Whittington",
+    "DT",
+    "Out for the season. 5.5 sacks, the team high."
+   ],
+   [
+    "Jacory Barney Jr.",
+    "WR",
+    "Not with the team. Portal. 48 catches, 597 yards."
+   ],
+   [
+    "Riley Van Poppel",
+    "DT",
+    "Not with the team. Portal."
+   ],
+   [
+    "Blye Hill",
+    "CB",
+    "Portal. Not expected to play."
+   ],
+   [
+    "Keelan Smith",
+    "WR",
+    "Portal. Not expected to play."
+   ],
+   [
+    "Dylan Berymon",
+    "DL",
+    "Suspended indefinitely."
+   ]
+  ],
+  "unconfirmed": [
+   [
+    "TJ Lateef",
+    "QB",
+    "Plans to enter the portal, but he made the trip to Tampa. Not known if he will play."
+   ]
+  ],
+  "playing": [
+   [
+    "Anthony Colandrea",
+    "QB",
+    "From St. Petersburg. 2,650 yards, 21 touchdowns passing; 498 yards rushing."
+   ],
+   [
+    "Jamal Rule",
+    "RB",
+    "Getting healthier after an ankle injury. 811 yards."
+   ],
+   [
+    "Kwazi Gilmer",
+    "WR",
+    "680 yards, eight touchdowns."
+   ],
+   [
+    "Anthony Jones Jr.",
+    "Edge",
+    "First game since October. Maybe 15 to 20 snaps."
+   ]
+  ],
+  "expected": [
+   [
+    "Dawson Merritt, Derek Wacker, Pierce Mooberry",
+    "LB",
+    "The new top three. Two career starts combined."
+   ],
+   [
+    "Quinn Clark, Cortez Mills Jr., Demitrius Bell",
+    "WR",
+    "Filling in for Barney."
+   ],
+   [
+    "Victor Evans III",
+    "DB",
+    "Some snaps at slot corner."
+   ],
+   [
+    "Glenn Thomas",
+    "Coach",
+    "Interim coordinator. He calls the plays."
+   ]
+  ],
+  "sourceNote": "Sources: Nebraska Cornhuskers on SI, Cornhuskers Wire, Hail Varsity, University of Nebraska, ESPN stats."
+ },
+ "portal": {
+  "title": "Florida transfer portal tracker",
+  "window": {
+   "opens": "2027-01-04",
+   "closes": "2027-02-08"
+  },
+  "windowLabel": "Opens Jan. 4, closes Feb. 8",
+  "counts": {
+   "leaving": 12,
+   "staying": 22,
+   "committed": 0
+  },
+  "leavingNote": "All 12 have announced plans to enter. No one can formally enter until Jan. 4, and no destination is confirmed.",
+  "leaving": [
+   {
+    "name": "Davian Groce",
+    "pos": "WR",
+    "announced": "2026-12-01"
+   },
+   {
+    "name": "Dijon Johnson",
+    "pos": "CB",
+    "announced": "2026-12-01"
+   },
+   {
+    "name": "JaReylan McCoy",
+    "pos": "DL",
+    "announced": "2026-12-01"
+   },
+   {
+    "name": "Javarii Luckas",
+    "pos": "OT",
+    "announced": "2026-12-01"
+   },
+   {
+    "name": "Kendall Guervil",
+    "pos": "DL",
+    "announced": "2026-12-02"
+   },
+   {
+    "name": "Caden Jones",
+    "pos": "OT",
+    "announced": "2026-12-04"
+   },
+   {
+    "name": "Kaiden Hall",
+    "pos": "S",
+    "announced": "2026-12-07"
+   },
+   {
+    "name": "CJ Bronaugh",
+    "pos": "CB",
+    "announced": "2026-12-08"
+   },
+   {
+    "name": "CJ Hester",
+    "pos": "CB",
+    "announced": "2026-12-12"
+   },
+   {
+    "name": "TJ Abrams",
+    "pos": "WR",
+    "announced": "2026-12-12"
+   },
+   {
+    "name": "Fletcher Westphal",
+    "pos": "OT",
+    "announced": "2026-12-19"
+   },
+   {
+    "name": "LJ McCray",
+    "pos": "DE",
+    "announced": "2026-12-29"
+   }
+  ],
+  "stayingNote": "Announced returns for 2027, by GatorBait's count. 'by' means the exact day is not confirmed; blank means no date in our records.",
+  "staying": [
+   {
+    "name": "Aaron Philo",
+    "pos": "QB",
+    "announced": "by 2026-12-10"
+   },
+   {
+    "name": "Duke Clark",
+    "pos": "RB",
+    "announced": "2026-12-22"
+   },
+   {
+    "name": "London Montgomery",
+    "pos": "RB",
+    "announced": null
+   },
+   {
+    "name": "Vernell Brown III",
+    "pos": "WR",
+    "announced": "2026-12-19"
+   },
+   {
+    "name": "Marquez Daniel",
+    "pos": "WR",
+    "announced": null
+   },
+   {
+    "name": "Bailey Stockton",
+    "pos": "WR",
+    "announced": "by 2026-12-10"
+   },
+   {
+    "name": "Justin Williams",
+    "pos": "WR",
+    "announced": null
+   },
+   {
+    "name": "Evan Chieca",
+    "pos": "TE",
+    "announced": "2026-12-15"
+   },
+   {
+    "name": "Lacota Dippre",
+    "pos": "TE",
+    "announced": "2026-12-22"
+   },
+   {
+    "name": "Heze Kent",
+    "pos": "TE",
+    "announced": null
+   },
+   {
+    "name": "TJ Dice Jr.",
+    "pos": "OL",
+    "announced": null
+   },
+   {
+    "name": "Jason Zandamela",
+    "pos": "OL",
+    "announced": null
+   },
+   {
+    "name": "Jayden Woods",
+    "pos": "Edge",
+    "announced": "by 2026-12-10"
+   },
+   {
+    "name": "Brendan Bett",
+    "pos": "DL",
+    "announced": "2026-12-17"
+   },
+   {
+    "name": "DK Kalu",
+    "pos": "DL",
+    "announced": null
+   },
+   {
+    "name": "Jamari Lyons",
+    "pos": "DL",
+    "announced": null
+   },
+   {
+    "name": "Aaron Chiles",
+    "pos": "LB",
+    "announced": "2026-12-16"
+   },
+   {
+    "name": "Ty Jackson",
+    "pos": "LB",
+    "announced": "2026-12-16"
+   },
+   {
+    "name": "Myles Johnson",
+    "pos": "LB",
+    "announced": null
+   },
+   {
+    "name": "DJ Coleman",
+    "pos": "S",
+    "announced": "by 2026-12-13"
+   },
+   {
+    "name": "Dylan Purter",
+    "pos": "S",
+    "announced": null
+   },
+   {
+    "name": "Patrick Durkin",
+    "pos": "K",
+    "announced": null
+   }
+  ],
+  "committed": [],
+  "committedNote": "No incoming transfer has committed to Florida.",
+  "undecided": [
+   [
+    "Myles Graham",
+    "LB"
+   ],
+   [
+    "Dallas Wilson",
+    "WR"
+   ],
+   [
+    "Eric Singleton Jr.",
+    "WR"
+   ],
+   [
+    "Jadan Baugh",
+    "RB"
+   ]
+  ],
+  "datesToKnow": [
+   [
+    "Jan. 4",
+    "Portal opens"
+   ],
+   [
+    "Jan. 11",
+    "UF spring classes begin"
+   ],
+   [
+    "Jan. 15",
+    "UF drop/add ends"
+   ],
+   [
+    "Feb. 8",
+    "Last day to give notice"
+   ]
+  ],
+  "url": "/recruiting",
+  "sourceNote": "Sources: GatorBait portal tracker, On3, SI, Gainesville Sun, NCAA."
+ },
+ "roster": {
+  "title": "Florida's bowl roster",
+  "count": 117,
+  "columns": [
+   "No.",
+   "Name",
+   "Pos.",
+   "Class",
+   "Height",
+   "Weight",
+   "Hometown",
+   "Status"
+  ],
+  "statusKey": {
+   "Out": "Will not play",
+   "Portal": "Plans to enter the portal; not expected to play",
+   "Unconfirmed": "Missed the last two games; bowl status not confirmed",
+   "": "Listed on the roster"
+  },
+  "players": [
+   [
+    "0",
+    "Jayden Woods",
+    "JACK",
+    "So.",
+    "6'3\"",
+    "245",
+    "Shawnee, Kan.",
+    ""
+   ],
+   [
+    "1",
+    "Bryce Thornton",
+    "S",
+    "Sr.",
+    "5'10\"",
+    "211",
+    "College Park, Ga.",
+    ""
+   ],
+   [
+    "1",
+    "Vernell Brown III",
+    "WR",
+    "So.",
+    "5'11\"",
+    "178",
+    "Gainesville, Fla.",
+    "Out"
+   ],
+   [
+    "2",
+    "Eric Singleton Jr.",
+    "WR",
+    "Sr.",
+    "5'10\"",
+    "184",
+    "Atlanta, Ga.",
+    ""
+   ],
+   [
+    "2",
+    "Lagonza Hayward",
+    "S",
+    "So.",
+    "6'1\"",
+    "207",
+    "Lyons, Ga.",
+    ""
+   ],
+   [
+    "3",
+    "Bailey Stockton",
+    "WR",
+    "Sr.",
+    "5'10\"",
+    "183",
+    "Bogart, Ga.",
+    "Out"
+   ],
+   [
+    "3",
+    "Onis Konanbanny",
+    "CB",
+    "So.",
+    "6'0\"",
+    "190",
+    "London, England",
+    ""
+   ],
+   [
+    "4",
+    "Alfonzo Allen Jr.",
+    "S",
+    "5th",
+    "5'11\"",
+    "196",
+    "Miami, Fla.",
+    ""
+   ],
+   [
+    "4",
+    "TJ Abrams",
+    "WR",
+    "Jr.",
+    "5'10\"",
+    "198",
+    "Fort Myers, Fla.",
+    "Portal"
+   ],
+   [
+    "5",
+    "Micah Mays Jr.",
+    "WR",
+    "Sr.",
+    "6'1\"",
+    "197",
+    "West Palm Beach, Fla.",
+    ""
+   ],
+   [
+    "5",
+    "Myles Graham",
+    "ILB",
+    "Jr.",
+    "6'1\"",
+    "228",
+    "Gainesville, Fla.",
+    ""
+   ],
+   [
+    "6",
+    "Dallas Wilson",
+    "WR",
+    "So.",
+    "6'3\"",
+    "212",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "6",
+    "J'Vari Flowers",
+    "CB",
+    "So.",
+    "5'10\"",
+    "189",
+    "Miami, Fla.",
+    ""
+   ],
+   [
+    "7",
+    "Amir Jackson",
+    "TE",
+    "Jr.",
+    "6'5\"",
+    "232",
+    "Statesboro, Ga.",
+    ""
+   ],
+   [
+    "7",
+    "Ty Jackson",
+    "ILB",
+    "So.",
+    "6'2\"",
+    "228",
+    "Fort Lauderdale, Fla.",
+    ""
+   ],
+   [
+    "8",
+    "Aaron Chiles",
+    "ILB",
+    "Jr.",
+    "6'3\"",
+    "238",
+    "Largo, Md.",
+    ""
+   ],
+   [
+    "9",
+    "Drake Stubbs",
+    "S",
+    "So.",
+    "6'1\"",
+    "203",
+    "Jacksonville, Fla.",
+    ""
+   ],
+   [
+    "9",
+    "Tramell Jones Jr.",
+    "QB",
+    "So.",
+    "6'0\"",
+    "196",
+    "Jacksonville, Fla.",
+    ""
+   ],
+   [
+    "10",
+    "Aaron Williams",
+    "QB",
+    "Jr.",
+    "6'1\"",
+    "206",
+    "Orlando, Fla.",
+    ""
+   ],
+   [
+    "10",
+    "Cam Dooley",
+    "S",
+    "Jr.",
+    "6'2\"",
+    "207",
+    "Valley, Ala.",
+    ""
+   ],
+   [
+    "11",
+    "LJ McCray",
+    "DL",
+    "Jr.",
+    "6'6\"",
+    "277",
+    "Daytona, Fla.",
+    "Portal"
+   ],
+   [
+    "11",
+    "Will Griffin",
+    "QB",
+    "Fr.",
+    "6'3\"",
+    "219",
+    "Treasure Island, Fla.",
+    ""
+   ],
+   [
+    "12",
+    "Aaron Philo",
+    "QB",
+    "Jr.",
+    "6'1\"",
+    "207",
+    "Bogart, Ga.",
+    ""
+   ],
+   [
+    "12",
+    "Ben Hanks III",
+    "CB",
+    "So.",
+    "6'1\"",
+    "186",
+    "Overtown, Fla.",
+    ""
+   ],
+   [
+    "13",
+    "Jadan Baugh",
+    "RB",
+    "Jr.",
+    "6'1\"",
+    "225",
+    "Atlanta, Ga.",
+    "Out"
+   ],
+   [
+    "13",
+    "Jordy Lowery",
+    "CB",
+    "5th",
+    "5'10\"",
+    "183",
+    "Bartow, Fla.",
+    ""
+   ],
+   [
+    "14",
+    "KJ Ford",
+    "JACK",
+    "Fr.",
+    "6'4\"",
+    "250",
+    "Dallas, Texas",
+    ""
+   ],
+   [
+    "15",
+    "CJ Bronaugh",
+    "CB",
+    "Fr.",
+    "6'0\"",
+    "183",
+    "Orlando, Fla.",
+    "Portal"
+   ],
+   [
+    "15",
+    "Luke Harpring",
+    "TE",
+    "Jr.",
+    "6'3\"",
+    "237",
+    "Atlanta, Ga.",
+    ""
+   ],
+   [
+    "16",
+    "Aidan Warner",
+    "QB",
+    "Sr.",
+    "6'3\"",
+    "202",
+    "Winter Park, Fla.",
+    ""
+   ],
+   [
+    "16",
+    "TJ Bullard",
+    "ILB",
+    "5th",
+    "6'1\"",
+    "213",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "17",
+    "Lacota Dippre",
+    "TE",
+    "Sr.",
+    "6'3\"",
+    "248",
+    "Scranton, Pa.",
+    "Unconfirmed"
+   ],
+   [
+    "17",
+    "Titus Bullard",
+    "JACK",
+    "Jr.",
+    "6'4\"",
+    "239",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "18",
+    "Davian Groce",
+    "WR",
+    "Fr.",
+    "6'2\"",
+    "199",
+    "Frisco, Texas",
+    "Portal"
+   ],
+   [
+    "19",
+    "Jaylen Lloyd",
+    "WR",
+    "Sr.",
+    "5'10\"",
+    "185",
+    "Omaha, Neb.",
+    ""
+   ],
+   [
+    "20",
+    "Duke Clark",
+    "RB",
+    "So.",
+    "6'2\"",
+    "208",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "20",
+    "Kanye Clark",
+    "STAR",
+    "Sr.",
+    "5'10\"",
+    "184",
+    "Sacramento, Calif.",
+    ""
+   ],
+   [
+    "21",
+    "CJ Hester",
+    "CB",
+    "Fr.",
+    "6'0\"",
+    "192",
+    "Titusville, Fla.",
+    "Portal"
+   ],
+   [
+    "21",
+    "Evan Pryor",
+    "RB",
+    "6th",
+    "5'10\"",
+    "189",
+    "Cornelius, N.C.",
+    ""
+   ],
+   [
+    "22",
+    "Kahleil Jackson",
+    "WR",
+    "7th",
+    "6'3\"",
+    "214",
+    "Hawthorne, Fla.",
+    ""
+   ],
+   [
+    "22",
+    "Kofi Asare",
+    "JACK",
+    "5th",
+    "6'5\"",
+    "247",
+    "Worcester, Mass.",
+    ""
+   ],
+   [
+    "23",
+    "Jaden Edgecombe",
+    "WR",
+    "Sr.",
+    "5'8\"",
+    "190",
+    "Cocoa, Fla.",
+    ""
+   ],
+   [
+    "23",
+    "Javier Jones",
+    "CB",
+    "Jr.",
+    "6'1\"",
+    "181",
+    "Phoenix, Ariz.",
+    ""
+   ],
+   [
+    "24",
+    "Kamran James",
+    "DL",
+    "Sr.",
+    "6'6\"",
+    "278",
+    "Orlando, Fla.",
+    ""
+   ],
+   [
+    "24",
+    "London Montgomery",
+    "RB",
+    "Sr.",
+    "5'10\"",
+    "192",
+    "Scranton, Pa.",
+    ""
+   ],
+   [
+    "25",
+    "Anthony Rubio",
+    "RB",
+    "Sr.",
+    "5'9\"",
+    "187",
+    "Miami, Fla.",
+    ""
+   ],
+   [
+    "25",
+    "Cormani McClain",
+    "CB",
+    "Sr.",
+    "6'2\"",
+    "181",
+    "Lakeland, Fla.",
+    ""
+   ],
+   [
+    "27",
+    "Byron Louis",
+    "RB",
+    "So.",
+    "6'0\"",
+    "195",
+    "Miramar, Fla.",
+    ""
+   ],
+   [
+    "27",
+    "Dijon Johnson",
+    "CB",
+    "Sr.",
+    "6'1\"",
+    "202",
+    "Tampa, Fla.",
+    "Portal"
+   ],
+   [
+    "28",
+    "Elijah Owens",
+    "STAR",
+    "So.",
+    "6'2\"",
+    "209",
+    "Mobile, Ala.",
+    ""
+   ],
+   [
+    "29",
+    "Jaden Robinson",
+    "ILB",
+    "Sr.",
+    "6'0\"",
+    "227",
+    "Lake City, Fla.",
+    "Out"
+   ],
+   [
+    "30",
+    "Dylan Purter",
+    "STAR",
+    "Fr.",
+    "6'0\"",
+    "184",
+    "Tuskegee, Ala.",
+    ""
+   ],
+   [
+    "32",
+    "Eric Parks",
+    "S",
+    "Fr.",
+    "6'0\"",
+    "193",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "33",
+    "Brian Case",
+    "RB",
+    "So.",
+    "6'0\"",
+    "212",
+    "Ponte Vedra Beach, Fla.",
+    ""
+   ],
+   [
+    "33",
+    "DJ Coleman",
+    "S",
+    "Sr.",
+    "6'0\"",
+    "206",
+    "Mesquite, Texas",
+    "Unconfirmed"
+   ],
+   [
+    "34",
+    "Kaiden Hall",
+    "S",
+    "Fr.",
+    "6'2\"",
+    "210",
+    "Milton, Fla.",
+    "Portal"
+   ],
+   [
+    "34",
+    "Kelvin Jimenez",
+    "RB",
+    "Jr.",
+    "6'1\"",
+    "216",
+    "Cape Coral, Fla.",
+    ""
+   ],
+   [
+    "35",
+    "Brayden Slade",
+    "S",
+    "Sr.",
+    "6'1\"",
+    "193",
+    "Coconut Creek, Fla.",
+    ""
+   ],
+   [
+    "36",
+    "Vincent Brown Jr.",
+    "CB",
+    "Sr.",
+    "5'7\"",
+    "168",
+    "Gainesville, Fla.",
+    ""
+   ],
+   [
+    "37",
+    "Javion Toombs",
+    "CB",
+    "5th",
+    "5'11\"",
+    "188",
+    "Fort Pierce, Fla.",
+    ""
+   ],
+   [
+    "38",
+    "Alec Clark",
+    "P",
+    "Sr.",
+    "6'0\"",
+    "186",
+    "Perth, Australia",
+    ""
+   ],
+   [
+    "39",
+    "Carter Milliron",
+    "LS",
+    "5th",
+    "5'11\"",
+    "236",
+    "Hoover, Ala.",
+    ""
+   ],
+   [
+    "40",
+    "Brandon Rabasco",
+    "K",
+    "Jr.",
+    "6'4\"",
+    "215",
+    "Hollywood, Fla.",
+    ""
+   ],
+   [
+    "40",
+    "Jayden Gross",
+    "DL",
+    "Fr.",
+    "6'3\"",
+    "246",
+    "Madison, Miss.",
+    ""
+   ],
+   [
+    "41",
+    "Liam Padron",
+    "K",
+    "Jr.",
+    "5'9\"",
+    "191",
+    "St. Augustine, Fla.",
+    ""
+   ],
+   [
+    "42",
+    "Matthew Kade",
+    "ILB",
+    "Jr.",
+    "6'0\"",
+    "223",
+    "Gainesville, Fla.",
+    ""
+   ],
+   [
+    "44",
+    "Myles Johnson",
+    "ILB",
+    "So.",
+    "6'1\"",
+    "232",
+    "Brewton, Ala.",
+    ""
+   ],
+   [
+    "47",
+    "Miller Fealy",
+    "P",
+    "Jr.",
+    "6'1\"",
+    "208",
+    "Melbourne, Australia",
+    ""
+   ],
+   [
+    "48",
+    "Erich Seager",
+    "JACK",
+    "Jr.",
+    "6'3\"",
+    "233",
+    "Lake Butler, Fla.",
+    ""
+   ],
+   [
+    "48",
+    "Nicholas Inglis",
+    "P",
+    "Jr.",
+    "6'5\"",
+    "227",
+    "Dallas, Texas",
+    ""
+   ],
+   [
+    "49",
+    "Jalen Wiggins",
+    "DL",
+    "So.",
+    "6'5\"",
+    "271",
+    "Tallahassee, Fla.",
+    ""
+   ],
+   [
+    "50",
+    "Jason Zandamela",
+    "OL",
+    "Jr.",
+    "6'3\"",
+    "286",
+    "Clearwater, Fla.",
+    ""
+   ],
+   [
+    "50",
+    "Malik Morris",
+    "ILB",
+    "Fr.",
+    "6'0\"",
+    "246",
+    "Lakeland, Fla.",
+    ""
+   ],
+   [
+    "51",
+    "Tyler Chukuyem",
+    "OL",
+    "Fr.",
+    "6'6\"",
+    "300",
+    "Douglasville, Ga.",
+    ""
+   ],
+   [
+    "52",
+    "Dylan Leighton",
+    "ILB",
+    "So.",
+    "6'1\"",
+    "229",
+    "New Port Richey, Fla.",
+    ""
+   ],
+   [
+    "52",
+    "Harrison Moore",
+    "OL",
+    "Jr.",
+    "6'4\"",
+    "293",
+    "Southlake, Texas",
+    ""
+   ],
+   [
+    "53",
+    "Bryce Lovett",
+    "OL",
+    "Sr.",
+    "6'5\"",
+    "305",
+    "Rockledge, Fla.",
+    ""
+   ],
+   [
+    "54",
+    "Javarii Luckas",
+    "OL",
+    "Fr.",
+    "6'6\"",
+    "313",
+    "Belle Glade, Fla.",
+    "Portal"
+   ],
+   [
+    "54",
+    "Lincoln Anderson",
+    "LS",
+    "Fr.",
+    "6'2\"",
+    "243",
+    "Hoover, Ala.",
+    ""
+   ],
+   [
+    "55",
+    "Charles Emanuel III",
+    "JACK",
+    "Jr.",
+    "6'3\"",
+    "235",
+    "Orlando, Fla.",
+    ""
+   ],
+   [
+    "55",
+    "TJ Dice Jr.",
+    "OL",
+    "So.",
+    "6'3\"",
+    "298",
+    "College Park, Ga.",
+    ""
+   ],
+   [
+    "56",
+    "Jahari Medlock",
+    "OL",
+    "So.",
+    "6'5\"",
+    "309",
+    "Atlanta, Ga.",
+    ""
+   ],
+   [
+    "56",
+    "Stive-Bentley Keumajou-Yondui",
+    "DL",
+    "Fr.",
+    "6'3\"",
+    "295",
+    "Hackney, England",
+    ""
+   ],
+   [
+    "58",
+    "Hunter Solwold",
+    "LS",
+    "So.",
+    "6'3\"",
+    "232",
+    "Fallston, Md.",
+    ""
+   ],
+   [
+    "59",
+    "Corey Brown",
+    "OL",
+    "Fr.",
+    "6'1\"",
+    "295",
+    "Gainesville, Fla.",
+    ""
+   ],
+   [
+    "61",
+    "G'Nivre Carr",
+    "OL",
+    "Fr.",
+    "6'4\"",
+    "311",
+    "Ocala, Fla.",
+    ""
+   ],
+   [
+    "63",
+    "Caden Jones",
+    "OL",
+    "Sr.",
+    "6'8\"",
+    "319",
+    "New Orleans, La.",
+    "Portal"
+   ],
+   [
+    "64",
+    "Eagan Boyer",
+    "OL",
+    "Jr.",
+    "6'8\"",
+    "306",
+    "Cornelius, N.C.",
+    ""
+   ],
+   [
+    "66",
+    "Emeka Ugorji",
+    "OL",
+    "So.",
+    "6'4\"",
+    "308",
+    "Oak Cliff, Texas",
+    "Unconfirmed"
+   ],
+   [
+    "67",
+    "TJ Shanahan Jr.",
+    "OL",
+    "Sr.",
+    "6'4\"",
+    "309",
+    "Orlando, Fla.",
+    ""
+   ],
+   [
+    "68",
+    "Fletcher Westphal",
+    "OL",
+    "Jr.",
+    "6'8\"",
+    "309",
+    "Leesburg, Va.",
+    "Portal"
+   ],
+   [
+    "71",
+    "Roderick Kearney",
+    "OL",
+    "Sr.",
+    "6'4\"",
+    "303",
+    "Jacksonville, Fla.",
+    ""
+   ],
+   [
+    "73",
+    "Daniel Pierre Louis",
+    "OL",
+    "So.",
+    "6'4\"",
+    "327",
+    "Royal Palm Beach, Fla.",
+    ""
+   ],
+   [
+    "76",
+    "Mark Faircloth",
+    "OL",
+    "Jr.",
+    "6'5\"",
+    "312",
+    "Quincy, Fla.",
+    ""
+   ],
+   [
+    "77",
+    "Knijeah Harris",
+    "OL",
+    "Sr.",
+    "6'3\"",
+    "308",
+    "Pahokee, Fla.",
+    ""
+   ],
+   [
+    "78",
+    "Desmond Green",
+    "OL",
+    "Fr.",
+    "6'5\"",
+    "321",
+    "Alvin, S.C.",
+    ""
+   ],
+   [
+    "79",
+    "Chancellor Campbell",
+    "OL",
+    "Fr.",
+    "6'8\"",
+    "318",
+    "St. Petersburg, Fla.",
+    ""
+   ],
+   [
+    "80",
+    "Jaylen Jordon",
+    "TE",
+    "5th",
+    "6'5\"",
+    "247",
+    "Hilliard, Fla.",
+    ""
+   ],
+   [
+    "81",
+    "Mason Jordan",
+    "WR",
+    "Fr.",
+    "5'9\"",
+    "173",
+    "Sarasota, Fla.",
+    ""
+   ],
+   [
+    "82",
+    "Ace Ciongoli",
+    "WR",
+    "So.",
+    "5'10\"",
+    "181",
+    "Needham, Mass.",
+    ""
+   ],
+   [
+    "83",
+    "Justin Williams",
+    "WR",
+    "Fr.",
+    "5'11\"",
+    "199",
+    "Gainesville, Fla.",
+    ""
+   ],
+   [
+    "84",
+    "Micah Jones",
+    "TE",
+    "So.",
+    "6'4\"",
+    "254",
+    "Madison, Miss.",
+    ""
+   ],
+   [
+    "85",
+    "Evan Chieca",
+    "TE",
+    "Sr.",
+    "6'4\"",
+    "253",
+    "Lindenhurst, N.Y.",
+    "Out"
+   ],
+   [
+    "86",
+    "Heze Kent",
+    "TE",
+    "Fr.",
+    "6'6\"",
+    "288",
+    "Brunswick, Ga.",
+    ""
+   ],
+   [
+    "88",
+    "Marquez Daniel",
+    "WR",
+    "Fr.",
+    "6'5\"",
+    "219",
+    "Tuskegee, Ala.",
+    ""
+   ],
+   [
+    "89",
+    "Tripp Brown Jr.",
+    "TE",
+    "Fr.",
+    "6'5\"",
+    "240",
+    "Tampa, Fla.",
+    ""
+   ],
+   [
+    "90",
+    "Brendan Bett",
+    "DL",
+    "Sr.",
+    "6'4\"",
+    "319",
+    "Gadsden, Ala.",
+    ""
+   ],
+   [
+    "91",
+    "Jeramiah McCloud",
+    "DL",
+    "So.",
+    "6'3\"",
+    "294",
+    "Sylvester, Ga.",
+    ""
+   ],
+   [
+    "91",
+    "Patrick Durkin",
+    "K",
+    "Jr.",
+    "5'11\"",
+    "189",
+    "Chicago, Ill.",
+    ""
+   ],
+   [
+    "92",
+    "Sebastian Scott",
+    "DL",
+    "Sr.",
+    "6'2\"",
+    "360",
+    "West Palm Beach, Fla.",
+    ""
+   ],
+   [
+    "93",
+    "DK Kalu",
+    "DL",
+    "Sr.",
+    "6'3\"",
+    "309",
+    "Missouri City, Texas",
+    ""
+   ],
+   [
+    "94",
+    "Kendall Guervil",
+    "DL",
+    "Fr.",
+    "6'5\"",
+    "309",
+    "Fort Myers, Fla.",
+    "Portal"
+   ],
+   [
+    "95",
+    "Jamari Lyons",
+    "DL",
+    "5th",
+    "6'4\"",
+    "312",
+    "Cocoa, Fla.",
+    ""
+   ],
+   [
+    "96",
+    "JaReylan McCoy",
+    "DL",
+    "Fr.",
+    "6'7\"",
+    "268",
+    "Tupelo, Miss.",
+    "Portal"
+   ],
+   [
+    "97",
+    "Joseph Mbatchou",
+    "DL",
+    "So.",
+    "6'5\"",
+    "321",
+    "Loganville, Ga.",
+    ""
+   ],
+   [
+    "98",
+    "Mason Clinton",
+    "DL",
+    "Sr.",
+    "6'5\"",
+    "293",
+    "Hattiesburg, Miss.",
+    ""
+   ],
+   [
+    "99",
+    "Emmanuel Oyebadejo",
+    "DL",
+    "5th",
+    "6'6\"",
+    "299",
+    "Manchester, England",
+    ""
+   ]
+  ],
+  "note": "A blank status means only that the player is on the roster, not that he will play.",
+  "sourceNote": "Roster: ESPN and Florida Athletics."
+ },
+ "staff": {
+  "title": "On the sideline",
+  "items": [
+   [
+    "Joe Craddock",
+    "Florida quarterbacks coach. Leaving for Wake Forest, but he coaches the bowl, UF said."
+   ],
+   [
+    "Glenn Thomas",
+    "Nebraska's play-caller for this game."
+   ],
+   [
+    "Pryce Tracy",
+    "Nebraska's new offensive coordinator. He is with the team but not calling plays."
+   ]
+  ],
+  "sourceNote": "Sources: Florida Gators on SI, Nebraska Cornhuskers on SI, Hail Varsity."
+ },
+ "readMore": [
+  [
+   "The full preview",
+   "/post/florida-nebraska-reliaquest-bowl-preview-2026"
+  ],
+  [
+   "Four Gators out",
+   "/post/four-gators-out-reliaquest-bowl-jadan-baugh-stockton"
+  ],
+  [
+   "The new portal dates",
+   "/post/florida-gators-transfer-portal-window-feb-8"
+  ],
+  [
+   "Who is back for 2027",
+   "/post/florida-gators-2027-returning-players"
+  ]
+ ],
+ "recheckBeforeRelease": [
+  "The betting line and total",
+  "Ugorji, Dippre and Coleman",
+  "Whether Will Griffin will play (Sumrall was to settle the rotation about 48 hours before kickoff)",
+  "Any new portal or draft announcement",
+  "Drop the parade row after 5:30 p.m. ET Wednesday",
+  "Drop the bowls already played from 'bowls' in magazine-issue-rulebook.json"
+ ]
+}

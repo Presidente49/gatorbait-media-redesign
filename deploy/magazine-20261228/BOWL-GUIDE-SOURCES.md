@@ -8,10 +8,12 @@ These addresses are for checking only. Do not print or link them on the site.
 | How to watch | Date, time, TV, stadium, line, records | ESPN game 401874429 (scoreboard and summary data) |
 | How to watch | TV and radio crews, ESPN Deportes | ESPN Press Room, 2026-27 commentators schedule |
 | How to watch | Gainesville radio | WRUF, Dec. 6 |
+| How to watch | ESPN app stream, Gator Sports Network, WRUF, Varsity Network | University of Florida football communications release, Dec. 28 |
 | How to watch | Nebraska radio | huskers.com, Dec. 21 |
 | How to watch | No. 19 (playoff ranking), No. 18 (AP) | ESPN rankings, Dec. 6 |
 | Going to the game | Parade, pep rally, pregame show | reliaquestbowl.com, 2026 schedule of events |
 | Going to the game | Lots, gates, bags, tickets, grilling, re-entry | reliaquestbowl.com, fan guide, parking and stadium policies |
+| Going to the game | Gates at 10:30 a.m., lots at 8 a.m., $40 and $50 parking, bag rule, Bowl Bash, pep band | University of Florida release, Dec. 28. The bowl site agrees on gates, lots, prices and bags. Only the release gives the Bash location and the band time. |
 | Florida out | Baugh, Stockton, Chieca, Robinson, Brown | Sumrall, Dec. 27 (Gainesville Sun; full transcript on Yahoo Sports) |
 | Florida playing | Philo, Graham, Oyebadejo, Owens | Sumrall transcript; Florida Gators on SI |
 | Florida playing | Singleton | Hail Florida Hail, quoting Philo; On3, Dec. 29 (headline and summary only) |
@@ -28,6 +30,8 @@ These addresses are for checking only. Do not print or link them on the site.
 | Portal: dates | Jan. 4 to Feb. 8; UF calendar | Our story, `/post/florida-gators-transfer-portal-window-feb-8` (NCAA, UF) |
 | Roster | 117 players | `sports-live/rosters/football.json`, matched name for name with ESPN |
 
+The Florida release has template leftovers (a Nov. 20 date and a mention of UCF), so it was used only for the facts above. It spells the pep rally site "Center Ybor"; the bowl uses "Centro Ybor," and so does the guide.
+
 ## Not confirmed
 
 - **Ugorji, Dippre and Coleman.** No bowl-week word from Florida. The Sun's Dec. 28 page still lists Ugorji as out with a sprained ankle.
@@ -35,10 +39,9 @@ These addresses are for checking only. Do not print or link them on the site.
 - **Dexter Foster.** SI says he is not expected to play. Action Network still says questionable.
 - **TJ Lateef.** He is in Tampa, but no source says whether he will play.
 - **McCray's bowl status.** No source says outright that he is out. SI says Florida expects its roster to be available apart from announced transfers and injured players.
-- **Streaming.** No source we read confirms a stream for this game, so there is no streaming row.
-- **SiriusXM channel and Gator network affiliates.** Not found, so left out.
-- **Gate and parking rules.** The bowl's fan pages carry no date, and one still mentions the 2025 game. Confirm before printing.
-- **Pregame Bowl Bash start time and watch parties.** Not on the bowl's site, so left out.
+- **SiriusXM channel.** Not found, so left out.
+- **Grilling, re-entry and mobile tickets.** These come only from undated bowl pages. Confirm before printing.
+- **Watch parties.** None confirmed, so left out.
 
 ## Also changed on this branch
 

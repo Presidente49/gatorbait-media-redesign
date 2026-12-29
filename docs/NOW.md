@@ -26,7 +26,7 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | Welcome emails | Waiting | Match the approved story email |
 | Spaces app look | First set rejected; quiet version shown; bolder version being made | Brenden picks; nothing changes in the app before that |
 | Sale bar and footer on phones | Being redesigned from footer v16 | Show before and after, then small live edit |
-| Design clean-up | Every saved design being sorted | One index naming the current version of each |
+| Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |
 | Member service | Sign-in and duplicate-account replies partly done | Finish replies; fix 3 to 5 clear duplicates first; merge or delete nothing |
 | Locked stories | 101 may not list the current annual plan | Check, then fix |
 | Free readers | Plan agreed: breaking news stays free | Test one deeper locked story after the bowl |

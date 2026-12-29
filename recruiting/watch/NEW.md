@@ -1,6 +1,6 @@
 # Recruiting Watch: new in the last 24 hours
 
-Checked Dec. 28 at 11:52 p.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
+Checked Dec. 29 at 12:02 a.m. ET. The watch runs about every 20 minutes and rewrites this file when something changes, and at least every 3 hours. Data: [latest.json](latest.json), [events.ndjson](events.ndjson), [portal.json](portal.json).
 
 > **A watch event is a lead, not a publishable fact.** Nothing runs until the desk's sourcing rule is met: the player's own announcement or the school, or two named outlets (one outlet only as that outlet's report, not yet confirmed). Credit the service by name with the date read. A verbal commitment is not a signing. Recruits are often minors: football facts only. The outlet the desk bans stays out (skills/gatorbait-writer/references/RECRUITING-DESK.md).
 
@@ -10,7 +10,7 @@ _No commitment, flip, decommitment, signing or class-rank change in the last 24 
 
 ## Transfer portal: football, men's and women's basketball
 
-- **8:32 p.m.** · PORTAL ENTRY OUT · tip: Hail Florida Hail (via Google News): "Jon Sumrall hints Florida could lose more players to transfer portal after bowl game" (8 p.m. Dec. 28). A tip: read the story and confirm with a named source. [Hail Florida Hail (via Google News)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeENiZkhGU2JpVW9KVlZMeFFma3k1aDdyVFYtUlp2ZDkyblZsLTVoM1dCa0d2OXdzSUNKZGE2bk4zLUVhNGtKOG1WZVZqRC04dC1uOEhKU1VFbGlyajltYk9VTG9sM0Z4SEZzbkxqY2FnMjI0dDVOZktFMVpQODFsRHNnRi1qS1NqNVloTFAzYzNrZE5ablZ0cGxkRmlhX25JMWZHWWlrNGVvT0VzNUNFMDZfeUFfTGs0WVNXXzRSSlcxZkk?oc=5)
+- **8:32 p.m.** Dec. 28 · PORTAL ENTRY OUT · tip: Hail Florida Hail (via Google News): "Jon Sumrall hints Florida could lose more players to transfer portal after bowl game" (8 p.m. Dec. 28). A tip: read the story and confirm with a named source. [Hail Florida Hail (via Google News)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeENiZkhGU2JpVW9KVlZMeFFma3k1aDdyVFYtUlp2ZDkyblZsLTVoM1dCa0d2OXdzSUNKZGE2bk4zLUVhNGtKOG1WZVZqRC04dC1uOEhKU1VFbGlyajltYk9VTG9sM0Z4SEZzbkxqY2FnMjI0dDVOZktFMVpQODFsRHNnRi1qS1NqNVloTFAzYzNrZE5ablZ0cGxkRmlhX25JMWZHWWlrNGVvT0VzNUNFMDZfeUFfTGs0WVNXXzRSSlcxZkk?oc=5)
 
 ## X leads (unverified posts; confirm the account and a second source)
 
@@ -18,16 +18,16 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 ## Headlines (read the story; Google News items are tips)
 
-- **5:43 p.m.** · NEW HEADLINE · tip: Heavy.com (via Google News): "Florida Linked to Former No. 1 EDGE Recruit in Transfer Portal" (5:22 p.m. Dec. 28). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMingFBVV95cUxOUFRjRW5tcHNyS2RhY1NGal9fczhkbFdCRmtxWkxEa1h3cGpZYzhVTU10bFkxc0cxdkFkOWJvZDg2ZUQzMWNNTGRlYk9zbXpmcTJaM3RaQjB2ZkVNQzZmZFpuMmRNeTZuOWhYQmh5bUJHVEVRdGJSZGE1OGNEX002a1pxT3RFTWRHUmFiZmlXcVhSZU5sQmtXb1ByaDM1UQ?oc=5)
-- **11:01 a.m.** · NEW HEADLINE · tip: Heavy.com (via Google News): "Gators Linked to Five-Star Transfer Portal Edge Rusher" (10:48 a.m. Dec. 28). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVVIZ2Nrd05OODJ0TmE5d19ZejZjRWdxOS1pZmFGSmVjZjM3MTZwLWYyZHN2ZFBfSXZxQmxmb1lSUzZLN0hGOWNwemNIZjlnVFNzdEQ4cFdkbGNyb0ZnbmtabnVJWVBNeXR4NHM0Q0x6STZ4bU5FNmw1Ql8xRnB3QnRzem1fQ2lZZTFOSm43Zzlkc0ZNRWc?oc=5)
-- **10:41 a.m.** · NEW HEADLINE · tip: A to Z Sports (via Google News): "Jon Sumrall loses key member of his offensive staff, and it could have ripple effects on Florida Gators recruiting" (10:31 a.m. Dec. 28). A tip: read the story and confirm with a named source. [A to Z Sports (via Google News)](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRXJKa0o1bkdSWlNpSmJxdmlFLVFoY0NYdTI1X1lKWnBmTUgycEgtY1hkbEh1M1dyekluMmY5YzVvTjFVMzlvN1VGcFREQy1WemlWSWo4RkRXa3llaVJrUTFhaDBfOTR4bW43eS1jd1pZV3E5Q3VNcG1SeDYxeHJGRnhzbWJUR2dtMnhGaG9BNGRScDduQTFGZVo1Wm9rWnJlUkhENTE3OFg4RTlEWWhBWUxZcTlKZG1aNXZjMVp6OHBXc2pPYXYwalJ5UU15TzQwNEJnTG9tX25XQXczcXd0NjFfRTNZQTRDRkVxVm5GZWw?oc=5)
+- **5:43 p.m.** Dec. 28 · NEW HEADLINE · tip: Heavy.com (via Google News): "Florida Linked to Former No. 1 EDGE Recruit in Transfer Portal" (5:22 p.m. Dec. 28). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMingFBVV95cUxOUFRjRW5tcHNyS2RhY1NGal9fczhkbFdCRmtxWkxEa1h3cGpZYzhVTU10bFkxc0cxdkFkOWJvZDg2ZUQzMWNNTGRlYk9zbXpmcTJaM3RaQjB2ZkVNQzZmZFpuMmRNeTZuOWhYQmh5bUJHVEVRdGJSZGE1OGNEX002a1pxT3RFTWRHUmFiZmlXcVhSZU5sQmtXb1ByaDM1UQ?oc=5)
+- **11:01 a.m.** Dec. 28 · NEW HEADLINE · tip: Heavy.com (via Google News): "Gators Linked to Five-Star Transfer Portal Edge Rusher" (10:48 a.m. Dec. 28). A tip: read the story and confirm with a named source. [Heavy.com (via Google News)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVVIZ2Nrd05OODJ0TmE5d19ZejZjRWdxOS1pZmFGSmVjZjM3MTZwLWYyZHN2ZFBfSXZxQmxmb1lSUzZLN0hGOWNwemNIZjlnVFNzdEQ4cFdkbGNyb0ZnbmtabnVJWVBNeXR4NHM0Q0x6STZ4bU5FNmw1Ql8xRnB3QnRzem1fQ2lZZTFOSm43Zzlkc0ZNRWc?oc=5)
+- **10:41 a.m.** Dec. 28 · NEW HEADLINE · tip: A to Z Sports (via Google News): "Jon Sumrall loses key member of his offensive staff, and it could have ripple effects on Florida Gators recruiting" (10:31 a.m. Dec. 28). A tip: read the story and confirm with a named source. [A to Z Sports (via Google News)](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRXJKa0o1bkdSWlNpSmJxdmlFLVFoY0NYdTI1X1lKWnBmTUgycEgtY1hkbEh1M1dyekluMmY5YzVvTjFVMzlvN1VGcFREQy1WemlWSWo4RkRXa3llaVJrUTFhaDBfOTR4bW43eS1jd1pZV3E5Q3VNcG1SeDYxeHJGRnhzbWJUR2dtMnhGaG9BNGRScDduQTFGZVo1Wm9rWnJlUkhENTE3OFg4RTlEWWhBWUxZcTlKZG1aNXZjMVp6OHBXc2pPYXYwalJ5UU15TzQwNEJnTG9tX25XQXczcXd0NjFfRTNZQTRDRkVxVm5GZWw?oc=5)
 
 ## Desk check: the services against recruits.json
 
 | Class | recruits.json | ESPN | 247Sports |
 |---|---|---|---|
-| 2027 | 27 committed | 27 commits (read 11:52 p.m.) | 27 commits at the last good read, Dec. 28 10:32 p.m.; not loading now |
-| 2028 | 3 committed | 3 commits (read 11:52 p.m.) | 3 commits at the last good read, Dec. 28 9:54 p.m.; not loading now |
+| 2027 | 27 committed | 27 commits (read 12:02 a.m.) | 27 commits at the last good read, Dec. 28 10:32 p.m.; not loading now |
+| 2028 | 3 committed | 3 commits (read 12:02 a.m.) | 3 commits at the last good read, Dec. 28 9:54 p.m.; not loading now |
 
 - 247Sports Composite class rank (2027): No. 6 at the last good read.
 - 247Sports class rank (2027): No. 11 at the last good read.
@@ -36,24 +36,24 @@ _No X lead in the last 24 hours (X: off, RECRUITING_WATCH_X=off)._
 
 | Source | Status | Rows | Last good read |
 |---|---|---|---|
-| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 28 11:52 p.m. |
-| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 28 11:52 p.m. |
+| ESPN Florida 2027 commits (core API list and recruit records) | loaded | 27 | Dec. 29 12:02 a.m. |
+| ESPN Florida 2028 commits (core API list and recruit records) | loaded | 3 | Dec. 29 12:02 a.m. |
 | ESPN Florida 2027 class page (commit dates) | not loaded: HTTP 202 with no content (bot manager) |  | Dec. 28 5:43 p.m. |
 | ESPN Florida 2028 class page (commit dates) | not loaded: not requested: www.espn.com answered "HTTP 202 with no content (bot manager)" earlier this run |  | Dec. 28 5:43 p.m. |
-| 247Sports Florida 2027 commits | not loaded: HTTP 406 |  | Dec. 28 10:32 p.m. |
+| 247Sports Florida 2027 commits | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 28 10:32 p.m. |
 | 247Sports Florida 2028 commits | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 28 9:54 p.m. |
-| 247Sports Composite 2027 team rankings | not loaded: bot check (JavaScript "Client Challenge" page) |  | Dec. 28 9:54 p.m. |
+| 247Sports Composite 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 28 9:54 p.m. |
 | 247Sports 2027 team rankings | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 28 5:43 p.m. |
-| 247Sports Florida 2027 targets | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | Dec. 18 2:01 p.m. |
+| 247Sports Florida 2027 targets | not loaded: HTTP 406 |  | Dec. 18 2:01 p.m. |
 | 247Sports Florida 2027 football transfer portal | not loaded: not requested: 247sports.com answered "bot check (JavaScript "Client Challenge" page)" earlier this run |  | never |
-| ESPN Florida football news (JSON) | loaded | 30 | Dec. 28 11:52 p.m. |
-| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 28 11:52 p.m. |
-| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 28 11:52 p.m. |
+| ESPN Florida football news (JSON) | loaded | 30 | Dec. 29 12:02 a.m. |
+| ESPN Florida men's basketball news (JSON) | loaded | 30 | Dec. 29 12:02 a.m. |
+| ESPN Florida women's basketball news (JSON) | loaded | 30 | Dec. 29 12:02 a.m. |
 | FloridaGators.com football RSS | not loaded: empty response (bot protection) |  | never |
 | FloridaGators.com men's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
 | FloridaGators.com women's basketball RSS | not loaded: not requested: floridagators.com answered "empty response (bot protection)" earlier this run |  | never |
-| Google News search: Florida Gators transfer portal (tips only) | loaded | 30 | Dec. 28 11:52 p.m. |
-| Google News search: Florida Gators recruiting (tips only) | loaded | 33 | Dec. 28 11:52 p.m. |
+| Google News search: Florida Gators transfer portal (tips only) | loaded | 30 | Dec. 29 12:02 a.m. |
+| Google News search: Florida Gators recruiting (tips only) | loaded | 32 | Dec. 29 12:02 a.m. |
 | X recent search (leads only; Claude cloud session with the X key) | not loaded: off (RECRUITING_WATCH_X=off) |  | never |
 
 X spend this month: 0 posts, $0.00 (guard 8,000 posts; console cap $50).

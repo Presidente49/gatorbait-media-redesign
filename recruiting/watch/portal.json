@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-29T10:01:41.250Z",
+ "generatedAt": "2026-12-29T10:22:50.227Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "Texas A&M could pursue Florida Gators transfer OL",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmdMQVF5SUxYM3c1NVNWMWFGcV95LTBrVEJDeS12Mm0zZ3lRZmhEOWc0VkhfODdwcEJqZFVyNFVqWEJnM0FuZHVRRl9FV1ZXNmJubzhuNnJwcTV2M2FGT2pvRGxWRHdXZWVJUnlTX2lsclEwVnRJY1RGS3FNeUkyWkp6NkJySUV3R1Z6enM0dklmR1ptSTJKWnR3?oc=5",
+   "publishedAt": "2026-12-29T10:03:22.000Z",
+   "firstSeenAt": "2026-12-29T10:22:50.227Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Texas A&M could pursue Florida Gators transfer OL\" (5:03 a.m. Dec. 29). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1242,6 +1254,19 @@
  ],
  "headlines": [
   {
+   "title": "Texas A&M could pursue Florida Gators transfer OL",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmdMQVF5SUxYM3c1NVNWMWFGcV95LTBrVEJDeS12Mm0zZ3lRZmhEOWc0VkhfODdwcEJqZFVyNFVqWEJnM0FuZHVRRl9FV1ZXNmJubzhuNnJwcTV2M2FGT2pvRGxWRHdXZWVJUnlTX2lsclEwVnRJY1RGS3FNeUkyWkp6NkJySUV3R1Z6enM0dklmR1ptSTJKWnR3?oc=5",
+   "publishedAt": "2026-12-29T10:03:22.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Linked to Former No. 1 EDGE Recruit in Transfer Portal",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1297,6 +1322,6 @@
  "counts": {
   "portal_entry_out": 82,
   "portal_commit_in": 9,
-  "portal_target": 11
+  "portal_target": 12
  }
 }

@@ -4,12 +4,13 @@ Read this before starting any design. Add a line after every verdict from Brende
 
 ## The loop
 
-1. **Read** this file and the design desk's own skills (graphic design, thumbnails, fonts) before the first sketch.
-2. **Make** at least two directions that differ in idea, not just color.
-3. **Look** at each one at real phone size, in the app it will be seen in (Gmail on a phone, the Spaces app, the live page).
-4. **Attack it:** could this be a template? Would a fan stop scrolling? Is any tile the same as the one beside it? A yes to the first or last, or a no to the second, means another round.
-5. **Show** Brenden one pick. Install nothing until that exact version has been approved.
-6. **Record** the verdict here, with what changes next time.
+1. **Reuse first.** Search the repo's `deploy/`, `docs/` and `skills/` for the newest version of the thing, and start from it. Never start a new version while a good one exists.
+2. **Read** this file and the design desk's own skills (graphic design, thumbnails, fonts) before the first sketch.
+3. **Make** at least two directions that differ in idea, not just color.
+4. **Look** at each one at real phone size, in the app it will be seen in (Gmail on a phone, the Spaces app, the live page).
+5. **Attack it:** could this be a template? Would a fan stop scrolling? Is any tile the same as the one beside it? A yes to the first or last, or a no to the second, means another round.
+6. **Show** Brenden one pick. Install nothing until that exact version has been approved.
+7. **Record** the verdict here, with what changes next time.
 
 ## The loop checks itself
 
@@ -28,9 +29,13 @@ Each round starts from the last round's notes. A designer reports one `Learned:`
 | --- | --- | --- | --- | --- |
 | Dec. 29, 2026 | New-story email, dark version | "It's really basic." "The fonts are just really basic." | He liked the preview and rejected it in his real inbox. Email apps often block web fonts, so he most likely saw plain Arial. Small figure, one photo, one button. | Judge email in the blocked-fonts version first. Fixed words become lettering artwork. Make the person large. |
 | Dec. 29, 2026 | Spaces app pictures | "Ugly as sin." | One template used for every tile: faded photo right, plain white words left, blue fade. | Each picture gets its own composition and crop. Full-strength photo, large lettering, real depth. |
+| Dec. 29, 2026 | Lettering kit for email titles | "Way too long. Huge." "Massive and looks really, really cartoonish." | Oversized, shiny 3D words that filled a phone screen. | Live titles stay flat Barlow, about 26 to 32 px on a phone. Words inside a picture: two to four, matte, never shiny 3D. |
+| Dec. 29, 2026 | Sale bar and footer on a phone | "Don't you hate that color and that footer at the bottom?" | The bright blue sale bar covered part of the story photo. | Keep fixed bars slim and calm. Check what they cover on a phone. |
 
 ## Rules seen twice
 
 - **Use the design desk first.** Both rejected sets came from a general helper that had not read our own design skills.
-- **The controller's check failed too.** Gator Boss called the app pictures right minutes before Brenden rejected them. Checking for errors is not checking for quality; step 4 is a separate pass.
+- **The controller's check failed too.** Gator Boss called the app pictures right minutes before Brenden rejected them. Checking for errors is not checking for quality; step 5 is a separate pass.
 - **An approved mock is not an approved install.** Show the real thing in the real place before it goes live.
+- **Too many versions.** Brenden, Dec. 29: "always just copy everything," because Jarvis and the repos already have it, and "I think I've created too many. There's so many versions." Improve the current version. Name one current version per item and mark the others old; do not delete them.
+- **Newest direction wins.** When saved design rules disagree, follow the most recent one from Brenden and fix the older line.

@@ -46,7 +46,8 @@ for (const [w, h] of [[320, 700], [390, 844], [430, 932], [820, 1180], [1366, 90
       tiny: all.filter((e) => hasText(e) && parseFloat(getComputedStyle(e).fontSize) < 14).map(name).slice(0, 5),
       fonts: [...new Set(all.filter(hasText).map((e) => getComputedStyle(e).fontFamily.split(',')[0].replace(/"/g, '')))],
       taps: [...rb.querySelectorAll('a')].filter((e) => getComputedStyle(e).display !== 'inline' && box(e).height < 44).map(name).slice(0, 5),
-      imgs: [...rb.querySelectorAll('img')].map((i) => [i.currentSrc, i.complete && i.naturalWidth > 0, i.alt.length > 10, i.loading]),
+      // contents-page thumbnails are the same photo as the page they open (it grows into it) and are decorative (alt=""): checked for loading only
+      imgs: [...rb.querySelectorAll('img')].map((i) => [i.currentSrc, i.complete && i.naturalWidth > 0, i.alt.length > 10 || !!i.closest('.rb-toc'), i.loading, !!i.closest('.rb-toc')]),
       hrefs: [...rb.querySelectorAll('a')].map((a) => a.getAttribute('href')), dead: [...rb.querySelectorAll('a[href^="#"]')].filter((a) => !root.querySelector(a.getAttribute('href'))).map(name),
       h1: rb.querySelectorAll('h1').length, subscribe: rb.querySelectorAll('a[href^="/pricing-plans"]').length, offer: rb.querySelector('.rb-join p').textContent,
       strip: [...document.querySelectorAll('#gbm-latest-strip .ml-row')].map((a) => new URL(a.href).pathname), text: rb.innerText, edition: window.__GBM_MAG_EDITION__, title: document.title };
@@ -57,7 +58,7 @@ for (const [w, h] of [[320, 700], [390, 844], [430, 932], [820, 1180], [1366, 90
   if (r.scroll > r.vw) bad('sideways scroll ' + r.scroll); for (const k of ['over', 'clipped', 'tiny', 'taps', 'dead']) if (r[k].length) bad(k + ' ' + r[k].join(' | '));
   if (r.fonts.some((f) => !/^Barlow( Condensed)?$/.test(f))) bad('fonts ' + r.fonts);
   r.imgs.forEach((i) => { if (!i[1]) bad('image not loaded ' + i[0]); if (!i[2]) bad('no alt ' + i[0]); });
-  const key = r.imgs.map((i) => i[0].replace(/\/v1\/.*/, '')); if (new Set(key).size !== key.length) bad('a photo repeats');
+  const key = r.imgs.filter((i) => !i[4]).map((i) => i[0].replace(/\/v1\/.*/, '')); if (new Set(key).size !== key.length) bad('a photo repeats');
   if (r.h1 !== 1) bad('h1 count ' + r.h1); if (r.subscribe !== 1) bad('subscribe buttons ' + r.subscribe);
   if (r.offer !== 'All Access Annual is $49 with code MEMBER49 at GatorBaitMedia.com through Dec. 31.') bad('offer line: ' + r.offer);
   for (const p of posts) { const n = r.hrefs.filter((x) => x === p.url).length; if (n < 1 || n > 2) bad(p.url + ' linked ' + n + ' times'); }

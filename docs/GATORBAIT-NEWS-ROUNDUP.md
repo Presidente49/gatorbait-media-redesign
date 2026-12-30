@@ -4,6 +4,7 @@ Brenden, Dec. 18: write a daily roundup on its own page, laid out like newspaper
 
 ## What exists
 - Category **GatorBait News**, id `bfa28fde-175f-4fb1-ae7e-fad7a0e50527`, slug `gatorbait-news`. Its feed page is `/gatorbait-media-blogs/categories/gatorbait-news` (no Editor work; the blue category menu on story pages already lists it). "Gazette" is the Gazette rebuild and data job, so the name stays GatorBait News (an earlier one-off post used it on Dec. 2).
+- Front page: the category page reads like a newspaper front page, newest first. Each daily issue and the day's top stories carry the GatorBait News category (added in addition to their own categories, via draft UPDATE then UPDATE_PUBLISH in place after a `hasUnpublishedChanges` check; no date, body or slug changes, and no new email fires). The roundup itself stays gated; ordinary stories keep their own access. Rollback: remove `bfa28fde` from the post's `categoryIds` the same way.
 - First issue: post `fba54203-815e-44f3-ac2f-7e8c6efe573f`, `/post/gatorbait-news-grand-canyon-tonight-nebraska-bowl-dec-31-who-is-back-for-2027`, byline GatorBait Staff (member `fade11f0`), published Dec. 18, 2026, 18:02Z.
 
 ## Daily structure

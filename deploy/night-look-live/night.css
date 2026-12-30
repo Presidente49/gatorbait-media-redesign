@@ -293,4 +293,10 @@ html[data-gbn] body>#gbm-lsb#gbm-lsb{padding-top:14px!important}
 @media(min-width:821px){html[data-gbn=front] body>#gbm-lsb#gbm-lsb{padding-top:140px!important;max-width:1298px!important;margin:0 auto!important}html[data-gbn=front] body>#gbm-lsb+#gbn-front#gbn-front{padding-top:8px!important}html[data-gbn] #gbm-lsb .gl>.g:first-child{margin-left:24px!important}html[data-gbn] #gbm-lsb .hd{padding-left:24px!important}html[data-gbn] #gbm-lsb .g{flex-basis:260px!important}}
 /* phone header: Subscribe is a small pill, not a block */
 html[data-gbn] body #gbm-mobile-shell a.gbm-hsub{height:34px!important;min-height:0!important;line-height:34px!important;padding:0 14px!important;font-size:13px!important;font-weight:700!important;letter-spacing:.02em!important;border-radius:999px!important;box-shadow:none!important;align-self:center!important}
+/* Dec. 30 owner notes: no gradients behind things, blacker not navy */
+html[data-gbn] body{background:#05070d!important}
+html[data-gbn] #gbm-lsb .g,html[data-gbn] #gbm-lsb .g.post{background:#ffffff12!important;border:1px solid #ffffff2b!important;box-shadow:none!important}
+html[data-gbn] #gbm-lsb .g.in{background:#ffffff1c!important;border-color:#ffffff59!important}
+html[data-gbn] #gbm-lsb .g.in .gs .dot{background:#ff7a00!important}
+html[data-gbn] #gbm-lsb .hero{background:#ffffff14!important;box-shadow:none!important}
 }

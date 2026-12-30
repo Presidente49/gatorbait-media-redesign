@@ -12,7 +12,7 @@ function mark(){if(h.getAttribute('data-gbn')!==type)h.setAttribute('data-gbn',t
 if(!D)new MutationObserver(mark).observe(h,{attributes:true,attributeFilter:['data-gbn']});
 /* Wix serves some pages at a 320 px viewport, which zooms them 22 percent: one scale for every page */
 var VP='width=device-width, initial-scale=1, viewport-fit=cover';
-if(!D){var vf=function(){var m=d.querySelector('meta[name=viewport]');if(m&&m.content.indexOf('width=320')===0)m.content=VP};new MutationObserver(vf).observe(h,{childList:true,subtree:true,attributes:true,attributeFilter:['content']})}
+if(!D){var vn=0,vf=function(){var m=d.querySelector('meta[name=viewport]');/* another script may set 320 again: stop after 4 tries, never fight it */if(vn<4&&m&&m.content.indexOf('width=320')===0){vn++;m.content=VP}};new MutationObserver(vf).observe(h,{childList:true,subtree:true,attributes:true,attributeFilter:['content']})}
 /* editor-set focal points; anything not listed uses the default */
 var F={'16b519_3497992b88af4435a97c38c9ae9a8eee':'63% 40%','d3cfa5_40dfeae6843a483ea5ff8bb829df5a92':'36% 30%','16b519_137d59b9ec03483f801ab9d51d8c8378':'55% 40%','d3cfa5_7166c7bc30b94340ae2fc7e3a16fa464':'52% 30%','ae876a_1a3bb5af331944afb9066c9c346063d6':'48% 40%','16b519_14d1736b8d734011bd0ecf603fc37a09':'52% 40%','16b519_a28b697c950f41acabc690ac8a36b7e8':'60% 50%','16b519_94b847cc920241059c516073dfd4e2b1':'56% 40%'};
 function mid(u){var m=/([0-9a-z]{6}_[0-9a-f]{32})(~mv2(?:_d_[\d_]+s?_\d+(?:_\d+)?)?\.\w+)/i.exec(u||'');return m?{k:m[1],f:m[1]+m[2]}:null}

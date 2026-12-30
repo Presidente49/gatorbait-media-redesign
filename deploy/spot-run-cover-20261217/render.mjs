@@ -1,0 +1,12 @@
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+import path from 'node:path';
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const img = process.argv[2]; const out = process.argv[3];
+const b = await chromium.launch({ proxy: process.env.HTTPS_PROXY ? { server: process.env.HTTPS_PROXY } : undefined });
+const p = await (await b.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1, ignoreHTTPSErrors: true })).newPage();
+const qs = new URLSearchParams({ kicker: 'Buddy Martin column', title: 'See Spot run.', sub: 'Playoffs, money and transfers, one flash card at a time', img, fx: process.argv[4]||'55', fy: process.argv[5]||'50', z: '1', blur: '0', credit: 'Photo: Chris Spears' });
+await p.goto('file://' + path.join(root, 'category-cards-20261205/card.html') + '?' + qs, { waitUntil: 'networkidle' });
+await p.waitForSelector('body[data-ready="1"]'); await p.waitForTimeout(500);
+await p.locator('#card').screenshot({ path: out, type: 'jpeg', quality: 92 });
+await b.close();

@@ -58,6 +58,8 @@ If a clean photo alone tells the story, use the photo with no words. That is sti
 4. It writes `-wide.jpg` (1920x1080), `-tall.jpg` (1080x1920) and `-small.png`, and prints PASS or FAIL.
 5. **Look at `-small.png` first.** PASS covers word count, credit, letter size, edges and the face box. It cannot judge the photo, the facts or the taste.
 
+**Story covers:** add `"cover": true` and `faces` (a list of face boxes). Words are centered inside the middle 864 px, so the site's 1:1 and 4:5 crops keep them, and you also get `-portrait.jpg` (1080x1350). `place` is `top` or `bottom` for each size. The tool fails if words, plate, wordmark or credit leave the safe area. Example: `deploy/covers/buddy-road-south-20261224/buddy-road-south.json`.
+
 An optional `cutout` (a transparent PNG with the same crop as the photo) puts the player in front of the words. It must be cut from the same real photo.
 
 ## Before it ships

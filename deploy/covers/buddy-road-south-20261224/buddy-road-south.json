@@ -1,0 +1,14 @@
+{
+  "layout": "scene",
+  "cover": true,
+  "lines": [{"text": "Sold on"}, {"text": "Saturdays", "hot": true}],
+  "plate": "Buddy Martin",
+  "photo": "swamp-students.jpg",
+  "credit": "Photo: Chris Spears, GatorBait Media",
+  "photoDate": "2024-09-14",
+  "photoEvent": "Texas A&M at Florida",
+  "faces": [[0.396,0.80,0.47,0.975],[0.60,0.69,0.67,0.885],[0.404,0.655,0.455,0.75],[0.287,0.81,0.346,0.95],[0.54,0.705,0.605,0.83],[0.285,0.53,0.322,0.65]],
+  "wide": {"place": "top", "column": 820, "maxSize": 212, "zoom": 1, "x": 50, "y": 100},
+  "portrait": {"place": "top", "column": 984, "maxSize": 262, "zoom": 2.22, "x": 49, "y": 100},
+  "tall": {"place": "bottom", "column": 940, "maxSize": 215, "zoom": 2.37, "x": 42, "y": -30}
+}

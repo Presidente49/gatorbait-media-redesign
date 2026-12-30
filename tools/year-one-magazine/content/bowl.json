@@ -1,0 +1,11 @@
+{
+  "_readme": "FILL-IN-LATER DATA for pp. 37-40. Leave result null until the ReliaQuest Bowl is final (Dec. 31). Fill the fields and re-run build.mjs: placeholders disappear and the pages render the finished layout. Photo slots: add BOWL-* entries to photos.json (Chris Spears frames) and name them below.",
+  "result": null,
+  "example": {
+    "florida": 0, "nebraska": 0, "headline": "", "byline": "", "paragraphs": [],
+    "quarters": {"florida": [0,0,0,0], "nebraska": [0,0,0,0]},
+    "teamStats": [["Total yards", 0, 0]],
+    "leaders": [["Passing", "", ""]],
+    "photos": {"hero": "BOWL-1", "second": "BOWL-2", "third": "BOWL-3"}
+  }
+}

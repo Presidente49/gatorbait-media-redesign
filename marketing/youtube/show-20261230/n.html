@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1280px;height:720px;overflow:hidden;background:#05070d;color:#fff;font-family:"Barlow Condensed",sans-serif;position:relative}
+.cr{position:absolute;right:16px;top:12px;font:700 17px/1 "Barlow Condensed";letter-spacing:.06em;color:#ffffffe0;text-shadow:0 1px 4px #000;z-index:9}
+.logo{position:absolute;z-index:5}
+.live{font:800 44px/1 "Barlow Condensed";letter-spacing:.06em;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.live i{width:22px;height:22px;border-radius:50%;background:#ff2a12;box-shadow:0 0 0 6px #ff2a1240}
+/* 1: full-bleed action, giant number */
+.d1 .ph{position:absolute;inset:0;background:url("https://static.wixstatic.com/media/16b519_402a8f329dc147d4b9c5386802988fc0~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/p.jpg") 48% 30%/cover}
+.d1 .sh{position:absolute;inset:0;background:linear-gradient(270deg,#05070df5 0,#05070dd0 30%,#05070d00 62%)}
+.d1 .logo{right:44px;top:44px;height:150px}
+.d1 .num{position:absolute;right:48px;top:186px;font:italic 900 330px/.8 "Barlow Condensed";color:#ff6a00;letter-spacing:-.02em;text-shadow:0 8px 40px #000}
+.d1 .q{position:absolute;right:52px;top:470px;font:900 92px/.9 "Barlow Condensed";text-transform:uppercase;text-align:right}
+.d1 .live{position:absolute;right:52px;bottom:44px}
+/* 2: type poster */
+.d2{background:radial-gradient(90% 120% at 20% 40%,#0b1d6b,#05070d 70%)}
+.d2 .big{position:absolute;left:-10px;top:-46px;font:italic 900 520px/.74 "Barlow Condensed";text-transform:uppercase;color:#fff;letter-spacing:-.03em;transform:rotate(-5deg);transform-origin:left top;white-space:nowrap}
+.d2 .big em{display:block;color:#ff6a00;font-style:italic;margin-left:150px}
+.d2 .logo{right:40px;top:36px;height:170px}
+.d2 .m{position:absolute;right:44px;bottom:112px;text-align:right;font:900 62px/1.02 "Barlow Condensed";text-transform:uppercase;letter-spacing:.02em}
+.d2 .m span{color:#ffb38a}
+.d2 .live{position:absolute;right:44px;bottom:40px}
+/* 3: diagonal split, team photo */
+.d3 .ph{position:absolute;inset:0 0 0 420px;background:url("https://static.wixstatic.com/media/16b519_e811496799b347839e282cb8f16c662d~mv2.jpg/v1/fill/w_1500,h_1080,al_c,q_90/p.jpg") 50% 40%/cover}
+.d3 .cut{position:absolute;left:-120px;top:-40px;bottom:-40px;width:760px;background:#ff6a00;transform:skewX(-11deg)}
+.d3 .cut2{position:absolute;left:-140px;top:-40px;bottom:-40px;width:740px;background:#05070d;transform:skewX(-11deg)}
+.d3 .logo{left:44px;top:36px;height:168px}
+.d3 h1{position:absolute;left:44px;top:226px;font:italic 900 208px/.8 "Barlow Condensed";text-transform:uppercase;letter-spacing:-.02em}
+.d3 h1 em{color:#ff6a00;display:block}
+.d3 .live{position:absolute;left:48px;bottom:44px}
+</style></head><body><div id="r"></div><div class="cr">PHOTO: CHRIS SPEARS, GATORBAIT MEDIA</div>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'1';document.body.className='d'+v;
+const L='<img class="logo" src="logo-rev.png">';
+const T={1:'<div class="ph"></div><div class="sh"></div>'+L+'<div class="num">-2.5</div><div class="q">Take the<br>Gators?</div><div class="live"><i></i>LIVE 7 PM ET</div>',
+2:'<div class="big">Pick<em>&rsquo;em</em></div>'+L.replace('logo-rev.png','logo-rev.png')+'<div class="m">Miami <span>vs</span> Utah<br>Florida <span>vs</span> Nebraska</div><div class="live"><i></i>LIVE 7 PM ET</div>',
+3:'<div class="ph"></div><div class="cut"></div><div class="cut2"></div>'+L+'<h1>Bowl<em>picks</em></h1><div class="live"><i></i>LIVE 7 PM ET</div>'};
+r.innerHTML=T[v]; if(v==='2')document.querySelector('.cr').style.display='none';
+</script></body></html>

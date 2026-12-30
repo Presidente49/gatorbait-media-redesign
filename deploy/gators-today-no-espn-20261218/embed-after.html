@@ -1,0 +1,48 @@
+<!-- GBM_GATORS_TODAY_V2 --><style id="gbm-gt-css">
+#gbm-gt{max-width:1180px;margin:0 auto 20px;padding:12px 16px 14px;background:#06142a;color:#fff;border-top:5px solid #fa4616;font-family:Barlow,Arial,sans-serif;box-sizing:border-box}
+#gbm-gt *{box-sizing:border-box}
+#gbm-gt .gt-h{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:800 13px/1 Barlow,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c8d3e3}
+#gbm-gt .gt-h b{background:#fa4616;color:#fff;padding:5px 9px;letter-spacing:.16em}
+#gbm-gt .gt-g{display:grid;grid-template-columns:130px 1fr auto auto;align-items:center;gap:6px 16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.16)}
+#gbm-gt .gt-sp{font:800 12px/1.2 Barlow,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ff9a6b}
+#gbm-gt .gt-t{font:900 20px/1.2 Barlow,Arial,sans-serif;text-transform:uppercase;color:#fff}
+#gbm-gt .gt-t span{display:block;font:600 12px/1.3 Barlow,Arial,sans-serif;letter-spacing:.06em;color:#aebbd0}
+#gbm-gt .gt-s{font:900 26px/1 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gbm-gt .gt-st{display:inline-block;min-width:150px;padding:7px 10px;border:1px solid rgba(255,255,255,.3);font:800 13px/1.2 Barlow,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+#gbm-gt .gt-st[data-s=in]{background:#c8102e;border-color:#c8102e}
+#gbm-gt .gt-st[data-s=post]{background:#fff;border-color:#fff;color:#06142a}
+#gbm-gt .gt-l{display:inline-block;margin-top:5px;font:800 12px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff!important;text-decoration:underline}
+@media(max-width:640px){#gbm-gt .gt-g{grid-template-columns:1fr auto}#gbm-gt .gt-sp{grid-column:1/-1}#gbm-gt .gt-t{font-size:18px}#gbm-gt .gt-s{font-size:24px}#gbm-gt .gt-st{grid-column:1/-1;width:100%;white-space:normal}}
+</style>
+<script id="gbm-gt-js">(function(){if(window.__GBM_GT__)return;window.__GBM_GT__=1;
+var P='80eacc0ab506c4fcc9408c8df48885125dcff03b',HOSTS=['https://cdn.jsdelivr.net','https://fastly.jsdelivr.net'],TZ='America/New_York';
+var FEEDS=[["Men's basketball","mens-basketball"],["Women's basketball","womens-basketball"],["Football","football"],["Baseball","baseball"]];
+var PAGE={"Football":"/florida-football-schedule"};
+var games=[],loaded=0,loadedAt=0;
+function dkey(d){return new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(d).replace(/-/g,'')}
+function tm(d){return new Date(d).toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'}).replace(' AM',' a.m.').replace(' PM',' p.m.')+' ET'}
+var MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+function dt(d){var p={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',month:'numeric',day:'numeric'}).formatToParts(new Date(d)).forEach(function(x){p[x.type]=x.value});return p.weekday+'., '+MO[p.month-1]+' '+p.day}
+function home(){return(location.pathname||'/').replace(/\/+$/,'')===''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function conv(g,label){if(g.bye||g.tbd||!g.d)return null;var city=(g.site||'').split(',').slice(1).join(',').trim();
+return{sport:label,st:g.st==='post'&&g.fs!=null&&g.os!=null?'post':'pre',date:g.d,day:dkey(new Date(g.d)),opp:g.opp,rank:g.rk||0,away:g.loc==='A',neutral:g.loc==='N',fs:g.fs,os:g.os,wl:g.wl,tv:g.tv||'',venue:g.site||'',city:city,note:g.note||''}}
+function vs(g){return'Florida '+(g.neutral?'vs.':g.away?'at':'vs.')+' '+(g.rank?'No. '+g.rank+' ':'')+esc(g.opp)}
+function paint(){if(!home())return;var today=dkey(new Date()),now=Date.now(),all=[],nx=[];
+games.forEach(function(g){var t=new Date(g.date).getTime();if(g.day===today&&(g.st==='post'||now<t+5*36e5))all.push(g);else if(g.st==='pre'&&g.day>today&&t>now)nx.push(g)});
+all.sort(function(a,b){return new Date(a.date)-new Date(b.date)});nx.sort(function(a,b){return new Date(a.date)-new Date(b.date)});
+var box=document.getElementById('gbm-gt'),h='';
+function place(g){return g.note?g.note+(g.city?', '+g.city:''):g.venue}
+function lk(g){return PAGE[g.sport]?'<a class="gt-l" href="'+PAGE[g.sport]+'">Schedule and results</a>':''}
+if(all.length){h='<p class="gt-h"><b>Gators today</b><span>Today\u2019s games &middot; Source: ESPN, FloridaGators.com</span></p>';
+all.forEach(function(g){var sc=g.st==='pre'?'':'<div class="gt-s">'+esc(g.fs)+'&ndash;'+esc(g.os)+'</div>';var when=g.st==='pre'?dt(g.date)+' &middot; '+tm(g.date):'Final';
+h+='<div class="gt-g"><div class="gt-sp">'+esc(g.sport)+'</div><div class="gt-t">'+vs(g)+'<span>'+esc(place(g))+(g.tv?' &middot; '+esc(g.tv):'')+'</span>'+lk(g)+'</div>'+sc+'<div class="gt-st" data-s="'+g.st+'">'+when+'</div></div>'})}
+else if(nx.length){var g=nx[0],when=dt(g.date)+' &middot; '+tm(g.date),pl=place(g);
+h='<p class="gt-h"><b>Next game</b><span>Florida Gators &middot; Source: ESPN, FloridaGators.com</span></p><div class="gt-g"><div class="gt-sp">'+esc(g.sport)+'</div><div class="gt-t">'+vs(g)+'<span>'+when+(pl?' &middot; '+esc(pl):'')+(g.tv?' &middot; '+esc(g.tv):'')+'</span>'+lk(g)+'</div><div class="gt-st" data-s="pre">'+when+'</div></div>'}
+if(!h){if(box&&box.parentNode)box.parentNode.removeChild(box);return}
+if(!box){box=document.createElement('section');box.id='gbm-gt';box.setAttribute('aria-label','Florida Gators games')}
+if(box.getAttribute('data-h')!==h){box.innerHTML=h;box.setAttribute('data-h',h)}
+var slot=document.getElementById('gbm-score-slot');if(slot&&box.parentNode!==slot)slot.insertBefore(box,slot.firstChild);}
+function get(f,i,cb){var u=HOSTS[i]+'/gh/Presidente49/gatorbait-media-redesign@'+P+'/sports-live/schedule-data/'+f[1]+'.json';fetch(u).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)cb(j);else if(i<HOSTS.length-1)get(f,i+1,cb)},function(){if(i<HOSTS.length-1)get(f,i+1,cb)})}
+function load(){if(!home())return;loadedAt=Date.now();var acc={},n=FEEDS.length;FEEDS.forEach(function(f){get(f,0,function(j){var out=[];(j.seasons||[]).forEach(function(s){(s.games||[]).forEach(function(g){var c=conv(g,f[0]);if(c)out.push(c)})});acc[f[0]]=out;var all=[];Object.keys(acc).forEach(function(k){all=all.concat(acc[k])});games=all;paint()})})}
+setInterval(paint,2000);setTimeout(load,300);setInterval(function(){if(Date.now()-loadedAt>18e5)load()},6e4);})();</script>

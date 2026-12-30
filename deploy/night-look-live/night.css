@@ -73,7 +73,7 @@ html[data-gbn] #gbm-lsb .tb[aria-pressed=true]{background:#0021a5!important;bord
 html[data-gbn] #gbm-lsb .tb[aria-pressed=true] *{color:#fff!important}
 /* main buttons: orange, a slow blue light along the edge, Florida blue floods in on press. Background layers only, so no extra elements and no layout change. */
 html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch]){border-radius:10px!important}
-html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .go,.gbn .offer u,.gbn .more,.gbn .cta){background:linear-gradient(90deg,#0021a5 78%,#0021a500) 0 0/0% 100% no-repeat border-box,linear-gradient(#fa4616,#fa4616) padding-box,linear-gradient(100deg,#fa4616 38%,#3d6bff 46%,#a9c1ff 50%,#3d6bff 54%,#fa4616 62%) var(--gbn-x) 0/300% 100% border-box!important;border:2px solid transparent!important;color:#fff!important;transition:background-size .2s cubic-bezier(.2,.8,.3,1),color .12s!important;animation:gbn-edge 5s ease-in-out infinite alternate!important}
+html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .go,.gbn .offer u,.gbn .more,.gbn .cta){background:linear-gradient(90deg,#0021a5 78%,#0021a500) 0 0/0% 100% no-repeat border-box,linear-gradient(#fa4616,#fa4616) padding-box,linear-gradient(100deg,#fa4616 38%,#3d6bff 46%,#a9c1ff 50%,#3d6bff 54%,#fa4616 62%) var(--gbn-x) 0/300% 100% border-box!important;border:2px solid transparent!important;color:#fff!important;transition:background-size .2s cubic-bezier(.2,.8,.3,1),color .12s!important;animation:gbn-edge 5s ease-in-out 4 alternate!important}
 html[data-gbn=story] body :is(.gbm-hsub,.gbn .more){animation-iteration-count:2!important}
 html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch]) *{color:inherit!important}
 html[data-gbn] body [data-gbn-press]:is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .more,.gbn .cta),html[data-gbn] body [data-gbn-press] :is(.go,u){background-size:132% 100%,auto,300% 100%!important;color:#fff!important}
@@ -179,7 +179,7 @@ html[data-gbn=story] #gbn-hero::before{animation:gbn-read linear both;animation-
 #gbn-dock a:active{transform:scale(.94)}
 #gbn-dock svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 #gbn-dock a[aria-current]{color:#fff}
-#gbn-dock .pill{position:absolute;z-index:-1;left:4px;top:4px;bottom:4px;width:calc((100% - 8px)/5);border-radius:17px;border:2px solid transparent;background:linear-gradient(#0021a5,#0021a5) padding-box,linear-gradient(100deg,#3d6bff 40%,#fa4616 50%,#3d6bff 60%) var(--gbn-x) 0/300% 100% border-box;transform:translateX(calc(var(--i)*100%));animation:gbn-edge 5s ease-in-out infinite alternate}
+#gbn-dock .pill{position:absolute;z-index:-1;left:4px;top:4px;bottom:4px;width:calc((100% - 8px)/5);border-radius:17px;border:2px solid transparent;background:linear-gradient(#0021a5,#0021a5) padding-box,linear-gradient(100deg,#3d6bff 40%,#fa4616 50%,#3d6bff 60%) var(--gbn-x) 0/300% 100% border-box;transform:translateX(calc(var(--i)*100%));animation:gbn-edge 5s ease-in-out 4 alternate}
 #gbn-dock[data-i="-1"] .pill{display:none}
 html[data-gbn] #gbm-footer{padding-bottom:88px!important}
 /* ---- 6. page to page ---- (replaces embed e795bd67, outranks Wix's own transition rules) */
@@ -247,5 +247,8 @@ html[data-gbn][data-gbn] body :is(.rb-pill.rb-o,#z#z){background:#fa4616!importa
 html[data-gbn][data-gbn]{--gb-j:linear-gradient(#fa4616,#fa4616)}
 /* pages Wix serves at a 320 px phone width: keep Subscribe off the logo */
 @media(max-width:340px){html[data-gbn][data-gbn] body #gbm-mobile-shell a.gbm-hsub{padding-left:10px!important;padding-right:10px!important;font-size:14px!important;min-width:0!important;width:auto!important}}
+
+/* speed: skip drawing the lower front page until it is near the screen */
+#gbn-front :is(.shots,.offer){content-visibility:auto;contain-intrinsic-size:auto 380px}
 
 }

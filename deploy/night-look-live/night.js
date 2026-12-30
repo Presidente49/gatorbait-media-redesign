@@ -45,7 +45,7 @@ function day(x){return new Intl.DateTimeFormat('en-US',{timeZone:'America/New_Yo
 function paint(ps){var r=d.getElementById('gbn-front');if(!r||!ps||!ps.length)return;var sig=ps.map(function(p){return p.u}).join();if(r.dataset.s===sig)return;r.dataset.s=sig;
 if(C.lead&&!(C.leadUntil&&Date.now()>Date.parse(C.leadUntil))){var li=ps.findIndex(function(p){return p.u===C.lead});if(li>0){ps=ps.slice();ps.unshift(ps.splice(li,1)[0])}}
 ps.forEach(function(p){p.alt=p.alt||'Photo for: '+p.t});var L=ps[0];
-r.innerHTML='<a class="lead" href="'+L.u+'">'+pic(L,1200,1)+'<div class="cap"><h1>'+esc(L.t)+'</h1>'+AR+'</div></a>'+game()+
+r.innerHTML='<a class="lead" href="'+L.u+'">'+pic(L,W.innerWidth<700?800:1200,1)+'<div class="cap"><h1>'+esc(L.t)+'</h1>'+AR+'</div></a>'+game()+
 '<section class="news"><div class="sec"><h2>Latest Florida Gators news</h2></div><ul class="rows">'+ps.slice(1,7).map(function(p){return'<li><a href="'+p.u+'">'+pic(p,480)+'<div><h3>'+esc(p.t)+'</h3><span class="by">'+esc(p.by)+', '+day(p.d)+'</span></div></a></li>'}).join('')+'</ul></section>'+
 '<section class="shots"><div class="sec"><h2>More Gators stories</h2></div><div class="gal">'+ps.slice(7,13).map(function(p){return'<a href="'+p.u+'">'+pic(p,760)+'<h3>'+esc(p.t)+'</h3></a>'}).join('')+'</div></section>'+
 (Date.now()>Date.UTC(2027,0,1,5)?'':'<a class="offer glass" href="/pricing-plans?utm_source=site&utm_medium=night_offer&utm_campaign=holiday_sale_2026"><b>$49</b><span><strong>All Access for a year</strong><small>MEMBER49, through Dec. 31</small></span><u>Join</u></a>')}
@@ -63,8 +63,8 @@ if(!m)return null;var t=(d.querySelector('meta[property="og:title"]')||{}).conte
 return el('gbn-hero','figure',pic({k:m.k,f:m.f,alt:'Photo for: '+t},1200,1)+'<figcaption></figcaption>')}
 W.GBN={glide:glide,paint:paint,hero:hero,dock:dock,pic:pic,esc:esc,src:src,pos:pos,day:day,AR:AR,G:G};
 function boot(){var b=d.body;if(!b||b.__gbn)return;b.__gbn=1;
-if(type==='front'){b.insertBefore(el('gbn-front','div'),b.firstChild);if(D)paint(D.posts);else{try{paint(JSON.parse(sessionStorage.gbnf||'null'))}catch(e){}
-(function get(n){fetch('/blog-feed.xml').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){var p=feed(x);if(!p.length)throw 0;h.removeAttribute('data-gbn-old');paint(p);try{sessionStorage.gbnf=JSON.stringify(p)}catch(e){}}).catch(function(){if(n)setTimeout(get,800,n-1);else if(!d.querySelector('#gbn-front .lead'))h.setAttribute('data-gbn-old','')})})(2)}}
+if(type==='front'){b.insertBefore(el('gbn-front','div'),b.firstChild);if(D)paint(D.posts);else{try{paint(JSON.parse(Date.now()-(+localStorage.gbnt||0)<2592e5&&localStorage.gbnf||sessionStorage.gbnf||'null'))}catch(e){}
+(function get(n){(n===2&&W.GBN_FEED||fetch('/blog-feed.xml').then(function(r){if(!r.ok)throw 0;return r.text()})).then(function(x){var p=feed(x);if(!p.length)throw 0;h.removeAttribute('data-gbn-old');paint(p);try{sessionStorage.gbnf=JSON.stringify(p);localStorage.gbnf=sessionStorage.gbnf;localStorage.gbnt=Date.now()}catch(e){}}).catch(function(){if(n)setTimeout(get,800,n-1);else if(!d.querySelector('#gbn-front .lead'))h.setAttribute('data-gbn-old','')})})(2)}}
 if(type==='story'){var x=hero();if(x)b.insertBefore(x,b.firstChild)}
 b.insertBefore(dock(),b.firstChild);if(!D){keep();new MutationObserver(keep).observe(b,{childList:true,subtree:type==='page'})}}
 /* Wix and older embeds add parts late: keep our order and restyle the frosted section pages before they paint */

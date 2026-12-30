@@ -6,6 +6,8 @@ try{var q=/[?&]gbn=(on|off)/.exec(location.search);if(q)sessionStorage.gbn=q[1];
 var P=location.pathname.replace(/\/+$/,'')||'/',C=W.GBN_CFG||{};if(!D&&/^\/(checkout|cart-page|thank-you|pricing-plans\/(thank-you|payment|checkout)|account|profile|_)/.test(P))return;if(!D&&C.only&&!new RegExp(C.only).test(P))return;
 var type=D?'front':P==='/'?'front':/^\/post\//.test(P)?'story':'page';
 W.__GBM_VT__=1; /* takes over from the body fade in embed e795bd67 */
+/* older embeds declare layers too; first in the page wins, so claim first place whatever the embed order */
+if(d.head){var fl=d.createElement('style');fl.textContent='@layer gbn;';d.head.insertBefore(fl,d.head.firstChild)}
 function mark(){if(h.getAttribute('data-gbn')!==type)h.setAttribute('data-gbn',type)}mark();
 if(!D)new MutationObserver(mark).observe(h,{attributes:true,attributeFilter:['data-gbn']});
 /* Wix serves some pages at a 320 px viewport, which zooms them 22 percent: one scale for every page */

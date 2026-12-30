@@ -243,4 +243,9 @@ html[data-gbn][data-gbn] body :is(.gs-cta,#z#z) a:not(:first-of-type)::before,ht
 html[data-gbn][data-gbn] body :is(a.gbm-hsub,a.s-btn.pri,a.gs-btn,a.gg-si,a.rb-btn:not(.rb-line),a.rb-a.rb-p,a.gl-fbbtn,.b.alt,#gbm-renew-go,#gl-email button,button[data-hook=plan-cta],[data-hook=login-submit-button],#z#z),html[data-gbn][data-gbn] body :is(a.gbm-hsub,a.s-btn.pri,a.gs-btn,a.gg-si,a.rb-btn:not(.rb-line),a.rb-a.rb-p,a.gl-fbbtn,.b.alt,#gbm-renew-go,#gl-email button,button[data-hook=plan-cta],[data-hook=login-submit-button],#z#z) *{color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:800!important}
 html[data-gbn][data-gbn] body :is(.rb-pill.rb-o,#z#z){background:#fa4616!important;color:#fff!important}
 
+/* Join now: solid orange under the white letters */
+html[data-gbn][data-gbn]{--gb-j:linear-gradient(#fa4616,#fa4616)}
+/* pages Wix serves at a 320 px phone width: keep Subscribe off the logo */
+@media(max-width:340px){html[data-gbn][data-gbn] body #gbm-mobile-shell a.gbm-hsub{padding-left:10px!important;padding-right:10px!important;font-size:14px!important;min-width:0!important;width:auto!important}}
+
 }

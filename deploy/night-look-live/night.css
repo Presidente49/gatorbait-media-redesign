@@ -239,3 +239,7 @@ html[data-gbn] #gbm-footer{padding-bottom:0!important}
 /* second link in the sale strip (gift line) is text, not a button */
 html[data-gbn] body .gs-cta a+a,html[data-gbn] body .gs-cta a:not(:first-of-type){background:none!important;box-shadow:none!important;border:0!important;color:#b9ccff!important;text-decoration:underline!important;animation:none!important}
 html[data-gbn] body .gs-cta a:not(:first-of-type)::before,html[data-gbn] body .gs-cta a:not(:first-of-type)::after{display:none!important}
+/* no dark lettering on dark: front page Facebook card */
+html[data-gbn][data-gbn] body #gbm-live#gbm-live .gl-follow .gl-card :is(h2,h3,h4,p,span,small,li,.gl-fbtxt){color:#eef2fb!important;-webkit-text-fill-color:currentColor!important}
+html[data-gbn][data-gbn] body #gbm-live#gbm-live .gl-follow .gl-card a.gl-fblink,html[data-gbn][data-gbn] body #gbm-live#gbm-live .gl-follow .gl-card a.gl-fblink span{color:#a9c1ff!important}
+html[data-gbn][data-gbn] body #gbm-live#gbm-live .gl-follow .gl-card a.gl-fbbtn{background:#0021a5!important;color:#fff!important;border-color:#3d6bff!important}

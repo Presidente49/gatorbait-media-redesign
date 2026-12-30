@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask the Recruiting Desk harness</title><meta name="description" content="harness">
+<style>body{margin:0;background:#fff}#gbm-site-header{background:#0021A5;color:#fff;font:700 18px Barlow,Arial,sans-serif;padding:16px}#SITE_PAGES{padding:24px 16px;font:16px Barlow,Arial,sans-serif;color:#4a5570;border-top:1px dashed #c5ccdb}</style>
+</head><body>
+<!-- Local preview of the live layout: recruiting tracker (keep mode), then Ask the Recruiting Desk, then the section's story list.
+     The widget runs in mock mode here (canned answers, no backend). Add ?live=URL to point it at a running Worker instead. -->
+<div id="gbm-site-header">GatorBait Media (harness header)</div>
+<div id="SITE_CONTAINER"><div id="SITE_PAGES">The Recruiting section's story list starts here on the live page.</div></div>
+<script>
+  window.__GBM_RECRUIT_CFG__ = { force: 1, feed: '', keep: true };
+  var live = (location.search.match(/[?&]live=([^&]+)/) || [])[1];
+  window.__GBM_ASKRD__ = live ? { force: 1, url: decodeURIComponent(live) } : { force: 1, mock: 1 };
+</script>
+<script src="../../apps/ask-recruiting-desk/widget/ask-recruiting-desk.js"></script>
+<script src="../../sports-live/recruiting-tracker.js"></script>
+</body></html>

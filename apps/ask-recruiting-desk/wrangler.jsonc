@@ -1,0 +1,32 @@
+// Ask the Recruiting Desk. Deployed Dec. 9, 2026 to Cloudflare, switched off (ASK_ENABLED false, no API key). Deploy notes: README.md.
+// The Anthropic key is a secret (`wrangler secret put ANTHROPIC_API_KEY`); it never goes in this file.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ask-recruiting-desk",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "kv_namespaces": [
+    // Create with `npx wrangler kv namespace create ASK_KV` and paste the id here before the first deploy.
+    { "binding": "ASK_KV", "id": "7f4f594967164e87be36c5bdee8a3e3c" }
+  ],
+  "vars": {
+    // Closed until Jarvis flips this to "true" after the guarded embed check.
+    "ASK_ENABLED": "false",
+    // claude-sonnet-5-5 is the default. Low-cost switch: claude-haiku-5-5 (about 20x cheaper per token).
+    "MODEL": "claude-sonnet-5-5",
+    "MAX_OUTPUT_TOKENS": "400",
+    "RATE_LIMIT_PER_HOUR": "10",
+    // Questions per UTC day that may reach the model. 150 keeps even a month where every question misses the
+    // prompt cache and hits the 400-token cap under $100 (150 x 30 x ~$0.0205 = ~$92).
+    "DAILY_QUESTION_CEILING": "150",
+    "DATA_REPO": "Presidente49/gatorbait-media-redesign",
+    // Pin to the merge commit on main that holds the recruits.json to answer from.
+    "DATA_SHA": "cf9e87e7ea52bef53b6b7a501faaf52a3cf5d255",
+    "RSS_URL": "https://www.gatorbaitmedia.com/blog-feed.xml",
+    "ALLOWED_ORIGINS": "https://www.gatorbaitmedia.com,https://gatorbaitmedia.com",
+    "IP_HASH_SALT": "gbm-ask-recruiting-v1"
+  }
+}

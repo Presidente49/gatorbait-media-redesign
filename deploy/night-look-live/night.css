@@ -73,7 +73,7 @@ html[data-gbn] #gbm-lsb .tb[aria-pressed=true]{background:#0021a5!important;bord
 html[data-gbn] #gbm-lsb .tb[aria-pressed=true] *{color:#fff!important}
 /* main buttons: orange, a slow blue light along the edge, Florida blue floods in on press. Background layers only, so no extra elements and no layout change. */
 html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch]){border-radius:10px!important}
-html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .go,.gbn .offer u,.gbn .more,.gbn .cta){background:linear-gradient(90deg,#0021a5 78%,#0021a500) 0 0/0% 100% no-repeat border-box,linear-gradient(#fa4616,#fa4616) padding-box,linear-gradient(100deg,#fa4616 38%,#3d6bff 46%,#a9c1ff 50%,#3d6bff 54%,#fa4616 62%) var(--gbn-x) 0/300% 100% border-box!important;border:2px solid transparent!important;color:#0b0d12!important;transition:background-size .2s cubic-bezier(.2,.8,.3,1),color .12s!important;animation:gbn-edge 5s ease-in-out infinite alternate!important}
+html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .go,.gbn .offer u,.gbn .more,.gbn .cta){background:linear-gradient(90deg,#0021a5 78%,#0021a500) 0 0/0% 100% no-repeat border-box,linear-gradient(#fa4616,#fa4616) padding-box,linear-gradient(100deg,#fa4616 38%,#3d6bff 46%,#a9c1ff 50%,#3d6bff 54%,#fa4616 62%) var(--gbn-x) 0/300% 100% border-box!important;border:2px solid transparent!important;color:#fff!important;transition:background-size .2s cubic-bezier(.2,.8,.3,1),color .12s!important;animation:gbn-edge 5s ease-in-out infinite alternate!important}
 html[data-gbn=story] body :is(.gbm-hsub,.gbn .more){animation-iteration-count:2!important}
 html[data-gbn] body :is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch]) *{color:inherit!important}
 html[data-gbn] body [data-gbn-press]:is(.gbm-hsub,.sh-cta,.sh-join,.rb-p,.gl-fbbtn,.gs-cta a,a.s-btn.pri,.gg-si,.rb-btn:not(.rb-line),[data-hook=login-submit-button],#gbm-renew-go,.b.alt,#gbm-live form button,[data-hook=plan-cta] button,button[data-hook*=plan],[data-hook*=PlanCta] button,[class*=btn-p],a[class*=watch],.gbn .more,.gbn .cta),html[data-gbn] body [data-gbn-press] :is(.go,u){background-size:132% 100%,auto,300% 100%!important;color:#fff!important}
@@ -114,7 +114,7 @@ html[data-gbn=page] :is(#SITE_CONTAINER,#gbm-band){transition:opacity .18s ease-
 #gbn-front .lead .ph{height:112.8vw;max-height:58svh}
 #gbn-front .lead .cap{position:absolute;left:12px;right:12px;bottom:12px;padding:14px 14px 14px 16px;border-radius:16px;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;align-items:center;background:#070c1dbd;border:1px solid #ffffff2e;box-shadow:inset 0 1px 0 #ffffff33;-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
 #gbn-front h1{font-size:28px;line-height:1.05;color:#fff}
-.gbn .go{width:44px;height:44px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#0b0d12}
+.gbn .go{width:44px;height:44px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff}
 .gbn .go svg{width:22px;height:22px}
 .gbn .glass{background:var(--glass);border:1px solid var(--line);border-radius:16px;box-shadow:inset 0 1px 0 #ffffff1f}
 /* game card */
@@ -167,7 +167,7 @@ html[data-gbn=story] #gbn-hero::before{animation:gbn-read linear both;animation-
 .gbn .offer b{font:800 40px/1 "Barlow Condensed",Barlow,sans-serif;color:#fff}
 .gbn .offer strong{display:block;font:700 18px/1.15 Barlow,sans-serif}
 .gbn .offer small{display:block;font:500 14px/1.3 Barlow,sans-serif;color:var(--mute);margin-top:2px}
-.gbn .offer u{text-decoration:none;display:grid;place-items:center;height:44px;padding:0 18px;border-radius:10px;background:var(--orange);color:#0b0d12;font:800 16px/1 Barlow,sans-serif}
+.gbn .offer u{text-decoration:none;display:grid;place-items:center;height:44px;padding:0 18px;border-radius:10px;background:var(--orange);color:#fff;font:800 16px/1 Barlow,sans-serif}
 /* story photo */
 #gbn-hero{display:block;margin:0 auto;max-width:1100px;position:relative}
 #gbn-hero .ph{height:112.8vw;max-height:58svh;view-transition-name:gbn-photo}
@@ -239,4 +239,8 @@ html[data-gbn] #gbm-footer{padding-bottom:0!important}
 /* second link in the sale strip (gift line) is text, not a button */
 html[data-gbn][data-gbn] body :is(.gs-cta,#z#z) a+a,html[data-gbn][data-gbn] body :is(.gs-cta,#z#z) a:not(:first-of-type){background:none!important;box-shadow:none!important;border:0!important;color:#b9ccff!important;text-decoration:underline!important;animation:none!important}
 html[data-gbn][data-gbn] body :is(.gs-cta,#z#z) a:not(:first-of-type)::before,html[data-gbn][data-gbn] body :is(.gs-cta,#z#z) a:not(:first-of-type)::after{display:none!important}
+/* Brenden, Dec. 30: no dark letters on orange. White, bold, everywhere. */
+html[data-gbn][data-gbn] body :is(a.gbm-hsub,a.s-btn.pri,a.gs-btn,a.gg-si,a.rb-btn:not(.rb-line),a.rb-a.rb-p,a.gl-fbbtn,.b.alt,#gbm-renew-go,#gl-email button,button[data-hook=plan-cta],[data-hook=login-submit-button],#z#z),html[data-gbn][data-gbn] body :is(a.gbm-hsub,a.s-btn.pri,a.gs-btn,a.gg-si,a.rb-btn:not(.rb-line),a.rb-a.rb-p,a.gl-fbbtn,.b.alt,#gbm-renew-go,#gl-email button,button[data-hook=plan-cta],[data-hook=login-submit-button],#z#z) *{color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:800!important}
+html[data-gbn][data-gbn] body :is(.rb-pill.rb-o,#z#z){background:#fa4616!important;color:#fff!important}
+
 }

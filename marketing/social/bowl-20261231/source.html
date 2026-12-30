@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800;900&family=Barlow:wght@600;700&display=swap" rel="stylesheet">
+<style>
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#05070d;color:#fff;font-family:"Barlow Condensed",Arial Narrow,sans-serif}
+.ph{position:absolute;inset:0;background:url("https://static.wixstatic.com/media/16b519_67bf838abd244d9f834b0dd793334932~mv2.jpg/v1/fill/w_1620,h_1920,al_c,q_85/p.jpg") 58% 0/cover;transform:scale(1.18);animation:zoom 9s ease-out forwards;filter:saturate(1.1)}
+@keyframes zoom{to{transform:scale(1.02)}}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,#05070d00 30%,#05070dd9 58%,#05070d 78%)}
+.wipe{position:absolute;inset:0;background:#05070d;animation:wipe 1s cubic-bezier(.7,0,.2,1) .15s forwards;transform-origin:top}
+@keyframes wipe{to{transform:scaleY(0)}}
+.beam{position:absolute;left:-40%;top:0;bottom:0;width:30%;background:linear-gradient(100deg,#fff0,#ffffff38,#fff0);transform:skewX(-18deg);animation:beam 1.3s ease-in 1.1s forwards;opacity:.9}
+@keyframes beam{to{left:130%}}
+.box{position:absolute;left:70px;right:70px;bottom:210px}
+.k{display:inline-block;font:800 44px/1 "Barlow Condensed";letter-spacing:.22em;padding:16px 26px;border-radius:999px;border:3px solid transparent;background:linear-gradient(#0a0e1a,#0a0e1a) padding-box,conic-gradient(from var(--a),#ff6a00,#ffd0a8,#2f5bff,#9db7ff,#ff6a00) border-box;animation:spin 3s linear infinite,up .6s cubic-bezier(.2,.8,.2,1) 1.3s both}
+@keyframes spin{to{--a:360deg}}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+h1{font:900 236px/.84 "Barlow Condensed";text-transform:uppercase;margin:34px 0 0;letter-spacing:-.01em}
+h1 span{display:block;overflow:hidden}
+h1 i{display:block;font-style:normal;transform:translateY(110%);animation:rise .7s cubic-bezier(.2,.9,.2,1) forwards}
+h1 span:nth-child(1) i{animation-delay:1.7s}
+h1 span:nth-child(2) i{animation-delay:1.95s;font-size:96px;line-height:1.25;color:#ff6a00;letter-spacing:.3em}
+h1 span:nth-child(3) i{animation-delay:2.2s}
+@keyframes rise{to{transform:none}}
+.bar{height:8px;margin:38px 0 34px;background:linear-gradient(90deg,#ff6a00,#2f5bff);transform:scaleX(0);transform-origin:left;animation:grow .8s cubic-bezier(.7,0,.2,1) 2.8s forwards;border-radius:8px}
+@keyframes grow{to{transform:scaleX(1)}}
+.w{display:flex;gap:22px;flex-wrap:wrap}
+.w b{font:800 62px/1 "Barlow Condensed";letter-spacing:.06em;padding:20px 30px;border-radius:22px;background:#ffffff1f;border:2px solid #ffffff52;backdrop-filter:blur(18px);opacity:0;animation:up .5s cubic-bezier(.2,.8,.2,1) both}
+.w b:nth-child(1){animation-delay:3.2s}.w b:nth-child(2){animation-delay:3.4s}.w b:nth-child(3){animation-delay:3.6s}
+.logo{position:absolute;left:70px;top:80px;font:900 78px/1 "Barlow Condensed";letter-spacing:.01em;opacity:0;animation:up .6s ease 1.1s both}
+.logo em{font-style:normal;color:#ff6a00}
+.cr{position:absolute;right:70px;bottom:120px;left:70px;font:600 30px/1.2 Barlow,Arial;color:#c9d4ee;opacity:0;animation:up .6s ease 4.2s both;display:flex;justify-content:space-between}
+</style></head><body>
+<div class="ph"></div><div class="sh"></div><div class="wipe"></div><div class="beam"></div>
+<div class="logo">GATOR<em>BAIT</em></div>
+<div class="box">
+<div class="k">RELIAQUEST BOWL</div>
+<h1><span><i>Florida</i></span><span><i>VS</i></span><span><i>Nebraska</i></span></h1>
+<div class="bar"></div>
+<div class="w"><b>THURSDAY</b><b>NOON ET</b><b>ESPN</b></div>
+</div>
+<div class="cr"><span>gatorbaitmedia.com</span><span>Photo: Chris Spears, GatorBait Media</span></div>
+</body></html>

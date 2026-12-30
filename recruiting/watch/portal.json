@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-30T18:41:08.025Z",
+ "generatedAt": "2026-12-30T19:02:04.279Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators Reach for TRANSFER PORTAL Glory as Jon Sumrall TARGETS Elite Talent? | Florida Gators",
+   "outlet": "fox61.com (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZ05TdDJEVlhMdWVBMWYtUkp6UDVEQjRUVzJRSWFNM2tsMDJBMERHV19Qa0RYMEhORDMtOVhEeFBuWmFrU1hlSEsyd2NLWEVGV1ZUY1FJWjBtdzlUczlubFplQ1VNS0k2YlpXMkJJMXNucjg1dFktWW9DSzFnT3lNMldyUlhyd1g1YllTdVJWb2xaZzU1UThhWnp5X2l0cV9MdkpQYjRBaklOZzRSWGhFd2pmLU9rclNNWVNEc3RMZ2s1dl9tWFE3LTk2RW1Zd1JLRUZSTWlhazZpd3B0N2lLelVMZGpDODBUNUF0dllicXdNNGQ0QXlzbWNvTjRlWkxCT0ZrYkdJQWxxQUFZa2lfbVg1MHo0dEdkZFQ1TEtmenhUYmQyaWw2RnpDMEZzbTIxd2J0c0hMU1NmSzJ4?oc=5",
+   "publishedAt": "2026-12-30T18:49:00.000Z",
+   "firstSeenAt": "2026-12-30T19:02:04.279Z",
+   "confirmation": "tip",
+   "summary": "fox61.com (via Google News): \"Florida Gators Reach for TRANSFER PORTAL Glory as Jon Sumrall TARGETS Elite Talent? | Florida Gators\" (1:49 p.m. Dec. 30). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_commit_in",
    "sport": "football",
@@ -1410,13 +1422,26 @@
  ],
  "headlines": [
   {
-   "title": "Florida Gators Defense Should CARRY Team to Success in 2027 After Transfer Portal Moves",
-   "outlet": "KREM",
+   "title": "Florida Gators Reach for TRANSFER PORTAL Glory as Jon Sumrall TARGETS Elite Talent? | Florida Gators",
+   "outlet": "fox61.com",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPOXI4U2tuTzBQS3BaODN4dXdrdVRLRDcySUtvbVZUSkxfanQyWTFqTWdHX1BLOXhCaVpLdzNrd29jOHJCQXAwa1RlNmVqSVZUM0dfVkpvZjJyTXZKcF9FZHRNblgtT0FOU0dOV0ptRTdCUUpyQmJrQS1xWjFIZUZQakxBS2xOVElLMWgzMG50Zk95akJqb1EzTEtSSDNKV1phTnpwZHRKazU1eDNpV1F3bV8xY2F1akU0RXhOYTdORTRBREhhMkVjdk93TEFmTFhXczd5S3c3Z25iTk5NRTVFbndSRU9MSnRfaFc1MElOQVJrNFBwQmtMdUtnMldCUkNScUtCZzdFTWhxa1JJQlpfa3NKS1ZYNXpVdHJEanZSSXNHLXB2bGdzNUE3WWhTUQ?oc=5",
-   "publishedAt": "2026-12-30T18:31:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZ05TdDJEVlhMdWVBMWYtUkp6UDVEQjRUVzJRSWFNM2tsMDJBMERHV19Qa0RYMEhORDMtOVhEeFBuWmFrU1hlSEsyd2NLWEVGV1ZUY1FJWjBtdzlUczlubFplQ1VNS0k2YlpXMkJJMXNucjg1dFktWW9DSzFnT3lNMldyUlhyd1g1YllTdVJWb2xaZzU1UThhWnp5X2l0cV9MdkpQYjRBaklOZzRSWGhFd2pmLU9rclNNWVNEc3RMZ2s1dl9tWFE3LTk2RW1Zd1JLRUZSTWlhazZpd3B0N2lLelVMZGpDODBUNUF0dllicXdNNGQ0QXlzbWNvTjRlWkxCT0ZrYkdJQWxxQUFZa2lfbVg1MHo0dEdkZFQ1TEtmenhUYmQyaWw2RnpDMEZzbTIxd2J0c0hMU1NmSzJ4?oc=5",
+   "publishedAt": "2026-12-30T18:49:00.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators Christmas Wish List on the Offensive Side of the Ball - Cooper Cousins Transfer?",
+   "outlet": "newscentermaine.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONkprR2NsZlduMkdkVXZfclJ3Nk9XMExITXBQX0FiWXFpOHc3dFY3ZGF4OC1RUlFaOTlLcFZNUFd0UEVmcWZfbE40dU5qbktQS3BqS0JNTmQzV0psY01MdlVSa0k3WjFYaGduX0pTNTJFc3VuTWo3Q2pyUkswZExqOGtvQ0RuXzFyZHVwXzVRWnpPUHpoaS1UZWE0WDhsZkxmRWdVd2FianBMekFVV1p5dTJaQUdYY2R2QjZmOGtyRUFTSVExaHRyVHpJOG41QTZzbnRTSkZEMXhGUmdYN3ZGOGpRamMzLVFWZ2Ffdmp1amdNNGlWSFRiZTJ0WEdLUHJsV1lEeE41TVFNSFFvMlVkLXlSdDU5M3BkUzhkdkRESHZsaGtXQlhVSGlTekpCd19vMHpiSXRjaldSSmMyeDhNdlpmaw?oc=5",
+   "publishedAt": "2026-12-30T18:37:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1488,19 +1513,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "LJ McCray, ex-No. 20 recruit, enters portal after 14-tackle season at Florida",
-   "outlet": "懂球帝",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JaG41U0FhcnJxUWExZjRzTnZLbEFpSW1fSU5MM2hWODlYbjJEbDRkLTl5WXFzNEtZREV2ck9sU3Bhb040U0xMNHpULTZIYUE?oc=5",
-   "publishedAt": "2026-12-30T02:32:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida 'Instant Favorite' To Land Elite Transfer Portal Target",
    "outlet": "roundtable.io",
    "via": "Google News",
@@ -1563,19 +1575,6 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Column: Why Florida is a program to watch for USC EDGE Luke Wafle if he enters NCAA Transfer Portal",
-   "outlet": "247Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZGxEd245N0xHYnNzYjdCS1RqY1A2b205QXdUNzV5di1TWUE1UWc0a2pwOUxlSWVDRHVvQWpLbVVIc1lYeGFvX2pYcGNKWnBmMVJybWt1YkxnVEN2VmJlSEhmUzAwT0xsdlY4dGxSMTlOd0phVFRiRjZ4REJuaTdaaUxNbmI5NmtUcGF0ZUd4UHF6VXlJM1pERW9nQVI4Qm9lNmVjZ2dTZ3NTS21ubHB2cDJ2ZmRGUkZja3l4SVpObjF5UDJ6d2F6STduWDdVMVU1U3dIMg?oc=5",
-   "publishedAt": "2026-12-29T16:38:55.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Luke Wafle",
    "confirmation": "tip"
   },
   {
@@ -1712,6 +1711,6 @@
  "counts": {
   "portal_entry_out": 91,
   "portal_commit_in": 10,
-  "portal_target": 15
+  "portal_target": 16
  }
 }

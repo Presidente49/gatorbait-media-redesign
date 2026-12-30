@@ -2,7 +2,7 @@
    * Same contract as the other layouts: the issue JSON holds every word and number, this file lays them out. Built only for this edition
    * (build-magazine.mjs, MAG_VARIANT=rulebook) on the shared runtime (mount, routing, safeUrl) with its own stylesheet, so it carries none
    * of the football pregame code. A story links its post once from the headline and once from the button. Crops use a focal point per photo. */
-  function rbArt(u) { return /^https:\/\/(?:cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/creative\/[A-Za-z0-9._\/-]+\.(?:jpg|webp|png)$/.test(u || '') ? u : ''; } // a function, not a var: the shared runtime mounts before this file's vars would be set
+  function rbArt(u) { return /^https:\/\/static\.wixstatic\.com\/media\/d3cfa5_[0-9a-f]{32}~mv2\.jpg\/v1\/fill\/[a-z0-9_,]+\/[a-z0-9.-]+\.jpg$/.test(u || '') || /^https:\/\/(?:cdn|fastly)\.jsdelivr\.net\/gh\/Presidente49\/gatorbait-media-redesign@[0-9a-f]{40}\/assets\/creative\/[A-Za-z0-9._\/-]+\.(?:jpg|webp|png|avif)$/.test(u || '') ? u : ''; } // a function, not a var: the shared runtime mounts before this file's vars would be set
   function pgStop() {} // shared lifecycle hook: this edition starts no timer
   function rbHref(u) { u = text(u, 400); return u.charAt(0) === '#' ? u : /^https:\/\/www\.youtube\.com\/@TheBuddyMartinShow(?:\/|$)/.test(u) ? u : safeUrl(u); }
   function rbImg(img, ratio, sizes, widths) {
@@ -22,10 +22,14 @@
   }
   function rbCover(D) {
     var C = D.cover, I = C.image, set = list(I.srcset, 4).filter(function (x) { return rbArt(x[0]); }), src = rbArt(I.src);
-    var toc = [['rb-bill', D.bill.author, D.bill.nav], ['rb-buddy', D.buddy.writer, D.buddy.nav], ['rb-franz', D.franz.writer, D.franz.nav], ['rb-hoops', D.hoops.label, D.hoops.nav], ['rb-back', D.back.kicker, D.back.nav], ['rb-bowls', D.bowls.kicker, D.bowls.nav]];
-    return '<section class="rb-cover" id="rb-cover"><a class="rb-art" href="' + esc(rbHref(C.ctaUrl)) + '"><img src="' + esc(src) + '" srcset="' + esc(set.map(function (x) { return x[0] + ' ' + x[1] + 'w'; }).join(', ')) + '" sizes="(max-width: 899px) min(100vw, 620px), 520px" width="1600" height="2000" alt="' + esc(text(I.alt, 400)) + '" loading="eager" fetchpriority="high" decoding="async"></a>' +
-      '<div class="rb-open"><div class="rb-glass rb-say"><p class="rb-k">' + esc(text(C.kicker, 40)) + '</p><h1>' + esc(text(C.open, 80)) + '</h1><p class="rb-dek">' + esc(text(C.dek, 400)) + '</p>' + rbBtn(C.ctaUrl, C.cta) + '</div>' +
+    var toc = [['rb-poem', D.poem.kicker, D.poem.nav], ['rb-buddy', D.buddy.writer, D.buddy.nav], ['rb-bill', D.bill.kicker, D.bill.nav], ['rb-franz', D.franz.writer, D.franz.nav], ['rb-hoops', D.hoops.label, D.hoops.nav], ['rb-back', D.back.kicker, D.back.nav], ['rb-bowls', D.bowls.kicker, D.bowls.nav]];
+    return '<section class="rb-cover" id="rb-cover"><a class="rb-art" href="' + esc(rbHref(C.ctaUrl)) + '"><picture>' + (I.avif ? '<source type="image/avif" srcset="' + esc(set.map(function (x) { return x[0].replace(/webp$/, 'avif') + ' ' + x[1] + 'w'; }).join(', ')) + '" sizes="(max-width: 899px) min(100vw, 620px), 520px">' : '') + '<img src="' + esc(src) + '" srcset="' + esc(set.map(function (x) { return x[0] + ' ' + x[1] + 'w'; }).join(', ')) + '" sizes="(max-width: 899px) min(100vw, 620px), 520px" width="1600" height="2000" alt="' + esc(text(I.alt, 400)) + '" loading="eager" fetchpriority="high" decoding="async"></picture></a>' +
+      '<div class="rb-open"><div class="rb-glass rb-say"><p class="rb-k">' + esc(text(C.kicker, 40)) + '</p><h1>' + esc(text(C.open, 80)) + '</h1><p class="rb-dek">' + esc(text(C.dek, 400)) + '</p>' + rbBtn(C.ctaUrl, C.cta) + (I.credit ? '<p class="rb-cr">' + esc(text(I.credit, 160)) + '</p>' : '') + '</div>' +
       '<nav class="rb-toc" aria-labelledby="rb-toc-t"><h2 id="rb-toc-t">' + esc(text(D.contents.label, 40)) + '</h2><ul>' + toc.map(function (t) { return '<li><a href="#' + t[0] + '"><b>' + esc(text(t[1], 60)) + '</b><span>' + esc(text(t[2], 100)) + '</span></a></li>'; }).join('') + '</ul></nav></div></section>';
+  }
+  function rbPoem(P) {
+    return '<section class="rb-poem" id="rb-poem"><div class="rb-ph">' + rbImg(P.image, [2, 1], '100vw', [480, 800, 1200, 1600]) + '</div><div class="rb-cp"><p class="rb-k">' + esc(text(P.kicker, 40)) + '</p><h2>' + esc(text(P.title, 80)) + '</h2>' + rbBy(P) +
+      '<div class="rb-verse">' + list(P.stanzas, 14).map(function (s) { return '<p>' + list(s, 8).map(function (l) { return '<span>' + esc(text(l, 90)) + '</span>'; }).join(' ') + '</p>'; }).join('') + '</div><p class="rb-cr">' + esc(text(P.note, 120)) + ' ' + esc(text(P.image.credit, 120)) + '</p></div></section>';
   }
   function rbBill(B) {
     return '<section class="rb-bill rb-pale" id="rb-bill"><header><div><p class="rb-k">' + esc(text(B.kicker, 40)) + '</p><h2>' + esc(text(B.title, 120)) + '</h2>' + rbBy(B) + '</div><dl class="rb-vote">' + list(B.vote, 2).map(function (v) { return '<div class="rb-glass"><dt>' + esc(v[1]) + '</dt><dd>' + esc(v[0]) + '</dd></div>'; }).join('') + '</dl></header>' +
@@ -56,7 +60,7 @@
   }
   function renderRulebook(D) {
     var J = D.join, F = D.foot;
-    return '<div class="rb"><header class="rb-mast"><a href="/">GatorBait <b>Magazine</b></a><p>' + esc(text(D.issue.date, 60)) + '</p></header>' + rbCover(D) + rbBill(D.bill) + rbBuddy(D.buddy) + rbFranz(D.franz) + rbHoops(D.hoops) + rbBack(D.back) + rbBowls(D.bowls) +
+    return '<div class="rb"><header class="rb-mast"><a href="/">GatorBait <b>Magazine</b></a><p>' + esc(text(D.issue.date, 60)) + '</p></header>' + rbCover(D) + rbPoem(D.poem) + rbBuddy(D.buddy) + rbBill(D.bill) + rbFranz(D.franz) + rbHoops(D.hoops) + rbBack(D.back) + rbBowls(D.bowls) +
       '<section class="rb-join" id="rb-join"><div class="rb-glass"><h2>' + esc(text(J.title, 60)) + '</h2><p>' + esc(text(J.offer, 200)) + '</p>' + rbBtn(J.url, J.cta) + '</div></section>' +
       '<footer class="rb-foot"><nav aria-label="' + esc(text(F.label, 40)) + '">' + list(F.links, 6).map(function (l) { return '<a href="' + esc(rbHref(l[1])) + '">' + esc(text(l[0], 40)) + '</a>'; }).join('') + '</nav><p>' + esc(text(F.staff, 300)) + '</p></footer></div>';
   }

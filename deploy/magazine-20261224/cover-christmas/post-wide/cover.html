@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:BC;font-weight:800;src:url(BarlowCondensed-800.ttf)}@font-face{font-family:BC;font-weight:700;src:url(BarlowCondensed-700.ttf)}
+@font-face{font-family:B;font-weight:500;src:url(Barlow-500.woff2)}@font-face{font-family:B;font-weight:700;src:url(Barlow-700.woff2)}
+*{box-sizing:border-box;margin:0}body{background:#222;color:#fff;font-family:B}
+.c{position:relative;overflow:hidden;background:#0021a5;margin-bottom:30px}
+#cover{width:1600px;height:2000px}#share{width:1200px;height:675px}
+.c>*{position:absolute}canvas{left:0;top:0;width:100%;height:100%}
+
+.bg{background:url(bud.jpg) no-repeat}
+/* Buddy Martin's own photo at its own proportions; nothing in it is retouched */
+#cover .bg{left:0;top:190px;width:1600px;height:1500px;background-size:2000px 1500px;background-position:-335px 0;-webkit-mask:linear-gradient(180deg,transparent 0,#000 130px)}
+#cover .sky{left:0;top:-60px;width:1600px;height:400px;background:url(bud.jpg) -335px 0/2000px 1500px;filter:blur(46px) saturate(1.2);transform:scale(1.2)}
+#cover .t{inset:0;background:linear-gradient(180deg,rgba(0,26,150,.96) 0,rgba(0,30,165,.86) 12%,rgba(0,30,165,.3) 21%,rgba(0,20,120,0) 28%)}
+#cover .b{inset:0;background:linear-gradient(180deg,rgba(0,14,90,0) 57%,rgba(0,20,125,.62) 66%,rgba(0,18,112,.985) 76%,rgba(0,10,70,1) 100%)}
+#cover .bar{left:64px;right:64px;top:26px;display:flex;justify-content:space-between;font:700 54px/1 BC;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-shadow:0 2px 10px rgba(0,8,60,.6)}
+#cover .bar b{color:#ffb39a}
+#cover .who{top:1850px;left:0;width:1600px;text-align:center}#cover .who b{display:block;font:800 78px/1 BC;letter-spacing:.01em}#cover .who span{display:block;margin-top:12px;font:700 42px/1.1 B;color:#ffc4b0;text-shadow:0 2px 10px rgba(0,8,60,.8)}
+#cover .rule{left:796px;top:1812px;width:6px;height:130px;background:#ff5f08;border-radius:3px}
+#cover .cr{right:22px;writing-mode:vertical-rl;font:500 25px/1 B;color:#fff;text-shadow:0 0 8px #001a80,0 0 3px #001a80,0 0 2px #001a80}
+#share .bg{inset:0;background-size:1200px 900px;background-position:0 -70px}
+#share .t{inset:0;background:linear-gradient(90deg,rgba(0,20,125,.98) 0,rgba(0,26,150,.94) 30%,rgba(0,30,165,.4) 43%,rgba(0,20,120,0) 54%),linear-gradient(0deg,rgba(0,10,70,.6),rgba(0,10,70,0) 26%)}
+#share .bar{left:46px;top:40px;font:700 32px/1 BC;letter-spacing:.08em;text-transform:uppercase}#share .bar b{color:#ffb39a;display:block;margin-top:8px}
+#share .dek{text-wrap:balance;left:48px;top:420px;width:440px;font:500 32px/1.22 B;text-shadow:0 2px 10px rgba(0,8,60,.7)}
+#share .cr{right:16px;bottom:12px;font:500 17px/1 B;text-shadow:0 0 6px #001a80,0 0 3px #001a80}
+#cover .cr{top:560px}#share .cr{bottom:auto;top:16px}</style><script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<div class=c id=share><div class=bg></div><div class=t></div><canvas id=s></canvas><div class=bar>GatorBait Magazine <b>Dec. 24, 2026</b></div>
+<div class=dek>’Twas the night before Christmas, and all through The Swamp</div><div class=cr>Photo courtesy of Buddy Martin</div></div>
+<script type=module src=cover.js></script>

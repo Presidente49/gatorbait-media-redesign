@@ -20,7 +20,8 @@ One packet, one finished choice for each line, not a menu:
 
 ## Thumbnail rules for YouTube (on top of the thumbnail skill)
 
-- Show name in one plate. Hook in five words or fewer. A question beats a label ("Who ya got?" beats "Bowl picks").
+- **Buddy Martin Show thumbnails carry the real show logo** (orange "buddy", glasses, blue "martin"; Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg`) on a white rounded plate, top left. Never redraw it, recolor it or replace it with typed words.
+- Other shows: show name in one plate. Hook in five words or fewer. A question beats a label ("Who ya got?" beats "Bowl picks").
 - A live show says it is live and when: a red dot and the time, with the time zone.
 - White and orange on black. One real cleared photo, Chris Spears first. No generated or altered people. No UF logos as art.
 - Keep words and the credit out of the bottom-right corner; YouTube covers it with the time stamp.

@@ -22,6 +22,8 @@ Not found: any guidance specific to sports talk shows, or 2026 rules for chapter
 | Dec. 30, 2026 | Show thumbnail, first try said "GatorBait Live / Bowl Picks" | "It's the Buddy Martin show reference, best thumbnails for YouTube 2026, 2027" | Use the real show name. Research current practice before making it. Hook question plus a live badge. |
 | Dec. 30, 2026 | Second try: "The Buddy Martin Show / Who ya got? / Live 7 PM ET" | "Your YouTube studio is the best." | Keep this pattern: show plate, three-word hook, red live dot with time, one action photo, credit top right. Source in `marketing/youtube/show-20261230`. |
 
+| Dec. 30, 2026 | Third try, after "Go look for the Buddy Martin show brand that we have. It's logo we've had forever" | (same) | The show has a logo and it goes on every show thumbnail. Look for existing brand assets before typing a name. It is in `deploy/yt-art-20261204` and Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed`. |
+
 ## Results log
 
 Add one line per test or show: date, video, what changed, what happened.

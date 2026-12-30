@@ -68,7 +68,7 @@ export function buildSportsEvent(game, { venueByEventId = {}, standalone = false
     eventStatus: 'https://schema.org/EventScheduled',
     homeTeam: game.home ? florida : opponent,
     awayTeam: game.home ? opponent : florida,
-    sameAs: `https://www.espn.com/college-football/game/_/gameId/${game.eventId}`,
+    // No sameAs to ESPN: Brenden, Dec. 18, 2026, nothing leaves the site. The ESPN event id stays in @id only; the source is credited as text.
   };
   if (standalone) { ev.sport = 'American Football'; ev.organizer = SEC; }
   if (game.home) ev.location = standalone ? HOME_VENUE : { '@id': VENUE_ID };
@@ -126,7 +126,7 @@ export function buildHomepageGraph({ posts, scoreboard, now = new Date(), storyL
   const graph = [
     { '@type': 'NewsMediaOrganization', '@id': ORG_ID, name: 'GatorBait Media', url: `${SITE}/`, foundingDate: '1980', sameAs: ['https://www.youtube.com/channel/UCtR8b1sKFuwaRjKy5BiXRvA', 'https://www.facebook.com/thebuddymartinshow', 'https://x.com/buddyshow'] },
     { '@type': 'WebSite', '@id': SITE_ID, url: `${SITE}/`, name: 'GatorBait Media', publisher: { '@id': ORG_ID } },
-    { '@type': 'SportsTeam', '@id': TEAM_ID, name: 'Florida Gators', alternateName: 'Florida', sport: 'American Football', memberOf: { '@id': SEC_ID }, url: 'https://floridagators.com/', subjectOf: { '@id': `${SITE}/#webpage` } },
+    { '@type': 'SportsTeam', '@id': TEAM_ID, name: 'Florida Gators', alternateName: 'Florida', sport: 'American Football', memberOf: { '@id': SEC_ID }, subjectOf: { '@id': `${SITE}/#webpage` } },
     SEC,
     HOME_VENUE,
     { '@type': 'CollectionPage', '@id': `${SITE}/#webpage`, url: `${SITE}/`, name: 'GatorBait Media | Florida Gators News, Recruiting & Analysis', isPartOf: { '@id': SITE_ID }, about: { '@id': TEAM_ID }, dateModified: now.toISOString(), mainEntity: { '@type': 'ItemList', name: 'Latest Florida Gators stories', itemListOrder: 'https://schema.org/ItemListOrderDescending', itemListElement: stories.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: articleStub(p) })) } },
@@ -170,8 +170,17 @@ const REQUIRED = {
   NewsArticle: ['headline', 'datePublished', 'author'],
   NewsMediaOrganization: ['name', 'url'], WebSite: ['url', 'name'], SportsTeam: ['name'], CollectionPage: ['url', 'mainEntity'], ItemList: ['itemListElement'],
 };
+// Brenden, Dec. 18, 2026: nothing leaves the site. A graph may name only our own pages, schema.org terms, our media host
+// and our own social profiles; ESPN, FloridaGators.com and any other outside host fails validation.
+const OWN_HOSTS = /^(www\.gatorbaitmedia\.com|gatorbaitmedia\.com|schema\.org|static\.wixstatic\.com|www\.youtube\.com|www\.facebook\.com|x\.com|www\.instagram\.com)$/;
+function outsideHosts(n, found = []) {
+  if (typeof n === 'string') { const m = n.match(/^https?:\/\/([^/?#]+)/i); if (m && !OWN_HOSTS.test(m[1].toLowerCase())) found.push(m[1]); }
+  else if (n && typeof n === 'object') Object.values(n).forEach((v) => outsideHosts(v, found));
+  return found;
+}
 export function validate(doc) {
   const errors = [];
+  for (const h of new Set(outsideHosts(doc))) errors.push(`outside host in graph: ${h}`);
   const nodes = doc['@graph'] ? doc['@graph'] : [doc];
   if (doc['@context'] !== 'https://schema.org') errors.push('missing @context');
   const walk = (n, path) => {

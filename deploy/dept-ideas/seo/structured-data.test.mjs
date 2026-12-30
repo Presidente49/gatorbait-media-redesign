@@ -21,14 +21,15 @@ test('real inputs load and validate as a whole graph', () => {
   for (const ref of ['#sec', '#ben-hill-griffin-stadium', '#florida-gators']) assert.ok(ids.has(`https://www.gatorbaitmedia.com/${ref}`), `${ref} node present for @id references`);
 });
 
-test('every scheduled game becomes a SportsEvent with ESPN id, teams and a status', () => {
+test('every scheduled game becomes a SportsEvent with an ESPN-derived id, teams and a status, and no outside link', () => {
   const doc = buildHomepageGraph({ posts, scoreboard, now: NOW });
   const list = doc['@graph'][6].itemListElement;
   assert.equal(list.length, scoreboard.schedule.length);
   for (const li of list) {
     const ev = li.item;
     assert.equal(ev['@type'], 'SportsEvent');
-    assert.match(ev.sameAs, /espn\.com\/college-football\/game\/_\/gameId\/\d+$/);
+    assert.match(ev['@id'], /#game-\d+$/);
+    assert.equal(ev.sameAs, undefined, 'no ESPN sameAs (Dec. 18 order)');
     const side = (x) => x.name || x['@id'];
     assert.ok(side(ev.homeTeam) && side(ev.awayTeam) && side(ev.homeTeam) !== side(ev.awayTeam));
     assert.equal(ev.eventStatus, 'https://schema.org/EventScheduled');
@@ -132,4 +133,12 @@ test('validator catches the failure modes we care about', () => {
   assert.deepEqual(validate({ '@context': 'https://schema.org', '@type': 'SportsEvent', name: 'x', startDate: 'Oct 3', homeTeam: { name: 'A' }, awayTeam: { name: 'A' }, eventStatus: 's' }).errors, [
     'graph[0]: bad startDate Oct 3', 'graph[0]: team plays itself']);
   assert.ok(validate({ '@type': 'NewsArticle', headline: 'h', url: 'u', datePublished: 'd', author: { '@type': 'Person', name: '' } }).errors.some((e) => /blank author|@context/.test(e)));
+});
+
+test('no outside host anywhere in the homepage or article graphs (Dec. 18: nothing leaves the site)', () => {
+  const doc = buildHomepageGraph({ posts, scoreboard, now: NOW });
+  const flat = JSON.stringify(doc);
+  assert.doesNotMatch(flat, /espn\.com|floridagators\.com/);
+  assert.ok(validate(doc).ok, validate(doc).errors.join('; '));
+  assert.equal(validate({ '@context': 'https://schema.org', '@graph': [{ '@type': 'SportsTeam', name: 'x', url: 'https://floridagators.com/' }] }).ok, false);
 });

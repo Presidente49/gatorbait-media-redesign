@@ -42,7 +42,7 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 ## Scheduled jobs
 Work resumed Dec. 30 ("Resume all operations"). The saved work stays on branch `claude/save-night-look-20261229` (draft PR #903, keep open; not for merging).
 - News desk 7:23 a.m., 12:23 and 6:23 p.m. ET, December to February. Roundup 7:11 a.m. ET. Member help desk 2:23 p.m. ET, to Jan. 8.
-- Bowl coverage for Dec. 31 runs as one-time scheduled jobs (see issue #34, Dec. 30). Not scheduled: women's game coverage.
+- Bowl coverage for Dec. 31 is NOT scheduled. Gator Boss started the game desk by hand on Dec. 30 for prep (facts, recap skeleton); someone must start the recap after the final whistle. Not scheduled either: women's game coverage.
 - `recruiting/portal.json` is right since Dec. 30: 12 leaving, window closes Feb. 8.
 
 ## Dates

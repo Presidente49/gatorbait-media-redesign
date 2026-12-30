@@ -20,6 +20,9 @@ One packet, one finished choice for each line, not a menu:
 
 ## Thumbnail rules for YouTube (on top of the thumbnail skill)
 
+**Start from the show's own art, not a new template.** Before designing, look at the references: `deploy/show-art/` (art Brenden supplied), `deploy/ap-art-buddy-20261210/`, and the newest thumbnails on the show's channel (channel id `UCtR8b1sKFuwaRjKy5BiXRvA`, feed `https://www.youtube.com/feeds/videos.xml?channel_id=...`, images at `i.ytimg.com/vi/<id>/maxresdefault.jpg`). The Buddy Martin Show look is: rich royal blue with stadium light, slanted heavy condensed type in white with one orange word, the show mark top left, a question hook, guest names in a line near the bottom, and a white-and-orange bar with "Tonight" and the topic. It is not the site's black look. Finished example: `marketing/youtube/show-20261230/buddy-martin-show-bowl-picks.jpg` (source `s.html`).
+
+
 - **Buddy Martin Show thumbnails carry the real show logo** (orange "buddy", glasses, blue "martin"; Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg`), top left, straight on the dark background with **no box, plate or frame around it**. Use the knocked-out version in `marketing/youtube/show-20261230/logo-rev.png` (white removed, glasses and small words turned white so they read on black; orange and blue untouched). Never redraw it or type the name instead.
 - **No boxes, pills or frames anywhere** on a thumbnail, and **no giant faces**. Live time and topic go in one plain line with a red dot.
 - **Score before handing over:** make up to three versions and score each with vidIQ (5 credits each). Hand over the top score and log all three.

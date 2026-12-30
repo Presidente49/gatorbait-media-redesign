@@ -26,6 +26,8 @@ Not found: any guidance specific to sports talk shows, or 2026 rules for chapter
 
 | Dec. 30, 2026 | Logo on a white rounded plate, pills around the live line | "Don't use that bullshit fucking framed right shit" and "see what thumbnail scores the best without using fucking giant faces" | No frames, plates or pills. No big faces. Score the options and pick by score. |
 
+| Dec. 30, 2026 | Three versions of one black layout, picked by a 100 score | "There's no way that's the best. Why do we have to use this template? It's just the same template" and "Look at all the thumbnails that I've uploaded for you guys to reference" | A score only ranks what you fed it; three variants of one layout is not a test. Look at his existing show art and channel thumbnails first and build in that style. The show is blue and slanted, not the site's black look. |
+
 ## Results log
 
 Add one line per test or show: date, video, what changed, what happened.

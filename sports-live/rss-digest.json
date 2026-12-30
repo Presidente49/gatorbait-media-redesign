@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T00:31:16.475Z",
+ "generatedAt": "2026-12-30T01:13:56.216Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-30T00:31:16.475Z",
+  "checkedAt": "2026-12-30T01:13:56.216Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,17 +25,19 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": true,
-   "status": 200,
-   "items": 12
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": true,
-   "status": 200,
-   "items": 3
+   "ok": false,
+   "status": 202,
+   "reason": "HTTP 202",
+   "items": 0
   },
   {
    "id": "floridagators",
@@ -47,97 +49,5 @@
    "items": 0
   }
  ],
- "headlines": [
-  {
-   "title": "🔮 Predicting the score of every bowl game, including the CFP",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "publishedAt": "2026-12-29T23:41:18.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Sources: Kentucky QB Minchey expected to enter portal, miss Music City Bowl",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50914241/sources-kentucky-kenny-minchey-likely-miss-bowl-transfer",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "USC to fight transfer of DE Wafle amid contract dispute, source says",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50912914/source-usc-attempt-uphold-contract-de-wafle",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Miami RBs Fletcher, Mallory 'full go' for Fiesta Bowl, Cristobal says",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50913816/miami-running-backs-fletcher-mallory-full-go-fiesta-bowl",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Trump to sign Protect College Sports Act into law on Monday",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Tennessee DT Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "CFB transfer window extended through Feb. 8 to comply with PCSA",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50902218/cfb-transfer-window-extended-feb-8-sources-say",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Rose Bowl organizers monitoring weather forecasts, confident in preparations",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
-   "publishedAt": "2026-12-29T23:41:17.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "'A big weird thing': Peeling back the layers of The Onion Holiday Bowl",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50903983/the-onion-bowl-2026-inside",
-   "publishedAt": "2026-12-29T23:01:45.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Bowl MVPs: Arizona's Noah Fifita caps career with 10-win season",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "publishedAt": "2026-12-29T23:01:34.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Mercedes-Benz Stadium to feature CougarTails, milk concession options at Peach Bowl",
-   "source": "ESPN",
-   "link": "https://www.espn.com/college-football/story/_/id/50913185/peach-bowl-concession-specials-byu-georgia",
-   "publishedAt": "2026-12-29T22:50:02.000Z",
-   "feed": "espn-ncf"
-  },
-  {
-   "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "source": "ESPN",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-   "publishedAt": "2026-12-29T12:37:08.000Z",
-   "feed": "espn-sec"
-  }
- ]
+ "headlines": []
 }

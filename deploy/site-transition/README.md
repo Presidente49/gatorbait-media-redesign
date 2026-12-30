@@ -45,7 +45,7 @@ On most routes the new page's CLS after the click is 0 to 0.03, so the jump on t
   - See fix 3 below.
 - **`#schedule` / `#roster` links to the roster post.** The roster page scrolls itself to the anchor 3 to 4 times, 1 to 9 s after load (`scrollIntoView` from its own module, then Wix's anchor `scrollTo`). It also shifts `gbm-rosterpage` (CLS 0.48 to 1.0).
   - This happens well after the 1.5 s cap, so a transition embed cannot hide it without breaking the cap.
-  - It is left for a separate fix to the roster page module. This change does not touch it.
+  - It is left for a separate fix to the roster page module. This change does not touch it. The fix is prepared in `deploy/roster-anchor-20261202/` (two embeds, not yet deployed).
 
 ## The fix (v6)
 

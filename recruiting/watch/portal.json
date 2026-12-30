@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-30T12:02:01.187Z",
+ "generatedAt": "2026-12-30T12:28:14.678Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_target",
+   "sport": "football",
+   "name": null,
+   "title": "Backup Florida QB Makes ESPN's Potential Top 30 Transfers",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTdDZlZpaG80LVY5SzVIb1dLdDAyUnEwYUZVMlYtWkhmRUhCVkNaS0Z0azcxM0JKaWhGZGtjbGV6Szc4NkFBa0FRY29QWHpya21GaFZRbkJfemNQV2YzV1dCRkJuZ1ZacldPM0d4Rzl3NXprTl82U0dEbnhRazNnTXRNcEU0Z01GZ0h3cGFENUdONWh5ZWtibnBUZUVGTUZncFdiZXVJdUhsV2s?oc=5",
+   "publishedAt": "2026-12-30T12:04:12.000Z",
+   "firstSeenAt": "2026-12-30T12:28:14.678Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Backup Florida QB Makes ESPN's Potential Top 30 Transfers\" (7:04 a.m. Dec. 30). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_commit_in",
    "sport": "football",
@@ -1374,6 +1386,19 @@
  ],
  "headlines": [
   {
+   "title": "Backup Florida QB Makes ESPN's Potential Top 30 Transfers",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTdDZlZpaG80LVY5SzVIb1dLdDAyUnEwYUZVMlYtWkhmRUhCVkNaS0Z0azcxM0JKaWhGZGtjbGV6Szc4NkFBa0FRY29QWHpya21GaFZRbkJfemNQV2YzV1dCRkJuZ1ZacldPM0d4Rzl3NXprTl82U0dEbnhRazNnTXRNcEU0Z01GZ0h3cGFENUdONWh5ZWtibnBUZUVGTUZncFdiZXVJdUhsV2s?oc=5",
+   "publishedAt": "2026-12-30T12:04:12.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_target",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators 2027 outgoing transfer tracker",
    "outlet": "247Sports",
    "via": "Google News",
@@ -1637,6 +1662,6 @@
  "counts": {
   "portal_entry_out": 90,
   "portal_commit_in": 9,
-  "portal_target": 14
+  "portal_target": 15
  }
 }

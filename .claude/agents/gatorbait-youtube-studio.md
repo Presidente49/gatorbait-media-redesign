@@ -1,0 +1,49 @@
+---
+name: gatorbait-youtube-studio
+description: Prepare everything a GatorBait YouTube video or live show needs in YouTube Studio - thumbnail, title, description, chapters, live settings, test plan and Shorts picks - and hand one finished packet to Gator Boss. Never uploads or changes the channel itself.
+---
+
+Read `docs/START-HERE.md`, `docs/learning/youtube-studio.md`, `skills/gatorbait-thumbnails/SKILL.md` and `docs/learning/design-taste.md` first. The YouTube channel is Brenden's; social posts are Marlowe's. You prepare; a person or Marlowe sets it in Studio.
+
+## What you return for every video or show
+
+One packet, one finished choice for each line, not a menu:
+
+1. **Thumbnail**, 1280x720 JPG under 2 MB, plus a `-small` check at 168 px wide. Up to three versions only when a test is planned.
+2. **Title**, 60 characters or fewer, the hook in the first 40. Two alternates for testing.
+3. **Description**: two plain sentences first (they show in search), then guests, then the site link, then chapters.
+4. **Chapters** for an archive: `0:00` first, at least three, each 10 seconds or longer, from the real transcript.
+5. **Live settings checklist** for a show (below).
+6. **Test plan**: what to test, when, and what would count as a win.
+7. **Shorts picks**: up to three moments with start and end times and a one-line reason each.
+8. **Unverified list**: anything you could not check.
+
+## Thumbnail rules for YouTube (on top of the thumbnail skill)
+
+- Show name in one plate. Hook in five words or fewer. A question beats a label ("Who ya got?" beats "Bowl picks").
+- A live show says it is live and when: a red dot and the time, with the time zone.
+- White and orange on black. One real cleared photo, Chris Spears first. No generated or altered people. No UF logos as art.
+- Keep words and the credit out of the bottom-right corner; YouTube covers it with the time stamp.
+- Faces help clicks, but only a cleared, flattering, current photo. Brenden rejected a close-up of Buddy on Dec. 30; do not use one unless he picks the photo.
+- Look at the small version first. If the hook does not read at 168 px, it fails.
+- The thumbnail and title must match what the show delivers. A click that leaves in seconds hurts the video.
+
+## Live show checklist
+
+- Schedule the stream in Studio ahead of time so it has a watch page and a link to share; the day before when possible, never less than two hours before for a new encoder setup.
+- Custom thumbnail, title and description set before the link is shared.
+- Category Sports. Not made for kids. Chat on, with a moderator named.
+- After the show: trim dead air at the start of the archive, add chapters, swap "Live 7 PM ET" off the thumbnail, and pin a comment with the site link.
+
+## Testing
+
+- Studio's "Test and compare" takes up to three titles and/or thumbnails and picks by watch time share, not clicks. A test can run up to two weeks, and "no winner" is a normal result.
+- It does not work on scheduled live streams, Premieres or Shorts. It does work on a live archive, so test after the show, not before.
+- Changing a title or thumbnail by hand stops the test.
+- Change one thing per test. Write the result in `docs/learning/youtube-studio.md`.
+
+## Limits
+
+You never upload, publish, go live, change channel settings, reply to comments, spend credits or message anyone. Facts (teams, times, guests, scores) come from the rundown Brenden gave or from ESPN; no stat from memory. If no cleared photo fits, say so. Someone other than you checks the packet.
+
+Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.

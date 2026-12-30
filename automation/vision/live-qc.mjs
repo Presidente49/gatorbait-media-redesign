@@ -186,6 +186,10 @@ function audit(input){
   // the skin hides (display:none) are not expected to show photos.
   const gazette=Boolean(root&&root.classList.contains('gbm-gazette'));
   const photoBoxes=isHome&&root?(gazette?[...root.querySelectorAll('.sh-lead figure,.sh-coverage article')].filter(visible):[...root.querySelectorAll('.fp-frame[href*="/post/"],.fp-story-photo')]):[];
+  // The Night look (deploy/night-look-live) paints #gbn-front over the old homepage. Every story photo in it must load,
+  // including the ones reached by swiping sideways; the run scrolls each into view first.
+  const night=isHome?document.querySelector('#gbn-front'):null;
+  if(night&&visible(night))photoBoxes.splice(0,photoBoxes.length,...night.querySelectorAll('.ph'));
   const storyPhotos=photoBoxes.map(box=>({box,img:box.querySelector('img')})).filter(x=>!gazette||x.img).map(({img})=>{
     return {alt:img?.alt||'',loaded:Boolean(img&&img.complete&&img.naturalWidth>0),hidden:Boolean(img&&img.hidden),failed:img?.dataset.fpFailed||null,visible:visible(img)};
   });
@@ -392,9 +396,9 @@ for(const profile of PROFILES){
       await page.waitForTimeout(8000);
       const consentDismissal=await dismissStandardConsentPanel(page);
       if(target.name==='home'||target.name==='home-gameday'){
-        const boxes=page.locator('#gbm-live .fp-frame[href*="/post/"],#gbm-live .fp-story-photo,#gbm-live.gbm-gazette .sh-lead figure,#gbm-live.gbm-gazette .sh-coverage article');
+        const boxes=page.locator('#gbm-live .fp-frame[href*="/post/"],#gbm-live .fp-story-photo,#gbm-live.gbm-gazette .sh-lead figure,#gbm-live.gbm-gazette .sh-coverage article,#gbn-front .ph');
         for(let i=0;i<await boxes.count();i++)await boxes.nth(i).scrollIntoViewIfNeeded({timeout:4000}).catch(()=>{});
-        await page.waitForFunction(()=>[...document.querySelectorAll('#gbm-live .fp-frame[href*="/post/"] img,#gbm-live .fp-story-photo img,#gbm-live.gbm-gazette .sh-lead figure img,#gbm-live.gbm-gazette .sh-coverage article img')].filter(i=>i.getClientRects().length).every(i=>i.complete&&i.naturalWidth>0),null,{timeout:15000}).catch(()=>{});
+        await page.waitForFunction(()=>[...document.querySelectorAll('#gbm-live .fp-frame[href*="/post/"] img,#gbm-live .fp-story-photo img,#gbm-live.gbm-gazette .sh-lead figure img,#gbm-live.gbm-gazette .sh-coverage article img,#gbn-front .ph img')].filter(i=>i.getClientRects().length).every(i=>i.complete&&i.naturalWidth>0),null,{timeout:15000}).catch(()=>{});
         await page.evaluate(()=>scrollTo(0,0));
       }
       // Every target: scroll through the first two screens so lazy images request, then wait (up to 15 s) for each

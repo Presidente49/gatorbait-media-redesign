@@ -1,6 +1,6 @@
 # Where we are now
 
-Updated Dec. 30, 2026, 8 a.m. ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
+Updated Dec. 30, 2026, 4 p.m. ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
 
 **How this page works**
 - One page, rewritten in place. Remove finished items. Do not add history; issue #34 is the log.
@@ -30,9 +30,9 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | --- | --- | --- |
 | Story email | Third layout fills the phone screen; members still get the old one | Add three button pictures, send Brenden a test, then install in automation `e4ff0da9` with the old version saved |
 | Welcome emails | Waiting | Match the approved story email |
-| Spaces app look | Code-made buttons rejected twice | Codex makes two buttons in his thumbnail style (asked on #34, due Dec. 30, 5 p.m. ET); nothing changes in the app before he approves |
-| Whole-site look | Live on all pages Dec. 30, 7:55 a.m. ET, through one Wix block, `89a9144a`. Tested at phone size on the front page, stories, plans, Magazine, show, roster and recruiting. Checkout and account pages keep the old look | Test on a real iPhone and signed in, then do the account pages. Undo and settings: [night-look-live](../deploy/night-look-live/README.md) |
-| Bowl Magazine | Live Dec. 30 in the new look | After the bowl, ask Brenden whether he wants one per game next season; he liked this one |
+| Spaces app look | Seven buttons made Dec. 30 after his notes (centered titles, floating glass bar, no Buddy face, current players): `marketing/spaces/app-buttons-20261230`, also in Wix media folder "App Buttons Dec 30". Codex never answered; GitHub says @codex mentions are unavailable, so he must paste requests into Codex himself | Get his yes on the sheet, then he or a Mac session sets them in the app editor (no API). Still missing: Shop Gear (no product photo) |
+| Whole-site look | Live on all pages through one Wix block, `89a9144a` (rev 10, pin `093d5517`). Dec. 30: story photo sits under the desktop menu, list thumbnails keep heads, and the live scoreboard (`ca1267d3`) sits at the top of the front page in the dark look. Checkout and account pages keep the old look | After the bowl, set `GBN_CFG.game` in the block. Then the account pages. Undo and settings: [night-look-live](../deploy/night-look-live/README.md) |
+| Bowl Magazine | Live Dec. 30; leads with "Five things to watch" since 3 p.m. (loader `1dd74333` rev 220, bundle `2847b469` on branch `claude/magazine-reliaquest-20261228`) | After the bowl, ask Brenden whether he wants one per game next season; he liked this one |
 | Checkout | Phone checkout shows $49 and, since Dec. 30, opens at the form. Before that it opened scrolled past the name and email boxes; how long is unknown | Watch paid orders. When the sale helper `b28a52c3` retires after Dec. 31, keep its scroll fix |
 | Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |
 | Member service | Sign-in and duplicate-account replies partly done | Finish replies; fix 3 to 5 clear duplicates first; merge or delete nothing |
@@ -42,11 +42,11 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 ## Scheduled jobs
 Work resumed Dec. 30 ("Resume all operations"). The saved work stays on branch `claude/save-night-look-20261229` (draft PR #903, keep open; not for merging).
 - News desk 7:23 a.m., 12:23 and 6:23 p.m. ET, December to February. Roundup 7:11 a.m. ET. Member help desk 2:23 p.m. ET, to Jan. 8.
-- Not scheduled, so a person or chat must start them: Thursday $49 email, bowl game coverage, women's game coverage.
-- `recruiting/portal.json` still says 11 leaving and a Jan. 13 close; correct is 12 and Feb. 8.
+- Bowl coverage for Dec. 31 runs as one-time scheduled jobs (see issue #34, Dec. 30). Not scheduled: women's game coverage.
+- `recruiting/portal.json` is right since Dec. 30: 12 leaving, window closes Feb. 8.
 
 ## Dates
-- **Thu. Dec. 31, morning:** one last-chance $49 email (code MEMBER49 ends that day) to non-members only. Same audience rules as the Dec. 26 send: subscribed and valid, no paid or comp plan, no VIP, do-not-email or bounced labels, not already a MEMBER49 buyer. Check the count and the coupon first; send once.
+- **Thu. Dec. 31, 8:30 a.m. ET:** the last-day $49 email is SCHEDULED in Wix (campaign `ed5dbf46`, 409 non-members from the Dec. 20 sprint pool). Gator Boss owns sale sends since Dec. 30; Marlowe was told not to send another. After Dec. 31: remove the sale copy but keep the scroll fix in `b28a52c3`.
 - **Thu. Dec. 31, noon ET:** ReliaQuest Bowl, Florida vs. Nebraska, Tampa, ESPN. Game-day desk covers it. Afterward, update `game` in the look's settings.
 - Thu., Dec. 31: ReliaQuest Bowl vs. Nebraska, noon ET. Women's basketball vs. Kentucky, 3 p.m. ET. Holiday sale ends 11:59 p.m. ET.
 - Mon., Jan. 4: Mailchimp closes.

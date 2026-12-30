@@ -1,0 +1,54 @@
+<script>
+(function () {
+  var ID = 'gbm-breaking-bar';
+  var SRC = 'https://presidente49.github.io/gatorbait-media-redesign/sports-live/breaking.json';
+  function isHome() { return location.pathname.replace(/\/+$/, '') === ''; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function safeUrl(u) {
+    try { var x = new URL(u, location.origin); return (x.protocol === 'https:' && /(^|\.)gatorbaitmedia\.com$/.test(x.hostname)) ? x.href : null; } catch (e) { return null; }
+  }
+  function addCss() {
+    if (document.getElementById(ID + '-css')) { return; }
+    var s = document.createElement('style');
+    s.id = ID + '-css';
+    s.textContent = '#' + ID + '{display:block;background:#FA4616;color:#08143A;text-decoration:none;font-family:Barlow,sans-serif;position:relative;z-index:5}' +
+      '#' + ID + ' .gbb-in{display:flex;align-items:center;gap:12px;max-width:1240px;margin:0 auto;padding:10px 16px;min-height:44px;box-sizing:border-box}' +
+      '#' + ID + ' .gbb-tag{flex:none;background:#08143A;color:#fff;font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:4px;line-height:1.1}' +
+      '#' + ID + ' .gbb-hl{flex:1;min-width:0;font-weight:700;font-size:16px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+      '#' + ID + ' .gbb-go{flex:none;font-weight:800;font-size:18px}' +
+      '#' + ID + ':hover .gbb-hl,#' + ID + ':focus-visible .gbb-hl{text-decoration:underline}' +
+      '#' + ID + ':focus-visible{outline:3px solid #08143A;outline-offset:-3px}' +
+      '@media (max-width:600px){#' + ID + ' .gbb-hl{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:15px}}';
+    document.head.appendChild(s);
+  }
+  function place(d) {
+    var old = document.getElementById(ID);
+    if (old) { old.remove(); }
+    if (!isHome() || !d || d.active !== true || !d.headline) { return 'off'; }
+    if (d.expires && Date.now() > Date.parse(d.expires)) { return 'off'; }
+    var url = safeUrl(d.url);
+    if (!url) { return 'off'; }
+    var nav = document.querySelector('nav[aria-label="GatorBait sections"]');
+    var hdr = nav && nav.closest('header');
+    if (!hdr || !hdr.parentNode) { return 'wait'; }
+    addCss();
+    var a = document.createElement('a');
+    a.id = ID;
+    a.href = url;
+    a.setAttribute('data-gbm-route', '');
+    a.setAttribute('aria-label', (d.label || 'Breaking') + ': ' + d.headline);
+    a.innerHTML = '<span class="gbb-in"><span class="gbb-tag">' + esc(d.label || 'Breaking') + '</span><span class="gbb-hl">' + esc(d.headline) + '</span><span class="gbb-go" aria-hidden="true">&rarr;</span></span>';
+    hdr.parentNode.insertBefore(a, hdr.nextSibling);
+    return 'on';
+  }
+  function run() {
+    if (!isHome()) { var o = document.getElementById(ID); if (o) { o.remove(); } return; }
+    var bucket = Math.floor(Date.now() / 60000);
+    fetch(SRC + '?t=' + bucket, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var tries = 0;
+      (function attempt() { if (place(d) === 'wait' && tries++ < 40) { setTimeout(attempt, 250); } })();
+    }).catch(function () {});
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', run); } else { run(); }
+})();
+</script>

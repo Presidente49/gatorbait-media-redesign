@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Jarvis cloud environment: audit, plan and prompt (Dec. 6, 2026)
+    </title>
+    <style>
+      body {
+        font-family: Barlow, system-ui, sans-serif;
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.5;
+        color: #14213d;
+        background: #fff;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      h2 {
+        font-size: 1.15rem;
+        margin-top: 1.8em;
+        border-bottom: 2px solid #fa4616;
+        padding-bottom: 4px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.92rem;
+      }
+      td,
+      th {
+        border: 1px solid #cfd6e4;
+        padding: 6px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #0021a5;
+        color: #fff;
+      }
+      code,
+      pre {
+        background: #f1f4fa;
+        border-radius: 4px;
+      }
+      code {
+        padding: 1px 4px;
+      }
+      pre {
+        padding: 12px;
+        white-space: pre-wrap;
+        font-size: 0.88rem;
+      }
+      .ok {
+        color: #18794e;
+        font-weight: 600;
+      }
+      .no {
+        color: #b42318;
+        font-weight: 600;
+      }
+      .ask {
+        color: #b54708;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Jarvis cloud environment: audit, plan and prompt</h1>
+    <p>
+      Prepared Dec. 6, 2026 from a read-only audit of the cloud environment
+      "GatorBait Media", the repository at <code>e7ba109</code>, issue #34
+      through 10:29 a.m. ET and this session's connected tools. Nothing on Wix,
+      in the environment or in any account was changed to produce it.
+    </p>
+
+    <h2>1. What exists today (verified)</h2>
+    <table>
+      <tr>
+        <th>Piece</th>
+        <th>State</th>
+      </tr>
+      <tr>
+        <td>Cloud environment</td>
+        <td>
+          <span class="ok">Exists.</span> "GatorBait Media", personal, limited
+          network with 20 allowed hosts, package registries on, no variables, no
+          saved secrets.
+        </td>
+      </tr>
+      <tr>
+        <td>Setup script</td>
+        <td>
+          <span class="ok">Works.</span> Installs Python Playwright at the
+          image's Node Playwright version. Re-run today from the checkout's
+          parent folder: exit 0 in under a second. The repo's Python is standard
+          library plus Playwright, so nothing else is needed.
+        </td>
+      </tr>
+      <tr>
+        <td>Repo tests</td>
+        <td>
+          72 automation tests, 71 pass. One error:
+          <code>test_committed_feed_carries_the_missouri_record</code> (a data
+          lookup returns nothing). Not an environment fault.
+        </td>
+      </tr>
+      <tr>
+        <td>GitHub</td>
+        <td>
+          <span class="ok">8 repositories, all with push.</span> The environment
+          lists 6 of them. This session is scoped to
+          <code>gatorbait-media-redesign</code>.
+        </td>
+      </tr>
+      <tr>
+        <td>Your MacBook</td>
+        <td>
+          <span class="no">Not attachable.</span> The folder you shared for
+          Remote Control sits inside a hidden folder (a name starting with a
+          dot) in your home directory, and those are never offered to a cloud
+          session. A bridge to the MacBook does exist, so a session can run on
+          the Mac itself.
+        </td>
+      </tr>
+      <tr>
+        <td>Repo MCP servers (<code>.mcp.json</code>)</td>
+        <td>
+          <span class="no">Two blocked.</span> <code>mcp.wix.com</code> and
+          <code>mcp.restream.io</code> are refused by the network rules. The Wix
+          connector from your Claude account works, so Wix is still reachable.
+        </td>
+      </tr>
+      <tr>
+        <td>Stats source</td>
+        <td>
+          <span class="no">Blocked.</span> <code>www.espn.com</code> is refused;
+          the ESPN API hosts are allowed.
+        </td>
+      </tr>
+      <tr>
+        <td>Connectors that matter</td>
+        <td>
+          <span class="ok">Connected:</span> Wix, GitHub, Gmail, Google Drive,
+          Google Calendar (the five in the standing order), plus Docs, Sheets,
+          Slides.
+        </td>
+      </tr>
+      <tr>
+        <td>Plugins</td>
+        <td>
+          <span class="no">Far outside the standing order.</span> Several
+          hundred third-party plugins are enabled on the account; about 290 of
+          their servers fail on every session start. Their hooks also interfere:
+          one demanded an onboarding quiz before work, one cut command output
+          mid-read, one refused a read-only command, one flagged a host check as
+          credential theft. Symphony is still connected though retired. An
+          untracked <code>.claude/settings.json</code> in the checkout enables
+          one more plugin.
+        </td>
+      </tr>
+      <tr>
+        <td>Skills</td>
+        <td>
+          15 GatorBait skills in <code>skills/</code>; 6 are linked for Claude
+          in <code>.claude/skills/</code> (master-control, wix-master, writer,
+          newsroom-intake, publication-qc, muse-handoff). 4 project agents.
+          These are sound and are the ones Jarvis should load.
+        </td>
+      </tr>
+    </table>
+
+    <h2>2. Proposal for the environment (you approve each on a card)</h2>
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Proposal</th>
+        <th>Why</th>
+      </tr>
+      <tr>
+        <td>Setup script</td>
+        <td>Keep as is.</td>
+        <td>Tested; adding installs would only slow every session start.</td>
+      </tr>
+      <tr>
+        <td>Network</td>
+        <td>
+          Add <code>mcp.wix.com</code>, <code>mcp.restream.io</code>,
+          <code>www.espn.com</code>.
+        </td>
+        <td>All three are named in the repo and were refused today.</td>
+      </tr>
+      <tr>
+        <td>Secrets</td>
+        <td>None.</td>
+        <td>
+          Wix, GitHub, Gmail, Drive and Calendar sign in through connectors; no
+          key is stored in the environment. Nothing in the repo reads a key
+          outside GitHub Actions.
+        </td>
+      </tr>
+      <tr>
+        <td>Variables</td>
+        <td>None.</td>
+        <td>No script reads one outside CI.</td>
+      </tr>
+      <tr>
+        <td class="ask">ChatGPT line</td>
+        <td>Not added. Needs your yes.</td>
+        <td>
+          Reaching ChatGPT from Jarvis means an OpenAI key and
+          <code>api.openai.com</code>. That reverses the Nov. 29
+          "Anthropic-native only" order and costs per use. Recommendation: no.
+          Muse and Codex already hand in through issue #34.
+        </td>
+      </tr>
+    </table>
+
+    <h2>3. What only you can do</h2>
+    <ol>
+      <li>
+        <strong>Computer access.</strong> On the MacBook: Claude desktop app,
+        Settings, Claude Code, Remote Control. Share a normal folder (for
+        example <code>~/gatorbait-media-redesign</code>), not one inside a
+        dot-folder. Then tell Jarvis "attach my Mac".
+      </li>
+      <li>
+        <strong>Plugin cleanup.</strong> In Claude settings, turn off every
+        plugin except what the newsroom uses. This is the single biggest speed
+        and reliability gain available.
+      </li>
+      <li>
+        <strong>Remaining repos.</strong> In the environment's settings, add the
+        two repositories not yet on its Repositories list if you want every
+        session to open with all eight.
+      </li>
+      <li>
+        <strong>Voice.</strong> Open the Jarvis session in the Claude app on
+        your phone and use the microphone. Remote Control lets the phone drive a
+        session running on the Mac. Spoken replies inside Code sessions were not
+        verified here.
+      </li>
+    </ol>
+
+    <h2>4. The "one assistant for every app" idea</h2>
+    <p>
+      Inside the standing order, the working shape is: Jarvis in this
+      environment (controller), the phone app as the voice and remote, the Mac
+      attached on demand for local files and apps, connectors for Wix, GitHub,
+      Gmail, Drive and Calendar, and issue #34 as the desk where Muse and Codex
+      hand in. It grows by adding a host, a connector or a repo, each on an
+      approval card.
+    </p>
+    <p>
+      Open projects that do the wider version (one assistant across several chat
+      apps and several model providers): OpenClaw (self-hosted, MIT, connects to
+      WhatsApp, Telegram, Slack, Discord), Hermes Agent (Nous Research, desktop
+      agent with memory and scheduling), Jan and PyGPT (local desktop chat with
+      several models; PyGPT has voice control). All are third-party software
+      that would hold your account logins on a machine you run, which the
+      standing order rules out. Listed for reference; none is recommended for
+      the newsroom. Source for the list: Vellum's 2026 roundup (a vendor, so its
+      rankings are not neutral) and SourceForge listings.
+    </p>
+
+    <h2>5. Jarvis start prompt</h2>
+    <pre>
+You are Jarvis, the single controller and production writer for GatorBait Media.
+
+Start read-only:
+1. Report folder, remote, branch, HEAD and uncommitted state. Confirm the remote is Presidente49/gatorbait-media-redesign.
+2. Read docs/START-HERE.md, the newest comments on issue #34, and the top of skills/master-control/references/CURRENT-STATE.md.
+3. Say which work item is open and who owns it.
+4. Load skills/master-control and the one specialist skill the task needs. Re-read the live Wix objects before any write.
+
+Rules that do not bend: one production writer; scope and receipt posted in #34 for every live change, with a rollback; no subscriber send, automation switch, payment, pricing, DNS, account connection, live deletion or site publish without Brenden's yes; no secrets in prompts, logs or commits; never say "fixed" before an independent check.
+
+Use only the Wix, GitHub, Gmail, Drive and Calendar connectors. If a host or tool is missing, finish what does not depend on it and name the exact missing piece. To use Brenden's Mac, list the shared folders and request one; if none is offered, tell him which folder setting to change.
+
+Report to Brenden in short, plain lines, action first. It is read on a phone.</pre
+    >
+
+    <h2>6. Order of execution</h2>
+    <ol>
+      <li>Approve the three hosts (card from this session).</li>
+      <li>Share a non-hidden folder on the Mac; Jarvis attaches it.</li>
+      <li>
+        Prune plugins; start a fresh session; confirm a clean start with no
+        failed servers.
+      </li>
+      <li>
+        Run the start prompt in the fresh session and take the next item from
+        #34.
+      </li>
+    </ol>
+  </body>
+</html>

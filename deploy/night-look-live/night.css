@@ -251,4 +251,25 @@ html[data-gbn][data-gbn]{--gb-j:linear-gradient(#fa4616,#fa4616)}
 /* speed: skip drawing the lower front page until it is near the screen */
 #gbn-front :is(.shots,.offer){content-visibility:auto;contain-intrinsic-size:auto 380px}
 
+
+/* live scoreboard: top of the front page, dark like the rest */
+html[data-gbn] body>#gbm-lsb{padding:10px 12px 2px!important;color:#f3f5fa!important}
+html[data-gbn] #gbm-live #sh-main{margin-top:0!important}
+html[data-gbn] #gbm-lsb div.w,html[data-gbn] #gbm-lsb .g{background:#0b1226!important;border:1px solid #ffffff24!important;box-shadow:none!important}
+html[data-gbn] #gbm-lsb .g.in{background:#101a36!important;border-left:4px solid #fa4616!important}
+html[data-gbn] #gbm-lsb .hd{background:#060a18!important;border-bottom:3px solid #fa4616!important}
+html[data-gbn] #gbm-lsb .g :is(.tm,.nm,.sc,.st,.gb),html[data-gbn] #gbm-lsb .g.post .tm:not(.w){color:#f3f5fa!important;-webkit-text-fill-color:currentColor!important}
+html[data-gbn] #gbm-lsb .g :is(div,span,small,em,time,a,p,dd,dt){color:#dbe3f5!important}
+html[data-gbn] #gbm-lsb .g :is(.nm,.sc){color:#fff!important}
+html[data-gbn] #gbm-lsb .rk{background:#0021a5!important;color:#fff!important}
+html[data-gbn] #gbm-lsb .g .rk{color:#fff!important}
+html[data-gbn] #gbm-lsb .tb{background:#101a36!important;border-color:#ffffff33!important;color:#fff!important}
+html[data-gbn] #gbm-lsb .tb[aria-pressed=true]{background:#fa4616!important;border-color:#fa4616!important}
+html[data-gbn] #gbm-lsb .tb i{background:#ffffff26!important;color:#fff!important}
+html[data-gbn] #gbm-lsb :is(.ft,.bw,.mo button){color:#c3cde2!important;background:transparent!important}
+html[data-gbn] #gbm-lsb .g .tm{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;margin:0!important;padding:0!important;width:auto!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html[data-gbn] #gbm-lsb .hd{padding:10px 12px!important}
+html[data-gbn] #gbm-lsb .tbs{flex-wrap:nowrap!important;gap:6px!important}
+html[data-gbn] #gbm-lsb .tb{padding:8px 10px!important;font-size:12px!important;white-space:nowrap}
+html[data-gbn] #gbm-lsb .g img{background:#fff!important;border-radius:50%!important;padding:2px!important;box-sizing:border-box!important}
 }

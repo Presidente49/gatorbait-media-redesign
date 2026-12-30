@@ -10,7 +10,7 @@ Read `docs/START-HERE.md`, `docs/learning/youtube-studio.md`, `skills/gatorbait-
 One packet, one finished choice for each line, not a menu:
 
 1. **Thumbnail**, 1280x720 JPG under 2 MB, plus a `-small` check at 168 px wide. Up to three versions only when a test is planned.
-2. **Title**, 60 characters or fewer, the hook in the first 40. Two alternates for testing.
+2. **Title**, built from searched keywords, not from the rundown's wording: run vidIQ keyword research (5 credits a lookup) on the teams and the topic, and put the terms with real monthly searches, low competition and rising demand first. Team names beat catchphrases ("Who ya got?" has no search demand). About 65 characters, the searched terms in the first 50. Two alternates for testing.
 3. **Description**: two plain sentences first (they show in search), then guests, then the site link, then chapters.
 4. **Chapters** for an archive: `0:00` first, at least three, each 10 seconds or longer, from the real transcript.
 5. **Live settings checklist** for a show (below).

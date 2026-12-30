@@ -28,6 +28,8 @@ Not found: any guidance specific to sports talk shows, or 2026 rules for chapter
 
 | Dec. 30, 2026 | Three versions of one black layout, picked by a 100 score | "There's no way that's the best. Why do we have to use this template? It's just the same template" and "Look at all the thumbnails that I've uploaded for you guys to reference" | A score only ranks what you fed it; three variants of one layout is not a test. Look at his existing show art and channel thumbnails first and build in that style. The show is blue and slanted, not the site's black look. |
 
+| Dec. 30, 2026 | Title "Who Ya Got? Bowl Picks LIVE..." taken from the rundown | "Reference keywords, please. Don't use what Buddy has ... This is all is fucking terrible" | Research keywords before writing a title or thumbnail words. Dec. 30 US data: "florida gators football" 21,129 a month (+109%, competition 28), "college football predictions" 20,699, "college football picks" 18,400 (+91%), "nebraska football" 9,100 (+112%), "cfb picks" 8,530, "miami vs utah" 6,762. "reliaquest bowl" and "who ya got" style phrases: under 750. |
+
 ## Results log
 
 Add one line per test or show: date, video, what changed, what happened.

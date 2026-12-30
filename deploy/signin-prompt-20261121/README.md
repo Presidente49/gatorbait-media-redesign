@@ -35,3 +35,24 @@ Still not covered: a logged-out visitor who types `/account/my-account` itself. 
 ## Rollback
 
 Disable embed `4ac7e692` (`enabled: false`) and point the four redirects back at `/account/my-account` (create-redirect with `forceReplace: true`). To keep the click fix and drop only version 2, restore the version 1 HTML from this folder's Git history.
+
+## Revision 4, Dec. 25, 2026: "use the email you signed up with"
+
+Brenden asked for one line at the bottom of the sign-in box. The embed now also adds: "Make sure you sign in with the email you used to sign up. It may not be your Apple ID email."
+
+- Shows only in log-in mode (heading id starts with `loginHeadline_`), under the Google and Facebook buttons; removed when the reader switches to Sign Up.
+- Runs on focus inside the box and briefly after a click. No page-wide observer.
+- Live HTML is 2,928 characters. The original script is unchanged from revision 3.
+- Checked on a local copy of the box built with Wix's own styles at 320, 390, 430 and 1366 px. Not checked on a physical phone.
+- Sign-in methods turned on for the site, read from Wix the same day: Google, Facebook and password. Apple is not on.
+
+Rollback: remove `gbm-signin-tip-css` and `gbm-signin-tip-js` from the embed.
+
+## Dec. 25, 2026, later: signed-in label and account note (rev 5)
+
+A paying member was signed in but thought sign-in had failed: menus said "Sign in" for everyone, and that link opened Wix's account form with empty "Plan Name" and "Active" boxes.
+
+- Signed-in members now see "Account" in the menus. `/account/my-account` opens with a "You're signed in" note that links to the latest stories and the Magazine.
+- Logged-out readers see no change.
+- Tested on a local page copy at 320, 390, 430 and 1366: signed in, signed in late, signed out. Not tested in a real member session.
+- Rev 5, 5,387 characters, hash 1580298814. Rollback: remove `gbm-signedin-css` and `gbm-signedin-js`.

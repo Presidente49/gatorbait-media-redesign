@@ -1140,3 +1140,18 @@ When the Oct. 9 issue went live, the `/magazine` link still shared an old Ole Mi
 **The rule:** to change story-page type, write inside `@layer gbmsf`. After any loader change, run PageSpeed on the live page with a new query string and read layout shift as well as speed. Roll back if either gets worse.
 
 **Check:** a live screenshot shows the change, and the before and after numbers include layout shift.
+
+
+## Test the page that takes the money, on a phone, before any site-wide switch (Dec. 30, 2026)
+
+**Trigger:** the new look went to every page at about 7:20 a.m. ET after tests on the front page and stories. In a phone test it froze /pricing-plans, because our script and a Wix script kept resetting the phone page width against each other. It was pulled back in about eight minutes. Later the same morning, a full join test showed that phone checkout had been opening scrolled past the name and email boxes, with or without the new look. An earlier check had read only the $49.00 total and passed it.
+
+**The rule:**
+- Before any site-wide switch, run Join now to checkout at phone size with the change on. Pass means the email box is in view and can be tapped, not only that the total is right.
+- Use the embed's `only` setting to go page group by page group. An embed change can stay in Wix's saved copies after it is undone, so a bad one outlives the rollback.
+- A script that watches and rewrites something another script also writes needs a limit on tries.
+- Wix opens checkout inside the same page. A script that skips checkout by address at load time is still running when the buyer gets there.
+- Space live tests out. Heavy testing gets 429 from Wix and makes a working checkout look broken; confirm with one clean run before calling it a bug.
+- New rules for the look go inside `@layer gbn`, and that layer must be declared first in the head.
+
+**Check:** a phone screenshot of checkout shows the form, and contrast is checked for dark letters on orange and on dark.

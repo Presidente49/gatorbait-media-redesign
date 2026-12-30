@@ -24,6 +24,12 @@ Not found: any guidance specific to sports talk shows, or 2026 rules for chapter
 
 | Dec. 30, 2026 | Third try, after "Go look for the Buddy Martin show brand that we have. It's logo we've had forever" | (same) | The show has a logo and it goes on every show thumbnail. Look for existing brand assets before typing a name. It is in `deploy/yt-art-20261204` and Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed`. |
 
+| Dec. 30, 2026 | Logo on a white rounded plate, pills around the live line | "Don't use that bullshit fucking framed right shit" and "see what thumbnail scores the best without using fucking giant faces" | No frames, plates or pills. No big faces. Score the options and pick by score. |
+
 ## Results log
 
 Add one line per test or show: date, video, what changed, what happened.
+
+| Date | Video | Options and vidIQ scores | Picked |
+| --- | --- | --- | --- |
+| Dec. 30, 2026 | Buddy Martin Show, early bowl picks show, 7 p.m. ET | "Who ya got?" 100; "Bowl picks" 98; "Gators by how many?" 90. All: knocked-out logo, Duke Clark action photo, no boxes. | "Who ya got?" (`bms-a.jpg`) |

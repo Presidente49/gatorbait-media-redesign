@@ -20,7 +20,9 @@ One packet, one finished choice for each line, not a menu:
 
 ## Thumbnail rules for YouTube (on top of the thumbnail skill)
 
-- **Buddy Martin Show thumbnails carry the real show logo** (orange "buddy", glasses, blue "martin"; Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg`) on a white rounded plate, top left. Never redraw it, recolor it or replace it with typed words.
+- **Buddy Martin Show thumbnails carry the real show logo** (orange "buddy", glasses, blue "martin"; Wix media `d3cfa5_db06a79d17c64cdc8613af61c86ce1ed~mv2.jpg`), top left, straight on the dark background with **no box, plate or frame around it**. Use the knocked-out version in `marketing/youtube/show-20261230/logo-rev.png` (white removed, glasses and small words turned white so they read on black; orange and blue untouched). Never redraw it or type the name instead.
+- **No boxes, pills or frames anywhere** on a thumbnail, and **no giant faces**. Live time and topic go in one plain line with a red dot.
+- **Score before handing over:** make up to three versions and score each with vidIQ (5 credits each). Hand over the top score and log all three.
 - Other shows: show name in one plate. Hook in five words or fewer. A question beats a label ("Who ya got?" beats "Bowl picks").
 - A live show says it is live and when: a red dot and the time, with the time zone.
 - White and orange on black. One real cleared photo, Chris Spears first. No generated or altered people. No UF logos as art.

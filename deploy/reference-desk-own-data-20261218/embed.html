@@ -1,0 +1,31 @@
+<style id="gbm-ref-css">.gbm-ref{box-sizing:border-box;max-width:1240px;margin:0 auto;padding:22px 16px 18px;background:#fff;font-family:Barlow,Arial,sans-serif;color:#14243d;scroll-margin-top:120px;text-align:left}.gbm-ref *{box-sizing:border-box}.gbm-ref .k{margin:0 0 4px;font:800 13px/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d8450c}.gbm-ref h2{margin:0 0 8px;padding:0;font:800 34px/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:0;text-transform:uppercase;color:#081b35}.gbm-ref h3{margin:22px 0 4px;padding:0 0 6px;border-bottom:3px solid #fa4616;font:800 20px/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#081b35}.gbm-ref p{margin:0 0 8px;font-size:16px;line-height:1.45;color:#14243d}.gbm-ref .nx{padding:10px 12px;background:#fff4ee;border-left:4px solid #fa4616}.gbm-ref table{width:100%;border-collapse:collapse;margin:10px 0 8px;font-size:16px;line-height:1.3}.gbm-ref td,.gbm-ref th{padding:10px 6px;border-bottom:1px solid #d5dce6;text-align:left;vertical-align:top}.gbm-ref th{font:800 12px/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#5f6b7a}.gbm-ref td:first-child{white-space:nowrap;color:#5f6b7a;font-weight:600}.gbm-ref td:last-child,.gbm-ref th:last-child{text-align:right;font-weight:700}.gbm-ref tr.w td:last-child{color:#0a7a3b}.gbm-ref tr.l td:last-child{color:#b3261e}.gbm-ref tr.n td{background:#fff4ee;font-weight:700;color:#081b35}.gbm-ref .src{font-size:13px;color:#5f6b7a}.gbm-ref ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 22px}.gbm-ref li{margin:0;padding:9px 0;border-bottom:1px solid #e3e8ef;font-size:16px;line-height:1.3;color:#081b35;font-weight:700}.gbm-ref li b{display:inline-block;min-width:40px;color:#d8450c;font:800 18px/1 "Barlow Condensed",Barlow,sans-serif}.gbm-ref li span{display:block;padding-left:40px;font-size:14px;font-weight:500;color:#5f6b7a}#gbm-opp{scroll-margin-top:96px}@media(min-width:700px){.gbm-ref{padding-left:20px;padding-right:20px}}</style><script id="gbm-ref-v2">(function(){
+if(window.__gbmRef)return;window.__gbmRef=1;
+var SHA='24c738526d37d02827c782dd81ce4ee6b94b681d',INT='sha384-pGpy2IqSHrUjlihlsbkfNb+///N4DKnRejT54g241eRlJx2wePluH6Ft6n2ZQKG4',HOSTS=['cdn','fastly','gcore'],P='/gh/Presidente49/gatorbait-media-redesign@'+SHA+'/sports-live/schedule-data/football.json',D={i:0,f:0,busy:0};
+var MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function et(iso){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'long',month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(new Date(iso)).forEach(function(x){p[x.type]=x.value});
+var h=+p.hour,m=p.minute,ap=/a/i.test(p.dayPeriod)?'a.m.':'p.m.';
+return{d:MO[+p.month-1]+' '+p.day,w:p.weekday,t:(h===12&&m==='00'?(ap==='p.m.'?'noon':'midnight'):h+(m==='00'?'':':'+m)+' '+ap)+' ET'}}
+function rows(){var S=(D.j.seasons||[])[0]||{games:[]},now=Date.now(),nx=null,w=0,l=0;
+var G=S.games.map(function(e){var x=et(e.d),g={d:x.d,w:x.w,cls:'',pre:e.st!=='post'};
+g.opp=(e.loc==='A'?'at ':'vs. ')+(e.rk&&e.rk<=25?'No. '+e.rk+' ':'')+e.opp;
+if(e.st==='post'&&e.wl){g.res=e.wl+' '+e.fs+'-'+e.os;g.cls=e.wl==='W'?'w':'l';if(e.wl==='W')w++;else l++}
+else g.res=(e.tbd?'Time TBA':x.t)+(e.tv?' \u00b7 '+e.tv:'');
+g.note=e.note||'';if(!nx&&g.pre&&Date.parse(e.d)+144e5>now){nx=g;g.cls='n'}return g});return{G:G,nx:nx,w:w,l:l}}
+function sched(){var R=rows(),h='<p class="k">Florida football</p><h2>2026 Schedule &amp; Results</h2>';
+if(R.w+R.l)h+='<p><b>'+R.w+'-'+R.l+'</b></p>';
+if(R.nx)h+='<p class="nx"><b>Next:</b> '+esc(R.nx.opp)+' \u00b7 '+R.nx.w+', '+R.nx.d+' \u00b7 '+esc(R.nx.res)+(R.nx.note?' \u00b7 '+esc(R.nx.note):'')+'</p>';
+h+='<table><thead><tr><th>Date</th><th>Opponent</th><th>Result / kickoff</th></tr></thead><tbody>'+R.G.map(function(g){return'<tr class="'+g.cls+'"><td>'+g.d+'</td><td>'+esc(g.opp)+'</td><td>'+esc(g.res)+'</td></tr>'}).join('')+'</tbody></table><p class="src">Source: ESPN and FloridaGators.com. All times Eastern.</p>';
+return h}
+function sec(id,html){var s=document.getElementById(id)||document.createElement('section');s.id=id;s.className='gbm-ref';s.innerHTML=html;return s}
+function go(){var m={'#schedule':'gbm-sched','#roster':'gbm-rosterpage'}[location.hash],el=m&&document.getElementById(m);el&&el.scrollIntoView({block:'start'})}
+function get(){if(D.busy||D.f>4)return;D.busy=1;var h=HOSTS[D.i%HOSTS.length];
+fetch('https://'+h+'.jsdelivr.net'+P,{integrity:INT,mode:'cors'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D.j=j;D.busy=0;tick()}).catch(function(){D.busy=0;D.f++;D.i++})}
+function tick(){var rp=document.getElementById('gbm-rosterpage');
+if(!rp){var e=document.getElementById('gbm-sched');e&&e.remove();return}
+if(!D.j){get();return}
+var a=document.getElementById('gbm-sched');
+if(!a){a=sec('gbm-sched',sched());if(a.nextElementSibling!==rp)rp.parentNode.insertBefore(a,rp);if(!D.went){D.went=1;setTimeout(go,60)}}}
+addEventListener('hashchange',go);
+tick();setInterval(tick,900);
+})();</script>

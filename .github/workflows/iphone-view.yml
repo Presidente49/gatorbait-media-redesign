@@ -1,0 +1,38 @@
+name: iphone-view
+# Pictures of the live site as an iPhone shows it. Runs when a branch named iphone/<anything> is pushed.
+on:
+  push:
+    branches: ['iphone/**']
+permissions:
+  contents: read
+jobs:
+  view:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install WebKit
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install webkit
+      - name: WebKit iPhone pictures
+        run: node automation/vision/iphone-view.mjs
+      - name: Real Safari in the iPhone simulator
+        continue-on-error: true
+        run: |
+          mkdir -p build/iphone-view
+          id=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[5-9]( |\()' | grep -oE '[0-9A-F-]{36}')
+          echo "simulator $id"; xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+          n=0
+          for p in $(node -e "console.log((require('./automation/vision/iphone-view.request.json').simulator||[]).join(' '))"); do
+            n=$((n+1)); xcrun simctl openurl "$id" "https://www.gatorbaitmedia.com$p"; sleep 30
+            xcrun simctl io "$id" screenshot --type=jpeg "build/iphone-view/safari-$n.jpg"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iphone-view
+          path: build/iphone-view

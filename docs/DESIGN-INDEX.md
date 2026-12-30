@@ -23,7 +23,7 @@ One current version of each design. Start from it and improve it; do not start o
 | Link preview card | `deploy/home-share-card-20261205` (Dec. 5) | Live (its README). | 2 | Fill the frame with the photo and make the metal lettering flat. |
 | Social post | `deploy/act-explainer-20261222` (Dec. 22) | Used in the published story (its README). | 4 | Cut the words by half. Make the photo clear instead of blue. |
 | Game graphic | `deploy/gameday-live-20261031` (Oct. 31) | Unknown if posted. | 4 | Put a real photo behind the score, as the Oct. 10 program did. |
-| Spaces app | `marketing/spaces/app-look-20261229` (Dec. 29) | **Not settled.** First set rejected Dec. 29 (saved only on branch `claude/spaces-app-look-20261229`). Brenden has yet to pick a new look. | 0 | None until he picks. |
+| Spaces app | `marketing/spaces/app-buttons-20261230` (Dec. 30) | **Awaiting his yes.** Seven centered buttons on real photos. Older sets rejected Dec. 29 and earlier Dec. 30. | 0 | Add Shop Gear when a product photo exists; swap the Magazine cover each issue. |
 | Merch | `deploy/revenue-journey-20261015/merch` (Oct. 15) | Review only, not for sale (its page). Merch is on hold (CURRENT-STATE, line 49). | 0 | Lead with the classic script on one shirt, not a page of words. |
 | Print Magazine | `print-stage/gatorbait-magazine-texas-postgame-2026-10-18-print-v3.pdf` (Oct. 18) | Unknown. | 4 | Cut the cover from six side lines to three. |
 

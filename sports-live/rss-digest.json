@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T09:14:22.869Z",
+ "generatedAt": "2026-12-31T10:13:14.675Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-31T09:14:22.869Z",
+  "checkedAt": "2026-12-31T10:13:14.675Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -44,8 +44,8 @@
    "source": "FloridaGators.com",
    "label": "FloridaGators.com news",
    "ok": false,
-   "status": 0,
-   "reason": "network",
+   "status": 200,
+   "reason": "response was not an RSS or Atom feed",
    "items": 0
   }
  ],

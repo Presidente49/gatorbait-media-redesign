@@ -1,0 +1,35 @@
+name: Growth log
+
+# Once a day: public YouTube views for the show channel and whether the daily roundup ran.
+# Saved on the data/growth-log branch, so main and the live site are never touched.
+
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: growth-log
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read, compare and save
+        run: |
+          set -euo pipefail
+          git config user.name 'gatorbait-newsroom-bot'
+          git config user.email 'brenden@gatorbaitmedia.com'
+          B=data/growth-log
+          if git fetch -q origin "$B"; then git worktree add -q ../log FETCH_HEAD; else git worktree add -q --detach ../log; (cd ../log && git checkout -q --orphan growth && git rm -rfq .); fi
+          python3 tools/growth/youtube_log.py ../log | tee -a "$GITHUB_STEP_SUMMARY"
+          cd ../log
+          git add README.md youtube.jsonl
+          git commit -qm "data: growth log $(date -u +%F)"
+          git push origin "HEAD:refs/heads/$B"

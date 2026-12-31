@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Year One, the digital magazine</title>
+<meta name="claude:search" content="A private prototype of a GatorBait digital magazine about Florida's 2026 football season under Jon Sumrall. Readers swipe through a layered cover, a full-screen game photograph, a long-read column and a season timeline they can drag, with show video and audio. Dark stadium blue, orange block lettering.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" as="image" href="img/cover-man.webp"><link rel="preload" as="image" href="img/t-year.webp"><link rel="preload" as="image" href="img/t-one.webp">
+<link rel="stylesheet" href="year-one.css">
+</head>
+<body>
+<main id="mag" aria-label="Year One, a GatorBait digital magazine">
+
+<section class="sc on" id="cover" data-name="Cover" aria-label="Cover">
+  <div class="stage">
+    <div class="ly" data-z="-10"><img class="cbg push" src="img/cover-bg.webp" alt=""></div>
+    <div class="ly rigs" data-z="-14"><img class="rig l" src="img/rig.webp" alt=""><img class="rig r" src="img/rig.webp" alt=""></div>
+    <h1 class="vh">Year One</h1>
+    <div class="ly" data-z="-9"><img class="year" src="img/t-year.webp" alt="" width="1240" height="463"></div>
+    <div class="ly" data-z="9"><img class="man" src="img/cover-man.webp" width="1300" height="1300" alt="Florida coach Jon Sumrall looks straight at the camera as he walks out before the South Carolina game, Oct. 10, 2026."></div>
+    <div class="fade"></div>
+    <div class="ly one-ly" data-z="24"><img class="one" src="img/t-one.webp" alt="" width="1040" height="486"></div>
+    <canvas class="dust" aria-hidden="true"></canvas><div class="grain"></div>
+  </div>
+  <p class="mast"><b>GatorBait</b> Magazine</p>
+  <div class="clines"><p class="big">He took over a 4-8 team. Twelve games later, it was 8-4.</p>
+  <p class="sm">Jon Sumrall's first season at Florida</p>
+  <button class="go" data-go="1">Open the issue</button>
+  <p class="cr">Photo: Chris Spears, GatorBait Media</p></div>
+</section>
+
+<section class="sc cold" id="game" data-name="Tallahassee" aria-label="Florida 26, Florida State 10">
+  <div class="stage">
+    <div class="ly" data-z="-8"><div class="frame push"><img data-src="img/game-bg.webp" alt=""></div></div>
+    <div class="ly" data-z="-20"><div class="n26 dg" aria-hidden="true"><i data-s="w" data-d="2"></i><i data-s="w" data-d="6"></i></div></div>
+    <div class="ly" data-z="10"><div class="frame push"><img class="men" data-src="img/game-men.webp" alt="Florida defensive back J'Vari Flowers, No. 6, rises with both hands up as a Florida State player reaches from behind him in Tallahassee, Nov. 27, 2026."></div></div>
+    <div class="fade"></div><div class="grain"></div>
+  </div>
+  <img class="raw" alt="The same photograph, uncropped and ungraded, as Chris Spears shot it." hidden>
+  <div class="gtxt">
+    <p class="when">Friday, Nov. 27. Tallahassee</p>
+    <h2><span class="vh">Florida 26, </span><span class="fsu">Florida State</span> <span class="n10 dg" aria-hidden="true"><i data-s="d" data-d="1"></i><i data-s="d" data-d="0"></i></span><span class="vh"> 10</span></h2>
+    <p class="big">J'Vari Flowers took two away in the last nine minutes.</p>
+    <p class="cr">Photo: Chris Spears, GatorBait Media</p>
+    <button class="ghost" id="rawb" aria-pressed="false">See the photo as shot</button>
+  </div>
+</section>
+
+<section class="sc scroll cold" id="story" data-name="Austin" aria-label="Story: It was a good day for an exorcism in Austin" tabindex="-1">
+  <header class="shead">
+    <div class="ly" data-z="-8"><img class="sbg" data-src="img/story-bg.webp" alt=""></div>
+    <div class="ly" data-z="8"><img class="smen" data-src="img/story-men.webp" alt="Florida's LJ McCray, No. 11, walks toward the camera after a sack at Texas, Oct. 17, 2026."></div>
+    <div class="fade"></div><div class="grain"></div>
+    <h2 aria-label="It was a good day for an exorcism in Austin"><span>It was a good day for an</span><img data-src="img/t-exorcism.webp" width="1240" height="226" alt=""><span class="in">in Austin</span></h2>
+  </header>
+  <article>
+    <p class="by"><span>By <b>Franz Beard</b></span><span>Oct. 18, 2026</span></p>
+    <p class="cap">LJ McCray after a sack in Austin. Photo courtesy <a href="https://floridagators.com">UAA</a> and <a href="https://www.instagram.com/hannahmorganphoto/">Hannah White</a>.</p>
+<!--STORY-->
+    <p class="cap end">Photos courtesy <a href="https://floridagators.com">UAA</a> (University Athletic Association, FloridaGators.com) and <a href="https://www.instagram.com/hannahmorganphoto/">Hannah White</a>. See the official <a href="https://floridagators.com/galleries">Florida Gators photo galleries</a>. This column first ran at <a href="https://www.gatorbaitmedia.com/post/it-was-a-good-day-for-an-exorcism-in-austin">GatorBaitMedia.com</a>.</p>
+    <button class="go wide" data-go="3">Play the season</button>
+  </article>
+</section>
+
+<section class="sc scroll cold" id="season" data-name="Season" aria-label="The season, game by game" tabindex="-1">
+  <div class="dial">
+    <div class="win" aria-hidden="true"><div class="paint"><img data-src="img/slab.webp" alt=""><img class="rig l" data-src="img/rig.webp" alt=""><img class="rig r" data-src="img/rig.webp" alt=""></div><div class="shots"></div><div class="fade"></div><div class="grain"></div></div>
+    <div class="board">
+      <p class="when" id="when"></p>
+      <div class="score" id="score"></div>
+      <h2 id="opp"></h2>
+      <p class="fact" id="fact"></p>
+      <button class="ghost" id="pick" hidden>Hear the pick from our show</button>
+      <p class="cr" id="scr"></p>
+    </div>
+    <div class="chart"><div class="lab"><span id="rec"></span><span>Drag across the season</span></div>
+      <div id="bars" role="slider" tabindex="0" aria-label="Choose a game" aria-valuemin="1" aria-valuemax="12"></div></div>
+    <button class="down" id="todown">Watch: rivalry week on our shows</button>
+  </div>
+  <div class="thea" id="thea">
+    <h2>Four voices on the game that matters most</h2>
+    <div class="vid"><video id="vid" src="vid/rivalry-week.mp4" data-poster="img/v1.jpg" preload="none" playsinline controlslist="nodownload"></video><button id="play" aria-label="Play the video with sound"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 8 L90 50 L22 92 Z"/></svg></button></div>
+    <p class="fact">Buddy Martin, Loren Meadows, Ben Troupe and Shane Matthews on Florida State week. Eight seconds, key words on screen.</p>
+    <p class="cr">Video: GatorBait Media. Music: "Legionnaire" by Scott Buckley, CC BY 4.0, scottbuckley.com.au.</p>
+    <button class="go wide" data-go="0">Back to the cover</button>
+    <p class="cr col">Private prototype, Dec. 29, 2026. Cover plus three scenes of the planned issue. Scores and stats: ESPN and GatorBait game stories.</p>
+  </div>
+</section>
+
+</main>
+<img id="slab" src="img/slab.webp" alt="" aria-hidden="true"><div id="black" aria-hidden="true"><img class="rig l" src="img/rig.webp" alt=""><img class="rig r" src="img/rig.webp" alt=""></div>
+<div class="prog" aria-hidden="true"><i></i></div>
+<nav id="bar" aria-label="Magazine"><button id="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><ol id="tabs"></ol><button id="next" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></nav>
+<p id="live" class="vh" aria-live="polite"></p>
+<script src="year-one.js"></script>
+</body>
+</html>

@@ -10,8 +10,8 @@ S=[
  dict(a=19.6,b=21.3,s=1.2,k=[(0,.46,.52,1.0),(1,.47,.55,1.2)],tr='whip',tx='',ts=0,hit=[]),
  dict(a=21.3,b=23.6,s=1,k=[(0,.5,.56,1.35),(.5,.5,.58,1.5),(1,.48,.61,1.6)],tr='punch',tx='c3',ts=.55,hit=[1.2]),
  dict(a=50.0,b=51.25,s=1,k=[(0,.36,.56,1.75),(1,.40,.56,1.4)],tr='whip',tx='goal',ts=.1,hit=[.1]),
- dict(a=51.25,b=53.5,s=1,k=[(0,.46,.5,1.0),(.45,.54,.53,1.1),(1,.55,.56,1.35)],tr='cut',tx='td',ts=.95,hit=[.95]),
- dict(a=51.6,b=53.1,s=.5,k=[(0,.46,.56,1.4),(.6,.55,.58,1.6),(1,.57,.6,1.75)],tr='flash',tx='rep',ts=0,hit=[]),
+ dict(a=51.25,b=53.5,s=1,k=[(0,.48,.5,1.0),(.45,.57,.52,1.05),(1,.60,.54,1.16)],tr='cut',tx='td',ts=.95,hit=[.95]),
+ dict(a=51.6,b=53.1,s=.5,k=[(0,.49,.55,1.2),(.5,.59,.56,1.28),(1,.62,.57,1.36)],tr='flash',tx='rep',ts=0,hit=[]),
  dict(a=57.0,b=58.05,s=1,k=[(0,.25,.52,1.5),(1,.308,.514,2.0)],tr='whip',tx='',ts=0,hit=[]),
  dict(a=58.0,b=59.45,s=1,k=[],tr='flash',tx='frz',ts=0,hit=[.02]),
  dict(a=58.4,b=59.0,s=.1875,k=[],tr='flash',tx='end',ts=0,hit=[.45,.62]),
@@ -110,7 +110,7 @@ def freeze(i):
     d.text((W/2,690),'GATORS',font=F(I,sz),fill=OR,anchor='ms');word=np.array(im).astype(np.float32)
     out=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p',f'seg{i}.mp4'],stdin=subprocess.PIPE)
     def crop(src,z):
-        cw,ch=1620/z,2880/z;x=(x0+88)*4-cw/2;y=370*4-ch/2;return cv2.warpAffine(src,np.float32([[W/cw,0,-x*W/cw],[0,H/ch,-y*H/ch]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        cw,ch=1620/z,2880/z;x=(x0+94)*4-cw/2;y=370*4-ch/2;return cv2.warpAffine(src,np.float32([[W/cw,0,-x*W/cw],[0,H/ch,-y*H/ch]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     for j in range(n):
         t=j/FPS;e=1-math.exp(-t/.25)
         bg=crop(big,2.0+.03*t);g=cv2.GaussianBlur(bg,(0,0),1+7*e);y=g.mean(2,keepdims=True);b=y*np.array([.16,.27,.78],np.float32)+np.array([0,10,44],np.float32);g=bg*(1-e)+b*e

@@ -9,5 +9,6 @@ Photos by Chris Spears, GatorBait Media. Sent by Brenden during the game. Chris 
 | clark-td-leap.jpg | d3cfa5_802a1f4b22f04fc9a71c5ff8055f842f~mv2.jpg | Clark (20) leaps with a teammate; Jackson (22) at right |
 | bench-67.jpg | d3cfa5_0fc2e764e0ea475a9de57ba2e60212cb~mv2.jpg | No. 67 on the bench. Confirm the name on the roster before captioning |
 | fan-chomp.jpg | d3cfa5_dc6de28db7f34365af9235051150933d~mv2.jpg | Florida fans do the Gator chomp |
+| dr-pete-indelicato.jpg | see issue #34 | Dr. Pete Indelicato, UF's former head team physician (1977 to 2011, per UF), on the sideline before kickoff. Name from Brenden and the credential |
 
-Not stored: IMG_2884 (person on the sideline, not named) and IMG_2925 (fans, including a child). Ask Brenden before using either.
+Not stored: IMG_2925 (fans, including a child). Ask Brenden before using it.

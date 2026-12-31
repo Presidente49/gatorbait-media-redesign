@@ -14,7 +14,7 @@ S=[
  dict(a=51.6,b=53.1,s=.5,k=[(0,.49,.55,1.2),(.5,.59,.56,1.28),(1,.62,.57,1.36)],tr='flash',tx='rep',ts=0,hit=[]),
  dict(a=57.0,b=58.05,s=1,k=[(0,.25,.52,1.5),(1,.308,.514,2.0)],tr='whip',tx='',ts=0,hit=[]),
  dict(a=58.0,b=59.45,s=1,k=[],tr='flash',tx='frz',ts=0,hit=[.02]),
- dict(a=58.4,b=59.0,s=.1875,k=[],tr='flash',tx='end',ts=0,hit=[.45,.62]),
+ dict(a=58.4,b=59.11,s=.1875,k=[],tr='flash',tx='end',ts=0,hit=[.45,.62]),
 ]
 def F(n,s):return ImageFont.truetype(n+'.ttf',s)
 I,N='900-italic','800-normal'

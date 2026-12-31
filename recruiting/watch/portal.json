@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-31T16:01:55.083Z",
+ "generatedAt": "2026-12-31T16:23:52.041Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida Gators Offensive Tackle Plans to Enter Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUgzMjR2amNLZGxjTXZDcXZXcThUTFRyQ21Mc0hIWmMzekttUGdmMnlDRVBoc0ZuZVljVTI4MWNVZkt5ZnJBM2xwdnFSYkVuY0Nza1ZtOG45Ri1ldWhOdVZfYnJOZGstZmxfdnpDY0t6YTdGRjVzanpEYUhaQzdrVlZfbzdsNE82T3FObzlRa3Fka1dKY3hXQmRxX1JHSm9BTXNlRXFPRnduZw?oc=5",
+   "publishedAt": "2026-12-31T16:21:06.000Z",
+   "firstSeenAt": "2026-12-31T16:23:52.041Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Florida Gators Offensive Tackle Plans to Enter Transfer Portal\" (11:21 a.m. Dec. 31). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1418,21 +1430,35 @@
    "firstSeenAt": "2026-12-01T16:31:06.601Z",
    "confirmation": "tip",
    "summary": "Sports Illustrated (via Google News): \"Florida Gators Lose First Player to Transfer Portal\" (11:17 a.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": "Dijon Johnson",
-   "title": "Gators cornerback Dijon Johnson plans to enter transfer portal",
-   "outlet": "On3 (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc204NG5UOUJZc2dOR0lWN0FXWm95T3BvVGxoT2ZpNnZIM3R4T1k3MWE4cHA3RGRGWkc2UTUzWXE2aHNDN3VrdEtseGRkUExzRnhIZ3NWUnVpSmVRNmxtQ3kxVVpGcC1sb3JfRXNXWDk2aEF2bGYweDJualV0Wk9BYWRnV25sRE9nTmlxUVFQaVBFekZfMEFrdTliTmxGc05UalVhVTZkbUJTUDlqbEE?oc=5",
-   "publishedAt": "2026-12-01T15:57:43.000Z",
-   "firstSeenAt": "2026-12-01T16:02:50.740Z",
-   "confirmation": "tip",
-   "summary": "On3 (via Google News): \"Gators cornerback Dijon Johnson plans to enter transfer portal\" (10:57 a.m. Dec. 1). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
+  {
+   "title": "Florida Gators Offensive Tackle Plans to Enter Transfer Portal",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUgzMjR2amNLZGxjTXZDcXZXcThUTFRyQ21Mc0hIWmMzekttUGdmMnlDRVBoc0ZuZVljVTI4MWNVZkt5ZnJBM2xwdnFSYkVuY0Nza1ZtOG45Ri1ldWhOdVZfYnJOZGstZmxfdnpDY0t6YTdGRjVzanpEYUhaQzdrVlZfbzdsNE82T3FObzlRa3Fka1dKY3hXQmRxX1JHSm9BTXNlRXFPRnduZw?oc=5",
+   "publishedAt": "2026-12-31T16:21:06.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida OL Eagan Boyer plans to enter NCAA's transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkxjdWFlTW1yWnJxbHI4enpjN1ppenlFbks4SjBqZE5zOVNqSmxvd1hkaEEzTGcteElkY2FfSjlRYzFJMl9NMlZiYThKOGhuTTdQRnZmX1FYaU9nd3o5QnBvZ3A0VkJLSnc4QnV4Z1ZqU0FSaFZHdDF4Yk5hdUpJeGpkcjA1N2xmc1dfNDZ5bGl1emZadzVUeUNNUVp3clVaLXdmWGlMTVpxazlwYU43UDBKdTJEaXJlMnB1SnZ3QXBaYmNYVE5wV3cxbENWOEdYbTk2V0pHbEx5NkNRRVQxeXhEUEU?oc=5",
+   "publishedAt": "2026-12-31T15:20:57.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Eagan Boyer",
+   "confirmation": "tip"
+  },
   {
    "title": "Florida Gators offensive tackle Eagan Boyer plans to enter transfer portal",
    "outlet": "On3",
@@ -1518,7 +1544,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc1BGRFNQVTNFWVJDY3pkN0FQTTNaRjc2VlFfeUwwZlcwM0pUaC1hS1RrRUtUcW5MWS0zeEhNUTcwWTZ0XzJBNVVhQWJ0SjQyMU1INzk4bmtBYk01U19fRy14cW1LLXJubnZfSENpSTYyLWNURG5VUkNiZmhpT1ZpYm91U0FYRzZyMjBIb3lLeU1lZ3BzaElIUlNFUDVWMkV4eFFLcnc0WU9nT2RmejdZakRpTlRxRkktcTB5VmlSZEtGQzZyZFFFZnpOZjdCdnMtWWtmcXNSM1ZzZFBqaFV1cnc2bHdzWTZTSlZaS3c4MjIwSVU5TTdpVERWU083cWw5NlNQcGloNzV2MXltbGJsZ21IY2lUSXB1cVFITjZmS2xrSjJGQ00wNWlmMHM2S0U?oc=5",
    "publishedAt": "2026-12-30T18:29:35.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1625,19 +1651,6 @@
    "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Gators’ LJ McCray, a former 5-star recruit, plans to enter the transfer portal",
-   "outlet": "Orlando Sentinel",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkt0SDRqR0Z2M0FyYzRVbllILXFNYnpnZzVQRk5aZWFkNm9IMWFhTklIX3lJTlV6LU9SREpRUEVtT2hVRjUyY1dqREFkV1FiQXYwb2RKVk1RQlI4WFBSZi1tOU90bVJGYUtqZzU1b2tIMUpXUlk4NWhOUzE0RUNEYWY5dVVsa3BqWFRwM1FR?oc=5",
-   "publishedAt": "2026-12-29T16:05:19.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
    "player": null,
    "confirmation": "tip"
   }

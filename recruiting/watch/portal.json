@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-31T22:22:20.032Z",
+ "generatedAt": "2026-12-31T22:40:55.516Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1202,21 +1202,22 @@
    "firstSeenAt": "2026-12-01T23:25:50.719Z",
    "confirmation": "tip",
    "summary": "Yahoo Sports (via Google News): \"JaReylan McCoy eyes transfer after one season at Florida\" (6:03 p.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": "Dijon Johnson",
-   "title": "Florida CB Dijon Johnson plans to enter transfer portal",
-   "outlet": "Yahoo Sports (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWMtNVhlWU9Jem91Y0ZaZGRpRGdpVnhfbE54bHpXbjd1M1JWcnNGMFNyLW5VMXlxOHlQWmhxdVA5MW91UVJudUYzbU45bVM2RWl4YUpybEU2c3RoZW5BQnZERFpjVUdNbzlqcFpWM1p3MWlHSGlNZnY3aTAwRHlSOVFwTHNuZXZFWkxkR0ROdDlnTUliMTlfZ2JUVVE?oc=5",
-   "publishedAt": "2026-12-01T22:07:11.000Z",
-   "firstSeenAt": "2026-12-01T22:28:00.003Z",
-   "confirmation": "tip",
-   "summary": "Yahoo Sports (via Google News): \"Florida CB Dijon Johnson plans to enter transfer portal\" (5:07 p.m. Dec. 1). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
+  {
+   "title": "Florida transfer portal-bound OL expected to cash in on 'absurd' market",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTkFsQ1U0b2ZPRk40ZE9hRlUzVE5OOXYtcWNFWVdKUlQwckVzU21UTWlzcXREWHRmajZ6ajJmWExhVFo0RmxUZ255X28yQzZtQUUtVzJNUW45RmxEdHREclIzaF9TdTIzOHhVTEY1RnlmMW5RazBZNmNWWUJLUEc2QTZPbTEzTlBpcVhXZnlZWVlUNUtpdEM0ZU5DbmFVNGd4aG9KeDVLUlVtbkR0bVRBRFV5M1JtZzI4NHQ4bU5WLWhKb0Fu?oc=5",
+   "publishedAt": "2026-12-31T22:22:55.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
   {
    "title": "Florida CB Cormani McClain not playing in ReliaQuest Bowl, OT Eagan Boyer hits portal",
    "outlet": "Hail Florida Hail",
@@ -1354,7 +1355,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc1BGRFNQVTNFWVJDY3pkN0FQTTNaRjc2VlFfeUwwZlcwM0pUaC1hS1RrRUtUcW5MWS0zeEhNUTcwWTZ0XzJBNVVhQWJ0SjQyMU1INzk4bmtBYk01U19fRy14cW1LLXJubnZfSENpSTYyLWNURG5VUkNiZmhpT1ZpYm91U0FYRzZyMjBIb3lLeU1lZ3BzaElIUlNFUDVWMkV4eFFLcnc0WU9nT2RmejdZakRpTlRxRkktcTB5VmlSZEtGQzZyZFFFZnpOZjdCdnMtWWtmcXNSM1ZzZFBqaFV1cnc2bHdzWTZTSlZaS3c4MjIwSVU5TTdpVERWU083cWw5NlNQcGloNzV2MXltbGJsZ21IY2lUSXB1cVFITjZmS2xrSjJGQ00wNWlmMHM2S0U?oc=5",
    "publishedAt": "2026-12-30T18:29:35.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1388,7 +1389,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 73,
+  "portal_entry_out": 72,
   "portal_commit_in": 11,
   "portal_target": 16
  }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-31T23:22:13.573Z",
+ "generatedAt": "2026-12-31T23:41:20.491Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1190,18 +1190,6 @@
    "firstSeenAt": "2026-12-02T00:55:26.807Z",
    "confirmation": "tip",
    "summary": "247Sports (via Google News): \"Florida freshman WR Davian Groce plans to enter NCAA Transfer Portal\" (1:19 p.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_target",
-   "sport": "football",
-   "name": null,
-   "title": "JaReylan McCoy eyes transfer after one season at Florida",
-   "outlet": "Yahoo Sports (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemMtYnZYNjlka09PY3o0cnpaOTE2TW9hNnp6cjUzQ2J6TG5zcXBfcUZlWjJpcVFaNmtHaDVXMi0wRjAzeWtMLW5OUDhCeGRSNVhwd281V3Awc3pwdzVyd09FSlhyM0lIMkVJMzZzNmU5X042MXJYS3pTaW9qR29IQ3BBVm1IbWhwd1NEUXBpS0ZaM1lMUVlUTzZpMVRxdGc?oc=5",
-   "publishedAt": "2026-12-01T23:03:14.000Z",
-   "firstSeenAt": "2026-12-01T23:25:50.719Z",
-   "confirmation": "tip",
-   "summary": "Yahoo Sports (via Google News): \"JaReylan McCoy eyes transfer after one season at Florida\" (6:03 p.m. Dec. 1). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
@@ -1324,10 +1312,10 @@
   },
   {
    "title": "Florida Gators Christmas Wish List on the Offensive Side of the Ball - Cooper Cousins Transfer?",
-   "outlet": "cbs19.tv",
+   "outlet": "THV11",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUUN1Tlg0aTRnNGlLQUlLaVdxaEtZYkdha2k3YnE5VEY2NUhmRER2YXZzVWFRTlpOdUFxSlFUS202TDdSa2xmcVE2dG1GbjJqYUlicVJSb1FhUURFY0ZId0NmU1pXZVY0U3BwanNIUXlacV9EMHdEMFlPRWtvRGhTOHdSdGgtYURzNHpITVkySW9HclpDd3ZlZXJRN2lfMFdVV2FPclhJMkk2cWtlaG1PY0RVWmt2MkI4LXN1ZlAyNjZsVURSRlc4TE5ROHpiLXNSMTBqdHF4V1VOMnNjeVY3aWM0Tm5kTmIwRzF6VnZmNHJkSlIxR01XcFlaUWJONl8wVUNtUmFZd2tCeWNoZ1FYaHZNV3gyaTk5WnlBaV8yNUN6OGlfYncxOE9xeDh6V0JmdW1GRQ?oc=5",
-   "publishedAt": "2026-12-30T18:41:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNV2lxTTdoTDlpYmFocVl0bGJzYXZkLU5BRkFwYkMyZHhVb3A0WGk4eDByQVhWTExQOTdRSjFwN0huaWNIclJPcmdzOWtXZXFHNmdGTHQwZlJlX3JQcVZfdWRCaFZUTkJ3eE90WDZZc0FVRklrZEQ2LTRmdXZPNFNqWmZuZ2hvVWg5dnVtTXNVRHMxdVVkMmdKNXh1VHF2M3hLb2E5T2pNWjVRVFBWM25hdVdpYzROQ09LQkotVFJjYkxaOVl4ekF2aWxNbnJzWVRmbWFzLXJuaE1QcEsxTUVlS3kxNFJSdk9fSEJ0cUpwQVZvNlltbzdyaENTa2tHRHpXdzVOekhFU0I1WUJMeGF3aDVTNmxQUy1ndVY0SXkwcko2aF9panZTWFZCVnJBMlZMc2Y3Z2NB?oc=5",
+   "publishedAt": "2026-12-30T18:43:35.000Z",
    "sport": "football",
    "feed": "google-news-portal",
    "topic": "portal",
@@ -1391,6 +1379,6 @@
  "counts": {
   "portal_entry_out": 72,
   "portal_commit_in": 11,
-  "portal_target": 16
+  "portal_target": 15
  }
 }

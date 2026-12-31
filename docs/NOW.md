@@ -1,6 +1,6 @@
 # Where we are now
 
-Updated Dec. 30, 2026, 4 p.m. ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
+Updated Dec. 31, 2026, 3:30 a.m. ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
 
 **How this page works**
 - One page, rewritten in place. Remove finished items. Do not add history; issue #34 is the log.
@@ -30,8 +30,8 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | --- | --- | --- |
 | Story email | Third layout fills the phone screen; members still get the old one | Add three button pictures, send Brenden a test, then install in automation `e4ff0da9` with the old version saved |
 | Welcome emails | Waiting | Match the approved story email |
-| Spaces app look | Seven buttons made Dec. 30 after his notes (centered titles, floating glass bar, no Buddy face, current players): `marketing/spaces/app-buttons-20261230`, also in Wix media folder "App Buttons Dec 30". Codex never answered; GitHub says @codex mentions are unavailable, so he must paste requests into Codex himself | Get his yes on the sheet, then he or a Mac session sets them in the app editor (no API). Still missing: Shop Gear (no product photo) |
-| Whole-site look | Live on all pages through one Wix block, `89a9144a` (rev 10, pin `093d5517`). Dec. 30: story photo sits under the desktop menu, list thumbnails keep heads, and the live scoreboard (`ca1267d3`) sits at the top of the front page in the dark look. Checkout and account pages keep the old look | After the bowl, set `GBN_CFG.game` in the block. Then the account pages. Undo and settings: [night-look-live](../deploy/night-look-live/README.md) |
+| Spaces app look | Seven buttons made Dec. 30 after his notes (centered titles, floating glass bar, no Buddy face, current players): `marketing/spaces/app-buttons-20261230`, also in Wix media folder "App Buttons Dec 30". Brenden said go ahead Dec. 31 | Install in the app editor through Chrome on his Mac (no API found). Blocked until he turns on View > Developer > Allow JavaScript from Apple Events. Still missing: Shop Gear (no product photo) |
+| Whole-site look | Live on all pages through one Wix block, `89a9144a` (rev 13, pin `95df9331`). Dec. 30: story photo sits under the desktop menu, list thumbnails keep heads, and the live scoreboard (`ca1267d3`) sits at the top of the front page in the dark look. Checkout and account pages keep the old look | After the bowl, set `GBN_CFG.game` in the block. Then the account pages. Undo and settings: [night-look-live](../deploy/night-look-live/README.md) |
 | Bowl Magazine | Live Dec. 30; leads with "Five things to watch" since 3 p.m. (loader `1dd74333` rev 220, bundle `2847b469` on branch `claude/magazine-reliaquest-20261228`) | After the bowl, ask Brenden whether he wants one per game next season; he liked this one |
 | Checkout | Phone checkout shows $49 and, since Dec. 30, opens at the form. Before that it opened scrolled past the name and email boxes; how long is unknown | Watch paid orders. When the sale helper `b28a52c3` retires after Dec. 31, keep its scroll fix |
 | Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |
@@ -41,17 +41,25 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 
 ## Scheduled jobs
 Work resumed Dec. 30 ("Resume all operations"). The saved work stays on branch `claude/save-night-look-20261229` (draft PR #903, keep open; not for merging).
-- News desk 7:23 a.m., 12:23 and 6:23 p.m. ET, December to February. Roundup 7:11 a.m. ET. Member help desk 2:23 p.m. ET, to Jan. 8.
-- Bowl coverage for Dec. 31 is NOT scheduled. Gator Boss started the game desk by hand on Dec. 30 for prep (facts, recap skeleton); someone must start the recap after the final whistle. Not scheduled either: women's game coverage.
+- **Scheduled jobs start with no Wix, Gmail or repo access** (tested Dec. 30), so they can show "succeeded" and do nothing. The daily roundup job needs Wix attached by Brenden; until then Gator Boss publishes it by hand. Helper sessions stop on a Wix approval prompt, so do Wix work in the Gator Boss chat.
+- Email monitor: turned off Dec. 30, it checked nothing. Jobs that need only public data run in GitHub Actions: `growth-log.yml` writes YouTube numbers to branch `data/growth-log` each night.
+- Bowl recap: a job runs at 3:40 p.m. ET Dec. 31, but it can only leave the text in its own chat. Gator Boss publishes the recap. Women's game coverage is not scheduled.
 - `recruiting/portal.json` is right since Dec. 30: 12 leaving, window closes Feb. 8.
 
 ## Dates
 - **Thu. Dec. 31, 8:30 a.m. ET:** the last-day $49 email is SCHEDULED in Wix (campaign `ed5dbf46`, 409 non-members from the Dec. 20 sprint pool). Gator Boss owns sale sends since Dec. 30; Marlowe was told not to send another. After Dec. 31: remove the sale copy but keep the scroll fix in `b28a52c3`.
 - **Thu. Dec. 31, noon ET:** ReliaQuest Bowl, Florida vs. Nebraska, Tampa, ESPN. Game-day desk covers it. Afterward, update `game` in the look's settings.
 - Thu., Dec. 31: ReliaQuest Bowl vs. Nebraska, noon ET. Women's basketball vs. Kentucky, 3 p.m. ET. Holiday sale ends 11:59 p.m. ET.
+- **Dec. 31 roundup:** finished Wix draft `5ffb2994`, not published. Publish in the morning, not overnight: it sends the member email and app alert.
 - Mon., Jan. 4: Mailchimp closes.
 - Fri., Jan. 15: last day code MEMBER49 works; public copy says Dec. 31.
 
 ## Waiting on Brenden
-- Verdicts: story email, app look, Year One.
+- Verdicts: story email, Year One.
+- Reconnect Facebook and Instagram in Wix (both logins expired).
 - Chris Spears's SmugMug link, and the Chrome setting that lets Gator Boss use the UF media portal.
+
+## Pictures
+- Story covers must be 16:9 with heads in the middle third; Wix, the app and cards crop from the center. Three covers fixed Dec. 31.
+- `/florida-game` was never created in Wix, so it is a 404. No link points to it on the pages checked Dec. 31. Do not link to it until Brenden adds the page.
+- Newest Chris Spears set found: Dec. 12, Georgia Tech.

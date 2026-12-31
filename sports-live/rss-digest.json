@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T20:13:05.416Z",
+ "generatedAt": "2026-12-31T21:11:25.428Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-31T20:13:05.416Z",
+  "checkedAt": "2026-12-31T21:11:25.428Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Gators take the lead on Nebraska in the ReliaQuest Bowl",
-   "link": "https://www.gatorbaitmedia.com/post/florida-nebraska-halftime-reliaquest-bowl",
-   "publishedAt": "2026-12-31T18:52:17.000Z"
+   "title": "Nebraska rallies in the final minutes to beat Florida 22-18",
+   "link": "https://www.gatorbaitmedia.com/post/florida-nebraska-reliaquest-bowl-recap",
+   "publishedAt": "2026-12-31T20:33:16.000Z"
   },
   "problems": []
  },

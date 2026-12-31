@@ -12,7 +12,8 @@
   "401856739",
   "401856884",
   "401856748",
-  "401856759"
+  "401856759",
+  "401874429"
  ],
  "games": [
   {
@@ -141,15 +142,16 @@
    "k": "2026-12-31T17:00Z",
    "n": true,
    "o": "vs. Nebraska",
-   "t": "Noon",
-   "tv": "ESPN"
+   "r": "L",
+   "rec": "8-5",
+   "s": "18-22"
   }
  ],
  "lead": {
   "def": [
    [
     "Myles Graham",
-    "98",
+    "104",
     "5.5",
     "4.5",
     "0",
@@ -157,15 +159,15 @@
    ],
    [
     "Aaron Chiles",
-    "75",
-    "4.5",
+    "80",
+    "5",
     "0",
     "0",
     "3"
    ],
    [
     "Jayden Woods",
-    "51",
+    "53",
     "14",
     "10",
     "0",
@@ -173,27 +175,27 @@
    ],
    [
     "Alfonzo Allen Jr.",
-    "45",
+    "52",
     "1",
     "1",
     "0",
-    "2"
-   ],
-   [
-    "DJ Coleman",
-    "42",
-    "1.5",
-    "0",
-    "2",
     "3"
    ],
    [
     "Ben Hanks III",
-    "41",
+    "46",
     "2",
     "0.5",
     "0",
-    "7"
+    "8"
+   ],
+   [
+    "DJ Coleman",
+    "44",
+    "1.5",
+    "0",
+    "2",
+    "3"
    ]
   ],
   "defBest": {
@@ -213,10 +215,10 @@
   "kick": [
    [
     "Patrick Durkin",
-    "18-19",
+    "19-21",
     "53",
-    "40-40",
-    "94"
+    "41-41",
+    "98"
    ],
    [
     "Liam Padron",
@@ -229,8 +231,8 @@
   "pass": [
    [
     "Aaron Philo",
-    "155-218",
-    "1,854",
+    "178-249",
+    "2,066",
     "9",
     "5"
    ],
@@ -252,9 +254,9 @@
   "rec": [
    [
     "Dallas Wilson",
-    "44",
-    "528",
-    "12.0",
+    "50",
+    "584",
+    "11.7",
     "3",
     "40"
    ],
@@ -268,9 +270,9 @@
    ],
    [
     "Eric Singleton Jr.",
-    "25",
-    "297",
-    "11.9",
+    "31",
+    "337",
+    "10.9",
     "0",
     "65"
    ],
@@ -283,20 +285,20 @@
     "49"
    ],
    [
-    "Amir Jackson",
-    "11",
-    "195",
-    "17.7",
-    "1",
-    "48"
+    "Luke Harpring",
+    "20",
+    "252",
+    "12.6",
+    "0",
+    "36"
    ],
    [
-    "Luke Harpring",
-    "17",
-    "195",
-    "11.5",
-    "0",
-    "23"
+    "Amir Jackson",
+    "12",
+    "210",
+    "17.5",
+    "1",
+    "48"
    ]
   ],
   "rush": [
@@ -310,18 +312,18 @@
    ],
    [
     "Duke Clark",
-    "61",
-    "374",
-    "6.1",
-    "3",
+    "74",
+    "464",
+    "6.3",
+    "4",
     "45"
    ],
    [
     "Aaron Philo",
-    "82",
-    "320",
-    "3.9",
-    "6",
+    "93",
+    "337",
+    "3.6",
+    "7",
     "37"
    ],
    [
@@ -334,17 +336,17 @@
    ],
    [
     "London Montgomery",
-    "15",
-    "62",
-    "4.1",
+    "19",
+    "73",
+    "3.8",
     "0",
     "17"
    ],
    [
     "Evan Pryor",
-    "19",
-    "41",
-    "2.2",
+    "21",
+    "54",
+    "2.6",
     "0",
     "11"
    ]
@@ -356,18 +358,27 @@
     "PD": 3,
     "SACKS": 0,
     "SOLO": 33,
-    "TFL": 4.5,
-    "TOT": 75,
-    "g": 12,
+    "TFL": 5.0,
+    "TOT": 80,
+    "g": 13,
     "name": "Aaron Chiles"
    },
    {
-    "PD": 2,
+    "PD": 0,
+    "SACKS": 0,
+    "SOLO": 1,
+    "TFL": 0,
+    "TOT": 1,
+    "g": 1,
+    "name": "Aaron Philo"
+   },
+   {
+    "PD": 3,
     "SACKS": 1,
-    "SOLO": 26,
+    "SOLO": 31,
     "TFL": 1,
-    "TOT": 45,
-    "g": 12,
+    "TOT": 52,
+    "g": 13,
     "name": "Alfonzo Allen Jr."
    },
    {
@@ -380,22 +391,13 @@
     "name": "Bailey Stockton"
    },
    {
-    "PD": 7,
+    "PD": 8,
     "SACKS": 0.5,
-    "SOLO": 29,
+    "SOLO": 33,
     "TFL": 2.0,
-    "TOT": 41,
-    "g": 12,
+    "TOT": 46,
+    "g": 13,
     "name": "Ben Hanks III"
-   },
-   {
-    "PD": 2,
-    "SACKS": 1.5,
-    "SOLO": 16,
-    "TFL": 7.5,
-    "TOT": 37,
-    "g": 12,
-    "name": "Brendan Bett"
    },
    {
     "PD": 0,
@@ -404,6 +406,24 @@
     "TFL": 0,
     "TOT": 1,
     "g": 1,
+    "name": "Brayden Slade"
+   },
+   {
+    "PD": 2,
+    "SACKS": 1.5,
+    "SOLO": 19,
+    "TFL": 8.5,
+    "TOT": 43,
+    "g": 13,
+    "name": "Brendan Bett"
+   },
+   {
+    "PD": 0,
+    "SACKS": 0,
+    "SOLO": 2,
+    "TFL": 0,
+    "TOT": 2,
+    "g": 2,
     "name": "Brian Case"
    },
    {
@@ -418,10 +438,10 @@
    {
     "PD": 4,
     "SACKS": 0,
-    "SOLO": 22,
-    "TFL": 0,
-    "TOT": 32,
-    "g": 10,
+    "SOLO": 24,
+    "TFL": 1,
+    "TOT": 37,
+    "g": 11,
     "name": "Bryce Thornton"
    },
    {
@@ -447,10 +467,10 @@
     "INT": 2,
     "PD": 3,
     "SACKS": 0,
-    "SOLO": 20,
+    "SOLO": 22,
     "TFL": 1.5,
-    "TOT": 42,
-    "g": 10,
+    "TOT": 44,
+    "g": 11,
     "name": "DJ Coleman"
    },
    {
@@ -492,21 +512,21 @@
    },
    {
     "PD": 3,
-    "SACKS": 6.0,
-    "SOLO": 13,
-    "TFL": 9.5,
-    "TOT": 25,
-    "g": 11,
+    "SACKS": 7.0,
+    "SOLO": 16,
+    "TFL": 10.5,
+    "TOT": 31,
+    "g": 12,
     "name": "Emmanuel Oyebadejo"
    },
    {
     "INT": 2,
     "PD": 3,
     "SACKS": 0,
-    "SOLO": 9,
+    "SOLO": 15,
     "TFL": 0.5,
-    "TOT": 14,
-    "g": 7,
+    "TOT": 21,
+    "g": 8,
     "name": "J'Vari Flowers"
    },
    {
@@ -539,10 +559,10 @@
    {
     "PD": 2,
     "SACKS": 10.0,
-    "SOLO": 30,
+    "SOLO": 31,
     "TFL": 14.0,
-    "TOT": 51,
-    "g": 12,
+    "TOT": 53,
+    "g": 13,
     "name": "Jayden Woods"
    },
    {
@@ -550,8 +570,8 @@
     "SACKS": 1.0,
     "SOLO": 15,
     "TFL": 4.0,
-    "TOT": 34,
-    "g": 11,
+    "TOT": 35,
+    "g": 12,
     "name": "Jeramiah McCloud"
    },
    {
@@ -566,10 +586,10 @@
    {
     "PD": 0,
     "SACKS": 0,
-    "SOLO": 7,
+    "SOLO": 9,
     "TFL": 1.5,
-    "TOT": 11,
-    "g": 7,
+    "TOT": 15,
+    "g": 8,
     "name": "Joseph Mbatchou"
    },
    {
@@ -603,18 +623,18 @@
     "PD": 3,
     "SACKS": 0,
     "SOLO": 19,
-    "TFL": 2.5,
-    "TOT": 34,
-    "g": 11,
+    "TFL": 3.0,
+    "TOT": 35,
+    "g": 12,
     "name": "Kanye Clark"
    },
    {
     "PD": 0,
     "SACKS": 0.5,
-    "SOLO": 5,
+    "SOLO": 6,
     "TFL": 0.5,
-    "TOT": 10,
-    "g": 5,
+    "TOT": 11,
+    "g": 6,
     "name": "Kofi Asare"
    },
    {
@@ -629,28 +649,28 @@
    {
     "PD": 3,
     "SACKS": 0,
-    "SOLO": 15,
+    "SOLO": 16,
     "TFL": 3,
-    "TOT": 26,
-    "g": 10,
+    "TOT": 28,
+    "g": 11,
     "name": "Lagonza Hayward"
    },
    {
     "PD": 0,
     "SACKS": 4.5,
-    "SOLO": 51,
+    "SOLO": 52,
     "TFL": 5.5,
-    "TOT": 98,
-    "g": 12,
+    "TOT": 104,
+    "g": 13,
     "name": "Myles Graham"
    },
    {
     "PD": 0,
     "SACKS": 0,
-    "SOLO": 6,
+    "SOLO": 8,
     "TFL": 1,
-    "TOT": 9,
-    "g": 4,
+    "TOT": 12,
+    "g": 5,
     "name": "Myles Johnson"
    },
    {
@@ -683,10 +703,10 @@
    {
     "PD": 0,
     "SACKS": 1,
-    "SOLO": 14,
+    "SOLO": 16,
     "TFL": 2,
-    "TOT": 26,
-    "g": 8,
+    "TOT": 30,
+    "g": 9,
     "name": "Ty Jackson"
    },
    {
@@ -711,23 +731,23 @@
    },
    {
     "LONG": 53,
-    "PTS": 94,
-    "fa": 19,
-    "fm": 18,
-    "g": 11,
+    "PTS": 98,
+    "fa": 21,
+    "fm": 19,
+    "g": 12,
     "name": "Patrick Durkin",
-    "xa": 40,
-    "xm": 40
+    "xa": 41,
+    "xm": 41
    }
   ],
   "passing": [
    {
     "INT": 5,
     "TD": 9,
-    "YDS": 1854,
-    "att": 218,
-    "c": 155,
-    "g": 10,
+    "YDS": 2066,
+    "att": 249,
+    "c": 178,
+    "g": 11,
     "name": "Aaron Philo"
    },
    {
@@ -752,10 +772,10 @@
   "receiving": [
    {
     "LONG": 48,
-    "REC": 11,
+    "REC": 12,
     "TD": 1,
-    "YDS": 195,
-    "g": 8,
+    "YDS": 210,
+    "g": 9,
     "name": "Amir Jackson"
    },
    {
@@ -776,26 +796,26 @@
    },
    {
     "LONG": 40,
-    "REC": 44,
+    "REC": 50,
     "TD": 3,
-    "YDS": 528,
-    "g": 12,
+    "YDS": 584,
+    "g": 13,
     "name": "Dallas Wilson"
    },
    {
     "LONG": 33,
-    "REC": 13,
+    "REC": 15,
     "TD": 1,
-    "YDS": 106,
-    "g": 6,
+    "YDS": 121,
+    "g": 7,
     "name": "Duke Clark"
    },
    {
     "LONG": 65,
-    "REC": 25,
+    "REC": 31,
     "TD": 0,
-    "YDS": 297,
-    "g": 8,
+    "YDS": 337,
+    "g": 9,
     "name": "Eric Singleton Jr."
    },
    {
@@ -808,10 +828,10 @@
    },
    {
     "LONG": 9,
-    "REC": 6,
+    "REC": 7,
     "TD": 0,
-    "YDS": 28,
-    "g": 4,
+    "YDS": 29,
+    "g": 5,
     "name": "Evan Pryor"
    },
    {
@@ -840,26 +860,26 @@
    },
    {
     "LONG": 10,
-    "REC": 7,
+    "REC": 8,
     "TD": 2,
-    "YDS": 55,
-    "g": 5,
+    "YDS": 60,
+    "g": 6,
     "name": "Lacota Dippre"
    },
    {
     "LONG": 8,
-    "REC": 2,
+    "REC": 4,
     "TD": 0,
-    "YDS": 14,
-    "g": 2,
+    "YDS": 25,
+    "g": 3,
     "name": "London Montgomery"
    },
    {
-    "LONG": 23,
-    "REC": 17,
+    "LONG": 36,
+    "REC": 20,
     "TD": 0,
-    "YDS": 195,
-    "g": 10,
+    "YDS": 252,
+    "g": 11,
     "name": "Luke Harpring"
    },
    {
@@ -872,10 +892,10 @@
    },
    {
     "LONG": 20,
-    "REC": 8,
+    "REC": 9,
     "TD": 0,
-    "YDS": 70,
-    "g": 6,
+    "YDS": 82,
+    "g": 7,
     "name": "Micah Mays Jr."
    },
    {
@@ -897,11 +917,11 @@
   ],
   "rushing": [
    {
-    "CAR": 82,
+    "CAR": 93,
     "LONG": 37,
-    "TD": 6,
-    "YDS": 320,
-    "g": 9,
+    "TD": 7,
+    "YDS": 337,
+    "g": 10,
     "name": "Aaron Philo"
    },
    {
@@ -945,27 +965,27 @@
     "name": "Dallas Wilson"
    },
    {
-    "CAR": 61,
+    "CAR": 74,
     "LONG": 45,
-    "TD": 3,
-    "YDS": 374,
-    "g": 10,
+    "TD": 4,
+    "YDS": 464,
+    "g": 11,
     "name": "Duke Clark"
    },
    {
-    "CAR": 7,
+    "CAR": 8,
     "LONG": 8,
     "TD": 0,
-    "YDS": 10,
-    "g": 5,
+    "YDS": 12,
+    "g": 6,
     "name": "Eric Singleton Jr."
    },
    {
-    "CAR": 19,
+    "CAR": 21,
     "LONG": 11,
     "TD": 0,
-    "YDS": 41,
-    "g": 7,
+    "YDS": 54,
+    "g": 8,
     "name": "Evan Pryor"
    },
    {
@@ -977,11 +997,11 @@
     "name": "Jadan Baugh"
    },
    {
-    "CAR": 15,
+    "CAR": 19,
     "LONG": 17,
     "TD": 0,
-    "YDS": 62,
-    "g": 8,
+    "YDS": 73,
+    "g": 9,
     "name": "London Montgomery"
    },
    {
@@ -1002,24 +1022,24 @@
    }
   ]
  },
- "record": "8-4",
+ "record": "8-5",
  "season": 2026,
  "team": "Florida",
  "teamRows": [
   [
    "Points per game",
-   "31.1",
-   "24.9"
+   "30.1",
+   "24.7"
   ],
   [
    "Total yards per game",
-   "386.2",
-   "351.2"
+   "383.0",
+   "350.0"
   ],
   [
    "Rushing yards per game",
-   "167.6",
-   "129.1"
+   "164.9",
+   "128.7"
   ],
   [
    "Yards per carry",
@@ -1028,64 +1048,64 @@
   ],
   [
    "Passing yards per game",
-   "218.6",
-   "222.2"
+   "218.1",
+   "221.3"
   ],
   [
    "Completions-attempts",
-   "231-336 (69%)",
-   "241-386 (62%)"
+   "254-367 (69%)",
+   "260-416 (62%)"
   ],
   [
    "First downs per game",
-   "20.2",
-   "19.1"
+   "20.0",
+   "19.2"
   ],
   [
    "Third-down conversions",
-   "70-157 (45%)",
-   "78-177 (44%)"
+   "75-168 (45%)",
+   "80-189 (42%)"
   ],
   [
    "Turnovers",
-   "15",
+   "17",
    "14"
   ],
   [
    "Penalties-yards",
-   "85-791",
-   "65-558"
+   "89-828",
+   "66-573"
   ],
   [
    "Time of possession (avg.)",
-   "31:21",
-   "28:39"
+   "31:05",
+   "28:55"
   ]
  ],
- "through": "Nov. 27 at Florida State",
+ "through": "Dec. 31 vs. Nebraska",
  "tiles": [
   [
    "Record",
-   "8-4",
+   "8-5",
    "5-4 SEC"
   ],
   [
    "Points per game",
-   "31.1",
-   "24.9 allowed"
+   "30.1",
+   "24.7 allowed"
   ],
   [
    "Yards per game",
-   "386.2",
-   "351.2 allowed"
+   "383.0",
+   "350.0 allowed"
   ],
   [
    "Turnover margin",
-   "-1",
-   "12 games"
+   "-3",
+   "13 games"
   ]
  ],
- "updated": "2026-12-31T19:39:23Z",
- "updatedLabel": "Dec. 31, 2026, 2:39 p.m. ET",
+ "updated": "2026-12-31T20:36:54Z",
+ "updatedLabel": "Dec. 31, 2026, 3:36 p.m. ET",
  "v": 1
 }

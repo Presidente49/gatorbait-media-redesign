@@ -30,6 +30,8 @@ const POSTGAME = VARIANT === 'postgame' || /-postgame$/.test(VARIANT) || NEWS; /
 const META = new Set(['$comment', 'todo']);
 const strip = (v) => Array.isArray(v) ? v.map(strip) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => !META.has(k)).map(([k, x]) => [k, strip(x)])) : v;
 const issue = strip(JSON.parse(read(VARIANT ? 'sports-live/magazine-issue-' + VARIANT + '.json' : 'sports-live/magazine-issue.json')));
+// Bowl guide (Dec. 31, 2026): the issue names a content file in guideFile; its words and numbers ride in the bundle as issue.guide. The desk's own checklist and link list stay out.
+if (issue.guideFile) { issue.guide = strip(JSON.parse(read(String(issue.guideFile)))); delete issue.guide.recheckBeforeRelease; delete issue.guide.readMore; delete issue.guideFile; }
 if (!issue.id || !issue.cover || !issue.cover.url) { console.error('magazine-issue.json needs an id and a cover with a url'); process.exit(1); }
 
 // Pregame standards (owner rule, Nov. 20, 2026: both teams' rosters and a schedule, up and visible). Opt-in by data: the two

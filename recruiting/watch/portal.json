@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2026-12-31T19:01:32.979Z",
+ "generatedAt": "2026-12-31T19:22:18.194Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1262,30 +1262,6 @@
    "firstSeenAt": "2026-12-01T19:26:49.265Z",
    "confirmation": "tip",
    "summary": "Sports Illustrated (via Google News): \"Gators Wide Receiver Plans to Enter Transfer Portal After Freshman Season\" (2:11 p.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": null,
-   "title": "Florida Cornerback Dijon Johnson Enters Transfer Portal",
-   "outlet": "Wisevoter (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlhRN2FDU2dOTzhKd3JhR21uWFlGQy1keHZhazFlbG9WNlZTTmFscmxBRURQZDhVd3FXVnQ2YWhGVlgzX1VHSU00NjVJLXU0U2FVTmtxVjJKQmdyRkNBZ2YxSGlnYmNkTjVGTmZJMEpBekVqSGY3bHl6RlQxTjhSa083TkRfSmRJOWRfa1Y3S2szSDlEWVU2TQ?oc=5",
-   "publishedAt": "2026-12-01T16:52:34.000Z",
-   "firstSeenAt": "2026-12-01T19:02:59.774Z",
-   "confirmation": "tip",
-   "summary": "Wisevoter (via Google News): \"Florida Cornerback Dijon Johnson Enters Transfer Portal\" (11:52 a.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": "Dijon Johnson",
-   "title": "Florida CB Dijon Johnson enters transfer portal for final college season",
-   "outlet": "懂球帝 (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNkZKZHFsYjFmdHVDa0VQTVFTeGRQV0tVTkswdGs5UGtiUTlCc0dqX2o0LU1Qc1lVelJtUEViNW5aT21CMVNrVEN1Zlhyemc?oc=5",
-   "publishedAt": "2026-12-01T17:34:00.000Z",
-   "firstSeenAt": "2026-12-01T19:02:59.774Z",
-   "confirmation": "tip",
-   "summary": "懂球帝 (via Google News): \"Florida CB Dijon Johnson enters transfer portal for final college season\" (12:34 p.m. Dec. 1). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
@@ -1294,7 +1270,7 @@
    "outlet": "Hail Florida Hail",
    "via": "Google News",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzVENy1EMklWVFVUNjNPM2xUcVhDSy1BNnMzVnI4a0V5dWlNRi1tUHNNVHptQ0QtVFRPRk9oRFQzcG13aml3M216aXRqa3pHbUZrUzRnNDl4VzIxRVlKVVNfWHA5ajVTX0xCOHk5djByVHdudm05Ni1xOVVjUy13eWRJREdFXzNYcjlsRnJmaWlpeWNtb2FJNFM3RjFWaTVjRkJMN2k0OTFndF9rSlZ0a1E0TXZxUjY4RGtKMFVwcWRHQjg?oc=5",
-   "publishedAt": "2026-12-31T17:22:06.000Z",
+   "publishedAt": "2026-12-31T17:28:15.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -1387,7 +1363,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeDBOUDJXT2xpSElRTXdZSmhZaHowX3BlSF9McTJQRTRiS1RzX3VUSHlna25pRGprYUlFbzB5cWltem10ck9NcnVoV1dNc0ZidVdwQVpjODJUWlNQSmtJcFJUbEFweVlNVk5GM0xpODNrT3l6aVVFdG9uMzdqR0tPem5oVmdWTEdKcWdTWW8wOVFCZ3Z3QmV1QmRaY2pacnhlSjNYWU5VQ0VuOWZfaTB3dDFCalZSZWR6Vld5TVd3R05sc0s0QUNUZzd0Z1owQWZib3pwN2hzSUl6R2E0T0N3RVlKZFlXT1M0SFZmbURCTy1OcWtRV0c4bXQyM0JDWmZJZjFTY0E5VVdKLXhJUk5GQ05FaTR2WGJjTnZCNFlwYzVnUWtLekdTS0NkWXFKMnExVjNGbEVGRTExbnc?oc=5",
    "publishedAt": "2026-12-30T18:56:55.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": "portal_target",
    "player": null,
@@ -1426,7 +1402,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc1BGRFNQVTNFWVJDY3pkN0FQTTNaRjc2VlFfeUwwZlcwM0pUaC1hS1RrRUtUcW5MWS0zeEhNUTcwWTZ0XzJBNVVhQWJ0SjQyMU1INzk4bmtBYk01U19fRy14cW1LLXJubnZfSENpSTYyLWNURG5VUkNiZmhpT1ZpYm91U0FYRzZyMjBIb3lLeU1lZ3BzaElIUlNFUDVWMkV4eFFLcnc0WU9nT2RmejdZakRpTlRxRkktcTB5VmlSZEtGQzZyZFFFZnpOZjdCdnMtWWtmcXNSM1ZzZFBqaFV1cnc2bHdzWTZTSlZaS3c4MjIwSVU5TTdpVERWU083cWw5NlNQcGloNzV2MXltbGJsZ21IY2lUSXB1cVFITjZmS2xrSjJGQ00wNWlmMHM2S0U?oc=5",
    "publishedAt": "2026-12-30T18:29:35.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1473,10 +1449,10 @@
   },
   {
    "title": "Florida Gators should target top player in transfer portal, and it makes all the sense in the world",
-   "outlet": "A to Z Sports",
+   "outlet": "Yardbarker",
    "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb01lUTVCcUtxajNtSFAtd3BBR1BkUldpWm5yaWxBaWpCN1MtT0dqVnlnSkRxcGRfaFllaC1UUVJVMjAybmRsajNleGdkdDNGYlNiWHZvSzNOMEVVejVVR3dqSVhJajlNSG14aThOSXNPelRrcGdlbEtnLTVDSVpETzdVbEJaR3Zudm1TTEJ4WnpkTi1vN2hkMnZFWXp3UHpsQmdlWHNHQVFETDBGSHBDVDRPUzR2em5rdlhrcnl1RG1CNUU2UEl6M3RIa184cHV2d21YQWtUbUJzbUhYUU9FT3hUS1l5bHRIOEwxa25PcTc?oc=5",
-   "publishedAt": "2026-12-29T19:13:56.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU3ZiUEhlMkU1c25IWXBrZGJVUHI4YUVPSE51dzhxa2pkeUkzeXR2TmgyNGVjQUtjVHlxb2pNRkpzOWd0V3FZYVVtQ3pRUlNkUm1xcmpQUHBRQ0FuTXhvdWYtQW1SMUs1QTAzdUxEWi1KZ1lpMzZuUFJfRTgyeGNjUjNSanM4bHh1ZWd6b0ZMSGtsdTI3TTNSNml2RXBVT0FkOWYxbGFia2wzVWZhWUhPN2d1dW5EdjVwaGh6eGoxMlRMT19tTExhRFJZQVcwNUhPZk9kV2FwbmFnWmpqeWNTUzlDaFZfTGdqb1ZGa2h5X2RkS1phWTFWSFYwaXowUQ?oc=5",
+   "publishedAt": "2026-12-29T19:32:20.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
    "topic": "portal",
@@ -1486,7 +1462,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 79,
+  "portal_entry_out": 77,
   "portal_commit_in": 11,
   "portal_target": 16
  }

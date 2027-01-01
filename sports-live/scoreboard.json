@@ -1,62 +1,62 @@
 {
- "updatedAt": "2026-12-31T02:05:16Z",
+ "updatedAt": "2027-01-01T14:35:20Z",
  "season": 2026,
  "team": {
   "name": "Florida",
-  "rank": 20,
-  "record": "8-4",
+  "rank": 19,
+  "record": "8-5",
   "conf": "5-4"
  },
  "last": {
-  "eventId": "401856759",
-  "opponent": "Florida State",
+  "eventId": "401874429",
+  "opponent": "Nebraska",
   "opponentRank": null,
   "home": false,
-  "neutral": false,
-  "date": "2026-11-27T20:30:00Z",
+  "neutral": true,
+  "date": "2026-12-31T17:00:00Z",
   "status": "final",
   "score": {
-   "fla": 26,
-   "opp": 10
+   "fla": 18,
+   "opp": 22
   },
   "quarters": {
    "fla": [
     7,
-    3,
-    7,
-    9
+    0,
+    8,
+    3
    ],
    "opp": [
-    0,
     3,
-    7,
-    0
+    5,
+    0,
+    14
    ]
   },
-  "venue": "Doak Campbell Stadium",
-  "recapUrl": null,
+  "venue": "Raymond James Stadium",
+  "recapUrl": "https://www.gatorbaitmedia.com/post/florida-nebraska-reliaquest-bowl-recap",
   "galleryUrl": null,
   "tape": {
-   "totalYards": 282,
-   "rushingYards": 146,
-   "firstDowns": 10,
-   "attendance": 67277
+   "totalYards": 345,
+   "rushingYards": 133,
+   "firstDowns": 17,
+   "attendance": 49487
   },
   "leaders": [
    [
     "Passing Yards",
     "Aaron Philo",
-    "9/12, 127 YDS"
+    "23/31, 212 YDS"
    ],
    [
     "Rushing Yards",
-    "Jadan Baugh",
-    "19 CAR, 77 YDS, 1 TD"
+    "Duke Clark",
+    "13 CAR, 90 YDS, 1 TD"
    ],
    [
     "Receiving Yards",
-    "Eric Singleton Jr.",
-    "4 REC, 71 YDS"
+    "Luke Harpring",
+    "3 REC, 57 YDS"
    ]
   ]
  },
@@ -241,6 +241,21 @@
    },
    "tv": "ABC",
    "storyUrl": null
+  },
+  {
+   "eventId": "401874429",
+   "date": "2026-12-31T17:00:00Z",
+   "opponent": "Nebraska",
+   "opponentRank": null,
+   "opponentRecord": "8-5",
+   "home": false,
+   "status": "final",
+   "score": {
+    "fla": 18,
+    "opp": 22
+   },
+   "tv": "ESPN",
+   "storyUrl": "https://www.gatorbaitmedia.com/post/florida-nebraska-reliaquest-bowl-recap"
   }
  ],
  "standings": [
@@ -275,14 +290,14 @@
    "overall": "9-4"
   },
   {
-   "team": "Florida",
-   "confRecord": "5-4",
-   "overall": "8-4"
-  },
-  {
    "team": "Ole Miss",
    "confRecord": "5-4",
-   "overall": "8-4"
+   "overall": "9-4"
+  },
+  {
+   "team": "Florida",
+   "confRecord": "5-4",
+   "overall": "8-5"
   },
   {
    "team": "Kentucky",
@@ -290,12 +305,12 @@
    "overall": "8-5"
   },
   {
-   "team": "LSU",
+   "team": "Missouri",
    "confRecord": "4-5",
-   "overall": "7-5"
+   "overall": "8-5"
   },
   {
-   "team": "Missouri",
+   "team": "LSU",
    "confRecord": "4-5",
    "overall": "7-5"
   },

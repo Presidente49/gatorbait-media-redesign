@@ -3,6 +3,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-open",
+  "i": "p-v-open",
   "t": "He had just won",
   "w": "Nov. 27. Florida 26, FSU 10",
   "v": "open",
@@ -12,6 +13,8 @@ const FILM = [
  {
   "k": "card",
   "id": "n-own",
+  "i": "p-n-own",
+  "p": "50% 0%",
   "t": "They used to own this sport",
   "l": [
    "From 1990 to 2010, nobody in major college football won more games than Florida.",
@@ -36,6 +39,7 @@ const FILM = [
  {
   "k": "card",
   "id": "n-second",
+  "i": "p-n-second",
   "t": "Not the first choice",
   "l": [
    "November 30, 2025.",
@@ -48,6 +52,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-tulane",
+  "i": "p-v-tulane",
   "t": "He already knew",
   "w": "Looking back at the 2025 FSU game. Nov. 23, 2026",
   "v": "tulane",
@@ -93,6 +98,8 @@ const FILM = [
  {
   "k": "card",
   "id": "n-act1",
+  "i": "p-n-act1",
+  "p": "50% 20%",
   "t": "September",
   "l": [
    "September.",
@@ -109,7 +116,7 @@ const FILM = [
   "x": "His first night as Florida's coach ended with 66 points and a warning. The offense scored on 10 of 11 trips. The defense, he said, was \"atrocious at times, quite honestly.\" By five o'clock the next day, in his mind, Florida would be 0-0 again.",
   "i": "s-01",
   "c": "Photo: Chris Spears, GatorBait Media",
-  "p": "50% 28%",
+  "p": "44% 30%",
   "say": "His first night as Florida's coach ended with 66 points and a warning. The offense scored on 10 of 11 trips. The defense, he said, was \"atrocious at times, quite honestly.\" By five o'clock the next day, in his mind, Florida would be 0-0 again.",
   "m": 1,
   "n": 1,
@@ -164,6 +171,8 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-cut",
+  "i": "p-v-cut",
+  "at": "50% 92%",
   "t": "\"Work the cut\"",
   "w": "After Auburn. Sept. 19",
   "v": "cut",
@@ -193,6 +202,8 @@ const FILM = [
  {
   "k": "card",
   "id": "n-act2",
+  "i": "p-n-act2",
+  "p": "50% 20%",
   "t": "The fall",
   "l": [
    "4-0. Ranked No. 8.",
@@ -244,6 +255,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-exposed",
+  "i": "p-v-exposed",
   "t": "\"We've been exposed\"",
   "w": "After South Carolina. Oct. 10",
   "v": "exposed",
@@ -253,6 +265,8 @@ const FILM = [
  {
   "k": "card",
   "id": "n-next",
+  "i": "p-n-next",
+  "p": "100% 30%",
   "m": 0,
   "l": [
    "Next: No. 7 Texas, in Austin.",
@@ -264,6 +278,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-dust",
+  "i": "p-v-dust",
   "t": "\"Dust ourselves off\"",
   "w": "Texas week. October",
   "v": "dust",
@@ -334,6 +349,7 @@ const FILM = [
  {
   "k": "quotes",
   "id": "n-said",
+  "i": "p-n-said",
   "t": "What they said",
   "m": 1,
   "w": "The week of Nov. 8",
@@ -357,6 +373,7 @@ const FILM = [
  {
   "k": "card",
   "id": "n-act3",
+  "i": "p-n-act3",
   "t": "November",
   "l": [
    "Three games left.",
@@ -369,6 +386,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-meyer",
+  "i": "p-v-meyer",
   "t": "\"Finish this thing strong\"",
   "w": "On Urban Meyer. Nov. 23",
   "v": "meyer",
@@ -403,7 +421,7 @@ const FILM = [
   "x": "Senior Day, and Florida was down seven to Vanderbilt at the half. Jadan Baugh won it with 2:18 left. \"We are a train wreck at times,\" Sumrall said, \"but I love what we're trying to get done.\"",
   "i": "s-11",
   "c": "Photo: Chris Spears, GatorBait Media",
-  "p": "50% 28%",
+  "p": "46% 12%",
   "say": "Senior Day, and Florida was down seven to Vanderbilt at the half. Jadan Baugh won it with two eighteen left. \"We are a train wreck at times,\" Sumrall said, \"but I love what we're trying to get done.\"",
   "m": 1,
   "n": 11,
@@ -418,6 +436,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-seven",
+  "i": "p-v-seven",
   "t": "\"Better than six\"",
   "w": "On seven wins. Nov. 23",
   "v": "seven",
@@ -427,6 +446,8 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-show",
+  "i": "p-v-show",
+  "p": "40% 30%",
   "t": "Rivalry week on our show",
   "w": "Buddy Martin, Loren Meadows, Ben Troupe and Shane Matthews",
   "v": "../vid/rivalry-week",
@@ -441,7 +462,7 @@ const FILM = [
   "x": "Six sacks. Two interceptions by J'Vari Flowers. A third straight win over Florida State. A 4-8 team was now 8-4. Sumrall gave himself one day off. \"I'm going to see my wife and kids,\" he said, \"and like be a dad for a day.\"",
   "i": "s-12",
   "c": "Photo: Chris Spears, GatorBait Media",
-  "p": "50% 28%",
+  "p": "50% 30%",
   "say": "Six sacks. Two interceptions by J'Vari Flowers. A third straight win over Florida State. A 4-8 team was now 8-4. Sumrall gave himself one day off. \"I'm going to see my wife and kids,\" he said, \"and like be a dad for a day.\"",
   "m": 1,
   "n": 12,
@@ -456,6 +477,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-legacy",
+  "i": "p-v-legacy",
   "t": "\"Leave a legacy\"",
   "w": "On Jadan Baugh. Nov. 27",
   "v": "legacy",
@@ -465,6 +487,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-peace",
+  "i": "p-v-peace",
   "t": "\"I'm not at peace with 8-4\"",
   "w": "After Florida State. Nov. 27",
   "v": "peace",
@@ -479,7 +502,7 @@ const FILM = [
   "x": "Florida went to Tampa without Jadan Baugh, its All-American running back, and still led by 10 late. Nebraska scored. Up three with just over two minutes left, Sumrall had fourth-and-1 at his own 44. At Auburn, a fourth-and-1 gamble had become a touchdown. He went for it again. This time Nebraska stopped it, scored, and won 22-18.",
   "i": "s-13",
   "c": "Photo: Chris Spears, GatorBait Media",
-  "p": "50% 28%",
+  "p": "46% 20%",
   "say": "Florida went to Tampa without Jadan Baugh, its All-American running back, and still led by 10 late. Nebraska scored. Up three with just over two minutes left, Sumrall had fourth-and-1 at his own 44. At Auburn, a fourth-and-1 gamble had become a touchdown. He went for it again. This time Nebraska stopped it, scored, and won 22-18.",
   "m": 1,
   "n": 13,
@@ -494,6 +517,7 @@ const FILM = [
  {
   "k": "clip",
   "id": "v-walk",
+  "i": "p-v-walk",
   "t": "The walk off",
   "w": "After the final whistle, in his hometown of Tampa",
   "v": "walk",
@@ -515,6 +539,7 @@ const FILM = [
  {
   "k": "card",
   "id": "n-end",
+  "i": "p-n-end",
   "t": "The ending",
   "l": [
    "4-8 became 8-5.",
@@ -529,6 +554,8 @@ const FILM = [
  {
   "k": "ask",
   "id": "ask",
+  "i": "p-ask",
+  "p": "50% 42%",
   "t": "Year Two starts Jan. 4",
   "x": "The transfer portal opens Jan. 4. All Access members get every story we write about what comes next.",
   "l": ["Every story and every column", "Recruiting and the transfer portal", "GatorBait Magazine"],
@@ -552,7 +579,7 @@ const FILM = [
   "r": "Photographer",
   "x": "For standing on the sideline so everybody else could see it. The cover is his. So is this one, from the win at Florida State.",
   "i": "s-12",
-  "p": "50% 28%",
+  "p": "50% 30%",
   "last": false,
   "m": false
  },
@@ -618,7 +645,7 @@ const FILM = [
   "r": "",
   "x": "GatorBait is a family-owned operation: a father, a son and the people you just met. If this season meant something to you, help us tell the next one. Thank you for reading.",
   "i": "t-family",
-  "p": "50% 18%",
+  "p": "50% 5%",
   "last": true,
   "m": false,
   "c": ""

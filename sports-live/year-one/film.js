@@ -2,28 +2,36 @@
 {
   const ROOT = window.__GBM_Y1_ROOT__ || document, $ = (s, r = ROOT) => r.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const film = $('#film'), cover = $('#cover'), cv = $('#cv'), snd = $('#snd'), next = $('#next'), back = $('#back');
+  const WIDE = innerWidth > 899;
   const voice = new Audio(), music = new Audio('vid/underscore.mp3'); music.loop = true; music.preload = 'none';
   let at = 0, playing = false, turn = 0; // at 0 is the cover; page n is FILM[n - 1]
-  const digits = (n, set, op) => [...String(n)].map((d, i) => `<i data-s="${set}" class="${op && !i ? 'op' : ''}" style="background-position:${d * 100 / 9}% 0"></i>`).join('');
+  const svg = (w, v, d) => `<svg class="edge${w ? '' : ' flat'}" viewBox="0 0 ${v}" preserveAspectRatio="none" aria-hidden="true">${d.map(([c, q]) => `<path class="${c}" d="${q}"/>`).join('')}</svg>`;
+  const flat = svg(0, '390 48', [['h', 'M0 27 390 0v7L0 34Z'], ['m', 'M0 34 390 7v7L0 41Z'], ['h', 'M0 41 390 14v7L0 48Z'], ['b', 'M0 48 390 21V48Z']]);
+  const edge = WIDE ? svg(1, '96 600', [['b', 'M0 0H66L0 600Z'], ['h', 'M66 0h10L10 600H0Z'], ['m', 'M76 0h10L20 600H10Z'], ['h', 'M86 0h10L30 600H20Z']]) : flat;
+  const games = FILM.filter(p => p.s);
+  const score = p => `<div class="fin" role="img" aria-label="Florida ${p.s[0]}, ${esc(p.o)} ${p.s[1]}. Record ${p.r}"><b><em>${p.s[0]}</em><s>${p.s[1]}</s></b><div class="run">${p.r}<span>${games.map(g => `<i style="--k:${g.n}" class="${g.n <= p.n ? 'ro ' + (g.s[0] > g.s[1] ? 'rw' : 'rl') : ''}${g.n === p.n ? ' rn' : ''}"></i>`).join('')}</span></div></div>`;
+  const away = p => !!p && p.k !== 'card' && p.k !== 'ask' && !p.last && !(p.s && p.s[0] > p.s[1]);
+  // words-only pages: the biggest size at which every line fits
+  const fit = d => { const T = $('.tx', d), P = [...T.querySelectorAll('p')], room = (d.clientHeight - parseFloat(getComputedStyle(d).paddingBottom)) * (WIDE ? .76 : .62), used = () => T.lastElementChild.getBoundingClientRect().bottom - P[0].getBoundingClientRect().top; let a = 20, b = WIDE ? 104 : 74; while (b - a > 1) { const m = (a + b) / 2; d.style.setProperty('--fs', m + 'px'); (used() <= room && P.every(p => p.scrollWidth <= p.clientWidth + 1)) ? a = m : b = m; } d.style.setProperty('--fs', Math.floor(a) + 'px'); };
   const html = {
-    card: p => p.l.map((t, i) => `<p class="${p.id.includes('act') && !i && t.length < 12 ? 'act' : t.length > 58 ? 'sm' : ''}" style="animation-delay:${.3 + i * 1.5}s">${esc(t)}</p>`).join(''),
-    photo: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p}"></div><div class="tx"><p class="w">${p.n ? `Game ${p.n}. ` : ''}${esc(p.w)}</p>${p.s ? `<div class="sc2" role="img" aria-label="Florida ${p.s[0]}, ${esc(p.o)} ${p.s[1]}. Record ${p.r}">${digits(p.s[0], p.s[0] > p.s[1] ? 'o' : 'w')}${digits(p.s[1], 'd', 1)}<b>Record ${p.r}</b></div>` : ''}<h2>${esc(p.t)}</h2><p class="x">${esc(p.x)}</p>${p.read ? '<button class="ghost rd">Read Franz Beard\'s column</button>' : ''}<p class="c">${esc(p.c)}${p.u ? `. <a href="${p.u}" target="_blank" rel="noopener">Our full story</a>` : ''}</p></div>`,
-    clip: p => `<div class="tx"><p class="w">${esc(p.who)}. ${esc(p.w)}</p><h2>${esc(p.t)}</h2><p class="c">${esc(p.c)}</p></div>`,
-    quotes: p => `<p class="w">${esc(p.w)}</p>` + p.l.map(([q, w], i) => `<blockquote style="animation-delay:${.3 + i * 1.3}s"><b>"${esc(q)}"</b><span>${esc(w)}</span></blockquote>`).join('') + `<p class="z" style="animation-delay:${.5 + p.l.length * 1.3}s">${esc(p.x)}</p>`,
-    thanks: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p}"></div><div class="tx"><p class="hi">${p.last ? 'Thank you for' : 'Thank you,'}</p><h2>${esc(p.t)}</h2><p class="w">${esc(p.r)}</p><p class="x">${esc(p.x)}</p>${p.last ? '<p class="sg">Buddy and Brenden Martin</p><a class="go" href="https://www.gatorbaitmedia.com/pricing-plans?utm_source=site&utm_medium=year_one_end&utm_campaign=year_one" target="_blank" rel="noopener">Join All Access</a>' : ''}</div>`
+    card: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p || '50% 30%'}"></div><div class="tx">${edge}${p.l.map((t, i) => `<p style="animation-delay:${.25 + i * (playing ? 1.5 : .3)}s">${esc(t)}</p>`).join('')}<small class="c">Photo: Chris Spears, GatorBait Media</small></div>`,
+    photo: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p}"></div><div class="tx">${edge}<p class="w">${p.n ? `Game ${p.n}. ` : ''}${esc(p.w)}</p>${p.s ? score(p) : ''}<h2>${esc(p.t)}</h2><p class="x">${esc(p.x)}</p>${p.read ? '<button class="ghost rd">Read Franz Beard\'s column</button>' : ''}<p class="c">${esc(p.c)}${p.u ? `. <a href="${p.u}" target="_blank" rel="noopener">Our full story</a>` : ''}</p></div>`,
+    clip: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p || '50% 30%'}"></div><div class="tx">${flat}<p class="w">${esc(p.who)}. ${esc(p.w)}</p><h2>${esc(p.t)}</h2><p class="c">${esc(p.c)}</p></div>`,
+    quotes: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p || '50% 30%'}"></div><div class="tx">${edge}<p class="w">${esc(p.w)}</p>${p.l.map(([q, w], i) => `<blockquote style="animation-delay:${.25 + i * (playing ? 1.3 : .3)}s"><b>"${esc(q)}"</b><span>${esc(w)}</span></blockquote>`).join('')}<p class="z">${esc(p.x)}</p><p class="c">Photo: Chris Spears, GatorBait Media</p></div>`,
+    thanks: p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p}"></div><div class="tx">${edge}<p class="hi">${p.last ? 'Thank you for' : 'Thank you,'}</p><h2>${esc(p.t)}</h2><p class="w">${esc(p.r)}</p><p class="x">${esc(p.x)}</p>${p.last ? '<p class="sg">Buddy and Brenden Martin</p><a class="go" href="https://www.gatorbaitmedia.com/pricing-plans?utm_source=site&utm_medium=year_one_end&utm_campaign=year_one" target="_blank" rel="noopener">Join All Access</a>' : ''}</div>`
   };
-  html.ask = p => `<div class="wrap"><h2>${esc(p.t)}</h2><p>${esc(p.x)}</p><ul>${p.l.map(t => `<li>${esc(t)}</li>`).join('')}</ul><a class="go" href="https://www.gatorbaitmedia.com/pricing-plans?utm_source=site&utm_medium=year_one&utm_campaign=year_one" target="_blank" rel="noopener">See All Access plans</a><p class="fine">Already a member? You're all set. Tap Next.</p></div>`;
+  html.ask = p => `<div class="im"><img src="img/${p.i}.webp" alt="" style="object-position:${p.p || '50% 30%'}"></div><div class="tx">${edge}<h2>${esc(p.t)}</h2><p>${esc(p.x)}</p><ul>${p.l.map(t => `<li>${esc(t)}</li>`).join('')}</ul><a class="go" href="https://www.gatorbaitmedia.com/pricing-plans?utm_source=site&utm_medium=year_one&utm_campaign=year_one" target="_blank" rel="noopener">See All Access plans</a><p class="fine">Already a member? You're all set. Tap Next.</p></div>`;
   const cls = { ask: 'pg ask', card: 'pg card', photo: 'pg', clip: 'pg clp', quotes: 'pg card quo', thanks: 'pg thx' };
   const name = p => p.k === 'thanks' ? (p.last ? 'Thank you' : 'Thank you, ' + p.t) : p.t;
 
   function go(n, tap = true) {
     if (n < 0 || n > FILM.length) return; const dir = n < at ? -1 : 1, me = ++turn; at = n; const p = FILM[n - 1];
     voice.pause(); cv.pause(); cv.classList.remove('on'); snd.hidden = true;
-    if (p && p.k === 'clip') { cv.src = `vid/${p.v.split('/').pop()}.mp4`; cv.muted = false; cv.classList.add('on'); music.pause(); const q = cv.play(); if (q) q.catch(() => { if (me !== turn) return; cv.muted = true; snd.hidden = false; cv.play().catch(() => { }); }); }
+    if (p && p.k === 'clip') { cv.style.objectPosition = p.at || ''; cv.src = `vid/${p.v.split('/').pop()}.mp4`; cv.muted = false; cv.classList.add('on'); music.pause(); const q = cv.play(); if (q) q.catch(() => { if (me !== turn) return; cv.muted = true; snd.hidden = false; cv.play().catch(() => { }); }); }
     else if (playing && music.paused) music.play().catch(() => { });
-    cover.classList.toggle('on', !n); film.classList.toggle('on', !!n);
+    $('#nav').classList.toggle('away', away(p)); cover.classList.toggle('on', !n); film.classList.toggle('on', !!n);
     if (p) {
-      const d = document.createElement('section'); d.className = cls[p.k]; d.setAttribute('aria-label', p.t); d.innerHTML = html[p.k](p); const old = [...film.children].filter(e => e.classList.contains('pg')); film.insertBefore(d, cv);
+      const d = document.createElement('section'); d.className = cls[p.k] + (away(p) ? ' away' : ''); d.setAttribute('aria-label', p.t); d.innerHTML = html[p.k](p); const old = [...film.children].filter(e => e.classList.contains('pg')); film.insertBefore(d, cv); if (p.k === 'card') fit(d); cv.classList.remove('wide'); cv.style.setProperty('--th', $('.tx', d).offsetHeight + 'px');
       const rd = $('.rd', d); if (rd) rd.onclick = openStory;
       const gone = () => old.forEach(e => e.remove()); const slow = !matchMedia('(prefers-reduced-motion: reduce)').matches && d.animate && old.length;
       if (slow) d.animate(p.k === 'card' || p.k === 'quotes' || p.k === 'clip' ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: `translateX(${dir * 9}%)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }).onfinish = gone; else gone();
@@ -58,6 +66,7 @@
   if (GB && GB.resume()) { let n = 0; const t = setInterval(() => { if (GB.open()) { clearInterval(t); go(1); } else if (++n > 40) clearInterval(t); }, 250); }
   const fwd = () => at === FILM.length ? go(0) : go(at + 1);
   next.onclick = () => at ? fwd() : enter(fwd); back.onclick = () => go(at - 1); $('#play').onclick = $('#cplay').onclick = () => playing ? play(false) : enter(() => play(true)); $('#cgo').onclick = () => enter(() => go(1));
+  cv.onloadedmetadata = () => cv.classList.toggle('wide', cv.videoWidth > cv.videoHeight);
   snd.onclick = () => { cv.muted = false; cv.currentTime = 0; cv.play(); snd.hidden = true; }; cv.onclick = () => cv.paused ? cv.play() : cv.pause();
   // sheets: the chapter list, and the column
   const menu = $('#menu'), story = $('#story'), sheets = [menu, story]; const open = () => !gate.hidden || sheets.some(s => !s.hidden);

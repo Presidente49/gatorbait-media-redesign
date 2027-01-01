@@ -32,7 +32,8 @@ Judged at 168 px and 120 px wide, close to the size people see in a video list.
 7. **Never change a person.** No generated or retouched face, body, uniform or number.
 8. **Wide and tall are separate layouts.** Set the crop for each.
 9. **Facts first.** Check team, opponent, score and date on ESPN or FloridaGators.com. A quote needs its source and speaker.
-10. **Different from the last eight covers.** Same photo with a new crop still counts as a repeat.
+10. **Stay clear of YouTube's stamps.** The video length covers the bottom right corner and a progress bar runs along the bottom. No words or credit there. The tool checks it.
+11. **Different from the last eight covers.** Same photo with a new crop still counts as a repeat.
 
 ## Photo limits
 
@@ -68,3 +69,7 @@ An optional `cutout` (a transparent PNG with the same crop as the photo) puts th
 - After a week, compare click rate with the show's usual rate and add what it taught us here. One result is a hint, not a rule.
 
 Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.
+
+## Outside thumbnail agents, checked Jan. 1, 2027
+
+Looked at ten free ones on GitHub and read `ArnavPuri/designskills` (29 design skills) closely. Not adopted: shocked faces, glow rings, emojis, outlined text and image generators are the template look Brenden rejects. Kept one idea: rule 10. It caught our own photo credit sitting under the time stamp.

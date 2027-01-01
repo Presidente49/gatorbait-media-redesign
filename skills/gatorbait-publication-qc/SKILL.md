@@ -104,3 +104,12 @@ Return a compact receipt with:
 Never report "fixed" from a model's recommendation, a prepared file, an API success or agreement between workers. The observed reader/provider outcome closes the check.
 
 Every job runs the loop in `docs/learning/AGENT-LOOP.md`: read your desk's notes first, attack your own work before handing it over, and end with one `Learned:` line.
+
+## One section per story
+
+Brenden, Jan. 1, 2027: "I don't want things to overlap." Keep the current category list. Every story gets exactly one topic section: Football, Basketball, Women's Basketball, Recruiting, Transfer Portal, GatorBait News, Magazine, The Buddy Martin Show or Thoughts of the Day. Writer categories are added on top, not instead.
+
+- **Transfer Portal:** leaving, entering, arriving or staying. Not also Football or Recruiting.
+- **Recruiting:** high school and junior college prospects, commitments and signees, in any sport.
+- **GatorBait News:** the daily roundup only.
+- **The Buddy Martin Show:** show and Lowdown posts only.

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T22:12:15.379Z",
+ "generatedAt": "2027-01-01T00:34:46.770Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2026-12-31T22:12:15.379Z",
+  "checkedAt": "2027-01-01T00:34:46.770Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -14,9 +14,9 @@
    "noBlockedPublisher": true
   },
   "newest": {
-   "title": "Nebraska rallies in the final minutes to beat Florida 22-18",
-   "link": "https://www.gatorbaitmedia.com/post/florida-nebraska-reliaquest-bowl-recap",
-   "publishedAt": "2026-12-31T21:55:11.000Z"
+   "title": "A Bad Way To End A Good Turnaround. Now What For Sumrall’s Gators?",
+   "link": "https://www.gatorbaitmedia.com/post/bad-way-to-end-good-turnaround-buddy-martin",
+   "publishedAt": "2026-12-31T23:29:53.000Z"
   },
   "problems": []
  },
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 8
   },
   {
    "id": "floridagators",
@@ -49,5 +47,104 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "Forged by family: Why Notre Dame's Boubacar Traore doesn't take days off",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50913032/boubacar-traore-notre-dame-fighting-irish-cfp",
+   "publishedAt": "2027-01-01T00:24:12.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Kirk Ferentz, the last man standing",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50923028/iowa-ferentz-college-football-playoff",
+   "publishedAt": "2027-01-01T00:24:12.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "'They ain't you!': Inside Georgia coach Kirby Smart's intense pregame speeches",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
+   "publishedAt": "2027-01-01T00:24:04.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+   "publishedAt": "2027-01-01T00:23:51.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "QB Carr '100 percent' for Irish CFP quarterfinal game with Iowa",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Georgia DB Dinkins available for BYU tilt despite Christmas Day speeding arrest",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50933046/georgia-rasean-dinkins-available-cfp-matchup-vs-byu",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Cornhuskers rally in 4th quarter, top Gators in ReliaQuest Bowl",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Lopez, Wake focused on CFP matchup with Texas, not Dickert departure",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "QB Brown pledges return to Iowa, excited to remain in 'awesome offense'",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50932454/hank-brown-latest-starter-announce-return-iowa-27",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Top Houston receiver Thomas plans to enter transfer portal",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50932422/houston-receiver-amare-thomas-plans-enter-transfer-portal",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+   "publishedAt": "2026-12-31T23:36:17.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl MVPs: Auburn's Byrum Brown runs wild against Louisville",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2026-12-31T13:58:39.000Z",
+   "feed": "espn-sec"
+  },
+  {
+   "title": "Texas' Rose Bowl magic, Notre Dame's Cotton Bowl wins: CFP quarterfinal history at sites",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50924352/college-football-quarterfinals-site-notable-games",
+   "publishedAt": "2026-12-31T13:57:11.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

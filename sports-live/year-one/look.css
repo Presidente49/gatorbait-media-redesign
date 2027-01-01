@@ -103,3 +103,5 @@
 @media(min-width:900px){.pg .tx .x{font-size:clamp(20px,1.75vw,25px)}.tx .w{font-size:17px}.tx h2{font-size:clamp(58px,5.8vw,88px)}}
 /* the last page: father and son, both faces in full */
 @media(max-width:899px){.thx:not(.away) .tx h2{font-size:38px}.thx:not(.away) .tx .hi{font-size:20px}.thx:not(.away) .tx .x{font-size:15px;line-height:1.34}.thx:not(.away) .sg{margin-top:5px;font-size:16px}.thx:not(.away) .tx .go{margin-top:8px;min-height:48px}.thx:not(.away) .tx>.w:empty,.thx:not(.away) .tx>.c:empty{display:none}}
+/* wide cover: the logo sits in the dark gap between the light banks */
+@media(min-width:900px){#cover .mast{transform:translateX(5vw)}}

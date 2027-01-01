@@ -43,10 +43,12 @@ async function main(){
       const box=W.getBoundingClientRect(),B=$('brand').getBoundingClientRect();
       const sizes=[...document.querySelectorAll('.ln')].map(e=>parseFloat(e.style.fontSize)),R=[...W.children].map(e=>e.getBoundingClientRect());
       const over=face&&R.some(q=>q.left<face.r+12&&q.right>face.l-12&&q.top<face.b+12&&q.bottom>face.t-12);
-      return{sizes,faceClear:!over,faceInFrame:!face||(face.l>=0&&face.t>=0&&face.r<=w&&face.b<=h),photoFills:!face||face.filled,inside:R.every(q=>q.left>=20&&q.right<=w-20&&q.top>=20&&q.bottom<=h-20),clear:Math.min(...R.map(q=>q.top))>B.bottom+10};
+      // YouTube stamps the video length in the bottom right corner and draws a progress bar along the bottom.
+      const C=$('credit').getBoundingClientRect(),covered=kind==='wide'&&[...R,...(s.credit?[C]:[])].some(q=>q.right>w-240&&q.bottom>h-120);
+      return{sizes,badgeClear:!covered,faceClear:!over,faceInFrame:!face||(face.l>=0&&face.t>=0&&face.r<=w&&face.b<=h),photoFills:!face||face.filled,inside:R.every(q=>q.left>=20&&q.right<=w-20&&q.top>=20&&q.bottom<=h-20),clear:Math.min(...R.map(q=>q.top))>B.bottom+10};
     },{s,kind,w,h,photo:url(s.photo),cut:url((s[kind]||{}).cutout||s.cutout)});
     const small=Math.min(...r.sizes)*168/1920*(kind==='tall'?1920/1080*.55:1);
-    const ok=r.inside&&r.clear&&r.faceClear&&r.faceInFrame&&r.photoFills&&small>=11;if(!ok)fail=1;
+    const ok=r.inside&&r.badgeClear&&r.clear&&r.faceClear&&r.faceInFrame&&r.photoFills&&small>=11;if(!ok)fail=1;
     console.log(kind,ok?'PASS':'FAIL',JSON.stringify({...r,smallestLetterAt168px:+small.toFixed(1)}));
     await p.screenshot({path:path.join(out,`${name}-${kind}.jpg`),type:'jpeg',quality:90});
     await p.close();

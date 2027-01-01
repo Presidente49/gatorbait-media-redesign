@@ -2,6 +2,20 @@
   "source": "Wix Blog RSS",
   "posts": [
     {
+      "title": "College Football Playoff bracket, scores and news",
+      "excerpt": "Live scores, the full playoff bracket and the day's college football news, including two more Gators headed for the portal.",
+      "url": "https://www.gatorbaitmedia.com/post/college-football-playoff-bracket-scores",
+      "author": "GatorBait Staff",
+      "firstPublishedDate": "2027-01-01T23:24:14Z",
+      "section": "GatorBait",
+      "image": {
+        "src": "https://static.wixstatic.com/media/d3cfa5_ce3c557ed184406ba1e104af19f20cdb~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "width": 1600,
+        "height": 900,
+        "alt": "Featured image for College Football Playoff bracket, scores and news"
+      }
+    },
+    {
       "title": "Six Florida signees play in Sunday's All-America Game",
       "excerpt": "Maxwell Hiller was 247Sports' top performer on the first day of practice. Here are the six Gators to watch and how to see them.",
       "url": "https://www.gatorbaitmedia.com/post/florida-gators-signees-under-armour-all-america-game-2027",
@@ -153,20 +167,6 @@
         "width": 1600,
         "height": 900,
         "alt": "Featured image for Strack scores 43 as No. 5 Kentucky beats Florida women 79-59"
-      }
-    },
-    {
-      "title": "Game updates: Florida and Nebraska in the ReliaQuest Bowl",
-      "excerpt": "Nebraska scored two touchdowns in the last 3:13 to beat No. 19 Florida 22-18 in the ReliaQuest Bowl in Tampa.",
-      "url": "https://www.gatorbaitmedia.com/post/florida-nebraska-halftime-reliaquest-bowl",
-      "author": "GatorBait Staff",
-      "firstPublishedDate": "2026-12-31T18:52:17Z",
-      "section": "GatorBait",
-      "image": {
-        "src": "https://static.wixstatic.com/media/d3cfa5_0b65bb8a26cc470989a4f35135f5f58c~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
-        "width": 1600,
-        "height": 900,
-        "alt": "Featured image for Florida trails Nebraska 8-7 at halftime of the ReliaQuest Bowl"
       }
     }
   ]

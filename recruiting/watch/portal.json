@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T15:01:43.925Z",
+ "generatedAt": "2027-01-01T15:22:20.093Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Gators Lose Starting Cornerback to the Transfer Portal",
+   "outlet": "Sports Illustrated (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2REWGFqbS02M3NxOTBSREY0TERrY3EycUhwQmpISG55ZVc1VjAtNmN6LWg5YnppNUtIRUdmc25NSXBPZmhJczNhQ1BUSENMZHZfa09mcUdqM29zU3YtY19vek4zY25UWWZKTEJhYUY2cC0xaUtaOGNZQ2ZfUzJyMGU4blpkbTZsbTFMVzNvb1hHd05McmQ1Y2gtR3NNWDg?oc=5",
+   "publishedAt": "2027-01-01T15:14:39.000Z",
+   "firstSeenAt": "2027-01-01T15:22:20.093Z",
+   "confirmation": "tip",
+   "summary": "Sports Illustrated (via Google News): \"Gators Lose Starting Cornerback to the Transfer Portal\" (10:14 a.m. Jan. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1182,6 +1194,32 @@
  ],
  "headlines": [
   {
+   "title": "Gators Lose Starting Cornerback to the Transfer Portal",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2REWGFqbS02M3NxOTBSREY0TERrY3EycUhwQmpISG55ZVc1VjAtNmN6LWg5YnppNUtIRUdmc25NSXBPZmhJczNhQ1BUSENMZHZfa09mcUdqM29zU3YtY19vek4zY25UWWZKTEJhYUY2cC0xaUtaOGNZQ2ZfUzJyMGU4blpkbTZsbTFMVzNvb1hHd05McmQ1Y2gtR3NNWDg?oc=5",
+   "publishedAt": "2027-01-01T15:14:39.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "NCAA Transfer Portal Tracker for Florida Gators football",
+   "outlet": "On3",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWdFcU1IOVoxajBCeHRtclVJU2tjMkVWd29ZdGMwU0d0cnBscEhHN2h2T2dHcEREeVJVU3B4azFiYmVlZ0wwdWFyYUcyNlhoTHdJOWpvUXlLSUF5LWlCMXJYQlRvQnlFVW16X2xyVnczZXRzZUNKVGg0YWlvbkwxcEVWY2xocVFETTBkYXZlTVhqQ1FuM09Pd09pNkJaMWJxV3IzbjRn?oc=5",
+   "publishedAt": "2027-01-01T15:13:42.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators cornerback Cormani McClain entering transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -1338,19 +1376,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Gators Christmas Wish List on the Offensive Side of the Ball - Cooper Cousins Transfer?",
-   "outlet": "cbs19.tv",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUUN1Tlg0aTRnNGlLQUlLaVdxaEtZYkdha2k3YnE5VEY2NUhmRER2YXZzVWFRTlpOdUFxSlFUS202TDdSa2xmcVE2dG1GbjJqYUlicVJSb1FhUURFY0ZId0NmU1pXZVY0U3BwanNIUXlacV9EMHdEMFlPRWtvRGhTOHdSdGgtYURzNHpITVkySW9HclpDd3ZlZXJRN2lfMFdVV2FPclhJMkk2cWtlaG1PY0RVWmt2MkI4LXN1ZlAyNjZsVURSRlc4TE5ROHpiLXNSMTBqdHF4V1VOMnNjeVY3aWM0Tm5kTmIwRzF6VnZmNHJkSlIxR01XcFlaUWJONl8wVUNtUmFZd2tCeWNoZ1FYaHZNV3gyaTk5WnlBaV8yNUN6OGlfYncxOE9xeDh6V0JmdW1GRQ?oc=5",
-   "publishedAt": "2026-12-30T18:41:13.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida Gators Defense Should CARRY Team to Success in 2027 After Transfer Portal Moves",
    "outlet": "WQAD",
    "via": "Google News",
@@ -1358,6 +1383,19 @@
    "publishedAt": "2026-12-30T18:38:32.000Z",
    "sport": "football",
    "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida Gators Christmas Wish List on the Offensive Side of the Ball - Cooper Cousins Transfer?",
+   "outlet": "11Alive.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQLWZJRU1fNVBaUjlwa2tGSDFSZjhRdWQ5LTBTMGkxZG9SSzNVbmFvYnpYVGE3aDNldUVNbVMzczdBcTJ0ZEdkeEF2cGlXSXpROUU1bGE5T3N5SC1sbS14WURfVlNwRTZfeXNlRk1rLWRGZkk5QWthWU1fMkNha1VBeXFHbnpYZXBVajlNYlVpM2Vld0dGZzVUS2dwZXV6a2dCS0E1VjJ1MnJRSEVlN056LXRJdDlkLU5ubDlIYU5JcVpEenBKYnRHM3FON3NtVjhiQ2Zqc2hIdFU5WC1DY1I2dDRlT3o2c2tpakpKNEJzWTJvelF0SHNpSUs2Q1l4RUxPNC1VbUxVMXJ3YlFZckFrX1FjdXgzNHFvdHd0YjlVZzNHU0FyZGs2ZzZGVzlZSUhkX2dnM2dOcFg?oc=5",
+   "publishedAt": "2026-12-30T18:37:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1391,7 +1429,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 71,
+  "portal_entry_out": 72,
   "portal_commit_in": 11,
   "portal_target": 15
  }

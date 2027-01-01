@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T00:03:46.556Z",
+ "generatedAt": "2027-01-01T00:43:37.326Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1359,6 +1359,19 @@
    "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": "portal_commit_in",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Backup Florida QB Makes ESPN's Potential Top 30 Transfers",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODBFejVYYVh6YnZ1cXhUNVhCVzRxUExQWTBLTk1SS2MtNnQwdTk4TmI1MjZfeXF4eXZxYWZ3YzdvM2ViQlAzWDBxUTZnVDU4OGdSMlc0Y2xJdXV5ZTlQb0JlSjBxaWw1NHQ1S0xQbnR3X0dLQWRobGtxM1dGV1ZLUWc3eXk3R3l1dGw5QUw5N2JrTmNOZ1FxeHhJOA?oc=5",
+   "publishedAt": "2026-12-30T12:00:39.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_target",
    "player": null,
    "confirmation": "tip"
   },

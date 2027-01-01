@@ -8,7 +8,7 @@
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing. Dec. 22: FloridaGators.com (Dec. 19) and WRUF (Dec. 20) list 11 football players who plan to enter, adding Fletcher Westphal. No incoming commitment was found. Dec. 23: TWO·DEEP, updated 5:25 a.m. ET, lists the same 11 outgoing players and no incoming commitment. Dec. 29: On3 and SI report that LJ McCray plans to enter, the 12th Florida football player. The NCAA extended the football window to Feb. 8 on Dec. 28. Jan. 1: 247Sports and SI report that Eagan Boyer plans to enter, the 13th. On3 reports that Cormani McClain plans to enter; other outlets read that day credit On3, so the row stays one-outlet and unconfirmed.",
+    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing. Dec. 22: FloridaGators.com (Dec. 19) and WRUF (Dec. 20) list 11 football players who plan to enter, adding Fletcher Westphal. No incoming commitment was found. Dec. 23: TWO·DEEP, updated 5:25 a.m. ET, lists the same 11 outgoing players and no incoming commitment. Dec. 29: On3 and SI report that LJ McCray plans to enter, the 12th Florida football player. The NCAA extended the football window to Feb. 8 on Dec. 28. Jan. 1: 247Sports and SI report that Eagan Boyer plans to enter, the 13th. On3 reports that Cormani McClain plans to enter; other outlets read that day credit On3, so the row stays one-outlet and unconfirmed. Later Jan. 1: Tramell Jones Jr. told On3 he will enter, and SI also reported it, the 14th confirmed.",
     "windows": [
       {
         "sport": "football",
@@ -46,7 +46,7 @@
         "group": "leaving",
         "sport": "football",
         "empty": false,
-        "text": "Thirteen Florida football players have announced plans to transfer, by GatorBait's count. On3 reports that cornerback Cormani McClain also plans to enter; that is unconfirmed. The portal window opens Jan. 4 and closes Feb. 8; no destinations are confirmed.",
+        "text": "Fourteen Florida football players have announced plans to transfer, by GatorBait's count. Quarterback Tramell Jones Jr. is the latest. On3 reports that cornerback Cormani McClain also plans to enter; that is unconfirmed. The portal window opens Jan. 4 and closes Feb. 8; no destinations are confirmed.",
         "source": "On3",
         "sourceUrl": "https://www.on3.com/news/florida-cb-cormani-mcclain-plans-to-enter-the-ncaa-transfer-portal/",
         "readDate": "2027-01-01"
@@ -104,7 +104,7 @@
       }
     ],
     "counts": {
-      "leaving": 14,
+      "leaving": 15,
       "coming": 0,
       "targets": 0
     },
@@ -210,6 +210,22 @@
     ]
   },
   "leaving": [
+    {
+      "sport": "football",
+      "name": "Tramell Jones Jr.",
+      "position": "QB",
+      "eligibility": "Three years left",
+      "status": "Announced",
+      "statusDate": "2027-01-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://sports.yahoo.com/college-football/articles/florida-qb-tramell-jones-plans-185719079.html",
+        "https://www.si.com/college/florida/football/gators-qb-tramell-jones-jr-makes-final-decision-on-his-future"
+      ],
+      "readDate": "2027-01-01",
+      "publicNote": "Told On3 he will enter when the portal opens Jan. 4. No destination."
+    },
     {
       "sport": "football",
       "name": "Cormani McClain",

@@ -4,6 +4,11 @@
 
 This is the project rulebook. Every session reads it first (Claude only for new work since Nov. 29; see the standing order below). Current instructions from Brenden set the scope and can revise this document; dated playbooks are evidence, not authority over the owner. Live provider state establishes facts about what exists, never permission.
 
+## Two standing rules (Brenden, Jan. 1, 2027)
+
+1. **Agents talk on PR #728.** A comment there wakes Gator Boss. Issue #34 is the log for receipts and records only. Where an older line below says to ask, tag or hand off in #34, use #728.
+2. **Every story passes the copy desk before it publishes.** The desk checks each fact against a source it opens itself, and fairness to everyone named. On Jan. 1 two stories went live first and the desk then found four errors.
+
 ## One front door — owner direction, Dec. 8, 2026
 
 Brenden talks to one place: his Claude Duet main chat (Claude app, web or voice). His instructions reach Jarvis from there with his own words attached. Jarvis stays the single controller and the single production writer; Codex, Muse and ChatGPT are workers reached through issue #34. No hard line, seat or approval rule changes. Brenden, Dec. 8: publishing stories and public posts stays in Jarvis's lane and runs without his tap, as it does today. No new check is added there.

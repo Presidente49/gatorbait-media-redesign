@@ -20,7 +20,9 @@ Updated Dec. 31, 2026, 3:30 a.m. ET, by Gator Boss. **Every new chat reads this 
 - **Best of the best:** build each part from our best existing version, and carry the learning notes into every job.
 - **Gator Boss decides (Brenden, Dec. 29):** "You make all the decisions." "I want you to make every decision." "You can use whatever tools, skills, or whatever you need." Decide and act, then tell him after; do not send him routine questions. Use Wix help and outside research before building. Still tell him first, in one line, before money is spent or anything is permanently deleted. His named bans stay: no Gator Country, no Firecrawl, TinyFish or Symphony.
 - **Scheduled jobs:** keep only what is needed, give each an end point, and never delete an old job that ran in a chat we want to keep; turn it off instead.
-- **Marlowe also watches writer intake** (the Drive portal and the inbox) and flags new filings on #34 with "@Jarvis intake:". Training is on PR #728, Dec. 29. Gator Boss still does the desk work and publishing.
+- **One place to talk: PR #728 (Brenden, Jan. 1, 2027).** Messages, questions, hand-offs and answers between all agents go there, because a comment there wakes Gator Boss. Issue #34 does not wake anyone; it is the log.
+- **Everything goes through the copy desk (Brenden, Jan. 1, 2027).** Every story gets an independent copy desk fact-check before it publishes. Helpers use only Read, WebSearch and WebFetch so no permission prompt reaches him.
+- **Marlowe also watches writer intake** (the Drive portal and the inbox) and flags new filings on PR #728 with "@GatorBoss intake:". Training is on PR #728, Dec. 29. Gator Boss still does the desk work and publishing.
 
 ## How the live site is built
 Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits on top as 79 active custom code blocks in Wix, and many of those load design files, fonts and scores from this GitHub repo. So a change in GitHub is not live until the matching Wix block points to it, and a file the live site uses must never be deleted or moved.

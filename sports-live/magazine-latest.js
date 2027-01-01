@@ -23,7 +23,7 @@
       var enc = it.getElementsByTagName('enclosure')[0], link = g('link');
       var title = g('title').replace(/&(?:amp|#0*38|#x0*26);/gi, '&');
       if (!link || !title || /^LIVE NOW:/i.test(title)) continue; // the live show has its own player
-      out.push({ t: title, l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: enc ? enc.getAttribute('url') : '' });
+      out.push({ t: title, l: link, a: g('dc:creator') || 'GatorBait Staff', d: g('pubDate'), i: thumb(enc ? enc.getAttribute('url') : '') });
     }
     return out;
   }
@@ -43,6 +43,8 @@
     '#' + ID + ' a.ml-more{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;padding:0 18px;border-radius:999px;font:800 16px/1 "Barlow",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#fff;border:2px solid var(--or)}' +
     '@media(min-width:768px){#' + ID + ' ol{display:grid;grid-template-columns:1fr 1fr;gap:12px}#' + ID + ' li{margin:0}#' + ID + ' img{flex-basis:120px;width:120px;height:80px}#' + ID + ' h2{font-size:44px}}' +
     '@media(min-width:900px){#' + ID + ' .ml-panel{background:linear-gradient(180deg,rgba(16,52,128,.82),rgba(6,30,77,.92)),url(https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@6a4eb6a66281eccc5e8b1e5e37088fa53e651024/assets/brand/gatorbait-background-gator-scales-1920x1080.jpg) center/cover}}';
+  /* Card-size photo: the feed's full file is up to 1.5 MB for an 88-pixel slot. */
+  function thumb(u) { var m = /^(https:\/\/static\.wixstatic\.com\/media\/[^\/?#]+)/.exec(u || ''); return m ? m[1] + '/v1/fill/w_264,h_198,al_c,q_80,enc_auto/file.jpg' : u; }
   function html(list) {
     var li = list.map(function (p) {
       var dt = new Date(p.d), m = esc(p.a) + (isNaN(dt) ? '' : ' · ' + when(dt));

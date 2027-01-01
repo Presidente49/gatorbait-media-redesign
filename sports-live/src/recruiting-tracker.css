@@ -47,7 +47,8 @@ html:has(#gbm-recruit.rt-solo) #SITE_CONTAINER,html:has(#gbm-recruit.rt-solo) #m
 #gbm-recruit .rt-pw b{font-weight:700}
 #gbm-recruit .rt-ps+.rt-pw{font-size:13px;line-height:1.4}
 #gbm-recruit .rt-nw{white-space:nowrap}
-#gbm-recruit .rt-pg{margin-top:8px;border-bottom:1px solid var(--line)}
+#gbm-recruit .rt-go a{display:flex;align-items:center;min-height:44px;font:700 17px/1.25 var(--f);color:var(--blue)}
+#gbm-recruit.rt-ptl .rt-port{margin-top:0}
 #gbm-recruit .rt-pqs{max-width:78ch}
 #gbm-recruit .rt-cards+.rt-pqs{margin-top:12px}
 #gbm-recruit .rt-pq{font:400 15px/1.45 var(--f);color:var(--ink)}

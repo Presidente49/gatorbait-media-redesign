@@ -1,0 +1,37 @@
+<!-- GBM_RECRUITING_V1 src=__PIN__ immutable=1 bundle=sports-live/recruiting-tracker.js board=sports-live/recruiting-board.js (the Signee Board, started beside the tracker; the tracker waits up to 1.5 s for it, then draws without it) route=/gatorbait-media-blogs/categories/gator-recruiting redirect=/recruiting; and /gatorbait-media-blogs/categories/transfer-portal redirect=/transfer-portal (same tracker bundle, portal lists only, no Signee Board) mode=keep (compact tracker above the section's story list). The stories stay hidden only until the tracker is drawn above them, so nothing jumps; the bundle lifts gbm-rtpre, and 7 seconds is the safety net. -->
+<style id="gbm-recruit-shell">html.gbm-rtpre #SITE_PAGES{visibility:hidden!important}</style><style id="gbm-cat-head-v1">/* GBM category header v1: Dec. 5 brand look (scales strip, chrome title, orange kicker chip, As-of chip). Additive; text untouched. */
+#gbm-recruit,#gbm-np{--ch-img:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_800,h_450,al_c,q_60,enc_jpg/bg.jpg);--ch-chrome:repeating-linear-gradient(90deg,#fff0 0 2px,#5d6b8524 2px 3px),linear-gradient(180deg,#fff 0%,#f1f4f9 36%,#c4cee0 49%,#9aa7bf 52%,#d3dbe8 68%,#f6f8fb 88%,#e4e9f1 100%);--ch-ext:drop-shadow(0 1px 0 #1a3a8c) drop-shadow(0 1px 0 #13306f) drop-shadow(0 3px 6px #00103c99);--ch-chip:linear-gradient(180deg,#ff7a3d,#fa4616 60%,#f43f0c)}
+@media(min-width:700px){#gbm-recruit,#gbm-np{--ch-img:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1600,h_900,al_c,q_60,enc_jpg/bg.jpg)}}
+/* Recruiting: the hero lives inside .rt-wh */
+#gbm-recruit .rt-wh{background:linear-gradient(180deg,#00103c00 45%,#00103ccc 100%),var(--ch-img) 70% 30%/cover no-repeat,#061e4d;padding-top:0;padding-bottom:9px;position:relative}
+#gbm-recruit .rt-wh::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#fa461600,#fa4616 18%,#ff8a57 50%,#fa4616 82%,#fa461600)}
+#gbm-recruit .rt-wh .rt-hero{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;padding:10px 0 0;border-top:6px solid #fa4616;color:#eef3ff}
+#gbm-recruit .rt-wh .rt-hero::before{content:"";order:0;width:56px;height:22px;background:var(--ch-chip);clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);box-shadow:0 0 18px #fa4616aa}
+#gbm-recruit .rt-wh .rt-asof{order:1;margin:0 0 0 auto;display:inline-flex;align-items:center;min-height:22px;padding:0 10px;border-radius:11px;background:#0a2a6ecc;border:1px solid #ffffff33;font:700 12px/1 Barlow,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d5def3}
+#gbm-recruit .rt-wh .rt-asof b{margin-left:.4em;font-weight:800;color:#ffa56b}
+#gbm-recruit .rt-wh #rt-h{order:2;flex:0 0 100%;margin:0;font:800 clamp(32px,8.8vw,44px)/.9 "Barlow Condensed",Barlow,Arial,sans-serif;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance;color:transparent;background:var(--ch-chrome);-webkit-background-clip:text;background-clip:text;filter:var(--ch-ext)}
+#gbm-recruit .rt-wh .rt-intro{order:3;flex:0 0 100%;margin:0;font:600 15px/1.33 Barlow,Arial,sans-serif;color:#d5def3}
+@media(min-width:820px){#gbm-recruit .rt-wh{padding-bottom:14px}#gbm-recruit .rt-wh .rt-hero{padding-top:16px;gap:6px 14px}#gbm-recruit .rt-wh #rt-h{flex:0 1 auto;font-size:clamp(40px,4vw,54px)}#gbm-recruit .rt-wh .rt-intro{flex:1 1 240px;font-size:16px}#gbm-recruit .rt-wh .rt-asof{order:4;margin:0}}
+@media(max-width:340px){#gbm-recruit .rt-wh #rt-h{font-size:30px}#gbm-recruit .rt-wh .rt-intro{font-size:14px}#gbm-recruit .rt-wh .rt-asof{font-size:11px;padding:0 8px}}
+#gbm-recruit{--rt-texture:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_600,h_920,al_r,q_70,enc_jpg/bg.jpg);--ch-img:var(--rt-texture)}
+@media(min-width:700px){#gbm-recruit{--rt-texture:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1280,h_720,q_70,enc_jpg/bg.jpg);--ch-img:var(--rt-texture)}}
+@media(min-width:1400px){#gbm-recruit{--rt-texture:url(https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1920,h_1080,q_70,enc_jpg/bg.jpg);--ch-img:var(--rt-texture)}}
+html #gbm-recruit .sb{--sb-img:var(--rt-texture)}
+</style>
+<script id="gbm-recruit-loader">(function(){
+if(window.__GBMRT_LOADER__)return;window.__GBMRT_LOADER__=1;
+var B='https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__PIN__/sports-live/',loaded=false,H=document.documentElement.classList,R=/^\/(recruiting|gatorbait-media-blogs\/categories\/(gator-recruiting|transfer-portal))\/?$/;
+function on(){return R.test(location.pathname||'')}
+function stop(){clearTimeout(window.__GBMRT_T__);H.remove('gbm-rtpre')}
+function board(){if(window.__GBM_BOARD_P__||/\/transfer-portal\/?$/.test(location.pathname))return;window.__GBM_BOARD_P__=new Promise(function(r){var b=document.createElement('script');b.id='gbm-recruit-board-bundle';b.async=true;b.src=B+'recruiting-board.js';b.onload=function(){r(1)};b.onerror=function(){r(0)};document.head.appendChild(b)})}
+function sync(){if(!on()){stop();return}
+board();
+if(window.__GBM_RECRUIT__||loaded)return;
+loaded=true;H.add('gbm-rtpre');window.__GBMRT_T__=setTimeout(stop,7000);
+window.__GBM_RECRUIT_CFG__={keep:true};
+var preload=document.createElement('link');preload.rel='preload';preload.as='image';preload.href=window.matchMedia('(min-width:1400px)').matches?'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1920,h_1080,q_70,enc_jpg/bg.jpg':window.matchMedia('(min-width:700px)').matches?'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_1280,h_720,q_70,enc_jpg/bg.jpg':'https://static.wixstatic.com/media/d3cfa5_df82139702ce4150b59790b0f4489030%7Emv2.png/v1/fill/w_600,h_920,al_r,q_70,enc_jpg/bg.jpg';document.head.appendChild(preload);
+function data(file){return fetch('https://cdn.jsdelivr.net/gh/Presidente49/gatorbait-media-redesign@__PIN__/recruiting/'+file+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
+if(window.fetch){window.__GBM_RECRUIT_FEED__=data('recruits');window.__GBM_PORTAL_FEED__=data('portal')}
+var s=document.createElement('script');s.id='gbm-recruit-bundle';s.async=true;s.src=B+'recruiting-tracker.js';s.onerror=function(){loaded=false;stop()};s.onload=function(){setTimeout(stop,1500)};document.head.appendChild(s)}
+sync();window.addEventListener('popstate',sync);window.addEventListener('gbmroutechange',sync);
+})();</script>

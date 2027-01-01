@@ -20,3 +20,4 @@ Brenden, Jan. 1, 2027, on the Year One film: "we can do better with our design t
 4. Check three photos in a row. Two sideline shots looked like the same picture.
 5. Recoloring clothes at Brenden's request: keep the photo's own light and change only hue and strength (LAB color). Painting over it "doesn't look real." Added logos did not look straight, so leave them off.
 6. Never recolor or alter anyone else in a news photo.
+7. Same old photos, too loose, too much headroom. Use `skills/gatorbait-photo-editor/SKILL.md` for every page before design starts. Square crops for photo pages, wide crops beside clips on desktop.

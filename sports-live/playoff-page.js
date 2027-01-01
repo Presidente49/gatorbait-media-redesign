@@ -87,7 +87,7 @@
   }
 
   var CSS =
-    '#gbm-cfp{--b:#0021a5;--o:#fa4616;--k:#07142f;display:block;width:100%;max-width:1264px;margin:0 0 34px;color:var(--k);font:600 15px/1.3 Barlow,Arial,sans-serif;text-align:left}' +
+    '#gbm-cfp{box-sizing:border-box;--b:#0021a5;--o:#fa4616;--k:#07142f;display:block;width:100%;max-width:1264px;margin:0 0 34px;color:var(--k);font:600 15px/1.3 Barlow,Arial,sans-serif;text-align:left}' +
     '#gbm-cfp *{box-sizing:border-box}#gbm-cfp .h2,#gbm-cfp .h3,#gbm-cfp em,#gbm-cfp i,#gbm-cfp sup{margin:0;padding:0;font-style:normal;border:0;background:none}' +
     '#gbm-cfp img{display:block;object-fit:contain;flex:none;margin:0!important;border-radius:0!important;box-shadow:none!important}' +
     /* scores */

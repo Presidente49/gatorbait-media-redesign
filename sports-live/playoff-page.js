@@ -126,7 +126,7 @@
     '#gbm-cfp .col{grid-template-columns:1fr 1fr;gap:10px}#gbm-cfp .r3 .col{grid-template-columns:1fr}#gbm-cfp .sl{min-width:0;display:grid}#gbm-cfp .bg{padding:8px 10px}#gbm-cfp .bg .tm{gap:6px;font-size:clamp(13px,3.75vw,15px)}#gbm-cfp .bg .tm span{white-space:nowrap;letter-spacing:-.025em}#gbm-cfp .bg .tm b{font-size:22px}#gbm-cfp .bg .tm img,#gbm-cfp .bg .nl{width:20px;height:20px}#gbm-cfp .bg .tm sup{display:none}#gbm-cfp .r:not(.r3) .bg .mt{display:block}#gbm-cfp .r:not(.r3) .bg .mt i{display:block}' +
     '#gbm-cfp .nx .gs{display:block;padding:2px 16px;border-radius:14px;background:#fff;box-shadow:0 1px 1px #07142f14,0 4px 8px -2px #07142f1f,0 18px 30px -14px #07142f4d}#gbm-cfp .nx .sg{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:11px 0;border-radius:0;box-shadow:none}#gbm-cfp .nx .sg+.sg{border-top:1px solid #dfe5f1}#gbm-cfp .nx .sg>p:first-child{display:none}#gbm-cfp .nx .tm{grid-column:1;min-height:28px;font-size:17px}#gbm-cfp .nx .tm img{width:22px;height:22px}#gbm-cfp .nx .mt{grid-column:2;grid-row:1/3;display:block;padding:0;text-align:right;align-self:center;font-size:14px}#gbm-cfp .nx .mt em{display:block;color:var(--k);font-weight:700}}' +
     /* the page cover stays for shares and story cards; here the live board replaces it */
-    'html.gbm-cfp-on [data-hook="post-page"] [data-gbm-cfp-cover]{display:none!important}';
+    'html.gbm-cfp-on #gbm-hero{display:none!important}';
 
   function paint() {
     if (!S.root) return;

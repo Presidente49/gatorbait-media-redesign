@@ -1,6 +1,6 @@
 # Where we are now
 
-Updated Dec. 31, 2026, 3:30 a.m. ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
+Updated Jan. 1, 2027, late morning ET, by Gator Boss. **Every new chat reads this page first.** It says what is true today; `START-HERE.md` holds the rules.
 
 **How this page works**
 - One page, rewritten in place. Remove finished items. Do not add history; issue #34 is the log.
@@ -15,7 +15,7 @@ Updated Dec. 31, 2026, 3:30 a.m. ET, by Gator Boss. **Every new chat reads this 
 - **One boss:** Gator Boss holds the Jarvis role. Marlowe owns social, podcast and member email campaigns (PR #728). Codex makes artwork (issue #34).
 - Every story sends the standard email and app alert. No refunds. VIPs are never removed or charged. No Apple sign-in for now.
 - UF photos are fine with full credit: [PHOTO-ATTRIBUTION](PHOTO-ATTRIBUTION.md).
-- **The look (approved Dec. 29):** the Oct. 19 near-black homepage with glass score cards, across the whole site, with nothing jarring between pages. Pictures: `deploy/homepage-mobile-style-20261019/qc/before-*`. Restore and improve it; do not redesign. **The blue version of it is live on the whole site since Dec. 30** ("yes, install the blue version"). White letters on orange, never dark letters on orange or on dark (Brenden, Dec. 30). Details and every verdict: [design-taste](learning/design-taste.md).
+- **The look: the light design (Brenden, Jan. 1).** He called the dark redesign "a wreck," so the whole site is back on the light one. The dark block `89a9144a` is off. Change one small thing at a time and check the live phone page. White letters on deep orange (`#d63a08`), never dark. No orange glow or orange backgrounds. Fill empty space.
 - **Art style:** Brenden's own thumbnails. Real players in full color from this season; no silhouettes or faded photos. Codex makes that art.
 - **Best of the best:** build each part from our best existing version, and carry the learning notes into every job.
 - **Gator Boss decides (Brenden, Dec. 29):** "You make all the decisions." "I want you to make every decision." "You can use whatever tools, skills, or whatever you need." Decide and act, then tell him after; do not send him routine questions. Use Wix help and outside research before building. Still tell him first, in one line, before money is spent or anything is permanently deleted. His named bans stay: no Gator Country, no Firecrawl, TinyFish or Symphony.
@@ -23,6 +23,22 @@ Updated Dec. 31, 2026, 3:30 a.m. ET, by Gator Boss. **Every new chat reads this 
 - **One place to talk: PR #728 (Brenden, Jan. 1, 2027).** Messages, questions, hand-offs and answers between all agents go there, because a comment there wakes Gator Boss. Issue #34 does not wake anyone; it is the log.
 - **Everything goes through the copy desk (Brenden, Jan. 1, 2027).** Every story gets an independent copy desk fact-check before it publishes. Helpers use only Read, WebSearch and WebFetch so no permission prompt reaches him.
 - **Marlowe also watches writer intake** (the Drive portal and the inbox) and flags new filings on PR #728 with "@GatorBoss intake:". Training is on PR #728, Dec. 29. Gator Boss still does the desk work and publishing.
+
+## Handoff, Jan. 1, 2027 (start here)
+**Next jobs, in order**
+1. **Titles.** Rules: [TITLES](TITLES.md). Batch 1 is done (41 stories). Left since Aug. 1: 323 headlines past 60 characters, 320 stories with no search title and about 268 with no description. Work newest first, about 40 at a time, and keep an undo list. Never change a web address. `92831e24` still sells the ended $49 gift offer: fix or retire it.
+2. **McClain portal story: on hold.** Buddy said "Not sure." Every report traces to On3. Brenden has the desk-checked draft. It needs Buddy, McClain, Florida or a second independent outlet, and then Brenden's yes.
+3. **Year One magazine** (private artifact `4f93401a`). Gator Boss recommended its own page inside the Magazine, with the opening free and the rest for All Access members. Waiting for his yes. Member locking must happen in Wix.
+4. **Front-page next-game card** needs a new game before Saturday, Jan. 2, about 10:30 p.m. ET.
+5. **PR #914** (bowl scores update by themselves) needs his yes. Until it merges, run the scoreboard feed by hand.
+6. **Tracker:** add Boyer to `recruiting/portal.json`. Add McClain only when confirmed.
+
+**Front page, changed Jan. 1**
+- Pregame filter: `deploy/front-page-20270101/broadcast-home-light.js`, pinned in blocks `0c13f955` and `0e55ea65`, and a matching line in `622d8ece`.
+- Layout: three style tags in `518e8bcf` (`gbm-front-qc-v1`, `gbm-orange-v1`, `gbm-fill-v1`). Remove a tag to undo it.
+- Google auto ads are off in `af338ad4`. They broke the desktop layout. One line turns them back on.
+- A Franz or Buddy story always leads. Give staff stories an earlier first-published time.
+- Mentioning `@codex` in issue #34 does not start Codex. GitHub answers that it is unavailable. Use real photos until Brenden relays a brief.
 
 ## How the live site is built
 Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits on top as 79 active custom code blocks in Wix, and many of those load design files, fonts and scores from this GitHub repo. So a change in GitHub is not live until the matching Wix block points to it, and a file the live site uses must never be deleted or moved.
@@ -33,7 +49,6 @@ Checked Dec. 29. Wix holds the members, payments, posts and email. Our look sits
 | Story email | Third layout fills the phone screen; members still get the old one | Add three button pictures, send Brenden a test, then install in automation `e4ff0da9` with the old version saved |
 | Welcome emails | Waiting | Match the approved story email |
 | Spaces app look | Seven buttons made Dec. 30 after his notes (centered titles, floating glass bar, no Buddy face, current players): `marketing/spaces/app-buttons-20261230`, also in Wix media folder "App Buttons Dec 30". Brenden said go ahead Dec. 31 | Install in the app editor through Chrome on his Mac (no API found). Blocked until he turns on View > Developer > Allow JavaScript from Apple Events. Still missing: Shop Gear (no product photo) |
-| Whole-site look | Live on all pages through one Wix block, `89a9144a` (rev 13, pin `95df9331`). Dec. 30: story photo sits under the desktop menu, list thumbnails keep heads, and the live scoreboard (`ca1267d3`) sits at the top of the front page in the dark look. Checkout and account pages keep the old look | After the bowl, set `GBN_CFG.game` in the block. Then the account pages. Undo and settings: [night-look-live](../deploy/night-look-live/README.md) |
 | Bowl Magazine | Live Dec. 30; leads with "Five things to watch" since 3 p.m. (loader `1dd74333` rev 220, bundle `2847b469` on branch `claude/magazine-reliaquest-20261228`) | After the bowl, ask Brenden whether he wants one per game next season; he liked this one |
 | Checkout | Phone checkout shows $49 and, since Dec. 30, opens at the form. Before that it opened scrolled past the name and email boxes; how long is unknown | Watch paid orders. When the sale helper `b28a52c3` retires after Dec. 31, keep its scroll fix |
 | Design clean-up | Sorted: [DESIGN-INDEX](DESIGN-INDEX.md) names the current version of each design | Improve those versions one at a time, starting with its "Do these first" list |

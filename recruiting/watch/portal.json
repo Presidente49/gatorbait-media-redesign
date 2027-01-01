@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T22:01:34.394Z",
+ "generatedAt": "2027-01-01T22:22:01.325Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Cormani McClain",
+   "title": "Florida CB Cormani McClain Enters Transfer Portal After ReliaQuest Bowl Loss",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUFFQmduSWNNZU1lc2hTNHFqTGllSDNCY1JrUFpjMGJkb0VwejhBSVlvOGI5UWVlRTdjaHBhOTUyMVZmZzQxSFlyVjg0WUxhNF9JU2hkZWZxSmJBTm0xM3dJT19uM0pMbVR4UWZFd0dwbE5wclNqcDRUTGRQNEN6RV9sS1ZQUVk3WC1haWV3ZXlWTlhPMHk1YkRxVkhMSzRPMFpadnlEcXpBR2hpM1ZyYmRSUXFNdjdFSFVOU3VrandnU2Z1akE?oc=5",
+   "publishedAt": "2027-01-01T21:31:59.000Z",
+   "firstSeenAt": "2027-01-01T22:22:01.325Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida CB Cormani McClain Enters Transfer Portal After ReliaQuest Bowl Loss\" (4:31 p.m. Jan. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1194,6 +1206,32 @@
  ],
  "headlines": [
   {
+   "title": "Florida QB Tramell Jones Jr. will enter the NCAA transfer portal",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmdjUmhJSHZJa1E3WHRwNTJ5UTlyZkZtUllsSDZpblQyMk9CenlIWXZEOFAxTUVXNmxtNFhzVGV5SGdBOWdZREYxd1JfTzZBQXg1YklJMWZDaTZqNWI4R0dJb0tyZWlLaXh0SEdlMFdzd0x5X2tZV29lZU5BOUl0SDAyQ0w0ekl1S2RpUUxIdjRJVjlqNWdEcA?oc=5",
+   "publishedAt": "2027-01-01T21:53:58.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Tramell Jones Jr.",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida CB Cormani McClain Enters Transfer Portal After ReliaQuest Bowl Loss",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUFFQmduSWNNZU1lc2hTNHFqTGllSDNCY1JrUFpjMGJkb0VwejhBSVlvOGI5UWVlRTdjaHBhOTUyMVZmZzQxSFlyVjg0WUxhNF9JU2hkZWZxSmJBTm0xM3dJT19uM0pMbVR4UWZFd0dwbE5wclNqcDRUTGRQNEN6RV9sS1ZQUVk3WC1haWV3ZXlWTlhPMHk1YkRxVkhMSzRPMFpadnlEcXpBR2hpM1ZyYmRSUXFNdjdFSFVOU3VrandnU2Z1akE?oc=5",
+   "publishedAt": "2027-01-01T21:31:59.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Cormani McClain",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Loses QB Tramell Jones Jr. to Transfer Portal",
    "outlet": "roundtable.io",
    "via": "Google News",
@@ -1207,19 +1245,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Gators 2027 outgoing transfer tracker",
-   "outlet": "247Sports",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
-   "publishedAt": "2027-01-01T21:16:07.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": null,
-   "player": null,
-   "confirmation": "tip"
-  },
-  {
    "title": "Gators backup QB Tramell Jones Jr. plans to enter transfer portal",
    "outlet": "Orlando Sentinel",
    "via": "Google News",
@@ -1230,6 +1255,19 @@
    "topic": "portal",
    "portalKind": null,
    "player": "Tramell Jones Jr.",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida football transfer tracker | two defensive starters entering portal",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc19ISWhIb0ZQR0JXeGExOG9tLWhBYlpNZFE3MmEzc0lJWm1QelNMeG85UEpQOHJmQk03N1QzTmRaZy1OT1BMalRtMGYxSUZLMU0yWVV3SE92NDFvVnBDdm53OHg4a3RjeDJ1QTV5dm56djh4TVMtbTY3dGlaVVVXTlJZaE9HbXJnaHRiU3BybGFZT21MWDlueC1pNm03WjZfVXpZUjBTM1NlUUhYN2RZOTFvd3d2VVNzU3p4MzR6dU5PQzkxdGJKM1N6LXE4cDJ2WlFOTUFrOA?oc=5",
+   "publishedAt": "2027-01-01T20:28:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
    "confirmation": "tip"
   },
   {
@@ -1265,7 +1303,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi01dzN1ODctbDZDbW90NHRPbjVMWUVkZVJyQnFySXY1Zms3S0pvWUNINUpFYVlXRU5iZkJQcS0wU2R6X2I0TDYtVmZLOV9WUjFQbmI5QWo2cHFEcFotZEhyTHpJOVF3a3V0ejVIS0s3QllpMnBvcWgyMWRZN3g3djFLRFloOXVhY2REMndqQ005bmlqUEdhUVY4MDl3WEtFdzB5Rjh0Zw?oc=5",
    "publishedAt": "2027-01-01T19:53:09.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": "Who Upset Texas",
@@ -1347,32 +1385,6 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Kamran James",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida football QB Tramell Jones Jr. entering portal | Report",
-   "outlet": "Gainesville Sun",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenJtdjhLSkRvSTYwMVg0ZU5NRlAta043ZUJsT0Q5SjI2ZExDNlNjUXViNXp4ZVdUbjdfcjFKd093ZTBxejR4ZEtacS0wYzNEalpvVEQ0djBvd1FoQWdZLV9pajhCNl9XQkJfa0VEX0YyeXpBLVUwSV9QaHg0S0VRYXFEaGxRNWRlY1RBVVFKc054WnZGVnByaEgwNWtIYURhcWJpZllxaXoxUmtYRldZZVk2TDlDd1RuMk5zUUN1dm9zazZodXNOSlVQeHN6Y0lNc0QyTHlWNjNNbW5NeTFObQ?oc=5",
-   "publishedAt": "2027-01-01T17:52:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": "Tramell Jones Jr.",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida football transfer tracker | CB Cormani McClain reportedly entering portal",
-   "outlet": "The Florida Times-Union",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWJqdmwza2RSWm5aUm9RVk9tOXpJMGRwXzlTc1NVNENGdGxxZGY0bVd4eUx3N01kOFpES2paYVNmVWhBRTlmSl93Sk9zazRBaVJJcERDUmdGRFVBb2VPLWJSdVZxVDBicmI5YzF1TEJ1S2hvNGw1ZnRrRHVDUzZHRl9XTGN1OGE5YllyQmNFYk5SZUQxTUltbW5OZ254WWFCaExJSlE0U1ZlWXAwLXdkc01ld2hFU0lIX3BIM2xFeTVoYURWV3VPWTBZS05RTzh1cDZ0TF9yTEI?oc=5",
-   "publishedAt": "2027-01-01T17:14:34.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Cormani McClain",
    "confirmation": "tip"
   },
   {
@@ -1533,7 +1545,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 72,
+  "portal_entry_out": 73,
   "portal_commit_in": 11,
   "portal_target": 15
  }

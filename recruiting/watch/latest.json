@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2027-01-01T21:22:17.543Z",
- "writtenAt": "2027-01-01T21:22:17.543Z",
- "runMs": 1239,
+ "generatedAt": "2027-01-01T21:41:05.025Z",
+ "writtenAt": "2027-01-01T21:41:05.025Z",
+ "runMs": 1644,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2027-01-01",
@@ -26,7 +26,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2027-01-01T21:22:17.543Z",
+     "readAt": "2027-01-01T21:41:05.025Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
       "api"
@@ -1890,7 +1890,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2027-01-01T21:22:17.543Z",
+     "asOf": "2027-01-01T21:41:05.025Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1910,7 +1910,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2027-01-01T21:22:17.543Z",
+     "readAt": "2027-01-01T21:41:05.025Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
       "api"
@@ -2042,7 +2042,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2027-01-01T21:22:17.543Z",
+     "asOf": "2027-01-01T21:41:05.025Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -4014,11 +4014,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 274,
+   "ms": 266,
    "items": 27,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
-   "lastOkAt": "2027-01-01T21:22:17.543Z"
+   "checkedAt": "2027-01-01T21:41:05.025Z",
+   "lastOkAt": "2027-01-01T21:41:05.025Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -4026,11 +4026,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 42,
+   "ms": 32,
    "items": 3,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
-   "lastOkAt": "2027-01-01T21:22:17.543Z"
+   "checkedAt": "2027-01-01T21:41:05.025Z",
+   "lastOkAt": "2027-01-01T21:41:05.025Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
@@ -4038,10 +4038,10 @@
    "ok": false,
    "status": 202,
    "reason": "HTTP 202 with no content (bot manager)",
-   "ms": 105,
+   "ms": 70,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T20:41:44.825Z"
   },
   "espn-page-2028": {
@@ -4053,43 +4053,43 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T20:41:44.825Z"
   },
   "247-commits-2027": {
    "label": "247Sports Florida 2027 commits",
    "url": "https://247sports.com/college/florida/season/2027-football/commits/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 124,
+   "status": 200,
+   "reason": "bot check (JavaScript \"Client Challenge\" page)",
+   "ms": 70,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T20:22:26.876Z"
   },
   "247-commits-2028": {
    "label": "247Sports Florida 2028 commits",
    "url": "https://247sports.com/college/florida/season/2028-football/commits/",
    "ok": false,
-   "status": 0,
-   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
-   "ms": 0,
+   "status": 406,
+   "reason": "HTTP 406",
+   "ms": 127,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T18:24:08.406Z"
   },
   "247-composite-2027": {
    "label": "247Sports Composite 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
    "ok": false,
-   "status": 200,
-   "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 166,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T21:01:27.079Z"
   },
   "247-rank-2027": {
@@ -4101,7 +4101,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T17:21:43.033Z"
   },
   "247-targets-2027": {
@@ -4113,7 +4113,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2026-12-18T19:01:51.380Z"
   },
   "247-portal-2027": {
@@ -4125,7 +4125,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -4134,11 +4134,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 347,
+   "ms": 884,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
-   "lastOkAt": "2027-01-01T21:22:17.543Z"
+   "checkedAt": "2027-01-01T21:41:05.025Z",
+   "lastOkAt": "2027-01-01T21:41:05.025Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -4146,11 +4146,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 337,
+   "ms": 509,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
-   "lastOkAt": "2027-01-01T21:22:17.543Z"
+   "checkedAt": "2027-01-01T21:41:05.025Z",
+   "lastOkAt": "2027-01-01T21:41:05.025Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -4158,11 +4158,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 367,
+   "ms": 555,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
-   "lastOkAt": "2027-01-01T21:22:17.543Z"
+   "checkedAt": "2027-01-01T21:41:05.025Z",
+   "lastOkAt": "2027-01-01T21:41:05.025Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -4170,10 +4170,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 204,
+   "ms": 377,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -4185,7 +4185,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -4197,31 +4197,31 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": null
   },
   "google-news-portal": {
    "label": "Google News search: Florida Gators transfer portal (tips only)",
    "url": "https://news.google.com/rss/search?q=%22Florida%20Gators%22%20%22transfer%20portal%22%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 255,
-   "items": 30,
+   "ok": false,
+   "status": 0,
+   "reason": "not requested: news.google.com answered \"HTTP 429 (rate limited)\" earlier this run",
+   "ms": 0,
+   "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T21:22:17.543Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
    "url": "https://news.google.com/rss/search?q=%22Florida%20Gators%22%20(commit%20OR%20commitment%20OR%20flip%20OR%20decommit%20OR%20signs%20OR%20signing%20OR%20%22transfer%20portal%22%20OR%20NIL)%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "status": 200,
-   "reason": null,
-   "ms": 354,
-   "items": 45,
+   "ok": false,
+   "status": 429,
+   "reason": "HTTP 429 (rate limited)",
+   "ms": 320,
+   "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": "2027-01-01T21:22:17.543Z"
   },
   "x": {
@@ -4233,7 +4233,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-01T21:22:17.543Z",
+   "checkedAt": "2027-01-01T21:41:05.025Z",
    "lastOkAt": null
   }
  }

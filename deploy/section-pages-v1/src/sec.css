@@ -24,6 +24,7 @@ h1.l{font-size:clamp(92px,11vw,150px);max-width:min(52vw,700px)}
 @keyframes sp{to{transform:rotate(1turn)}}
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0 20px}
 .chip{min-height:44px;padding:0 16px;font-size:16px;color:#07122e;background:linear-gradient(180deg,#fff,#e6ecf8);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 #c3cfe6,0 0 0 1px #cbd5e9,0 2px 4px rgba(7,18,46,.08)}
+.chip[hidden],.bar[hidden]{display:none}
 .chip[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,#0021a5,#1c43c9);box-shadow:inset 0 3px 6px rgba(0,8,34,.55),inset 0 -1px 0 rgba(255,255,255,.35),0 0 0 1px #0021a5}
 .st{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .im{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#dfe6f3;box-shadow:0 1px 2px rgba(7,18,46,.2),0 16px 28px -18px rgba(7,18,46,.55)}

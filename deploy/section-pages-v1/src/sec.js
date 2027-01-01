@@ -1,24 +1,27 @@
-/* GatorBait section pages v1. Draws the photo header, page keys, filters and story layout on six category routes.
+/* GatorBait section pages v1. Draws the photo header, page keys, filters and story layout on seven category routes.
    Stories come from the page's own Wix data (#wix-warmup-data) plus /blog-feed.xml. Any failure leaves the current page as it is. */
 (function(){'use strict';
 var W=window,D=document,H=D.documentElement,B='/gatorbait-media-blogs/categories/';if(W.__GBM_SEC__)return;
 var P='Photo by Chris Spears',X='https://static.wixstatic.com/media/',
-C={fb:'a4577921-a2e9-41bb-8a5d-4a9c56f2eb5b',bb:'e5f927a8-5d6a-412b-a144-f48c84003ab3',rec:'52b068b4-b238-4c80-96f9-75ed52db5a2e',wb:'c4a75a11-a60e-480f-9a15-d88c894d7ac6',show:'d69a6669-e9f4-4a61-9cd9-afe6c39f8e08'},
-FR=['Franz Beard','franz-beard-blog'],BU=['Buddy Martin','buddy-s-blog'],LO=['Loren Meadows','loren-meadows-blogs'],ED=['Eddie Gilley','eddie-gilley-blog'],
-/* n name, r RSS category, i photo, f focal x,y desktop, m focal phone, a alt, c credit, h hub id, j page keys [label, link, anchor on this page], q filters [label, slug, category id or writer], x next sections */
+C={fb:'a4577921-a2e9-41bb-8a5d-4a9c56f2eb5b',bb:'e5f927a8-5d6a-412b-a144-f48c84003ab3',rec:'52b068b4-b238-4c80-96f9-75ed52db5a2e',wb:'c4a75a11-a60e-480f-9a15-d88c894d7ac6',tp:'de8a255a-46ea-45e7-af26-bf541b21b770',show:'d69a6669-e9f4-4a61-9cd9-afe6c39f8e08'},
+/* Every story has one topic, so the only filters are the writers: [byline, slug]. A writer with nothing on the page has no chip. */
+Q=[['Franz Beard','franz-beard-blog'],['Buddy Martin','buddy-s-blog'],['Loren Meadows','loren-meadows-blogs'],['Eddie Gilley','eddie-gilley-blog'],['Carlton Reese','carlton-reese']],
+/* n name, r RSS category, i photo, f focal x,y desktop, m focal phone, a alt, c credit, h hub id, j page keys [label, link, anchor on this page], x next sections */
 S={
 'gator-football':{n:'Football',r:'Gator Football',i:'16b519_d600f2d12282447eb6ceb6bfb0d988f3~mv2.jpg',f:'0.50_0.34',m:'0.56_0.34',a:'Florida players run onto the field at Ben Hill Griffin Stadium',c:P,h:'gbm-sh-football',
- j:[['Schedule','/florida-football-schedule'],['Roster','/florida-football-roster'],['Stats','/florida-football-stats'],['Next game','','gbm-sh-football-card'],['Portal','/transfer-portal']],q:[FR,BU,ED,['Recruiting','gator-recruiting',C.rec],['The show','the-buddy-martin-show',C.show]],x:['gator-recruiting','gator-basketball','the-buddy-martin-show']},
+ j:[['Schedule','/florida-football-schedule'],['Roster','/florida-football-roster'],['Stats','/florida-football-stats'],['Next game','','gbm-sh-football-card'],['Portal','/transfer-portal']],x:['gator-recruiting','gator-basketball','the-buddy-martin-show']},
 'gator-basketball':{n:'Basketball',r:'Gator Basketball',i:'16b519_71280387583b4fa3b2173e4d948e4166~mv2.jpg',f:'0.50_0.12',m:'0.50_0.22',a:'Florida center Alex Condon holds the ball at the Kia Center in Orlando on Dec. 12, 2026',c:P,h:'gbm-bb',
- j:[['Schedule','','gbm-bb-sched'],['Roster','','gbm-bb-roster'],['Polls','','gbm-bb-pollbox'],['SEC','','gbm-bb-sec'],["Women's",B+'gator-womens-basketball']],q:[FR,BU,['Recruiting','gator-recruiting',C.rec],['Football','gator-football',C.fb]],x:['gator-womens-basketball','gator-football','gator-recruiting']},
+ j:[['Schedule','','gbm-bb-sched'],['Roster','','gbm-bb-roster'],['Polls','','gbm-bb-pollbox'],['SEC','','gbm-bb-sec'],["Women's",B+'gator-womens-basketball']],x:['gator-womens-basketball','gator-football','gator-recruiting']},
 'gator-recruiting':{n:'Recruiting',r:'Gator Recruiting',i:'16b519_da635d82dc744581bfb4482e1c373683~mv2.jpg',f:'0.60_0.42',m:'0.48_0.40',a:'Florida tight end Evan Chieca signals touchdown as Tramell Jones Jr. scores at Florida State on Nov. 27, 2026',c:P,h:'gbm-recruit',
- j:[['2027 class','','signing-class'],['Portal','/transfer-portal','portal'],['Targets','','rt-g-targets'],['Leaving','','rt-g-departures'],['Football',B+'gator-football']],q:[['Football','gator-football',C.fb],["Women's hoops",'gator-womens-basketball',C.wb],['Basketball','gator-basketball',C.bb],BU],x:['gator-football','gator-womens-basketball','gator-basketball']},
+ j:[['2027 class','','signing-class'],['2028 class','','rt-g-2028'],['Targets','','rt-g-targets'],['Portal','/transfer-portal'],['Football',B+'gator-football']],x:['gator-football','gator-womens-basketball','gator-basketball']},
+'transfer-portal':{n:'Transfer Portal',r:'Transfer Portal',i:'16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg',f:'0.55_0.30',m:'0.55_0.40',a:'Florida coach Jon Sumrall walks the field at Florida State on Nov. 27, 2026, in Tallahassee',c:P,h:'gbm-recruit',
+ j:[['Leaving','','rt-p-leaving'],["Who's back",'','rt-p-back'],['Coming in','','rt-p-coming'],['Roster','/florida-football-roster'],['Recruiting',B+'gator-recruiting']],x:['gator-recruiting','gator-football','gator-basketball']},
 'gator-womens-basketball':{n:"Women's Basketball",l:1,s:"Women's hoops",r:"Gator Women's Basketball",i:'d3cfa5_c3a60184eac642bab07bd0e9f251f586~mv2.jpg',f:'0.50_0.22',m:'0.52_0.22',a:'Florida guard Moriah Murray (3) dribbles past a defender',c:'Photo: Florida Athletics',h:'gbm-sh-womens-basketball',
- j:[['Schedule','','gbm-sh-womens-basketball-sched'],['Roster','','gbm-sh-womens-basketball-roster'],['Stats','','gbm-sh-womens-basketball-stats'],['Next game','','gbm-sh-womens-basketball-card'],["Men's",B+'gator-basketball']],q:[LO,['Recruiting','gator-recruiting',C.rec]],x:['gator-basketball','gator-recruiting','gator-football']},
+ j:[['Schedule','','gbm-sh-womens-basketball-sched'],['Roster','','gbm-sh-womens-basketball-roster'],['Stats','','gbm-sh-womens-basketball-stats'],['Next game','','gbm-sh-womens-basketball-card'],["Men's",B+'gator-basketball']],x:['gator-basketball','gator-recruiting','gator-football']},
 'gatorbait-magazine':{n:'Magazine',r:'Gatorbait Magazine',i:'16b519_cf457578f2f644d8ad819a988cd40684~mv2.jpg',f:'0.50_0.40',m:'0.40_0.46',a:'Florida players huddle under the lights at Auburn on Sept. 19, 2026',c:P,k:['d3cfa5_384cb0ff6b7643ebad63e7ad44b867ba~mv2.jpg','d3cfa5_86cc2583fffa4c42a1dad26c213a0cfd~mv2.jpg'],
- j:[['Open the magazine','/magazine']],q:[LO,BU,ED,['Football','gator-football',C.fb]],x:['gator-football','the-buddy-martin-show','gator-basketball']},
+ j:[['Open the magazine','/magazine']],x:['gator-football','the-buddy-martin-show','gator-basketball']},
 'the-buddy-martin-show':{n:'The Buddy Martin Show',l:1,s:'The Buddy Martin Show',v:1,r:'The Buddy Martin Show',i:'16b519_192456d5187c45cda338d6352314b280~mv2.jpg',o:'crop/x_0,y_70,w_2080,h_949/',f:'0.42_0.24',m:'0.47_0.24',a:'Buddy Martin speaks at the Gainesville Quarterback Club in November 2023',c:P,
- j:[['Watch the show','/the-buddy-martin-show'],['Podcasts','/the-buddy-martin-show#podcasts']],q:[['Football','gator-football',C.fb],['Basketball','gator-basketball',C.bb]],x:['gator-football','gatorbait-magazine','gator-basketball']}},
+ j:[['Watch the show','/the-buddy-martin-show'],['Podcasts','/the-buddy-martin-show#podcasts']],x:['gator-football','gatorbait-magazine','gator-basketball']}},
 M=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'],
 LENS='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>';
 function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -39,10 +42,12 @@ function clean(id,s,w){return w<1400||/cover|fourth-and-one|graphic|card|logo|il
 function fromFeed(xml,name){var o=[];[].forEach.call(new DOMParser().parseFromString(xml,'text/xml').getElementsByTagName('item'),function(n){function g(k){var q=n.getElementsByTagName(k)[0];return q?q.textContent.trim():''}
 var cs=[].map.call(n.getElementsByTagName('category'),function(q){return q.textContent.trim()}),en=n.getElementsByTagName('enclosure')[0],i=en&&(en.getAttribute('url').match(/media\/([^\/]+)/)||[])[1]||'';if(cs.indexOf(name)<0)return;
 o.push({u:new URL(g('link')).pathname,t:g('title'),d:lead(g('description')),i:i,alt:'',w:0,by:g('dc:creator'),ts:Date.parse(g('pubDate')),c:Object.keys(S).filter(function(k){return cs.indexOf(S[k].r)>-1}).map(function(k){return ID[k]}),mn:0,ph:/^16b519_/.test(i)?2:0})});return o}
-var ID={'gator-football':C.fb,'gator-basketball':C.bb,'gator-recruiting':C.rec,'gator-womens-basketball':C.wb,'the-buddy-martin-show':C.show},
+var ID={'gator-football':C.fb,'gator-basketball':C.bb,'gator-recruiting':C.rec,'gator-womens-basketball':C.wb,'transfer-portal':C.tp,'the-buddy-martin-show':C.show},
 host,R,K,cfg,list=[],page=1,end=false,busy=false,filt=-1,show=9,timer;
 function merge(a){var by={};list.forEach(function(x){by[x.u]=x});a.forEach(function(x){var y=by[x.u];if(!y){list.push(x);by[x.u]=x}else if(!y.w&&x.w)for(var k in x)y[k]=x[k]});list.sort(function(p,q){return q.ts-p.ts})}
-function hit(x){if(filt<0)return true;var q=cfg.q[filt];return q[2]?x.c.indexOf(q[2])>-1:x.by===q[0]}
+function hit(x){return filt<0||x.by===Q[filt][0]}
+/* Show a writer's chip only when it narrows the list; no writer chips, no filter bar. */
+function chips(){var any=0;[].forEach.call(R.querySelectorAll('.chip'),function(c){var i=+c.dataset.i,n;if(i<0)return;n=list.filter(function(x){return x.by===Q[i][0]}).length;c.hidden=i!==filt&&(!n||n===list.length);any|=!c.hidden});$('.bar').hidden=!any}
 /* ---------- drawing ---------- */
 function meta(x){return'<p class="m">'+(x.by?'<b>'+e(x.by)+'</b>':'')+'<time datetime="'+new Date(x.ts).toISOString()+'">'+day(x.ts)+'</time>'+(x.c.indexOf(C.show)>-1?'<span class="v">Watch</span>':x.mn?'<span class="mn">'+x.mn+' min read</span>':'')+'</p>'}
 function text(x,h,d,top){return'<div class="t">'+(top?meta(x):'')+'<'+h+'><a href="'+e(x.u)+'">'+e(x.t)+'</a></'+h+'>'+(d&&x.d?'<p class="d">'+e(x.d)+'</p>':'')+(top?'':meta(x))+'</div>'}
@@ -56,7 +61,7 @@ n=cyc[k++%cyc.length];if(b<3)n='R';since=0;x=a.slice(i,i+=n==='R'?2:3);
 h+='<div class="'+n+'">'+x.map(n==='R'?row:function(y){return'<article class="s">'+(n==='P'?box(y,480,'(max-width:820px) 92vw, 400px'):'')+text(y,'h3',n==='T',n==='T')+'</article>'}).join('')+'</div>'}return h}
 function $(s){return R.querySelector(s)}
 function say(s){$('.st').textContent=s}
-function draw(){var a=list.filter(hit),q=cfg.q[filt],m=$('.more'),n=Math.min(show,a.length);
+function draw(){var a=list.filter(hit),q=Q[filt],m=$('.more'),n=Math.min(show,a.length);chips();
 $('.ls').innerHTML=layout(a.slice(0,show))+(!a.length&&!busy?'<p class="e">Nothing from '+e(q?q[0]:cfg.n)+' in the newest stories here.'+(q?' <a href="'+B+q[1]+'">See all '+e(q[0])+' stories</a>':'')+'</p>':'');
 if(!a.length&&busy)$('.ls').innerHTML=sk();
 m.hidden=end&&a.length<=show;if(!busy){m.removeAttribute('aria-busy');m.lastChild.textContent='Show more stories'}
@@ -78,7 +83,7 @@ function build(){var c=cfg,p=c.i;R.innerHTML='<style>'+CSS+'</style><header clas
 (c.k?'<div class="cv" aria-hidden="true">'+c.k.map(function(k){return'<img src="'+pic(k,440,587)+'" alt="">'}).join('')+'</div>':'')+
 '<div class="w"><h1'+(c.l?' class="l"':'')+' style="--z:'+(186/Math.max.apply(0,c.n.split(' ').map(function(q){return q.length}))).toFixed(1)+'vw">'+e(c.n)+'</h1><div class="fr"><p class="nw">&nbsp;</p><small>'+e(c.c)+'</small></div><nav class="tray n'+c.j.length+'" aria-label="'+e(c.n)+' pages">'+
 c.j.map(function(j){return'<a class="key" href="'+(j[1]||'#'+j[2])+'"'+(j[2]?' data-a="'+j[2]+'"':'')+'>'+e(j[0])+'</a>'}).join('')+'<a class="key find" data-find href="/search">'+LENS+'Find</a></nav></div></header>'+
-'<div class="w"><div class="bar" role="group" aria-label="Filter stories"><button class="chip" data-i="-1" aria-pressed="true">All stories</button>'+c.q.map(function(q,i){return'<button class="chip" data-i="'+i+'" aria-pressed="false">'+e(q[0])+'</button>'}).join('')+'</div><p class="st" role="status"></p><div class="ls">'+sk()+'</div><button class="more" hidden><span>Show more stories</span></button></div>'+
+'<div class="w"><div class="bar" role="group" aria-label="Filter stories"><button class="chip" data-i="-1" aria-pressed="true">All stories</button>'+Q.map(function(q,i){return'<button class="chip" data-i="'+i+'" aria-pressed="false">'+e(q[0])+'</button>'}).join('')+'</div><p class="st" role="status"></p><div class="ls">'+sk()+'</div><button class="more" hidden><span>Show more stories</span></button></div>'+
 '<nav class="nx" aria-labelledby="nx"><div class="w"><h2 id="nx">Keep going</h2><div class="tl">'+c.x.map(function(k){var s=S[k];return'<a href="'+B+k+'"><img src="'+pic(s.i,640,340,s.f)+'" width="640" height="340" alt="" loading="lazy"><span>'+e(s.s||s.n)+'</span></a>'}).join('')+'</div><div class="ct"><a class="sub" href="/pricing-plans?utm_source=site&utm_medium=section&utm_campaign=section_pages">Subscribe</a><a class="key" href="/#gl-email">Get the free email</a></div></div></nav>';
 R.addEventListener('click',function(v){var b=v.target.closest('button,a'),t;if(!b)return;if(b.dataset.i)return pick(+b.dataset.i);if(b.className==='more')return more(b);
 if(v.metaKey||v.ctrlKey||v.shiftKey||v.button)return;
@@ -86,7 +91,8 @@ if('find'in b.dataset&&W.GBMFind){v.preventDefault();return W.GBMFind.open(b)}
 if(b.dataset.a){t=D.getElementById(b.dataset.a);if(t){v.preventDefault();return go(t)}if(!b.getAttribute('href').indexOf('#')){v.preventDefault();b.setAttribute('aria-busy','true');var n=0,z=setInterval(function(){t=D.getElementById(b.dataset.a);if(t||n++>40){clearInterval(z);b.removeAttribute('aria-busy');t&&go(t)}},200);return}}
 if(/key|sub/.test(b.className))b.setAttribute('aria-busy','true')});
 W.addEventListener('pageshow',function(){[].forEach.call(R.querySelectorAll('a[aria-busy]'),function(a){a.removeAttribute('aria-busy')})})}
-function go(t){if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.style.scrollMarginTop='76px';t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});t.focus({preventScroll:true})}
+/* A page key that points at a closed group opens it. */
+function go(t){if(t.tagName==='DETAILS')t.open=true;if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.style.scrollMarginTop='76px';t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});t.focus({preventScroll:true})}
 /* ---------- mounting ---------- */
 function vw(){var w=H.clientWidth;if(w>300&&host)host.style.setProperty('--gs-vw',w+'px')}
 function place(){var f=D.querySelector('[data-hook=feed-page-root]'),a=cfg.h&&D.getElementById(cfg.h)||D.getElementById('gbm-np')||f;if(!a||!a.parentNode)return false;

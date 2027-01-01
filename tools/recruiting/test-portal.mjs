@@ -117,6 +117,21 @@ test('the page draws the portal as a deep-linkable section of closed groups, Bar
   assert.match(css, /--c:"Barlow Condensed",Barlow,/); assert.match(css, /--f:Barlow,/);
 });
 
+test('Recruiting and the Transfer Portal are separate pages from one bundle', () => {
+  const src = fs.readFileSync('sports-live/src/recruiting-tracker.js', 'utf8');
+  const route = new RegExp(/ROUTE = CFG\.route \? new RegExp\(CFG\.route\) : \/(.+)\/;/.exec(src)[1]);
+  for (const p of ['/recruiting', '/gatorbait-media-blogs/categories/gator-recruiting', '/gatorbait-media-blogs/categories/transfer-portal/']) assert.ok(route.test(p), p);
+  for (const p of ['/', '/transfer-portal', '/gatorbait-media-blogs/categories/gator-football']) assert.ok(!route.test(p), p);
+  const at = src.indexOf('function html(D, P)'), page = src.slice(at, src.indexOf("var CSS = '__CSS__'"));
+  assert.match(page, /if \(isP\(\)\) return portal\(D, P\);/, 'the portal page returns before any recruiting list');
+  assert.ok(!/pgroup|pmethod|pwindow|pback/.test(page), 'no portal list, window or method text on Recruiting');
+  assert.equal(page.split('href="/transfer-portal"').length - 1, 1, 'one link to the portal page');
+  const roster = new RegExp(/var ROSTER = \/(.+)\/i;/.exec(src)[1], 'i');
+  const m = JSON.parse(fs.readFileSync('recruiting/recruits.json', 'utf8')).meta;
+  assert.ok(m.latestMoves.filter((x) => !roster.test(x.text)).length >= 2, 'Recruiting still has latest moves');
+  assert.ok(roster.test('Recruiting Notebook: Linebackers Ty Jackson, Aaron Chiles re-sign with Florida for 2027') && !roster.test('27 commits signed') && !roster.test("Florida's 2027 recruiting class sits No. 6"));
+});
+
 test('the Wix loader is unchanged, so moving embed 334a3a8d to the new commit is a SHA-only swap', () => {
   const html = fs.readFileSync('deploy/recruiting-20261129/loader.template.html', 'utf8');
   assert.equal(html.split('__SHA__').length - 1, 2);

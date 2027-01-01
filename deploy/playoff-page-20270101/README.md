@@ -9,11 +9,12 @@ Brenden, Jan. 1, 2027: "Run the scores from today, you can have a cfb page with 
 
 ## Title lettering with depth
 
-`marketing/covers/franz-fourth-and-one-v2.jpg` and `cfp-bracket.jpg` set the standard:
+`marketing/covers/franz-fourth-and-one-v2.jpg` and `cfp-bracket-v2.jpg` set the standard:
 
 - Barlow Condensed 800, slanted 7 degrees, tight tracking.
 - A solid side on every letter (26 steps, lit blue to dark blue), one light source from the upper left, and a soft shadow on what is behind.
 - The person stands in front and casts a shadow too. Never cover a letter the reader needs.
 - Blue grade on the real photo behind. No fake blurred backdrop.
 - The photo shows what the story is about. The first cover had a touchdown celebration on a story about a failed fourth down.
+- Keep the words inside the middle 1,125 pixels when there is no person, so square list thumbnails show them whole.
 - Do not touch the person: no color changes to face, cap or clothes.

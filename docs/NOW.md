@@ -27,8 +27,8 @@ Updated Jan. 1, 2027, late morning ET, by Gator Boss. **Every new chat reads thi
 ## Handoff, Jan. 1, 2027 (start here)
 **Next jobs, in order**
 1. **Titles.** Rules: [TITLES](TITLES.md). Batch 1 is done (41 stories). Left since Aug. 1: 323 headlines past 60 characters, 320 stories with no search title and about 268 with no description. Work newest first, about 40 at a time, and keep an undo list. Never change a web address. `92831e24` still sells the ended $49 gift offer: fix or retire it.
-2. **McClain portal story: on hold.** Buddy said "Not sure." Every report traces to On3. Brenden has the desk-checked draft. It needs Buddy, McClain, Florida or a second independent outlet, and then Brenden's yes.
-3. **Year One magazine** (private artifact `4f93401a`). Gator Boss recommended its own page inside the Magazine, with the opening free and the rest for All Access members. Waiting for his yes. Member locking must happen in Wix.
+2. **McClain portal story: live** at `/post/cormani-mcclain-transfer-portal-on3-florida-needs`, attributed to On3, on Brenden's yes. If McClain, Florida or a second outlet confirms it, update the headline and the "has not confirmed" line.
+3. **Year One: live** at `/sumrall-year-one` and `/year-one`. Readers enter an email (the GatorBait Email List form) or log in. Launch post: `/post/jon-sumrall-year-one-florida-2026-season`. Code: `sports-live/year-one/` on the asset branch at `e3f3807a` (run `build.js`, then pin the new commit in block `02d248f8`). Media is in the Wix folder "Year One 2027-01-01". The email step is a sign-up step, not a vault. Next: compare sign-ups and plan clicks from `year_one`.
 4. **Front-page next-game card** needs a new game before Saturday, Jan. 2, about 10:30 p.m. ET.
 5. **PR #914** (bowl scores update by themselves) needs his yes. Until it merges, run the scoreboard feed by hand.
 6. **Tracker:** add Boyer to `recruiting/portal.json`. Add McClain only when confirmed.

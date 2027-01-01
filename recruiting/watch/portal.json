@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T23:22:20.855Z",
+ "generatedAt": "2027-01-01T23:41:09.452Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida DL Enters Transfer Portal After 4 Seasons",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXIyS1hVS2NzczJ2VW01VWR4REUyRGp4SWRvTzhWSGtDcDJ3M3BLOFhiSzZvVlNUbEx2XzVTMW02QUR1c2JNNGNyOEZVU2UyRG0tQy1wUFlRMmM0WUFEN0xLNEpZbnN0MDRiWUE1RFFXbmg5T3ZzRmxpc09lLW9kN2NhbDBtbHk3cFc5YmhRQ2Y0Ml9yU1otblI2Q1E2Tkk1OHc?oc=5",
+   "publishedAt": "2027-01-01T23:26:05.000Z",
+   "firstSeenAt": "2027-01-01T23:41:09.452Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida DL Enters Transfer Portal After 4 Seasons\" (6:26 p.m. Jan. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1218,6 +1230,45 @@
  ],
  "headlines": [
   {
+   "title": "Florida Gators Transfer Update Raises Questions About Defense",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGUtWU9uNHQwOFAxTjNDQnQ3RlFUb2VReDljZjVBcndmUE5idEhQcFduNXNzWjlMQU9PN3Q0SWxhazdSSEhjM2VzZkxHQmVzemFJUGFEeU5KWHdWeGxOZDJiOXZxS01JeUo2MTg1ajBvcW9CSjBoUkNKZDFvV3FQam5XUEN2TWhMLUc5c2RyM0ZocE4xTERuRWcwa1RvQ3M?oc=5",
+   "publishedAt": "2027-01-01T23:36:46.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida DL Enters Transfer Portal After 4 Seasons",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXIyS1hVS2NzczJ2VW01VWR4REUyRGp4SWRvTzhWSGtDcDJ3M3BLOFhiSzZvVlNUbEx2XzVTMW02QUR1c2JNNGNyOEZVU2UyRG0tQy1wUFlRMmM0WUFEN0xLNEpZbnN0MDRiWUE1RFFXbmg5T3ZzRmxpc09lLW9kN2NhbDBtbHk3cFc5YmhRQ2Y0Ml9yU1otblI2Q1E2Tkk1OHc?oc=5",
+   "publishedAt": "2027-01-01T23:26:05.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida sophomore defensive lineman Jeramiah McCloud intends to enter NCAA's transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOUNkWDU4bWZ5b0QtRWhuYXJPN0dHMG1pV1p6Rzl4dV82WXd0TWFKd0FycHlvNU5KdXJGT1d5cUZDUm1JRTJpRFRZZWdxYjRFQWJCZnhsam94QXFzY3ZtdTNRZ3VwVDV1QzdLTHdDZ1BFcUlQOFZoamo0ZXdEakVITFdlT0RNTjNzOUlwVlBscmF2aTVVcFFOdGgtT0NzNHRnT0ljQk1UQlpnb3Ffa2FOb2ctRGVzSnlrejRpUEtxWU04SXh3WlFjWDFxY0VSY1huUzVsdVFYN3V0TmhDVGFzWkhuRGc5VEFIN202ZF9uREp5bjl6Rnc?oc=5",
+   "publishedAt": "2027-01-01T23:19:50.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Jeramiah McCloud",
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida defensive lineman Jeramiah McCloud plans to enter the NCAA transfer portal",
    "outlet": "On3",
    "via": "Google News",
@@ -1345,19 +1396,6 @@
    "topic": "portal",
    "portalKind": null,
    "player": "Tramell Jones Jr.",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida QB Who Upset Texas Makes Transfer Call",
-   "outlet": "Heavy.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi01dzN1ODctbDZDbW90NHRPbjVMWUVkZVJyQnFySXY1Zms3S0pvWUNINUpFYVlXRU5iZkJQcS0wU2R6X2I0TDYtVmZLOV9WUjFQbmI5QWo2cHFEcFotZEhyTHpJOVF3a3V0ejVIS0s3QllpMnBvcWgyMWRZN3g3djFLRFloOXVhY2REMndqQ005bmlqUEdhUVY4MDl3WEtFdzB5Rjh0Zw?oc=5",
-   "publishedAt": "2027-01-01T19:53:09.000Z",
-   "sport": "football",
-   "feed": "google-news-portal",
-   "topic": "portal",
-   "portalKind": null,
-   "player": "Who Upset Texas",
    "confirmation": "tip"
   },
   {
@@ -1583,7 +1621,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 74,
+  "portal_entry_out": 75,
   "portal_commit_in": 11,
   "portal_target": 15
  }

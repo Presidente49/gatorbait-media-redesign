@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T00:43:37.326Z",
+ "generatedAt": "2027-01-01T01:02:03.494Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1166,30 +1166,6 @@
    "firstSeenAt": "2026-12-02T01:37:04.190Z",
    "confirmation": "tip",
    "summary": "Gainesville Sun (via Google News): \"Florida football CB Dijon Johnson entering transfer portal | Report\" (2:54 p.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": "JaReylan McCoy",
-   "title": "Florida DL JaReylan McCoy plans to enter NCAA transfer portal",
-   "outlet": "Yahoo Sports (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2ladXdzTWdDSnRLQmR1dGVzajdMUUkwOVJ1b1NqdTJQemxDbTJRSDUtUkhDQkJOQXNqV1JPSnJ0d3pxR3BuOG9HUVZ5VU9yaG4wZGxfTmRJengzVk9Xc1o2OFRkQ2FWbTk1Z056ZEZjSlY0dWNPQXJFdEMzMXJFRGJ2MDFCcFItSU5TbnJkZEpRdHFpeGFvOHgxWklRZw?oc=5",
-   "publishedAt": "2026-12-01T16:36:22.000Z",
-   "firstSeenAt": "2026-12-02T00:55:26.807Z",
-   "confirmation": "tip",
-   "summary": "Yahoo Sports (via Google News): \"Florida DL JaReylan McCoy plans to enter NCAA transfer portal\" (11:36 a.m. Dec. 1). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": "Davian Groce",
-   "title": "Florida freshman WR Davian Groce plans to enter NCAA Transfer Portal",
-   "outlet": "247Sports (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONF9ySTlIeFFLSUFSLXRCMUYxX0tVdjF2bXFCbzdZbXVESW5UY3ZGSGhFb1NQLVFERkhEYnNSV2xJd2xZdnlscFVseHYzdWplU1JXdTlGUnlzWkFKanlHa0d0NkQ3NXFoZ0dHelJ4azB0RnNPQjRYNkVmWEQ1LTJlUGFvOVFQSWhYTEI0MzZPQzRwQkdNUkNiem9uSEV5YkJ1M0djZXZmNzJDVlFkZXcyNlhlVDR4STVTT1VhcEhXMU9rWnJQNUYwWUY2Rzg2ZXJp?oc=5",
-   "publishedAt": "2026-12-01T18:19:53.000Z",
-   "firstSeenAt": "2026-12-02T00:55:26.807Z",
-   "confirmation": "tip",
-   "summary": "247Sports (via Google News): \"Florida freshman WR Davian Groce plans to enter NCAA Transfer Portal\" (1:19 p.m. Dec. 1). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
@@ -1390,7 +1366,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 72,
+  "portal_entry_out": 70,
   "portal_commit_in": 11,
   "portal_target": 15
  }

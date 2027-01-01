@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-01T19:41:32.316Z",
+ "generatedAt": "2027-01-01T20:01:49.933Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1178,21 +1178,74 @@
    "firstSeenAt": "2026-12-02T22:44:52.029Z",
    "confirmation": "tip",
    "summary": "roundtable.io (via Google News): \"Florida, Jon Sumrall Set to Lose Young Defender to Transfer Portal\" (5:26 p.m. Dec. 2). A tip: read the story and confirm with a named source."
-  },
-  {
-   "type": "portal_entry_out",
-   "sport": "football",
-   "name": null,
-   "title": "Gators Lose Heralded Freshman DL to Transfer Portal",
-   "outlet": "Sports Illustrated (via Google News)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzBObzZRVDcwc0l6SjgxaUx0WndZWDFpV0dIN2NTeHFpWGpPbXJYNWU1Yzd4WHFjNVFabXhVUFN3bzNvaUIwTFRHaTM2RmxQMnZHTlRrMkpsTVJsa3YyemhaY3ROR0dHb3FHSXBha2h0ejIxdFlLVFBoYlRlWS1lYjd3LVF5VnBLU0thYUJUaXJMaVBDaFhERlJrSQ?oc=5",
-   "publishedAt": "2026-12-02T19:41:19.000Z",
-   "firstSeenAt": "2026-12-02T19:44:33.153Z",
-   "confirmation": "tip",
-   "summary": "Sports Illustrated (via Google News): \"Gators Lose Heralded Freshman DL to Transfer Portal\" (2:41 p.m. Dec. 2). A tip: read the story and confirm with a named source."
   }
  ],
  "headlines": [
+  {
+   "title": "Longtime Member of Florida Gators Defense Chooses to Transfer",
+   "outlet": "Sports Illustrated",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVNrR2t2T2diVFhuNV9LQ0drNGI4elJnOE5TTC03SXlJZVB5UWJfVjgtS0dTV3c4dVd4emhzbnpURUcyajFWRE9kREE1OC1HUjBVNVM4V01MRG1FbjZGOVNRTXFVdHR3Y2k2RmhvQW81RkxQUDFyVVByTks4Q1lpOFVNcTdSSHpoUWkzTmYtN285blJXMnNiYWNMMlhWSDRDUG15WkE5ZzQ?oc=5",
+   "publishedAt": "2027-01-01T20:00:00.000Z",
+   "sport": "football",
+   "feed": "google-news-portal",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida football QB Tramell Jones Jr. entering transfer portal",
+   "outlet": "The News-Press",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSndzNjJLVlpOQmJGZ0V0eEltcmtRTGY1TUdhTlR2SnNBOEdlclhaNVBQX25sajJkWmtZMTB5UExzNnlzUVVTdWxkTTRjd3JxSEgzRkkxekQ4WmtLeERrNTN0RVY3cDNYcU0weUdOQzc2MC1rSUp6c3JrOFhsbU11SGxMRnI2UlZ5dzl6dWduY3JsMjktUHV5UDdRcndQY1BBMi1QNkd2VHBIMWM4a0lJRUVReFBIVWxmSVR5bjM5aUVUamZHY2l1V2tRbXgybEt5c2lkX09fajJvUmFfZnJtT3I4ckc?oc=5",
+   "publishedAt": "2027-01-01T19:59:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Tramell Jones Jr.",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida QB Who Upset Texas Makes Transfer Call",
+   "outlet": "Heavy.com",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi01dzN1ODctbDZDbW90NHRPbjVMWUVkZVJyQnFySXY1Zms3S0pvWUNINUpFYVlXRU5iZkJQcS0wU2R6X2I0TDYtVmZLOV9WUjFQbmI5QWo2cHFEcFotZEhyTHpJOVF3a3V0ejVIS0s3QllpMnBvcWgyMWRZN3g3djFLRFloOXVhY2REMndqQ005bmlqUEdhUVY4MDl3WEtFdzB5Rjh0Zw?oc=5",
+   "publishedAt": "2027-01-01T19:53:09.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Who Upset Texas",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Tramell Jones transferring closes a QB battle without solving the Gators’ dilemma",
+   "outlet": "Hail Florida Hail",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT092UEpGT28zb1BMc0p6YnlBWGJLeUs1c01RM0x0cG0xaFpxWkh2cmp3UmU1cmpCbjNMY0NOVWh1dFFzamhtLWNIZDBRb2RzOTN4Q0Q0XzBZdy1GTkQzWVUwcUNoNkpkajlyTTJSMDVFeUVMeTJRUFJCZ05wNFYtU0lkbzRBdVBXbHM1X2V3Wm02Wlp6SkNEckFUeHZFOVVjQ0hwaUNCWkZBNXVh?oc=5",
+   "publishedAt": "2027-01-01T19:51:54.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Gators backup QB Tramell Jones Jr. expected to enter transfer portal",
+   "outlet": "Orlando Sentinel",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnc2Z2U3NzhlZXVYQ3FZdHFuYWhEZDdWYWJsVGJFODNoMFNCanhrUW1FSUFEazJPNHcyLTd4dlIwZ2NVRUhhRVFXNkwzU21rU0RuLXhPSFVnQVBXSlU2SjQ0R3Joby1oVGJhcVpYZjVjY2UzQ2ZkYXJGblhqam1fczVMM1FsMmpOa3Rvbm5adXNlT1RlZUsxYmpJYUQ?oc=5",
+   "publishedAt": "2027-01-01T19:47:47.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Tramell Jones Jr.",
+   "confirmation": "tip"
+  },
   {
    "title": "Tramell Jones Jr. set to enter transfer portal after Florida’s ReliaQuest Bowl loss",
    "outlet": "The Big Lead",
@@ -1295,6 +1348,19 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Cormani McClain",
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida K Brandon Rabasco intends to enter NCAA's transfer portal",
+   "outlet": "247Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPekY1M0VyT3VrdndHNkVCQmx1c3MzSzNfRjllcXNwQ1JuV21rZDIwV1l3cFBtNTZ5UDhKaVdKcUN4UVZvQ0YxWDZiMkRDRlJ5RkVBYUVabGFnMDVhMzU5cTJWZ0tISnU4S0tFRnBkM01rRzNocHU1dDFNMlEtOUxjenBFUUFVVzlYVHdiMWhfZHFCV2taaG8yR2ZPVV9aSTByOHBQeVpzckJuOE9KRkRtQ2p1VjJZTkRYdTBmOG4yaEE5S093bk5MYzdIeTVhbXZURERYMUtlc0JROVE?oc=5",
+   "publishedAt": "2027-01-01T16:09:50.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": null,
+   "player": "Brandon Rabasco",
    "confirmation": "tip"
   },
   {
@@ -1434,7 +1500,7 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0dFY0NGczVjaWYxU25XN1dyZEZ0R3RMNWphNmlPZHhUem53dFB0enM3WkRJZ2t6N0k3dGVEUFJpUGxVNHJTcWhZZzExOFdMa3NTV3MzZkNacU5hdnJXSW94d1VJLVpPZkxVQWE5bXRWVm9CdFpPWkMxRENBc2d6NC1LWQ?oc=5",
    "publishedAt": "2026-12-31T04:17:21.000Z",
    "sport": "football",
-   "feed": "google-news-recruiting",
+   "feed": "google-news-portal",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1468,7 +1534,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 72,
+  "portal_entry_out": 71,
   "portal_commit_in": 11,
   "portal_target": 15
  }

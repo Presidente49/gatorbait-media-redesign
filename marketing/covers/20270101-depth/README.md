@@ -13,3 +13,5 @@ Brenden: "There is no depth shadow anything." Yes to redoing the recent covers.
 All photos: Chris Spears, GatorBait Media. People are cut out, never altered.
 
 To remake: `cutout.py <name> <wix id> x y w h`, then `render.js`. Both use scratch paths; change `D` first.
+
+Jan. 2: letter spacing opened up. The lettered finals are now `../20270102/*-v2.jpg`.

@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:BC;font-weight:800;src:url(../cfbwt/sports-live/gameday/fonts/BarlowCondensed-800.ttf)}
+*{margin:0}#t{position:relative;width:2000px;height:1125px;overflow:hidden}
+#bg{position:absolute;inset:-30px;background:url(o-mccloud.jpg) 100% 10%/135%;filter:blur(9px) saturate(.5) contrast(1.08)}#gr{position:absolute;inset:0;background:linear-gradient(180deg,#0b2db8,#1238c8 50%,#2c4fc4 66%,#16308f);mix-blend-mode:multiply}
+#ph{position:absolute;left:0;top:0;width:1000px;height:1125px;background:url(o-mccloud.jpg) -50px -235px/2520px;-webkit-mask:linear-gradient(90deg,#000 74%,#0000 93%)}
+.w{position:absolute;line-height:.72;font-family:BC;font-weight:800;letter-spacing:.018em;transform:skewX(-7deg);transform-origin:0 100%;white-space:nowrap}.sh{color:#000;opacity:.62;filter:blur(26px)}.g{background:linear-gradient(176deg,#fff 45%,#eaf0ff 72%,#c6d3f6);-webkit-background-clip:text;color:transparent;padding:0 40px 60px 0}
+#v{position:absolute;inset:0;background:linear-gradient(0deg,#00082e8c,#00082e00 26%)}</style><div id=t><div id=bg></div><div id=gr></div><div id=ph></div><div id=v></div></div><script>
+const ext=[...Array(26)].map((_,i)=>`${(i+1)*.75}px ${i+1}px 0 rgb(${[91,123,218].map((v,j)=>Math.round(v+([0,16,80][j]-v)*i/25))})`).join();
+for(const c of['sh','f','g'])for(const[s,x,y,f]of[['FIVE OUT',862,268,244],['UP FRONT',848,522,238]]){const d=document.createElement('div');d.className='w '+c;d.textContent=s;d.style.cssText=`left:${x+(c=='sh'?34:0)}px;top:${y+(c=='sh'?44:0)}px;font-size:${f}px;`+(c=='f'?`color:#fff;text-shadow:${ext}`:'');t.appendChild(d)}</script>

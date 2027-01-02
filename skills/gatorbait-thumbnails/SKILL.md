@@ -42,6 +42,7 @@ Lettered covers need four real layers: the blurred real photo in Gator blue, sol
 - The backdrop is another photo from the same game. Blurring the player's own photo leaves a ghost of them behind the words.
 - Keep every word between 16% and 84% of the width. The front-page list crops to about 1.22:1 and cuts anything wider.
 - A cutout that ends at the photo's edge must sit on the cover's edge.
+- Letter spacing is slightly open, +0.018em ("Watch the title letter spacing," Brenden, Jan. 2, 2027). Never tighten it below zero: the 3D sides fill the gaps and letters collide. Shrink the type to fit instead.
 - Vary side, scale and color. Leave some covers as clean photos with no words.
 
 ## Photo limits

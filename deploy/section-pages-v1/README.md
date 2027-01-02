@@ -9,7 +9,7 @@ Brenden approved both on Dec. 23, 2026.
 
 Rollback: disable either embed. Each is independent and no other embed was edited.
 
-## New look (Jan. 2, 2027, Football and Basketball)
+## New look (Jan. 2, 2027, Football, Basketball, Recruiting and Transfer Portal)
 
 Brenden approved it on Jan. 2. A section with `nb:1` in `S` uses `src/nb.css` and `drawNB()`; the others are untouched.
 

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-02T03:02:03.010Z",
+ "generatedAt": "2027-01-02T03:24:11.027Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -1248,7 +1248,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTDBpeEVfWU5mRHB0amZYQm8yRkF0Rld0aDU0MFhQMkFNTDZCMW1iSUFERlRyc2pxVHVZb1JXcU42VkhzZXgwalRMZWwxcm0xRlpmekR6a1c0S3A0ckxJblB4cEpteVVlWUtQdmpzM2xIWUpld21RbW1NTGV3YmFaMHB5aE43MG5kOXJFbGI5bnRrV2pzZ1FTaXQydFk2NXE5OHhIMmJZODNVQQ?oc=5",
    "publishedAt": "2027-01-02T02:36:00.000Z",
    "sport": "football",
-   "feed": "google-news-portal",
+   "feed": "google-news-recruiting",
    "topic": "portal",
    "portalKind": null,
    "player": null,
@@ -1266,6 +1266,19 @@
    "portalKind": null,
    "player": "Tramell Jones",
    "confirmation": "single_outlet"
+  },
+  {
+   "title": "Florida football transfer tracker | two defensive starters entering portal",
+   "outlet": "Gainesville Sun",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc19ISWhIb0ZQR0JXeGExOG9tLWhBYlpNZFE3MmEzc0lJWm1QelNMeG85UEpQOHJmQk03N1QzTmRaZy1OT1BMalRtMGYxSUZLMU0yWVV3SE92NDFvVnBDdm53OHg4a3RjeDJ1QTV5dm56djh4TVMtbTY3dGlaVVVXTlJZaE9HbXJnaHRiU3BybGFZT21MWDlueC1pNm03WjZfVXpZUjBTM1NlUUhYN2RZOTFvd3d2VVNzU3p4MzR6dU5PQzkxdGJKM1N6LXE4cDJ2WlFOTUFrOA?oc=5",
+   "publishedAt": "2027-01-02T00:41:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
   },
   {
    "title": "Florida Gators 2027 outgoing transfer tracker",
@@ -1369,19 +1382,6 @@
    "topic": "portal",
    "portalKind": null,
    "player": "Tramell Jones Jr.",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida football transfer tracker | two defensive starters entering portal",
-   "outlet": "Gainesville Sun",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc19ISWhIb0ZQR0JXeGExOG9tLWhBYlpNZFE3MmEzc0lJWm1QelNMeG85UEpQOHJmQk03N1QzTmRaZy1OT1BMalRtMGYxSUZLMU0yWVV3SE92NDFvVnBDdm53OHg4a3RjeDJ1QTV5dm56djh4TVMtbTY3dGlaVVVXTlJZaE9HbXJnaHRiU3BybGFZT21MWDlueC1pNm03WjZfVXpZUjBTM1NlUUhYN2RZOTFvd3d2VVNzU3p4MzR6dU5PQzkxdGJKM1N6LXE4cDJ2WlFOTUFrOA?oc=5",
-   "publishedAt": "2027-01-01T21:45:00.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": null,
    "confirmation": "tip"
   },
   {
@@ -1554,19 +1554,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida Gators cornerback Cormani McClain entering transfer portal",
-   "outlet": "On3",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGsxdFNiT1hLdVlTQzJQM1lESk5UZ3JLSml5enM5ang3UWJlWlpQcDlVNjFBMEFiMHNNcm1mcFdROTJXR0E5b3p6OHNLd0taM1NFamhObFphbjVrOTlnSVRDM2I2dTdRSXkyYUowUEFyNzBhaUZ0QlJIYm5uRjIyeHFyVUNQOVh1MXRDeU53Ukd5TlpSZEwxMm9SQWtMNXR4dTkwaVUtbWdudDFtZ1lYbk5Ldw?oc=5",
-   "publishedAt": "2027-01-01T14:12:46.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Cormani McClain",
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida CB Cormani McClain plans to enter the NCAA Transfer Portal",
    "outlet": "On3",
    "via": "Google News",
@@ -1655,19 +1642,6 @@
    "topic": "portal",
    "portalKind": "portal_entry_out",
    "player": "Eagan Boyer",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Why the Florida Gators Should Go Get UCF Corner Antione Jackson in the Transfer Portal",
-   "outlet": "myfoxzone.com",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSFI1U1RsOHlLcVYzc21wVUlkb1p2RU1jekhpVHJ6b2dkRGhYRHVpSndKeEZtR2g4ZFZmaTUzdV84bWtiWVZ4a0FTTkRIOUNrTGo2aU5HLVZpR2VTMGw0VVdsZ2JDT3VHMHBWZndMbkY0YzRiM09mckNLbkJIbDMtWHdqR0FEeHBWc09rU0tnZ3gxNXhNdldrWUJwaDNVRFBmT0x0dmVxNE9UUV9SUnF3WmZWMVU1MlNUelkxRC1BeWtRallqaWNzcVNrM2hQRjRhRjl3RUp6ZU5TZTV6Y1pfekxXSVhwZ0tlX25MaGtaVGJkZ2hxSlR1YlNlU2NqakJjT2E1T2k4a1dXQmF6M1YtN2c2eWd6MVJsRkdYWGc3ajVIbWktV28xZTJmcFVqZW1rNWdTcg?oc=5",
-   "publishedAt": "2026-12-31T03:03:18.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_commit_in",
-   "player": null,
    "confirmation": "tip"
   }
  ],

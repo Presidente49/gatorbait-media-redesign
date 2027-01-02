@@ -8,3 +8,13 @@ Brenden approved both on Dec. 23, 2026.
 - Edit `src/`, then run `node build.cjs` (needs terser and clean-css; point `./tb/node_modules` at an install).
 
 Rollback: disable either embed. Each is independent and no other embed was edited.
+
+## New look (Jan. 2, 2027, Football first)
+
+Brenden approved it on Jan. 2. A section with `nb:1` in `S` uses `src/nb.css` and `drawNB()`; the others are untouched.
+
+- `OP`: the opener where the player steps out of the photo. It leads until a football story newer than `t` runs; then the newest story leads by itself. To set a new one, upload a field photo and a same-size cutout and change `u`, `t`, `bg`, `cut` and `alt`.
+- `PH`: clean photos for stories whose covers have lettering. Without one, the whole cover shows uncropped.
+- `SC`: the last result. It stops showing after `end`.
+
+Rollback: set the embed's pin back to `fa3b83fa035f61db35d2fce74c21c959a83eb1d2`.

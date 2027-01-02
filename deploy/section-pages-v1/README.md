@@ -9,12 +9,15 @@ Brenden approved both on Dec. 23, 2026.
 
 Rollback: disable either embed. Each is independent and no other embed was edited.
 
-## New look (Jan. 2, 2027, Football, Basketball, Recruiting and Transfer Portal)
+## New look (Football, Basketball, Recruiting, Transfer Portal), Jan. 2, 2027
 
-Brenden approved it on Jan. 2. A section with `nb:1` in `S` uses `src/nb.css` and `drawNB()`; the others are untouched.
+Owner feedback that set it: no chunky type, no big gaps, no slabs of color, centered photos, easy reading, and email and subscribe spots in the flow.
 
-- `OPS`: one opener per section. The player steps out of the photo. It leads until a football story newer than `t` runs; then the newest story leads by itself. To set a new one, upload a field photo and a same-size cutout and change `u`, `t`, `bg`, `cut`, `alt`, `w` and `h`. Tune where it sits with `v`, and check 390, 820, 1024, 1440 and 1920 px so nothing touches the headline.
-- `PH`: clean photos for stories whose covers have lettering. Without one, the whole cover shows uncropped.
-- `SC`: the last result. It stops showing after `end`.
+- `nb:1` on a section in `S` turns it on. Styles: `src/nb.css`. Code: `drawNB`, `buildNB`.
+- White page. Blue is for links and buttons, orange for the newest-story time and the live dot only.
+- Order: lead story, second column, Latest rail with the free email form, last result, columns, All Access offer, more stories.
+- The newest story leads by itself. Its cover is used unless `PH` names a clean photo: `[media id, alt text, focal point]`. Check the crop at 3:2 (lead) and 16:9 (everywhere else).
+- The form posts to the same free-email form as the story-end ask. Test it with the network faked, never with a real address.
+- The $69 offer ends by itself after Jan. 3 (`SALE`); the regular prices show after that.
+- Rollback to the earlier blue opener: pin `fbab8be45a0586e0fcf05c3c46ecdd2576615bc6`.
 
-Rollback: set the embed's pin back to `fa3b83fa035f61db35d2fce74c21c959a83eb1d2`.

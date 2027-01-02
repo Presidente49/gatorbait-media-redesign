@@ -8,7 +8,7 @@ C={fb:'a4577921-a2e9-41bb-8a5d-4a9c56f2eb5b',bb:'e5f927a8-5d6a-412b-a144-f48c840
 Q=[['Franz Beard','franz-beard-blog'],['Buddy Martin','buddy-s-blog'],['Loren Meadows','loren-meadows-blogs'],['Eddie Gilley','eddie-gilley-blog'],['Carlton Reese','carlton-reese']],
 /* n name, r RSS category, i photo, f focal x,y desktop, m focal phone, a alt, c credit, h hub id, j page keys [label, link, anchor on this page], x next sections */
 S={
-'gator-football':{n:'Football',r:'Gator Football',i:'16b519_d600f2d12282447eb6ceb6bfb0d988f3~mv2.jpg',f:'0.50_0.34',m:'0.56_0.34',a:'Florida players run onto the field at Ben Hill Griffin Stadium',c:P,h:'gbm-sh-football',
+'gator-football':{nb:1,n:'Football',r:'Gator Football',i:'16b519_d600f2d12282447eb6ceb6bfb0d988f3~mv2.jpg',f:'0.50_0.34',m:'0.56_0.34',a:'Florida players run onto the field at Ben Hill Griffin Stadium',c:P,h:'gbm-sh-football',
  j:[['Schedule','/florida-football-schedule'],['Roster','/florida-football-roster'],['Stats','/florida-football-stats'],['Next game','','gbm-sh-football-card'],['Portal','/transfer-portal']],x:['gator-recruiting','gator-basketball','the-buddy-martin-show']},
 'gator-basketball':{n:'Basketball',r:'Gator Basketball',i:'16b519_71280387583b4fa3b2173e4d948e4166~mv2.jpg',f:'0.50_0.12',m:'0.50_0.22',a:'Florida center Alex Condon holds the ball at the Kia Center in Orlando on Dec. 12, 2026',c:P,h:'gbm-bb',
  j:[['Schedule','','gbm-bb-sched'],['Roster','','gbm-bb-roster'],['Polls','','gbm-bb-pollbox'],['SEC','','gbm-bb-sec'],["Women's",B+'gator-womens-basketball']],x:['gator-womens-basketball','gator-football','gator-recruiting']},
@@ -61,7 +61,38 @@ n=cyc[k++%cyc.length];if(b<3)n='R';since=0;x=a.slice(i,i+=n==='R'?2:3);
 h+='<div class="'+n+'">'+x.map(n==='R'?row:function(y){return'<article class="s">'+(n==='P'?box(y,480,'(max-width:820px) 92vw, 400px'):'')+text(y,'h3',n==='T',n==='T')+'</article>'}).join('')+'</div>'}return h}
 function $(s){return R.querySelector(s)}
 function say(s){$('.st').textContent=s}
-function draw(){var a=list.filter(hit),q=Q[filt],m=$('.more'),n=Math.min(show,a.length);chips();
+/* ---------- new look (Football first, Jan. 2, 2027) ---------- */
+/* Clean photos for stories whose cover has lettering: [media id, alt, focal x_y]. A story without one shows its whole cover. */
+var PH={'franz-beard-one-missed-block-fourth-and-dumber':['d3cfa5_a839cbeab4d1448d83cffa08bf425cd9~mv2.jpg','Florida coach Jon Sumrall stands on the field'],
+'five-things-to-watch-when-the-gators-play-nebraska':['d3cfa5_8bd11482b8be4e69ab7314687fec9a9d~mv2.jpg','Florida running back Duke Clark scores against Auburn','0.50_0.15'],
+'florida-nebraska-reliaquest-bowl-preview-2026':['d3cfa5_bf6fd7674f414338b217f2ef5b0d64b4~mv2.jpg','Florida running back Jadan Baugh celebrates in The Swamp','0.50_0.25'],
+'florida-nebraska-halftime-reliaquest-bowl':['d3cfa5_aae762658c5e43a49590625d865d0424~mv2.jpg','Duke Clark celebrates with teammates in Tampa']},
+/* The opener: the player steps out of the photo. Used until a newer story than t runs; then the newest story leads with its own picture. */
+OP={u:'/post/aaron-philo-florida-2027-quarterback',t:1798904400000,bg:'d3cfa5_adcf4af19c084bb3a3930a05c14fc8a5~mv2.jpg',cut:'d3cfa5_e83aaa774cae43558711354e33c366e5~mv2.webp',alt:'Florida quarterback Aaron Philo throws downfield against Florida State'},
+SC={u:'/post/florida-nebraska-reliaquest-bowl-recap',end:1800421200000,n:[['22','Nebraska',1],['18','Florida',0]],i:'d3cfa5_c3e86eccd0f44937844e54a189df4ad7~mv2.jpg',alt:'Florida linemen huddle on the sideline'},
+FC={'Buddy Martin':'d3cfa5_717c5dfc188b40acb2583fc3c02a39ac~mv2.jpg','Franz Beard':'d3cfa5_a17916282eab45f6b74fc60375370f76~mv2.jpg','Eddie Gilley':'d3cfa5_4c5abea6bb0846e1a0ef6f7792d5826d~mv2.jpg'},
+HUB=/playoff-bracket|year-one-florida/;
+function im(i,w,h,sz,alt,now,f){return'<img src="'+pic(i,w,h,f)+'" srcset="'+[.5,1,1.6].map(function(k){return pic(i,Math.round(w*k),Math.round(h*k),f)+' '+Math.round(w*k)+'w'}).join(', ')+'" sizes="'+sz+'" width="'+w+'" height="'+h+'" alt="'+e(alt)+'" '+(now?'fetchpriority="high"':'loading="lazy"')+' decoding="async">'}
+function shot(x,w,sz,now){var p=PH[x.u.slice(6)],c=!p&&!x.ph;return'<div class="p'+(c?' cv':'')+'">'+(p?im(p[0],w,Math.round(w*.72),sz,p[1],now,p[2]):x.i?im(x.i,w,Math.round(w*.5625),sz,x.alt,now):'')+'</div>'}
+function by(x){return'<p class="by">'+(x.by?e(x.by)+', ':'')+'<time datetime="'+new Date(x.ts).toISOString()+'">'+day(x.ts)+'</time></p>'}
+function card(x,c,w,sz,d){return'<article class="k '+c+'">'+shot(x,w,sz)+'<div><h3><a href="'+e(x.u)+'">'+e(x.t)+'</a></h3>'+(d&&x.d?'<p class="d">'+e(x.d)+'</p>':'')+by(x)+'</div></article>'}
+function opener(x){var on=x.u===OP.u,z='/v1/fill/',q=',al_c,q_80,enc_auto/p';
+return'<div class="op'+(on?'':' s')+'">'+(on?'<div class="f"><img class="bg" src="'+X+OP.bg+z+'w_1600,h_1047'+q+'.jpg" srcset="'+X+OP.bg+z+'w_1200,h_785'+q+'.jpg 1200w, '+X+OP.bg+z+'w_2400,h_1570'+q+'.jpg 2400w" sizes="(max-width:760px) 188vw, 113vw" width="2400" height="1570" alt="'+e(OP.alt)+'" fetchpriority="high"></div><img class="cut" src="'+X+OP.cut+'" width="2400" height="1570" alt="">':shot(x,1200,'(max-width:760px) 100vw, 57vw',1).replace('class="p','class="f'))+
+'<div class="c"><h1>'+e(cfg.n)+'</h1><h2><a href="'+e(x.u)+'">'+e(x.t)+'</a></h2>'+(x.d?'<p class="d">'+e(x.d)+'</p>':'')+(on?'<p class="cr">'+P+'</p>':'')+'</div></div>'}
+function drawNB(){var m=$('.more'),a=list.slice(),L,x,y,s,co=[],al,h='',g,T;function take(f){for(var i=0;i<a.length;i++)if(f(a[i]))return a.splice(i,1)[0]}function real(q){return!HUB.test(q.u)}
+T=list.filter(function(q){return real(q)&&q.ts>OP.t});L=!T.length&&take(function(q){return q.u===OP.u})||take(real)||a.shift();if(!L)return;
+if(Date.now()<SC.end)s=take(function(q){return q.u===SC.u});
+x=take(real);y=take(function(q){return HUB.test(q.u)&&/year-one/.test(q.u)})||take(real);
+Q.forEach(function(q){if(FC[q[0]]){var c=take(function(z){return z.by===q[0]});c&&co.push([c,q[1]])}});al=a.splice(0,Math.min(2,a.length));
+if(D.activeElement!==host||!$('.op'))$('.top').innerHTML=opener(L);
+if(x)h+='<div class="a">'+card(x,'x',900,'(max-width:900px) 100vw, 56vw',1)+'<div>'+(y?card(y,'',700,'(max-width:900px) 100vw, 40vw'):'')+(al.length?'<ul class="al">'+al.map(function(q){return'<li><a href="'+e(q.u)+'">'+e(q.t)+'</a></li>'}).join('')+'</ul>':'')+'</div></div>';
+if(s)h+='<section class="sc"><div><div class="n">'+SC.n.map(function(q){return'<b'+(q[2]?' class="o"':'')+'>'+q[0]+'</b><span>'+q[1]+'</span>'}).join('')+'</div><h2><a href="'+e(s.u)+'">'+e(s.t.replace(/^[^:]*\d+: /,''))+'</a></h2>'+(s.d?'<p class="d">'+e(s.d)+'</p>':'')+'</div><div class="p">'+im(SC.i,900,619,'(max-width:900px) 100vw, 56vw',SC.alt)+'</div></section>';
+if(co.length)h+='<h2 class="hd">Columnists</h2><div class="co">'+co.map(function(q){var c=q[0];return'<article><img src="'+pic(FC[c.by],224,224)+'" width="112" height="112" alt="'+e(c.by)+'" loading="lazy"><div><a href="'+B+q[1]+'"><b>'+e(c.by)+'</b></a><h3><a href="'+e(c.u)+'">'+e(c.t)+'</a></h3>'+(c.d?'<p class="d">'+e(c.d)+'</p>':'')+'</div></article>'}).join('')+'</div>';
+g=a.slice(0,Math.max(0,show-6));if(g.length)h+='<h2 class="hd">More football</h2><div class="gr">'+g.map(function(q){return card(q,'t',560,'(max-width:760px) 132px, 32vw')}).join('')+'</div>';
+$('.ls').innerHTML=h;m.hidden=end&&a.length<=g.length;if(!busy){m.removeAttribute('aria-busy');m.lastChild.textContent='Show more stories'}say(list.length-a.length+g.length+' stories shown');ld(list.slice(0,show))}
+function buildNB(){var c=cfg;R.innerHTML='<style>'+CSSN+'</style><div class="top"><div class="op"></div></div><nav class="tl" aria-label="'+e(c.n)+' pages">'+c.j.map(function(j){return'<a class="key" href="'+(j[1]||'#'+j[2])+'"'+(j[2]?' data-a="'+j[2]+'"':'')+'>'+e(j[0])+'</a>'}).join('')+'<a data-find href="/search">'+LENS+'Find a story</a></nav>'+
+'<div class="w"><p class="st" role="status"></p><div class="ls"></div><button class="more" hidden><span>Show more stories</span></button><h2 class="hd">Keep going</h2><nav class="nb3" aria-label="More sections">'+c.x.map(function(k){var s=S[k];return'<a href="'+B+k+'"><div class="p"><img src="'+pic(s.i,640,360,s.f)+'" width="640" height="360" alt="" loading="lazy"></div>'+e(s.s||s.n)+'</a>'}).join('')+'</nav></div><section class="jn"><h2>Every Gator story, every day</h2><a class="sub" href="/pricing-plans?utm_source=site&utm_medium=section&utm_campaign=section_pages">Subscribe</a><a class="fe" href="/#gl-email">Get the free email</a></section>';wire()}
+function draw(){if(cfg.nb)return drawNB();var a=list.filter(hit),q=Q[filt],m=$('.more'),n=Math.min(show,a.length);chips();
 $('.ls').innerHTML=layout(a.slice(0,show))+(!a.length&&!busy?'<p class="e">Nothing from '+e(q?q[0]:cfg.n)+' in the newest stories here.'+(q?' <a href="'+B+q[1]+'">See all '+e(q[0])+' stories</a>':'')+'</p>':'');
 if(!a.length&&busy)$('.ls').innerHTML=sk();
 m.hidden=end&&a.length<=show;if(!busy){m.removeAttribute('aria-busy');m.lastChild.textContent='Show more stories'}
@@ -76,16 +107,16 @@ function next(cb){if(end)return cb(true);busy=true;page++;fetch(B+K+'/page/'+pag
 function need(n,tries,cb){if(list.filter(hit).length>=n||end||!tries)return cb(true);next(function(ok){ok?need(n,tries-1,cb):cb(false)})}
 function more(b){if(busy)return;var a=list.filter(hit).length,keep=filt,at=Math.min(show,a);show+=8;if(a>=show||end){draw();return focus(at)}
 b.setAttribute('aria-busy','true');b.lastChild.textContent='Loading stories';say('Loading stories');need(show,3,function(ok){if(keep===filt){draw();if(!ok){b.lastChild.textContent='Could not load. Try again';say('Stories could not load')}else focus(at)}})}
-function focus(n){var a=$('.ls').querySelectorAll('.t a')[n];a&&a.focus({preventScroll:true})}
+function focus(n){var a=$('.ls').querySelectorAll(cfg.nb?'.gr h3 a':'.t a')[cfg.nb?Math.max(0,n-6):n];a&&a.focus({preventScroll:true})}
 function pick(i){filt=i;show=9;[].forEach.call(R.querySelectorAll('.chip'),function(c){c.setAttribute('aria-pressed',+c.dataset.i===i)});
 if(list.filter(hit).length>=4||end||busy)return draw();var b=$('.chip[aria-pressed=true]');b.setAttribute('aria-busy','true');busy=true;draw();busy=false;say('Loading stories');need(4,3,function(){b.removeAttribute('aria-busy');if(filt===i)draw()})}
-function build(){var c=cfg,p=c.i;R.innerHTML='<style>'+CSS+'</style><header class="hero"><picture><source media="(max-width:820px)" srcset="'+pic(p,430,540,c.m)+' 1x, '+pic(p,860,1080,c.m)+' 2x"><img src="'+pic(p,1600,730,c.o?0:c.f,c.o)+'" srcset="'+pic(p,1600,730,c.o?0:c.f,c.o)+' 1600w, '+pic(p,2560,1168,c.o?0:c.f,c.o)+' 2560w" sizes="100vw" alt="'+e(c.a)+'" fetchpriority="high"></picture>'+
+function build(){if(cfg.nb)return buildNB();var c=cfg,p=c.i;R.innerHTML='<style>'+CSS+'</style><header class="hero"><picture><source media="(max-width:820px)" srcset="'+pic(p,430,540,c.m)+' 1x, '+pic(p,860,1080,c.m)+' 2x"><img src="'+pic(p,1600,730,c.o?0:c.f,c.o)+'" srcset="'+pic(p,1600,730,c.o?0:c.f,c.o)+' 1600w, '+pic(p,2560,1168,c.o?0:c.f,c.o)+' 2560w" sizes="100vw" alt="'+e(c.a)+'" fetchpriority="high"></picture>'+
 (c.k?'<div class="cv" aria-hidden="true">'+c.k.map(function(k){return'<img src="'+pic(k,440,587)+'" alt="">'}).join('')+'</div>':'')+
 '<div class="w"><h1'+(c.l?' class="l"':'')+' style="--z:'+(186/Math.max.apply(0,c.n.split(' ').map(function(q){return q.length}))).toFixed(1)+'vw">'+e(c.n)+'</h1><div class="fr"><p class="nw">&nbsp;</p><small>'+e(c.c)+'</small></div><nav class="tray n'+c.j.length+'" aria-label="'+e(c.n)+' pages">'+
 c.j.map(function(j){return'<a class="key" href="'+(j[1]||'#'+j[2])+'"'+(j[2]?' data-a="'+j[2]+'"':'')+'>'+e(j[0])+'</a>'}).join('')+'<a class="key find" data-find href="/search">'+LENS+'Find</a></nav></div></header>'+
 '<div class="w"><div class="bar" role="group" aria-label="Filter stories"><button class="chip" data-i="-1" aria-pressed="true">All stories</button>'+Q.map(function(q,i){return'<button class="chip" data-i="'+i+'" aria-pressed="false">'+e(q[0])+'</button>'}).join('')+'</div><p class="st" role="status"></p><div class="ls">'+sk()+'</div><button class="more" hidden><span>Show more stories</span></button></div>'+
-'<nav class="nx" aria-labelledby="nx"><div class="w"><h2 id="nx">Keep going</h2><div class="tl">'+c.x.map(function(k){var s=S[k];return'<a href="'+B+k+'"><img src="'+pic(s.i,640,340,s.f)+'" width="640" height="340" alt="" loading="lazy"><span>'+e(s.s||s.n)+'</span></a>'}).join('')+'</div><div class="ct"><a class="sub" href="/pricing-plans?utm_source=site&utm_medium=section&utm_campaign=section_pages">Subscribe</a><a class="key" href="/#gl-email">Get the free email</a></div></div></nav>';
-R.addEventListener('click',function(v){var b=v.target.closest('button,a'),t;if(!b)return;if(b.dataset.i)return pick(+b.dataset.i);if(b.className==='more')return more(b);
+'<nav class="nx" aria-labelledby="nx"><div class="w"><h2 id="nx">Keep going</h2><div class="tl">'+c.x.map(function(k){var s=S[k];return'<a href="'+B+k+'"><img src="'+pic(s.i,640,340,s.f)+'" width="640" height="340" alt="" loading="lazy"><span>'+e(s.s||s.n)+'</span></a>'}).join('')+'</div><div class="ct"><a class="sub" href="/pricing-plans?utm_source=site&utm_medium=section&utm_campaign=section_pages">Subscribe</a><a class="key" href="/#gl-email">Get the free email</a></div></div></nav>';wire()}
+function wire(){R.addEventListener('click',function(v){var b=v.target.closest('button,a'),t;if(!b)return;if(b.dataset.i)return pick(+b.dataset.i);if(b.className==='more')return more(b);
 if(v.metaKey||v.ctrlKey||v.shiftKey||v.button)return;
 if('find'in b.dataset&&W.GBMFind){v.preventDefault();return W.GBMFind.open(b)}
 if(b.dataset.a){t=D.getElementById(b.dataset.a);if(t){v.preventDefault();return go(t)}if(!b.getAttribute('href').indexOf('#')){v.preventDefault();b.setAttribute('aria-busy','true');var n=0,z=setInterval(function(){t=D.getElementById(b.dataset.a);if(t||n++>40){clearInterval(z);b.removeAttribute('aria-busy');t&&go(t)}},200);return}}
@@ -106,7 +137,7 @@ if(!ok&&j&&D.readyState!=='loading'){var p=posts(j.textContent);if(p&&p.length){
 if(!ok&&n>60)stop();if(n>150)clearInterval(timer)}catch(x){stop()}},100)}
 function after(){var f=W.__GBM_NP_RSS__||fetch('/blog-feed.xml').then(function(r){return r.text()});
 Promise.resolve(f).then(function(x){if(typeof x==='string'&&x){merge(fromFeed(x,cfg.r));draw()}}).catch(function(){}).then(function(){var c=navigator.connection||{};if(list.length<9&&!c.saveData&&!/2g|3g/.test(c.effectiveType||''))(W.requestIdleCallback||setTimeout)(function(){if(!busy&&filt<0)need(9,1,draw)})})}
-var CSS='__CSS__',PAGE='__PAGE__';
+var CSS='__CSS__',CSSN='__NB__',PAGE='__PAGE__';
 W.__GBM_SEC__={stop:stop};start();addEventListener('resize',vw);
 addEventListener('gbmroutechange',function(){if(slug()!==K){stop();list=[];page=1;end=false;filt=-1;show=9;start()}});
 })();

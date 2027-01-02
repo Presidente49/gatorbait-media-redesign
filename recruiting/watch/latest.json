@@ -2,9 +2,9 @@
  "schema": 1,
  "about": "Recruiting Watch snapshot for the GatorBait Recruiting Desk. Leads, not facts: see the rules file before reporting anything.",
  "rules": "skills/gatorbait-writer/references/RECRUITING-DESK.md",
- "generatedAt": "2027-01-02T17:21:45.081Z",
- "writtenAt": "2027-01-02T17:21:45.081Z",
- "runMs": 1210,
+ "generatedAt": "2027-01-02T17:41:32.668Z",
+ "writtenAt": "2027-01-02T17:41:32.668Z",
+ "runMs": 1371,
  "desk": {
   "file": "recruiting/recruits.json",
   "asOf": "2027-01-01",
@@ -26,7 +26,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2027-01-02T17:21:45.081Z",
+     "readAt": "2027-01-02T17:41:32.668Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2027",
      "via": [
       "api"
@@ -1890,7 +1890,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2027-01-02T17:21:45.081Z",
+     "asOf": "2027-01-02T17:41:32.668Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -1910,7 +1910,7 @@
      "ok": true,
      "stale": false,
      "baseline": true,
-     "readAt": "2027-01-02T17:21:45.081Z",
+     "readAt": "2027-01-02T17:41:32.668Z",
      "url": "https://www.espn.com/college-sports/football/recruiting/school/_/id/57/class/2028",
      "via": [
       "api"
@@ -2042,7 +2042,7 @@
    },
    "agreement": {
     "ESPN": {
-     "asOf": "2027-01-02T17:21:45.081Z",
+     "asOf": "2027-01-02T17:41:32.668Z",
      "notOnService": [],
      "notInDesk": [],
      "signedOnService": []
@@ -2107,6 +2107,19 @@
    "topic": "portal",
    "portalKind": null,
    "player": null,
+   "confirmation": "tip"
+  },
+  {
+   "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbk1UZk4zclp1dlA0U0NNUl82Q2VLT20tSnhxUVoydDExTmVtSXhrMUNuQndIblNMWW03bWk0aW1EVEZ6aEFoSEFxenJ6dzYyQTRGMnpFVzBVOWxQelA0Yk1GeVZ6UHdyMXlYeFVWcVJ2ZXViamdwMDR0eTFnNlB2VzNERFpkdw?oc=5",
+   "publishedAt": "2027-01-02T13:30:21.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Tramell Jones' Career",
    "confirmation": "tip"
   },
   {
@@ -2279,19 +2292,6 @@
    "confirmation": "tip"
   },
   {
-   "title": "Florida has a lot riding on the next few months with 4-star WR Derrell Hines Jr.",
-   "outlet": "On3",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1JKT2F4STFHajV5eTd5ZEFKNkZ1N21XQ0FWeERPaXY1TnY5eWxrVlNxd2tEd0lLTzFPTVhfVElTSlU5c1oyYy1ZT1pPZTRBU3VOb0d6bDJMUWVKMUpTaTNVWnZUNUR0cW9xS3ZIT2ZFOWFuR0JWNGFEcjBLT1pjSThZZ0htcWpPU0JmSVN1X1V5MzJXUHdPeG9xdkQ?oc=5",
-   "publishedAt": "2027-01-01T21:21:47.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "recruiting",
-   "portalKind": null,
-   "player": "Derrell Hines Jr.",
-   "confirmation": "tip"
-  },
-  {
    "title": "Florida Loses QB Tramell Jones Jr. to Transfer Portal",
    "outlet": "roundtable.io",
    "via": "Google News",
@@ -2367,19 +2367,6 @@
    "topic": "portal",
    "portalKind": null,
    "player": null,
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
-   "outlet": "roundtable.io",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejhrOHlTVk03SFE3ZkFUcHlFUEcxYXA3YkFQRGd2MFdpNS15aUFqYVlFY1Y5SGM2WENjbkc4MGtLSEE4TDlWVy1BUGFvdWtXMWI2MkliczFHNFFZekJaZnFKVHhfeV9paEVfY3VLaU9la044eVdZSFJ2c3JXeTBqVmZYT1VtcFczY3d3RVdldjN1TXFTSV9iLXpTRllLR1M0UXAxMmpKVVByeFhtSEY1UndEOWJ4V3pVQ29DQl9fbw?oc=5",
-   "publishedAt": "2027-01-01T19:37:12.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": "portal_entry_out",
-   "player": "Tramell Jones' Career",
    "confirmation": "tip"
   },
   {
@@ -2549,19 +2536,6 @@
    "topic": "recruiting",
    "portalKind": null,
    "player": "Hudson West",
-   "confirmation": "tip"
-  },
-  {
-   "title": "Florida CB Cormani McClain not playing in ReliaQuest Bowl, OT Eagan Boyer hits portal",
-   "outlet": "Hail Florida Hail",
-   "via": "Google News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzVENy1EMklWVFVUNjNPM2xUcVhDSy1BNnMzVnI4a0V5dWlNRi1tUHNNVHptQ0QtVFRPRk9oRFQzcG13aml3M216aXRqa3pHbUZrUzRnNDl4VzIxRVlKVVNfWHA5ajVTX0xCOHk5djByVHdudm05Ni1xOVVjUy13eWRJREdFXzNYcjlsRnJmaWlpeWNtb2FJNFM3RjFWaTVjRkJMN2k0OTFndF9rSlZ0a1E0TXZxUjY4RGtKMFVwcWRHQjg?oc=5",
-   "publishedAt": "2026-12-31T17:28:15.000Z",
-   "sport": "football",
-   "feed": "google-news-recruiting",
-   "topic": "portal",
-   "portalKind": null,
-   "player": "Cormani McClain",
    "confirmation": "tip"
   }
  ],
@@ -3814,18 +3788,6 @@
     "firstSeenAt": "2026-12-04T18:42:09.364Z",
     "confirmation": "tip",
     "summary": "On3 (via Google News): \"Florida Gators offensive tackle Caden Jones entering transfer portal\" (1:38 p.m. Dec. 4). A tip: read the story and confirm with a named source."
-   },
-   {
-    "type": "portal_entry_out",
-    "sport": "football",
-    "name": null,
-    "title": "Dallas Wilson's cryptic social media post has Florida fans fearing he'll enter portal",
-    "outlet": "Hail Florida Hail (via Google News)",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb052MlhYSlAydktwdEljTmZVVmJQZjZtT0ZBRFVacmx3WkRNOXRlS0R4YTQ5NC1sazVraXpCOHRFX0t5cmM4OUxob2hOZkViTFpvc0ZPSUxDWWRiTEptaUExb3VYMko1eGtKdDl3cUpiYjVHdjhUTkNBb2Rnc3JBWDhxZUZBQzhEWTVqWTVDVENhczY1blVZR0VkWHJlYjJqblBXdllpMXFEM2piNEJlYldtZTg0SmhEU2VjZlN5RHlwT3FZ?oc=5",
-    "publishedAt": "2026-12-03T00:06:00.000Z",
-    "firstSeenAt": "2026-12-03T17:28:37.703Z",
-    "confirmation": "tip",
-    "summary": "Hail Florida Hail (via Google News): \"Dallas Wilson's cryptic social media post has Florida fans fearing he'll enter portal\" (7:06 p.m. Dec. 2). A tip: read the story and confirm with a named source."
    }
   ],
   "headlines": [
@@ -3853,6 +3815,19 @@
     "topic": "portal",
     "portalKind": null,
     "player": null,
+    "confirmation": "tip"
+   },
+   {
+    "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
+    "outlet": "Yahoo",
+    "via": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbk1UZk4zclp1dlA0U0NNUl82Q2VLT20tSnhxUVoydDExTmVtSXhrMUNuQndIblNMWW03bWk0aW1EVEZ6aEFoSEFxenJ6dzYyQTRGMnpFVzBVOWxQelA0Yk1GeVZ6UHdyMXlYeFVWcVJ2ZXViamdwMDR0eTFnNlB2VzNERFpkdw?oc=5",
+    "publishedAt": "2027-01-02T13:30:21.000Z",
+    "sport": "football",
+    "feed": "google-news-recruiting",
+    "topic": "portal",
+    "portalKind": "portal_entry_out",
+    "player": "Tramell Jones' Career",
     "confirmation": "tip"
    },
    {
@@ -4103,19 +4078,6 @@
     "confirmation": "tip"
    },
    {
-    "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
-    "outlet": "roundtable.io",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejhrOHlTVk03SFE3ZkFUcHlFUEcxYXA3YkFQRGd2MFdpNS15aUFqYVlFY1Y5SGM2WENjbkc4MGtLSEE4TDlWVy1BUGFvdWtXMWI2MkliczFHNFFZekJaZnFKVHhfeV9paEVfY3VLaU9la044eVdZSFJ2c3JXeTBqVmZYT1VtcFczY3d3RVdldjN1TXFTSV9iLXpTRllLR1M0UXAxMmpKVVByeFhtSEY1UndEOWJ4V3pVQ29DQl9fbw?oc=5",
-    "publishedAt": "2027-01-01T19:37:12.000Z",
-    "sport": "football",
-    "feed": "google-news-recruiting",
-    "topic": "portal",
-    "portalKind": "portal_entry_out",
-    "player": "Tramell Jones' Career",
-    "confirmation": "tip"
-   },
-   {
     "title": "Tramell Jones Jr. set to enter transfer portal after Florida’s ReliaQuest Bowl loss",
     "outlet": "Yahoo Sports",
     "via": "Google News",
@@ -4218,23 +4180,10 @@
     "portalKind": null,
     "player": null,
     "confirmation": "tip"
-   },
-   {
-    "title": "Florida CB Cormani McClain not playing in ReliaQuest Bowl, OT Eagan Boyer hits portal",
-    "outlet": "Hail Florida Hail",
-    "via": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzVENy1EMklWVFVUNjNPM2xUcVhDSy1BNnMzVnI4a0V5dWlNRi1tUHNNVHptQ0QtVFRPRk9oRFQzcG13aml3M216aXRqa3pHbUZrUzRnNDl4VzIxRVlKVVNfWHA5ajVTX0xCOHk5djByVHdudm05Ni1xOVVjUy13eWRJREdFXzNYcjlsRnJmaWlpeWNtb2FJNFM3RjFWaTVjRkJMN2k0OTFndF9rSlZ0a1E0TXZxUjY4RGtKMFVwcWRHQjg?oc=5",
-    "publishedAt": "2026-12-31T17:28:15.000Z",
-    "sport": "football",
-    "feed": "google-news-recruiting",
-    "topic": "portal",
-    "portalKind": null,
-    "player": "Cormani McClain",
-    "confirmation": "tip"
    }
   ],
   "counts": {
-   "portal_entry_out": 78,
+   "portal_entry_out": 77,
    "portal_commit_in": 11,
    "portal_target": 15
   }
@@ -4255,11 +4204,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 238,
+   "ms": 324,
    "items": 27,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "espn-api-2028": {
    "label": "ESPN Florida 2028 commits (core API list and recruit records)",
@@ -4267,11 +4216,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 48,
+   "ms": 30,
    "items": 3,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "espn-page-2027": {
    "label": "ESPN Florida 2027 class page (commit dates)",
@@ -4279,10 +4228,10 @@
    "ok": false,
    "status": 202,
    "reason": "HTTP 202 with no content (bot manager)",
-   "ms": 76,
+   "ms": 46,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-02T16:02:06.449Z"
   },
   "espn-page-2028": {
@@ -4294,43 +4243,43 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-02T16:02:06.449Z"
   },
   "247-commits-2027": {
    "label": "247Sports Florida 2027 commits",
    "url": "https://247sports.com/college/florida/season/2027-football/commits/",
    "ok": false,
-   "status": 406,
-   "reason": "HTTP 406",
-   "ms": 114,
+   "status": 200,
+   "reason": "bot check (JavaScript \"Client Challenge\" page)",
+   "ms": 66,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-02T11:21:48.318Z"
   },
   "247-commits-2028": {
    "label": "247Sports Florida 2028 commits",
    "url": "https://247sports.com/college/florida/season/2028-football/commits/",
    "ok": false,
-   "status": 0,
-   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
-   "ms": 0,
+   "status": 406,
+   "reason": "HTTP 406",
+   "ms": 100,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-01T18:24:08.406Z"
   },
   "247-composite-2027": {
    "label": "247Sports Composite 2027 team rankings",
    "url": "https://247sports.com/season/2027-football/compositeteamrankings/",
    "ok": false,
-   "status": 200,
-   "reason": "bot check (JavaScript \"Client Challenge\" page)",
-   "ms": 114,
+   "status": 0,
+   "reason": "not requested: 247sports.com answered \"bot check (JavaScript \"Client Challenge\" page)\" earlier this run",
+   "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-02T17:01:43.327Z"
   },
   "247-rank-2027": {
@@ -4342,7 +4291,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2027-01-02T16:41:27.279Z"
   },
   "247-targets-2027": {
@@ -4354,7 +4303,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": "2026-12-18T19:01:51.380Z"
   },
   "247-portal-2027": {
@@ -4366,7 +4315,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": null
   },
   "espn-news-football": {
@@ -4375,11 +4324,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 285,
+   "ms": 182,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "espn-news-mbb": {
    "label": "ESPN Florida men's basketball news (JSON)",
@@ -4387,11 +4336,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 297,
+   "ms": 145,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "espn-news-wbb": {
    "label": "ESPN Florida women's basketball news (JSON)",
@@ -4399,11 +4348,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 242,
+   "ms": 138,
    "items": 30,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "floridagators-rss-football": {
    "label": "FloridaGators.com football RSS",
@@ -4411,10 +4360,10 @@
    "ok": false,
    "status": 200,
    "reason": "empty response (bot protection)",
-   "ms": 229,
+   "ms": 176,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": null
   },
   "floridagators-rss-mbb": {
@@ -4426,7 +4375,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": null
   },
   "floridagators-rss-wbb": {
@@ -4438,7 +4387,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": null
   },
   "google-news-portal": {
@@ -4447,11 +4396,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 267,
-   "items": 31,
+   "ms": 503,
+   "items": 30,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "google-news-recruiting": {
    "label": "Google News search: Florida Gators recruiting (tips only)",
@@ -4459,11 +4408,11 @@
    "ok": true,
    "status": 200,
    "reason": null,
-   "ms": 359,
-   "items": 55,
+   "ms": 334,
+   "items": 54,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
-   "lastOkAt": "2027-01-02T17:21:45.081Z"
+   "checkedAt": "2027-01-02T17:41:32.668Z",
+   "lastOkAt": "2027-01-02T17:41:32.668Z"
   },
   "x": {
    "label": "X recent search (leads only; Claude cloud session with the X key)",
@@ -4474,7 +4423,7 @@
    "ms": 0,
    "items": null,
    "note": null,
-   "checkedAt": "2027-01-02T17:21:45.081Z",
+   "checkedAt": "2027-01-02T17:41:32.668Z",
    "lastOkAt": null
   }
  }

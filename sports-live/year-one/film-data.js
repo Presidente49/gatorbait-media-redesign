@@ -527,6 +527,17 @@ const FILM = [
  },
  {
   "k": "clip",
+  "id": "v-own",
+  "i": "p-v-own",
+  "p": "50% 0%",
+  "t": "\"It's on me\"",
+  "w": "After Nebraska. Dec. 31",
+  "v": "own",
+  "who": "Jon Sumrall",
+  "c": "Video: Florida Athletics. Edit: GatorBait Media"
+ },
+ {
+  "k": "clip",
   "id": "v-walk",
   "i": "p-v-walk",
   "t": "The walk off",

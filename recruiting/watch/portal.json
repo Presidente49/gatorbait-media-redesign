@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-02T08:02:02.627Z",
+ "generatedAt": "2027-01-02T08:23:17.751Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": null,
+   "title": "Florida starting DL enters transfer portal after 2 seasons",
+   "outlet": "Yahoo Sports (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkZZcUZ2SWlXR0VSYTFRQlZCSnhybFRIQWVlcFBNaHR6NE1INW0xTUR3M3oyUV9idlV6cTduU2tiNmpNVHdsOVFkMVRySFFVS1V5YXQ4MF9nMTcxSmJCSG53NW5xN2JhY3NvNzlvUUJFVzNvaENwNWo2b1RNemYtRFBVVWhHMUZBRFpHM29wZldWcFNqbGpSa2wtN2lEQ1dQSUY0?oc=5",
+   "publishedAt": "2027-01-02T07:56:00.000Z",
+   "firstSeenAt": "2027-01-02T08:23:17.751Z",
+   "confirmation": "tip",
+   "summary": "Yahoo Sports (via Google News): \"Florida starting DL enters transfer portal after 2 seasons\" (2:56 a.m. Jan. 2). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1242,6 +1254,19 @@
  ],
  "headlines": [
   {
+   "title": "Florida starting DL enters transfer portal after 2 seasons",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkZZcUZ2SWlXR0VSYTFRQlZCSnhybFRIQWVlcFBNaHR6NE1INW0xTUR3M3oyUV9idlV6cTduU2tiNmpNVHdsOVFkMVRySFFVS1V5YXQ4MF9nMTcxSmJCSG53NW5xN2JhY3NvNzlvUUJFVzNvaENwNWo2b1RNemYtRFBVVWhHMUZBRFpHM29wZldWcFNqbGpSa2wtN2lEQ1dQSUY0?oc=5",
+   "publishedAt": "2027-01-02T07:56:00.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": null,
+   "confirmation": "tip"
+  },
+  {
    "title": "Florida Gators Transfer Update Raises Questions About Defense",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1646,7 +1671,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 76,
+  "portal_entry_out": 77,
   "portal_commit_in": 11,
   "portal_target": 15
  }

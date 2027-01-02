@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T05:12:05.850Z",
+ "generatedAt": "2027-01-02T06:19:18.621Z",
  "notice": "Headlines only. Title, source, link and time. Always link out to the source.",
  "selfFeed": {
   "url": "https://www.gatorbaitmedia.com/blog-feed.xml",
-  "checkedAt": "2027-01-02T05:12:05.850Z",
+  "checkedAt": "2027-01-02T06:19:18.621Z",
   "ok": true,
   "checks": {
    "wellFormed": true,
@@ -25,19 +25,17 @@
    "id": "espn-ncf",
    "source": "ESPN",
    "label": "ESPN college football headlines",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 12
   },
   {
    "id": "espn-sec",
    "source": "ESPN",
    "label": "ESPN college football headlines that name an SEC team",
-   "ok": false,
-   "status": 202,
-   "reason": "HTTP 202",
-   "items": 0
+   "ok": true,
+   "status": 200,
+   "items": 5
   },
   {
    "id": "floridagators",
@@ -49,5 +47,97 @@
    "items": 0
   }
  ],
- "headlines": []
+ "headlines": [
+  {
+   "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+   "publishedAt": "2027-01-02T04:59:07.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Takeaways: UGA dominates BYU to reach semifinal",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
+   "publishedAt": "2027-01-02T04:58:56.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Connelly: The Georgia machine rolls on, and Notre Dame survives an Iowa'ing",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "publishedAt": "2027-01-02T04:58:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
+   "publishedAt": "2027-01-02T04:58:44.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Peach perfect: Stockton, No. 1 Dawgs dominate BYU to reach CFP semifinals",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Sources: Georgia DL Griffin believed to have suffered season-ending injury",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50942123/sources-georgia-elijah-griffin-suffers-season-ending-injury",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "UGA's Dinkins, week after arrest: Handcuffs celebration after INT 'dumb' to do",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Rose Bowl forced to move to Saturday due to persistent storms",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Iowa's Ferentz: Pivotal fake gone bad was 'mishap' due to miscommunication",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50941179/kirk-ferentz-failed-fake-iowa-cfp-loss-was-mishap",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Notre Dame regroups after turnovers, answers Iowa rally to reach CFP semis",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50940162/cj-carr-throws-3-tds-notre-dame-beats-iowa-cfp",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "QB Jones among three Gators heading to transfer portal",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50941592/backup-qb-tramell-jones-three-gators-portal",
+   "publishedAt": "2027-01-02T01:57:06.000Z",
+   "feed": "espn-ncf"
+  },
+  {
+   "title": "Bowl MVPs: Trinidad Chambliss throws for 345 yards in Ole Miss finale",
+   "source": "ESPN",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "publishedAt": "2027-01-01T13:16:22.000Z",
+   "feed": "espn-sec"
+  }
+ ]
 }

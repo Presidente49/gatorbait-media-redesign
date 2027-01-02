@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Transfer-portal leads for Florida football and men's and women's basketball, from the Recruiting Watch. Leads, not facts: confirm under the Recruiting Desk sourcing rule before reporting.",
- "generatedAt": "2027-01-02T13:22:17.960Z",
+ "generatedAt": "2027-01-02T13:41:21.685Z",
  "season": 2027,
  "services": {
   "247Sports": {
@@ -15,6 +15,18 @@
   }
  },
  "leads": [
+  {
+   "type": "portal_entry_out",
+   "sport": "football",
+   "name": "Tramell Jones' Career",
+   "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
+   "outlet": "roundtable.io (via Google News)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejhrOHlTVk03SFE3ZkFUcHlFUEcxYXA3YkFQRGd2MFdpNS15aUFqYVlFY1Y5SGM2WENjbkc4MGtLSEE4TDlWVy1BUGFvdWtXMWI2MkliczFHNFFZekJaZnFKVHhfeV9paEVfY3VLaU9la044eVdZSFJ2c3JXeTBqVmZYT1VtcFczY3d3RVdldjN1TXFTSV9iLXpTRllLR1M0UXAxMmpKVVByeFhtSEY1UndEOWJ4V3pVQ29DQl9fbw?oc=5",
+   "publishedAt": "2027-01-01T19:37:12.000Z",
+   "firstSeenAt": "2027-01-02T13:41:21.685Z",
+   "confirmation": "tip",
+   "summary": "roundtable.io (via Google News): \"Florida QB Tramell Jones' Career Overview After Entering Transfer Portal\" (2:37 p.m. Jan. 1). A tip: read the story and confirm with a named source."
+  },
   {
    "type": "portal_entry_out",
    "sport": "football",
@@ -1514,6 +1526,19 @@
    "confirmation": "tip"
   },
   {
+   "title": "Florida QB Tramell Jones' Career Overview After Entering Transfer Portal",
+   "outlet": "roundtable.io",
+   "via": "Google News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejhrOHlTVk03SFE3ZkFUcHlFUEcxYXA3YkFQRGd2MFdpNS15aUFqYVlFY1Y5SGM2WENjbkc4MGtLSEE4TDlWVy1BUGFvdWtXMWI2MkliczFHNFFZekJaZnFKVHhfeV9paEVfY3VLaU9la044eVdZSFJ2c3JXeTBqVmZYT1VtcFczY3d3RVdldjN1TXFTSV9iLXpTRllLR1M0UXAxMmpKVVByeFhtSEY1UndEOWJ4V3pVQ29DQl9fbw?oc=5",
+   "publishedAt": "2027-01-01T19:37:12.000Z",
+   "sport": "football",
+   "feed": "google-news-recruiting",
+   "topic": "portal",
+   "portalKind": "portal_entry_out",
+   "player": "Tramell Jones' Career",
+   "confirmation": "tip"
+  },
+  {
    "title": "Tramell Jones Jr. set to enter transfer portal after Florida’s ReliaQuest Bowl loss",
    "outlet": "Yahoo Sports",
    "via": "Google News",
@@ -1684,7 +1709,7 @@
   }
  ],
  "counts": {
-  "portal_entry_out": 77,
+  "portal_entry_out": 78,
   "portal_commit_in": 11,
   "portal_target": 15
  }

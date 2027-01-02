@@ -1,14 +1,14 @@
 {
   "meta": {
     "schema": 1,
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "cycle": "2026-27",
     "sports": [
       "football",
       "mens-basketball",
       "womens-basketball"
     ],
-    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing. Dec. 22: FloridaGators.com (Dec. 19) and WRUF (Dec. 20) list 11 football players who plan to enter, adding Fletcher Westphal. No incoming commitment was found. Dec. 23: TWO·DEEP, updated 5:25 a.m. ET, lists the same 11 outgoing players and no incoming commitment. Dec. 29: On3 and SI report that LJ McCray plans to enter, the 12th Florida football player. The NCAA extended the football window to Feb. 8 on Dec. 28. Jan. 1: 247Sports and SI report that Eagan Boyer plans to enter, the 13th. On3 reports that Cormani McClain plans to enter; other outlets read that day credit On3, so the row stays one-outlet and unconfirmed. Later Jan. 1: Tramell Jones Jr. told On3 he will enter, and SI also reported it, the 14th confirmed. Kamran James plans to enter: his agents told CBS Sports, and On3 reported it separately, the 15th confirmed.",
+    "note": "December 16 review of the 2026-27 transfer cycle. WRUF identifies ten Florida football players who plan to enter. TWO·DEEP corroborates the count in its December 16 update. No formal entries, destinations or incoming commitments were confirmed for these players. Projected fits do not establish recruiting contact. No current-cycle Florida basketball moves were found in the reports reviewed. Dec. 18: players who announced returns (for example Bett, Chiles and Jackson) are not portal entries and are not listed. TWO·DEEP's tracker, updated Dec. 17, still lists ten outgoing. Dec. 22: FloridaGators.com (Dec. 19) and WRUF (Dec. 20) list 11 football players who plan to enter, adding Fletcher Westphal. No incoming commitment was found. Dec. 23: TWO·DEEP, updated 5:25 a.m. ET, lists the same 11 outgoing players and no incoming commitment. Dec. 29: On3 and SI report that LJ McCray plans to enter, the 12th Florida football player. The NCAA extended the football window to Feb. 8 on Dec. 28. Jan. 1: 247Sports and SI report that Eagan Boyer plans to enter, the 13th. On3 reports that Cormani McClain plans to enter; other outlets read that day credit On3, so the row stays one-outlet and unconfirmed. Later Jan. 1: Tramell Jones Jr. told On3 he will enter, and SI also reported it, the 14th confirmed. Kamran James plans to enter: his agents told CBS Sports, and On3 reported it separately, the 15th confirmed. Jan. 2: Jeramiah McCloud told On3 on Jan. 1 he will enter and reposted the report; SI also reported it, the 16th confirmed.",
     "windows": [
       {
         "sport": "football",
@@ -46,10 +46,10 @@
         "group": "leaving",
         "sport": "football",
         "empty": false,
-        "text": "Fifteen Florida football players have announced plans to transfer, by GatorBait's count. Defensive end Kamran James and quarterback Tramell Jones Jr. are the latest. On3 reports that cornerback Cormani McClain also plans to enter; that is unconfirmed. The portal window opens Jan. 4 and closes Feb. 8; no destinations are confirmed.",
+        "text": "Sixteen Florida football players have announced plans to transfer, by GatorBait's count. Defensive linemen Jeramiah McCloud and Kamran James are the latest. On3 reports that cornerback Cormani McClain also plans to enter; that is unconfirmed. The portal window opens Jan. 4 and closes Feb. 8; no destinations are confirmed.",
         "source": "On3",
-        "sourceUrl": "https://www.on3.com/news/florida-cb-cormani-mcclain-plans-to-enter-the-ncaa-transfer-portal/",
-        "readDate": "2027-01-01"
+        "sourceUrl": "https://www.on3.com/news/florida-defensive-lineman-jeramiah-mccloud-plans-to-enter-ncaa-transfer-portal",
+        "readDate": "2027-01-02"
       },
       {
         "group": "coming",
@@ -75,16 +75,6 @@
         "note": "Florida Gators On SI, Cam Parker, Nov. 17, read on Yahoo Sports' syndicated copy: 10 to 12 difference-makers; 'do we have the resourcing to do that? We'll find out.' SI names the offensive line, the secondary and possibly interior defensive line as needs. Gainesville Sun, Kevin Brockway, Nov. 17 (Yahoo copy): 'I want to go add like 10 to 12, like, dudes - like difference makers.' Neither names a portal target."
       },
       {
-        "group": "targets",
-        "sport": "football",
-        "empty": false,
-        "text": "SI wrote Nov. 24 that adding an experienced running back through the portal \"could make sense\" for Florida. It named three backs to watch and said none is a confirmed Florida target.",
-        "source": "SI",
-        "sourceUrl": "https://www.si.com/college/florida/football/three-transfer-portal-running-backs-who-could-make-sense-for-florida-gators",
-        "readDate": "2026-11-29",
-        "note": "Florida Gators On SI, Michael Gaither, Nov. 24. The audit brief described this as 'expected to look for a veteran RB (SI via Hail Florida Hail, Nov. 29)'; no such Hail Florida Hail story was found (its Nov. 28 and Nov. 29 Jadan Baugh stories do not mention it), and SI's own wording is 'could make sense', so that is what the page says. No player is listed."
-      },
-      {
         "group": "leaving",
         "sport": "mens-basketball",
         "empty": false,
@@ -104,7 +94,7 @@
       }
     ],
     "counts": {
-      "leaving": 16,
+      "leaving": 17,
       "coming": 0,
       "targets": 0
     },
@@ -150,13 +140,6 @@
         "readDate": "2026-12-16",
         "ok": true,
         "result": "No 2026-27 portal move announced in the team news reviewed."
-      },
-      {
-        "label": "TWO·DEEP (re-read Dec. 18)",
-        "url": "https://www.thetwodeep.com/college/florida/portal",
-        "readDate": "2026-12-18",
-        "ok": true,
-        "result": "Ten outgoing announcements; page updated Dec. 17, 3:10 p.m. ET. No new Florida entry."
       },
       {
         "label": "FloridaGators.com, Carter's Corner (Dec. 19)",
@@ -210,6 +193,22 @@
     ]
   },
   "leaving": [
+    {
+      "sport": "football",
+      "name": "Jeramiah McCloud",
+      "position": "DL",
+      "eligibility": "Three years left",
+      "status": "Announced",
+      "statusDate": "2027-01-01",
+      "basis": "two-outlets",
+      "verified": true,
+      "sources": [
+        "https://www.on3.com/news/florida-defensive-lineman-jeramiah-mccloud-plans-to-enter-ncaa-transfer-portal",
+        "https://www.si.com/college/florida/football/gators-dl-jeramiah-mccloud-makes-decision-on-future-of-career"
+      ],
+      "readDate": "2027-01-02",
+      "publicNote": "Told On3 he will enter when the portal opens Jan. 4. No destination."
+    },
     {
       "sport": "football",
       "name": "Kamran James",

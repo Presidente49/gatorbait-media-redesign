@@ -134,7 +134,7 @@ html.gbm-sf article[data-hook="post"] > div > header h1[data-hook="post-title"] 
   padding: 0 !important;
   max-width: 800px !important;
   font: 800 66px/.94 "Barlow Condensed", Barlow, Arial, sans-serif !important;
-  letter-spacing: -.008em !important;
+  letter-spacing: .01em !important;
   text-transform: uppercase !important;
   text-wrap: balance !important;
   color: #081b35 !important;

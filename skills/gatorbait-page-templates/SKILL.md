@@ -9,23 +9,24 @@ Reference build: `docs/design/page-templates-v1/index.html`. Open it at 390 and 
 
 ## The look
 
-- **White page, big rounded photos.** 28 px corners (24 on phones), 10 to 16 px gaps. No beige, no gray box around a story, no black.
-- **Section page:** the top story fills the first screen, headline on the photo. Below it: clean photos with the headline underneath, in mixed sizes.
-- **Story page:** phone, the photo fills the screen and the white story sheet slides up over it. Desktop, big headline on the left and a tall photo on the right.
-- **One frosted-glass control** floats at the bottom: section links on a section page; share and reading progress on a story, shown only after the headline is gone.
-- **Solid blue #0021A5** for real facts only: a score, a season line. One or two per page.
-- **Type:** Barlow 700 for headlines, sentence case, normal spacing. Barlow Condensed 800 for big numbers only.
+- **The signature opener:** the player steps out of the photo into solid Gator blue. A clean cutout sits exactly over the same photo, so a foot, arm or ball crosses the edge. Section leads and major stories only. No clean cutout, no breakout: use the straight photo-to-blue edge.
+- **White page, square photos edge to edge on phones.** Round corners are for controls only.
+- **Headlines** in Barlow Condensed 800, sentence case, on white or solid blue, never on the photo. Reading text in Barlow.
+- **Sections row** under the logo that swipes on a phone; the logo row tucks away while reading. Share sits beside the byline. A thin orange line shows reading progress.
+- **Columnists** get real portraits and their names in blue.
+- **Solid blue #0021A5** for one fact block per page, led by one number.
 
 ## Never
 
 - No stripes or slanted edges on pages. Brenden, Jan. 2, 2027: "I hate the stripe."
-- No blue fade on small photos. It turns orange muddy. Only the one lead photo gets it.
-- No words on a photo that has no quiet space for them, and no lettered covers inside these tiles. Use the clean photo.
+- No fade over any photo. It turns orange muddy.
+- No words on photos, and no lettered covers inside these tiles. Use the clean photo.
+- No floating controls over the story.
 - No rows of pill buttons, labels above every headline, or the same card repeated down the page.
 
 ## Process
 
-1. Read `frontend-design` (Anthropic), then `gatorbait-photo-editor` to pick and crop photos.
+1. Follow `gatorbait-web-design`, then `gatorbait-photo-editor` to pick and crop photos.
 2. Build with real stories and real numbers from the story text.
 3. Shoot every screen at 360, 390 and 1440 px. Check: player's head and ball in frame, no dead space in a box, nothing touching a number, nothing covering a headline.
 4. Show Brenden the demo. Go live one section first, with a written rollback.

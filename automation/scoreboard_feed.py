@@ -66,7 +66,13 @@ class Source:
     def schedule(self):
         if self.folder:
             return self._file('schedule.json')
-        return fetch_json(f'{SITE_API}/teams/{TEAM_ID}/schedule?season={self.season}&seasontype=2')
+        url = f'{SITE_API}/teams/{TEAM_ID}/schedule?season={self.season}&seasontype='
+        doc = fetch_json(url + '2')
+        # ESPN keeps the bowl (and any playoff game) in the postseason schedule, while recordSummary already counts it.
+        # Without this read the record check fails and the front page stays on the pre-bowl file.
+        seen = {str(e['id']) for e in doc.get('events', [])}
+        doc['events'] = doc.get('events', []) + [e for e in fetch_json(url + '3').get('events', []) if str(e['id']) not in seen]
+        return doc
 
     def standings(self):
         if self.folder:

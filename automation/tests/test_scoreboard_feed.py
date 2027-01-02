@@ -222,7 +222,22 @@ class OpponentRecordTests(unittest.TestCase):
     def test_committed_feed_carries_the_missouri_record(self):
         doc = json.loads((HERE.parent.parent / 'sports-live' / 'scoreboard.json').read_text())
         self.assertEqual(vs.validate(doc), [])
-        self.assertEqual((doc['next']['opponent'], doc['next']['opponentRecord']), ('Missouri', '3-1'))
+        # The committed file moves with the season: Missouri is now a played game, and 'next' is empty once the season ends.
+        self.assertRegex(next(g for g in doc['schedule'] if g['opponent'] == 'Missouri')['opponentRecord'], r'^\d+-\d+$')
+
+    def test_live_schedule_includes_the_postseason_once(self):
+        calls = []
+        def fake(url):
+            calls.append(url)
+            return {'team': {'recordSummary': '8-5'}, 'events': [{'id': '1'}, {'id': '2'}] if url.endswith('seasontype=2') else [{'id': '2'}, {'id': '3'}]}
+        real, sf.fetch_json = sf.fetch_json, fake
+        try:
+            doc = sf.Source(2026).schedule()
+        finally:
+            sf.fetch_json = real
+        self.assertEqual([e['id'] for e in doc['events']], ['1', '2', '3'])
+        self.assertEqual(doc['team']['recordSummary'], '8-5')
+        self.assertEqual(len(calls), 2)
 
     def test_main_reads_the_pregame_summary_and_writes_the_record(self):
         with tempfile.TemporaryDirectory() as t:

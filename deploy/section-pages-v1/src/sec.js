@@ -12,9 +12,9 @@ S={
  j:[['Schedule','/florida-football-schedule'],['Roster','/florida-football-roster'],['Stats','/florida-football-stats'],['Next game','','gbm-sh-football-card'],['Portal','/transfer-portal']],x:['gator-recruiting','gator-basketball','the-buddy-martin-show']},
 'gator-basketball':{nb:1,n:'Basketball',r:'Gator Basketball',i:'16b519_71280387583b4fa3b2173e4d948e4166~mv2.jpg',f:'0.50_0.12',m:'0.50_0.22',a:'Florida center Alex Condon holds the ball at the Kia Center in Orlando on Dec. 12, 2026',c:P,h:'gbm-bb',
  j:[['Schedule','','gbm-bb-sched'],['Roster','','gbm-bb-roster'],['Polls','','gbm-bb-pollbox'],['SEC','','gbm-bb-sec'],["Women's",B+'gator-womens-basketball']],x:['gator-womens-basketball','gator-football','gator-recruiting']},
-'gator-recruiting':{n:'Recruiting',r:'Gator Recruiting',i:'16b519_da635d82dc744581bfb4482e1c373683~mv2.jpg',f:'0.60_0.42',m:'0.48_0.40',a:'Florida tight end Evan Chieca signals touchdown as Tramell Jones Jr. scores at Florida State on Nov. 27, 2026',c:P,h:'gbm-recruit',
+'gator-recruiting':{nb:1,n:'Recruiting',r:'Gator Recruiting',i:'16b519_da635d82dc744581bfb4482e1c373683~mv2.jpg',f:'0.60_0.42',m:'0.48_0.40',a:'Florida tight end Evan Chieca signals touchdown as Tramell Jones Jr. scores at Florida State on Nov. 27, 2026',c:P,h:'gbm-recruit',
  j:[['2027 class','','signing-class'],['2028 class','','rt-g-2028'],['Targets','','rt-g-targets'],['Portal','/transfer-portal'],['Football',B+'gator-football']],x:['gator-football','gator-womens-basketball','gator-basketball']},
-'transfer-portal':{n:'Transfer Portal',r:'Transfer Portal',i:'16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg',f:'0.55_0.30',m:'0.55_0.40',a:'Florida coach Jon Sumrall walks the field at Florida State on Nov. 27, 2026, in Tallahassee',c:P,h:'gbm-recruit',
+'transfer-portal':{nb:1,n:'Transfer Portal',r:'Transfer Portal',i:'16b519_137d59b9ec03483f801ab9d51d8c8378~mv2.jpg',f:'0.55_0.30',m:'0.55_0.40',a:'Florida coach Jon Sumrall walks the field at Florida State on Nov. 27, 2026, in Tallahassee',c:P,h:'gbm-recruit',
  j:[['Leaving','','rt-p-leaving'],["Who's back",'','rt-p-back'],['Coming in','','rt-p-coming'],['Roster','/florida-football-roster'],['Recruiting',B+'gator-recruiting']],x:['gator-recruiting','gator-football','gator-basketball']},
 'gator-womens-basketball':{n:"Women's Basketball",l:1,s:"Women's hoops",r:"Gator Women's Basketball",i:'d3cfa5_c3a60184eac642bab07bd0e9f251f586~mv2.jpg',f:'0.50_0.22',m:'0.52_0.22',a:'Florida guard Moriah Murray (3) dribbles past a defender',c:'Photo: Florida Athletics',h:'gbm-sh-womens-basketball',
  j:[['Schedule','','gbm-sh-womens-basketball-sched'],['Roster','','gbm-sh-womens-basketball-roster'],['Stats','','gbm-sh-womens-basketball-stats'],['Next game','','gbm-sh-womens-basketball-card'],["Men's",B+'gator-basketball']],x:['gator-basketball','gator-recruiting','gator-football']},
@@ -66,6 +66,8 @@ function say(s){$('.st').textContent=s}
 var PH={'franz-beard-one-missed-block-fourth-and-dumber':['d3cfa5_a839cbeab4d1448d83cffa08bf425cd9~mv2.jpg','Florida coach Jon Sumrall stands on the field'],
 'five-things-to-watch-when-the-gators-play-nebraska':['d3cfa5_8bd11482b8be4e69ab7314687fec9a9d~mv2.jpg','Florida running back Duke Clark scores against Auburn','0.50_0.15'],
 'florida-nebraska-reliaquest-bowl-preview-2026':['d3cfa5_bf6fd7674f414338b217f2ef5b0d64b4~mv2.jpg','Florida running back Jadan Baugh celebrates in The Swamp','0.50_0.25'],
+'jeramiah-mccloud-transfer-portal-florida-defensive-line':['d3cfa5_7207938c37b9428fa8a563b4486ffd46~mv2.jpg','Florida defensive lineman Jeramiah McCloud with teammates','0.50_0.25'],
+'tramell-jones-jr-transfer-portal-florida-quarterback':['d3cfa5_9b565fc77d994efea7534dabe49e81ee~mv2.jpg','Florida quarterback Tramell Jones Jr. on the sideline','0.50_0.20'],
 'florida-nebraska-halftime-reliaquest-bowl':['d3cfa5_aae762658c5e43a49590625d865d0424~mv2.jpg','Duke Clark celebrates with teammates in Tampa']},
 /* The opener: the player steps out of the photo. Used until a newer story than t runs; then the newest story leads with its own picture. */
 /* w, h: photo size. v: where the photo sits (see nb.css); leave it out for the default. */

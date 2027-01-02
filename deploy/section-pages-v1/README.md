@@ -9,11 +9,11 @@ Brenden approved both on Dec. 23, 2026.
 
 Rollback: disable either embed. Each is independent and no other embed was edited.
 
-## New look (Jan. 2, 2027, Football first)
+## New look (Jan. 2, 2027, Football and Basketball)
 
 Brenden approved it on Jan. 2. A section with `nb:1` in `S` uses `src/nb.css` and `drawNB()`; the others are untouched.
 
-- `OP`: the opener where the player steps out of the photo. It leads until a football story newer than `t` runs; then the newest story leads by itself. To set a new one, upload a field photo and a same-size cutout and change `u`, `t`, `bg`, `cut` and `alt`.
+- `OPS`: one opener per section. The player steps out of the photo. It leads until a football story newer than `t` runs; then the newest story leads by itself. To set a new one, upload a field photo and a same-size cutout and change `u`, `t`, `bg`, `cut`, `alt`, `w` and `h`. Tune where it sits with `v`, and check 390, 820, 1024, 1440 and 1920 px so nothing touches the headline.
 - `PH`: clean photos for stories whose covers have lettering. Without one, the whole cover shows uncropped.
 - `SC`: the last result. It stops showing after `end`.
 

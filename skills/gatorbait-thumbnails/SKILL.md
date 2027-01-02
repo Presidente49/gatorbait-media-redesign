@@ -35,6 +35,15 @@ Judged at 168 px and 120 px wide, close to the size people see in a video list.
 10. **Stay clear of YouTube's stamps.** The video length covers the bottom right corner and a progress bar runs along the bottom. No words or credit there. The tool checks it.
 11. **Different from the last eight covers.** Same photo with a new crop still counts as a repeat.
 
+## Depth standard (Brenden, Jan. 1, 2027: "There is no depth shadow anything")
+
+Lettered covers need four real layers: the blurred real photo in Gator blue, solid 3D letters (face, 26-step side, soft shadow), the person cut out in front, and the person's own cast shadow. Recipe: `marketing/covers/20270101-depth/render.js`.
+
+- The backdrop is another photo from the same game. Blurring the player's own photo leaves a ghost of them behind the words.
+- Keep every word between 16% and 84% of the width. The front-page list crops to about 1.22:1 and cuts anything wider.
+- A cutout that ends at the photo's edge must sit on the cover's edge.
+- Vary side, scale and color. Leave some covers as clean photos with no words.
+
 ## Photo limits
 
 - No photo from Florida at or against Ole Miss, Sept. 26, 2026. The tool refuses it.
